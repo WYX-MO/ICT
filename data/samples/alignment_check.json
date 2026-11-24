@@ -1,0 +1,16 @@
+{
+  "standard_table": "国家临床版2.0诊断编码（ICD-10）",
+  "standard_rows": 35862,
+  "checked_codes": 1,
+  "verified": [
+    {
+      "code": "C22.0",
+      "mentions": 3,
+      "in_national_standard": true,
+      "matched_codes": [
+        "C22.000"
+      ]
+    }
+  ],
+  "verified_rate": 1.0
+}
