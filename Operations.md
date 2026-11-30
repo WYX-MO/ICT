@@ -14,6 +14,11 @@ qwen模型apikey：
 sk-ws-H.XHIHHXH.A7fv.MEUCIG9aKZCd3qdTuQJzyhxrDn-WZWROi__fkZ8e3RMO5hZSAiEA7bfx_4uLaGGcvCaEiOi_bz6oz5TaLE1182jA4opf4F8
 ```
 
+
+mcp_server 开启指令：
+```
+cd "/mnt/data/ML/比赛 /ICT" && nohup /mnt/data/ML/venvs/nexent mcp/bin/python mcp_server/server.py > /tmp/medmcp.log 2>&1 &
+```
 评判指标：
 1、提交开发设计文档 Word，需包含项目概述、整体方案设计、知识图谱构建方案、智能体构建方案、原始数据说明、数据处理说明等；
 

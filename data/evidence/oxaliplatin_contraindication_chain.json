@@ -1,0 +1,55 @@
+{
+  "question": "肝细胞癌患者用奥沙利铂时有哪些禁忌人群？",
+  "chain": [
+    {
+      "step": 1,
+      "entity": "奥沙利铂",
+      "relation": "禁忌人群",
+      "target": "铂类过敏者",
+      "evidence_ref": [
+        "DRUG-OXALI-S005"
+      ],
+      "std_ref": [
+        "ATC:L01XA03"
+      ],
+      "quote": "1. 已知对奥沙利铂或其它铂类化合物过敏者",
+      "conf": 1.0
+    },
+    {
+      "step": 2,
+      "entity": "奥沙利铂",
+      "relation": "禁忌人群",
+      "target": "哺乳期妇女",
+      "evidence_ref": [
+        "DRUG-OXALI-S005"
+      ],
+      "std_ref": [
+        "ATC:L01XA03"
+      ],
+      "quote": "2. 哺乳期妇女",
+      "conf": 1.0
+    },
+    {
+      "step": 3,
+      "entity": "奥沙利铂",
+      "relation": "剂量限制/慎用",
+      "target": "严重肾功能受损者",
+      "evidence_ref": [
+        "DRUG-OXALI-S004"
+      ],
+      "std_ref": [
+        "ATC:L01XA03"
+      ],
+      "quote": "严重肾功能受损者：起始剂量降至 65mg/m²",
+      "conf": 0.9
+    }
+  ],
+  "num_hops": 3,
+  "overall_conf": 0.97,
+  "traceable": true,
+  "source_documents": [
+    "注射用奥沙利铂说明书（2022）",
+    "原发性肝细胞癌临床路径（2019）"
+  ],
+  "answer": "奥沙利铂禁忌人群：①铂类过敏者（禁用）②哺乳期妇女（禁用）；严重肾功能受损者慎用，起始剂量降至65mg/m²。"
+}

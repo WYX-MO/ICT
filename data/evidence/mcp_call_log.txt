@@ -1,0 +1,5 @@
+MCP 服务端日志摘要:
+服务: MedAsset MCP Server (FastMCP 4.2.5, SSE 8000)
+实证: nexent-runtime 容器(172.18.0.6) 多次 GET /sse + POST /messages/ 工具调用
+实证: nexent-config 容器(172.18.0.11) 注册与连通性校验
+时间: 2026-11-30

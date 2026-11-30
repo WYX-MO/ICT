@@ -1,7 +1,7 @@
 # agent.md — 跨会话交接文档
 
 > **规则：每次修改本仓库任何文件，都必须同步更新本文档的「当前状态」「已完成」「下一步」和「最后更新」。**
-> 最后更新：2026-11-30 21:45
+> 最后更新：2026-11-30 22:20
 
 ## 项目
 
@@ -65,7 +65,14 @@ ICT 大赛赛题 3：基于华为 ModelEngine Nexent 打造可进化决策智能
 10. **4 个 Skill 模板**：`skills/{asset-cognition,ontology-evolve,clinical-reasoning,decision-audit}/SKILL.md`。
 11. **离线验证**：`evaluation/verify_mcp_tools.py` 9/9 通过 → `data/evaluation_report.json`。
 12. **跨文档数据 + 推理链**：补奥沙利铂说明书（`data/raw/drug_labels/`，来源 dayi.org.cn），`parse_drug_label.py` 解析为资产；图库重建为 51 边、v0.1→v0.2→v0.3 三版本，含跨文档桥接边；跨文档决策链证据 `data/evidence/cross_document_decision_chain.json`（肝细胞癌→奥沙利铂→ATC:L01XA03）。
-13. **Nexent 网络打通**：compose 全服务加 `host.docker.internal:host-gateway`，MCP 服务（后台 pid 213275，SSE 8000）可被容器访问，注册 URL `http://host.docker.internal:8000/sse`。
+13. **Nexent 网络打通**：compose 全服务加 `host.docker.internal:host-gateway`，MCP 服务（SSE 8000）可被容器访问。
+14. **MCP 挂载到 Nexent + 端到端验证成功**（11/30 22:20）：用户在界面注册 `mcpserver1`（URL `http://host.docker.internal:8000/sse`），10 个工具同步进工具表；Agent `test1` 配好系统提示词（docs/agent_system_prompt.md，1033 字）、挂 MCP 工具与知识库；用户在 Nexent 里问"肝细胞癌用奥沙利铂禁忌人群"，Agent 调用 `trace_decision_chain` 生成 3 跳决策链（conf 0.97，traceable）。MCP 服务日志确认 nexent-runtime(172.18.0.6)/nexent-config(172.18.0.11) 的 SSE+POST 调用。证据：`data/evidence/{mcp_call_log.txt, oxaliplatin_contraindication_chain.json, cross_document_decision_chain.json}`。
+
+## 待补（交付文档用）
+
+- 示例问答截图：在 Nexent 界面截 Agent 回答"肝细胞癌用奥沙利铂禁忌"的完整对话（含决策链）。
+- MCP 注册截图、Agent 配置截图、知识库截图。
+- 队伍信息（学校/队名/成员/指导老师/电话/邮箱/合照/分工）——官方模板必填。
 
 ## 下一步（按高分标准，四项 25% 全拿）
 
