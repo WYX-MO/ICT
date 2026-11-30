@@ -1,0 +1,42 @@
+{
+  "question": "肝细胞癌患者用奥沙利铂时有哪些禁忌人群？",
+  "chain": [
+    {
+      "step": 1,
+      "entity": "原发性肝细胞癌",
+      "relation": "推荐用药",
+      "target": "奥沙利铂",
+      "evidence_ref": [
+        "CP-4B080BD9-S020"
+      ],
+      "std_ref": [
+        "ICD-10:C22.0",
+        "ATC:L01XA03"
+      ],
+      "quote": "FOLFOX4方案：奥沙利铂85mg/m² 每2周重复一次",
+      "conf": 0.9
+    },
+    {
+      "step": 2,
+      "entity": "奥沙利铂",
+      "relation": "药物类别",
+      "target": "ATC:L01XA03",
+      "evidence_ref": [
+        "DRUG-OXALI-S001"
+      ],
+      "std_ref": [
+        "ATC:L01XA03"
+      ],
+      "quote": "药品标识\n- 通用名：注射用奥沙利铂（Oxaliplatin for Injection）\n- 药品类型：抗肿瘤药（铂类）\n- 处方类型：处方药\n- ATC 编码：L01XA03（铂类化合物）",
+      "conf": 0.9
+    }
+  ],
+  "num_hops": 2,
+  "overall_conf": 0.9,
+  "traceable": true,
+  "cross_document": true,
+  "documents": [
+    "原发性肝细胞癌临床路径（2019）",
+    "注射用奥沙利铂说明书（2022）"
+  ]
+}

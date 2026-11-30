@@ -1,0 +1,61 @@
+{
+  "generated_at": "2026-11-30T13:03:45+00:00",
+  "total": 9,
+  "passed": 9,
+  "results": [
+    {
+      "tool": "parse_medical_asset",
+      "status": "PASS",
+      "detail": "(98, 94)",
+      "error": null
+    },
+    {
+      "tool": "extract_ontology_candidates",
+      "status": "PASS",
+      "detail": "2",
+      "error": null
+    },
+    {
+      "tool": "align_to_standard",
+      "status": "PASS",
+      "detail": "ICD-10:C22.0",
+      "error": null
+    },
+    {
+      "tool": "kg_upsert + kg_multi_hop_query",
+      "status": "PASS",
+      "detail": "17",
+      "error": null
+    },
+    {
+      "tool": "hybrid_search",
+      "status": "PASS",
+      "detail": "43",
+      "error": null
+    },
+    {
+      "tool": "trace_decision_chain",
+      "status": "PASS",
+      "detail": "(1, True)",
+      "error": null
+    },
+    {
+      "tool": "review_candidate",
+      "status": "PASS",
+      "detail": "True",
+      "error": null
+    },
+    {
+      "tool": "ontology_version_diff",
+      "status": "PASS",
+      "detail": "(8, 0)",
+      "error": null
+    },
+    {
+      "tool": "cross_document_multi_hop",
+      "status": "PASS",
+      "detail": "1",
+      "error": null
+    }
+  ]
+}

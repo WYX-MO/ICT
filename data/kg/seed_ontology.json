@@ -1,0 +1,43 @@
+{
+  "version": "v0.1",
+  "classes": [
+    "Disease",
+    "Operation",
+    "Drug",
+    "Exam",
+    "Code",
+    "Guideline",
+    "Population"
+  ],
+  "relations": {
+    "对应标准编码": {
+      "domain": "Disease",
+      "range": "Code"
+    },
+    "需检查": {
+      "domain": "Disease",
+      "range": "Exam"
+    },
+    "推荐治疗": {
+      "domain": "Disease",
+      "range": "Drug/Operation"
+    },
+    "依据指南": {
+      "domain": "Operation/Drug",
+      "range": "Guideline"
+    },
+    "禁忌人群": {
+      "domain": "Drug",
+      "range": "Population"
+    },
+    "药物类别": {
+      "domain": "Drug",
+      "range": "Code"
+    }
+  },
+  "standard_systems": {
+    "Disease": "ICD-10",
+    "Operation": "ICD-9-CM-3",
+    "Drug": "ATC"
+  }
+}

@@ -1,0 +1,507 @@
+[
+  {
+    "asset_id": "DRUG-OXALI-S001",
+    "modality": "text",
+    "asset_type": "drug_label",
+    "source": {
+      "doc_id": "DRUG-OXALI",
+      "title": "注射用奥沙利铂说明书",
+      "version": "2022",
+      "section": "药品标识",
+      "locator": "章节药品标识",
+      "effective_date": "2022-01-21",
+      "source_url": "https://www.dayi.org.cn/drug/1025162"
+    },
+    "content": {
+      "text": "药品标识\n- 通用名：注射用奥沙利铂（Oxaliplatin for Injection）\n- 药品类型：抗肿瘤药（铂类）\n- 处方类型：处方药\n- ATC 编码：L01XA03（铂类化合物）"
+    },
+    "entities": [
+      {
+        "mention": "奥沙利铂",
+        "type": "Drug",
+        "std_id": "ATC:L01XA03",
+        "role": "药物",
+        "conf": 0.9
+      }
+    ],
+    "relations": [
+      {
+        "head": "奥沙利铂",
+        "pred": "药物类别",
+        "tail": "ATC:L01XA03",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "药品标识\n- 通用名：注射用奥沙利铂（Oxaliplatin for Injection）\n- 药品类型：抗肿瘤药（铂类）\n- 处方类型：处方药\n- ATC 编码：L01XA03（铂类化合物）",
+      "page": null,
+      "standard_ref": [
+        "ATC:L01XA03"
+      ],
+      "source_hash": "sha256:cf5d25be106f7852"
+    },
+    "ontology_version": "v0.2",
+    "confidence": 0.75,
+    "created_at": "2026-11-30T13:02:50+00:00"
+  },
+  {
+    "asset_id": "DRUG-OXALI-S002",
+    "modality": "text",
+    "asset_type": "drug_label",
+    "source": {
+      "doc_id": "DRUG-OXALI",
+      "title": "注射用奥沙利铂说明书",
+      "version": "2022",
+      "section": "成分与性状",
+      "locator": "章节成分与性状",
+      "effective_date": "2022-01-21",
+      "source_url": "https://www.dayi.org.cn/drug/1025162"
+    },
+    "content": {
+      "text": "成分与性状\n主要成份为奥沙利铂。白色或类白色的冻干块状物或粉末。"
+    },
+    "entities": [
+      {
+        "mention": "奥沙利铂",
+        "type": "Drug",
+        "std_id": "ATC:L01XA03",
+        "role": "药物",
+        "conf": 0.9
+      }
+    ],
+    "relations": [
+      {
+        "head": "奥沙利铂",
+        "pred": "药物类别",
+        "tail": "ATC:L01XA03",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "成分与性状\n主要成份为奥沙利铂。白色或类白色的冻干块状物或粉末。",
+      "page": null,
+      "standard_ref": [
+        "ATC:L01XA03"
+      ],
+      "source_hash": "sha256:c9cda1fbb3e26b87"
+    },
+    "ontology_version": "v0.2",
+    "confidence": 0.75,
+    "created_at": "2026-11-30T13:02:50+00:00"
+  },
+  {
+    "asset_id": "DRUG-OXALI-S003",
+    "modality": "text",
+    "asset_type": "drug_label",
+    "source": {
+      "doc_id": "DRUG-OXALI",
+      "title": "注射用奥沙利铂说明书",
+      "version": "2022",
+      "section": "适应症",
+      "locator": "章节适应症",
+      "effective_date": "2022-01-21",
+      "source_url": "https://www.dayi.org.cn/drug/1025162"
+    },
+    "content": {
+      "text": "适应症\n1. 转移性结直肠癌的一线治疗\n2. 原发肿瘤完全切除后的Ⅲ期（Duke's C期）结肠癌的辅助治疗\n3. **不适合手术切除或局部治疗的局部晚期和转移的肝细胞癌（HCC）的治疗**\n4. 与卡培他滨联合（XELOX）用于Ⅱ期或Ⅲ期胃腺癌患者根治切除术后的辅助化疗"
+    },
+    "entities": [
+      {
+        "mention": "卡培他滨",
+        "type": "Drug",
+        "std_id": null,
+        "role": "药物",
+        "conf": 0.9
+      }
+    ],
+    "relations": [],
+    "provenance": {
+      "quote": "适应症\n1. 转移性结直肠癌的一线治疗\n2. 原发肿瘤完全切除后的Ⅲ期（Duke's C期）结肠癌的辅助治疗\n3. **不适合手术切除或局部治疗的局部晚期和转移的肝细胞癌（HCC）的治疗**\n4. 与卡培他滨联合（XELOX）用于Ⅱ期或Ⅲ期胃腺癌患者根治切除术后的辅助化疗",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:55c914b85a35d173"
+    },
+    "ontology_version": "v0.2",
+    "confidence": 0.7,
+    "created_at": "2026-11-30T13:02:50+00:00"
+  },
+  {
+    "asset_id": "DRUG-OXALI-S004",
+    "modality": "text",
+    "asset_type": "drug_label",
+    "source": {
+      "doc_id": "DRUG-OXALI",
+      "title": "注射用奥沙利铂说明书",
+      "version": "2022",
+      "section": "用法用量（关键）",
+      "locator": "章节用法用量（关键）",
+      "effective_date": "2022-01-21",
+      "source_url": "https://www.dayi.org.cn/drug/1025162"
+    },
+    "content": {
+      "text": "用法用量（关键）\n- 肝细胞癌（FOLFOX4方案）：奥沙利铂 85mg/m²，静脉滴注2小时，每2周重复一次\n- 转移性结直肠癌：85mg/m² 每2周，或 130mg/m² 每3周\n- 胃腺癌辅助化疗（XELOX）：130mg/m²，静脉输注2小时，每3周重复；卡培他滨 1000mg/m² 每日2次\n- 严重肾功能受损者：起始剂量降至 65mg/m²\n- 溶媒：5%葡萄糖溶液 250-500ml（**不得用盐溶液配制或稀释**）\n- 输注时间：2-6小时；**奥沙利铂必须在5-氟尿嘧啶前滴注**"
+    },
+    "entities": [
+      {
+        "mention": "奥沙利铂",
+        "type": "Drug",
+        "std_id": "ATC:L01XA03",
+        "role": "药物",
+        "conf": 0.9
+      },
+      {
+        "mention": "5-氟尿嘧啶",
+        "type": "Drug",
+        "std_id": null,
+        "role": "药物",
+        "conf": 0.9
+      },
+      {
+        "mention": "卡培他滨",
+        "type": "Drug",
+        "std_id": null,
+        "role": "药物",
+        "conf": 0.9
+      },
+      {
+        "mention": "肾功能受损",
+        "type": "Population",
+        "std_id": null,
+        "role": "人群",
+        "conf": 0.85
+      },
+      {
+        "mention": "肾功能",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查",
+        "conf": 0.8
+      },
+      {
+        "mention": "85mg/m²",
+        "type": "Dosage",
+        "std_id": null,
+        "role": "剂量",
+        "conf": 0.9
+      },
+      {
+        "mention": "130mg/m²",
+        "type": "Dosage",
+        "std_id": null,
+        "role": "剂量",
+        "conf": 0.9
+      },
+      {
+        "mention": "1000mg/m²",
+        "type": "Dosage",
+        "std_id": null,
+        "role": "剂量",
+        "conf": 0.9
+      },
+      {
+        "mention": "65mg/m²",
+        "type": "Dosage",
+        "std_id": null,
+        "role": "剂量",
+        "conf": 0.9
+      }
+    ],
+    "relations": [
+      {
+        "head": "奥沙利铂",
+        "pred": "药物类别",
+        "tail": "ATC:L01XA03",
+        "evidence_based": true
+      },
+      {
+        "head": "奥沙利铂",
+        "pred": "禁忌人群",
+        "tail": "肾功能受损",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "用法用量（关键）\n- 肝细胞癌（FOLFOX4方案）：奥沙利铂 85mg/m²，静脉滴注2小时，每2周重复一次\n- 转移性结直肠癌：85mg/m² 每2周，或 130mg/m² 每3周\n- 胃腺癌辅助化疗（XELOX）：130mg/m²，静脉输注2小时，每3周重复；卡培他滨 1000mg/m² 每日2次\n- 严重肾功能受损者：起始剂量降至 65mg/m²\n- 溶媒：5%葡萄糖溶液 250-500ml（**不得用盐溶液配制或稀释**）\n- 输注时间：2-6小时；**奥沙利铂必须在5-氟尿嘧啶前滴注**",
+      "page": null,
+      "standard_ref": [
+        "ATC:L01XA03"
+      ],
+      "source_hash": "sha256:44f92d82b0521d4d"
+    },
+    "ontology_version": "v0.2",
+    "confidence": 0.75,
+    "created_at": "2026-11-30T13:02:50+00:00"
+  },
+  {
+    "asset_id": "DRUG-OXALI-S005",
+    "modality": "text",
+    "asset_type": "drug_label",
+    "source": {
+      "doc_id": "DRUG-OXALI",
+      "title": "注射用奥沙利铂说明书",
+      "version": "2022",
+      "section": "禁忌",
+      "locator": "章节禁忌",
+      "effective_date": "2022-01-21",
+      "source_url": "https://www.dayi.org.cn/drug/1025162"
+    },
+    "content": {
+      "text": "禁忌\n1. 已知对奥沙利铂或其它铂类化合物过敏者\n2. 哺乳期妇女\n3. 配伍禁忌：不得与碱性药物（特别是5-氟尿嘧啶、碱性溶液、氨丁三醇亚叶酸）混合"
+    },
+    "entities": [
+      {
+        "mention": "奥沙利铂",
+        "type": "Drug",
+        "std_id": "ATC:L01XA03",
+        "role": "药物",
+        "conf": 0.9
+      },
+      {
+        "mention": "5-氟尿嘧啶",
+        "type": "Drug",
+        "std_id": null,
+        "role": "药物",
+        "conf": 0.9
+      },
+      {
+        "mention": "亚叶酸",
+        "type": "Drug",
+        "std_id": null,
+        "role": "药物",
+        "conf": 0.9
+      },
+      {
+        "mention": "哺乳期妇女",
+        "type": "Population",
+        "std_id": null,
+        "role": "人群",
+        "conf": 0.85
+      }
+    ],
+    "relations": [
+      {
+        "head": "奥沙利铂",
+        "pred": "药物类别",
+        "tail": "ATC:L01XA03",
+        "evidence_based": true
+      },
+      {
+        "head": "奥沙利铂",
+        "pred": "禁忌人群",
+        "tail": "哺乳期妇女",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "禁忌\n1. 已知对奥沙利铂或其它铂类化合物过敏者\n2. 哺乳期妇女\n3. 配伍禁忌：不得与碱性药物（特别是5-氟尿嘧啶、碱性溶液、氨丁三醇亚叶酸）混合",
+      "page": null,
+      "standard_ref": [
+        "ATC:L01XA03"
+      ],
+      "source_hash": "sha256:a012646dfaf9b726"
+    },
+    "ontology_version": "v0.2",
+    "confidence": 0.75,
+    "created_at": "2026-11-30T13:02:50+00:00"
+  },
+  {
+    "asset_id": "DRUG-OXALI-S006",
+    "modality": "text",
+    "asset_type": "drug_label",
+    "source": {
+      "doc_id": "DRUG-OXALI",
+      "title": "注射用奥沙利铂说明书",
+      "version": "2022",
+      "section": "关键不良反应",
+      "locator": "章节关键不良反应",
+      "effective_date": "2022-01-21",
+      "source_url": "https://www.dayi.org.cn/drug/1025162"
+    },
+    "content": {
+      "text": "关键不良反应\n- 神经系统毒性（剂量限制性）：急性可逆性外周感觉神经病变（56%患者）、遇冷加重；持续性外周感觉神经病变\n- 胃肠道：恶心、呕吐、腹泻、黏膜炎\n- 血液系统：中性粒细胞减少、血小板减少、贫血\n- 过敏反应（9-12%，可致死）；肺纤维化（<1%，可致死）\n- 肝毒性（肝窦梗阻综合征）；QT间期延长"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "关键不良反应\n- 神经系统毒性（剂量限制性）：急性可逆性外周感觉神经病变（56%患者）、遇冷加重；持续性外周感觉神经病变\n- 胃肠道：恶心、呕吐、腹泻、黏膜炎\n- 血液系统：中性粒细胞减少、血小板减少、贫血\n- 过敏反应（9-12%，可致死）；肺纤维化（<1%，可致死）\n- 肝毒性（肝窦梗阻综合征）；QT间期延长",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:1ef3c22df6b6cc59"
+    },
+    "ontology_version": "v0.2",
+    "confidence": 0.7,
+    "created_at": "2026-11-30T13:02:50+00:00"
+  },
+  {
+    "asset_id": "DRUG-OXALI-S007",
+    "modality": "text",
+    "asset_type": "drug_label",
+    "source": {
+      "doc_id": "DRUG-OXALI",
+      "title": "注射用奥沙利铂说明书",
+      "version": "2022",
+      "section": "注意事项（关键）",
+      "locator": "章节注意事项（关键）",
+      "effective_date": "2022-01-21",
+      "source_url": "https://www.dayi.org.cn/drug/1025162"
+    },
+    "content": {
+      "text": "注意事项（关键）\n- 治疗期间避免暴露于冷环境/冷食冷饮（加重急性神经毒性）\n- 每次治疗前进行神经系统检查\n- 症状持续7天以上较重时：剂量从85mg/m²减至65mg/m²（晚期）或75mg/m²（辅助）\n- 与5-氟尿嘧啶联用时胃肠道毒性更常见更严重，需预防性止吐"
+    },
+    "entities": [
+      {
+        "mention": "5-氟尿嘧啶",
+        "type": "Drug",
+        "std_id": null,
+        "role": "药物",
+        "conf": 0.9
+      },
+      {
+        "mention": "神经系统检查",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查",
+        "conf": 0.8
+      },
+      {
+        "mention": "85mg/m²",
+        "type": "Dosage",
+        "std_id": null,
+        "role": "剂量",
+        "conf": 0.9
+      },
+      {
+        "mention": "65mg/m²",
+        "type": "Dosage",
+        "std_id": null,
+        "role": "剂量",
+        "conf": 0.9
+      },
+      {
+        "mention": "75mg/m²",
+        "type": "Dosage",
+        "std_id": null,
+        "role": "剂量",
+        "conf": 0.9
+      }
+    ],
+    "relations": [],
+    "provenance": {
+      "quote": "注意事项（关键）\n- 治疗期间避免暴露于冷环境/冷食冷饮（加重急性神经毒性）\n- 每次治疗前进行神经系统检查\n- 症状持续7天以上较重时：剂量从85mg/m²减至65mg/m²（晚期）或75mg/m²（辅助）\n- 与5-氟尿嘧啶联用时胃肠道毒性更常见更严重，需预防性止吐",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:e069bde6cf82a114"
+    },
+    "ontology_version": "v0.2",
+    "confidence": 0.7,
+    "created_at": "2026-11-30T13:02:50+00:00"
+  },
+  {
+    "asset_id": "DRUG-OXALI-S008",
+    "modality": "text",
+    "asset_type": "drug_label",
+    "source": {
+      "doc_id": "DRUG-OXALI",
+      "title": "注射用奥沙利铂说明书",
+      "version": "2022",
+      "section": "药物相互作用",
+      "locator": "章节药物相互作用",
+      "effective_date": "2022-01-21",
+      "source_url": "https://www.dayi.org.cn/drug/1025162"
+    },
+    "content": {
+      "text": "药物相互作用\n- 与QT间期延长药物合用需谨慎\n- 与横纹肌溶解症药物合用需谨慎\n- 主要通过肾脏消除，肾功能损害者清除率降低"
+    },
+    "entities": [
+      {
+        "mention": "肾功能",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查",
+        "conf": 0.8
+      }
+    ],
+    "relations": [],
+    "provenance": {
+      "quote": "药物相互作用\n- 与QT间期延长药物合用需谨慎\n- 与横纹肌溶解症药物合用需谨慎\n- 主要通过肾脏消除，肾功能损害者清除率降低",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:c8b3995964a80a55"
+    },
+    "ontology_version": "v0.2",
+    "confidence": 0.7,
+    "created_at": "2026-11-30T13:02:50+00:00"
+  },
+  {
+    "asset_id": "DRUG-OXALI-S009",
+    "modality": "text",
+    "asset_type": "drug_label",
+    "source": {
+      "doc_id": "DRUG-OXALI",
+      "title": "注射用奥沙利铂说明书",
+      "version": "2022",
+      "section": "与临床路径的关联（跨文档推理锚点）",
+      "locator": "章节与临床路径的关联（跨文档推理锚点）",
+      "effective_date": "2022-01-21",
+      "source_url": "https://www.dayi.org.cn/drug/1025162"
+    },
+    "content": {
+      "text": "与临床路径的关联（跨文档推理锚点）\n- 「原发性肝细胞癌临床路径」中住院日用药含奥沙利铂 → 可用本说明书补充：剂量依据（85mg/m² FOLFOX4）、禁忌人群、神经毒性监测要求\n- 推理链示例：肝细胞癌 → 推荐用药 奥沙利铂 → 药物类别 铂类(ATC:L01XA03) → 禁忌 铂类过敏者 → 不良反应监测 神经系统检查"
+    },
+    "entities": [
+      {
+        "mention": "奥沙利铂",
+        "type": "Drug",
+        "std_id": "ATC:L01XA03",
+        "role": "药物",
+        "conf": 0.9
+      },
+      {
+        "mention": "铂类过敏",
+        "type": "Population",
+        "std_id": null,
+        "role": "人群",
+        "conf": 0.85
+      },
+      {
+        "mention": "神经系统检查",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查",
+        "conf": 0.8
+      },
+      {
+        "mention": "85mg/m²",
+        "type": "Dosage",
+        "std_id": null,
+        "role": "剂量",
+        "conf": 0.9
+      }
+    ],
+    "relations": [
+      {
+        "head": "奥沙利铂",
+        "pred": "药物类别",
+        "tail": "ATC:L01XA03",
+        "evidence_based": true
+      },
+      {
+        "head": "奥沙利铂",
+        "pred": "禁忌人群",
+        "tail": "铂类过敏",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "与临床路径的关联（跨文档推理锚点）\n- 「原发性肝细胞癌临床路径」中住院日用药含奥沙利铂 → 可用本说明书补充：剂量依据（85mg/m² FOLFOX4）、禁忌人群、神经毒性监测要求\n- 推理链示例：肝细胞癌 → 推荐用药 奥沙利铂 → 药物类别 铂类(ATC:L01XA03) → 禁忌 铂类过敏者 → 不良反应监测 神经系统检查",
+      "page": null,
+      "standard_ref": [
+        "ATC:L01XA03"
+      ],
+      "source_hash": "sha256:1c1991b51bc3e052"
+    },
+    "ontology_version": "v0.2",
+    "confidence": 0.75,
+    "created_at": "2026-11-30T13:02:50+00:00"
+  }
+]

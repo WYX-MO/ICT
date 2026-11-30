@@ -1,0 +1,175 @@
+"""种子本体与知识图谱存储：低资源场景下的半自动本体构建底座。
+
+- 种子本体：从 ICD-10 / ICD-9-CM-3 / ATC 标准生成骨架（零标注）
+- 图库：SQLite 存三元组，每条绑定 asset_id + 原文引用 + 标准编码 + 本体版本
+- 版本化：支持 diff，让"可进化"看得见
+"""
+
+from __future__ import annotations
+
+import json
+import sqlite3
+from datetime import datetime, timezone
+from pathlib import Path
+from typing import Any
+
+DEFAULT_DB = Path("/mnt/data/ML/比赛 /ICT/data/kg/knowledge_graph.db")
+
+# 种子本体骨架：类、关系模式、约束（domain/range）
+SEED_ONTOLOGY: dict[str, Any] = {
+    "version": "v0.1",
+    "classes": ["Disease", "Operation", "Drug", "Exam", "Code", "Guideline", "Population"],
+    "relations": {
+        "对应标准编码": {"domain": "Disease", "range": "Code"},
+        "需检查": {"domain": "Disease", "range": "Exam"},
+        "推荐治疗": {"domain": "Disease", "range": "Drug/Operation"},
+        "依据指南": {"domain": "Operation/Drug", "range": "Guideline"},
+        "禁忌人群": {"domain": "Drug", "range": "Population"},
+        "药物类别": {"domain": "Drug", "range": "Code"},
+    },
+    "standard_systems": {
+        "Disease": "ICD-10",
+        "Operation": "ICD-9-CM-3",
+        "Drug": "ATC",
+    },
+}
+
+
+def init_db(db_path: Path = DEFAULT_DB) -> None:
+    db_path.parent.mkdir(parents=True, exist_ok=True)
+    with sqlite3.connect(db_path) as conn:
+        conn.execute("""
+            CREATE TABLE IF NOT EXISTS triples (
+                id INTEGER PRIMARY KEY AUTOINCREMENT,
+                head TEXT NOT NULL,
+                pred TEXT NOT NULL,
+                tail TEXT NOT NULL,
+                head_type TEXT,
+                tail_type TEXT,
+                asset_id TEXT,
+                quote TEXT,
+                std_ref TEXT,
+                ontology_version TEXT,
+                conf REAL,
+                reviewer TEXT,
+                status TEXT DEFAULT 'auto',
+                created_at TEXT
+            )
+        """)
+        conn.execute("CREATE INDEX IF NOT EXISTS idx_head ON triples(head)")
+        conn.execute("CREATE INDEX IF NOT EXISTS idx_tail ON triples(tail)")
+        conn.execute("CREATE INDEX IF NOT EXISTS idx_asset ON triples(asset_id)")
+        conn.commit()
+
+
+def upsert_triples(triples: list[dict[str, Any]], ontology_version: str,
+                   reviewer: str = "auto", db_path: Path = DEFAULT_DB) -> dict[str, Any]:
+    """版本化入库：同 (head,pred,tail,version) 去重；返回写入结果与 diff。"""
+    init_db(db_path)
+    added, skipped = 0, 0
+    with sqlite3.connect(db_path) as conn:
+        for t in triples:
+            head, pred, tail = t["head"], t["pred"], t["tail"]
+            cur = conn.execute(
+                "SELECT id FROM triples WHERE head=? AND pred=? AND tail=? AND ontology_version=?",
+                (head, pred, tail, ontology_version),
+            )
+            if cur.fetchone():
+                skipped += 1
+                continue
+            conn.execute("""
+                INSERT INTO triples
+                (head, pred, tail, head_type, tail_type, asset_id, quote, std_ref,
+                 ontology_version, conf, reviewer, status, created_at)
+                VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?)
+            """, (
+                head, pred, tail,
+                t.get("head_type"), t.get("tail_type"),
+                t.get("asset_id"), t.get("quote"),
+                json.dumps(t.get("std_ref", []), ensure_ascii=False),
+                ontology_version, t.get("conf", 0.8), reviewer,
+                t.get("status", "auto"),
+                datetime.now(timezone.utc).isoformat(timespec="seconds"),
+            ))
+            added += 1
+        conn.commit()
+        total = conn.execute("SELECT COUNT(*) FROM triples").fetchone()[0]
+    return {
+        "added": added, "skipped": skipped, "total": total,
+        "ontology_version": ontology_version, "reviewer": reviewer,
+    }
+
+
+def multi_hop_query(start: str, max_hops: int = 3, relation_filter: str | None = None,
+                    db_path: Path = DEFAULT_DB) -> dict[str, Any]:
+    """图多跳查询：BFS 展开，每跳绑定 provenance，输出可溯源路径。"""
+    init_db(db_path)
+    visited: set[str] = {start}
+    frontier: list[tuple[str, int, list[dict[str, Any]]]] = [(start, 0, [])]
+    paths: list[dict[str, Any]] = []
+    with sqlite3.connect(db_path) as conn:
+        conn.row_factory = sqlite3.Row
+        while frontier:
+            node, hop, trail = frontier.pop(0)
+            if hop >= max_hops:
+                continue
+            sql = "SELECT * FROM triples WHERE head=?"
+            params: list[Any] = [node]
+            if relation_filter:
+                sql += " AND pred=?"
+                params.append(relation_filter)
+            rows = conn.execute(sql, params).fetchall()
+            for r in rows:
+                step = {
+                    "head": r["head"], "pred": r["pred"], "tail": r["tail"],
+                    "asset_id": r["asset_id"], "quote": r["quote"],
+                    "std_ref": json.loads(r["std_ref"] or "[]"),
+                    "conf": r["conf"], "status": r["status"], "hop": hop + 1,
+                }
+                new_trail = trail + [step]
+                paths.append({"steps": new_trail, "conf": round(
+                    sum(s["conf"] for s in new_trail) / len(new_trail), 2)})
+                if r["tail"] not in visited:
+                    visited.add(r["tail"])
+                    frontier.append((r["tail"], hop + 1, new_trail))
+    paths.sort(key=lambda p: p["conf"], reverse=True)
+    return {"start": start, "max_hops": max_hops, "paths_found": len(paths),
+            "paths": paths[:10]}
+
+
+def version_diff(old: str, new: str, db_path: Path = DEFAULT_DB) -> dict[str, Any]:
+    """两版本三元组 diff，用于演示本体的动态进化。"""
+    init_db(db_path)
+    with sqlite3.connect(db_path) as conn:
+        old_set = {(r[0], r[1], r[2]) for r in conn.execute(
+            "SELECT head,pred,tail FROM triples WHERE ontology_version=?", (old,))}
+        new_set = {(r[0], r[1], r[2]) for r in conn.execute(
+            "SELECT head,pred,tail FROM triples WHERE ontology_version=?", (new,))}
+    return {
+        "from": old, "to": new,
+        "added": [list(x) for x in sorted(new_set - old_set)],
+        "removed": [list(x) for x in sorted(old_set - new_set)],
+        "unchanged_count": len(old_set & new_set),
+    }
+
+
+def get_stats(db_path: Path = DEFAULT_DB) -> dict[str, Any]:
+    init_db(db_path)
+    with sqlite3.connect(db_path) as conn:
+        total = conn.execute("SELECT COUNT(*) FROM triples").fetchone()[0]
+        versions = [r[0] for r in conn.execute(
+            "SELECT DISTINCT ontology_version FROM triples ORDER BY ontology_version")]
+        by_pred = {r[0]: r[1] for r in conn.execute(
+            "SELECT pred, COUNT(*) FROM triples GROUP BY pred")}
+    return {"total_triples": total, "versions": versions, "by_predicate": by_pred}
+
+
+if __name__ == "__main__":
+    import sys
+    if len(sys.argv) > 1 and sys.argv[1] == "--seed":
+        Path("data/kg/seed_ontology.json").parent.mkdir(parents=True, exist_ok=True)
+        Path("data/kg/seed_ontology.json").write_text(
+            json.dumps(SEED_ONTOLOGY, ensure_ascii=False, indent=2), encoding="utf-8")
+        print("种子本体已写入 data/kg/seed_ontology.json")
+    else:
+        print(json.dumps(get_stats(), ensure_ascii=False, indent=2))

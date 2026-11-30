@@ -1,0 +1,2333 @@
+[
+  {
+    "asset_id": "CP-BCE44451-S001",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-BCE44451",
+      "title": "子宫腺肌病（全子宫切除术）",
+      "version": "2019",
+      "section": "文档开头",
+      "locator": "段落1",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "子宫腺肌病（全子宫切除术）临床路径"
+    },
+    "entities": [
+      {
+        "mention": "子宫腺肌病（全子宫切除术）",
+        "type": "Disease",
+        "std_id": null,
+        "role": "第一诊断",
+        "conf": 0.95
+      },
+      {
+        "mention": "切除术",
+        "type": "Operation",
+        "std_id": null,
+        "role": "治疗操作",
+        "conf": 0.8
+      }
+    ],
+    "relations": [
+      {
+        "head": "子宫腺肌病（全子宫切除术）",
+        "pred": "推荐治疗",
+        "tail": "治疗/用药集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "子宫腺肌病（全子宫切除术）临床路径",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:eec535577bea274a"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.74,
+    "created_at": "2026-11-30T12:56:34+00:00"
+  },
+  {
+    "asset_id": "CP-BCE44451-S002",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-BCE44451",
+      "title": "子宫腺肌病（全子宫切除术）",
+      "version": "2019",
+      "section": "文档开头",
+      "locator": "段落2",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（2019年版）"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（2019年版）",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:cfef7e8e7ea5a19b"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-11-30T12:56:34+00:00"
+  },
+  {
+    "asset_id": "CP-BCE44451-S003",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-BCE44451",
+      "title": "子宫腺肌病（全子宫切除术）",
+      "version": "2019",
+      "section": "一、子宫腺肌病（全子宫切除术）临床路径标准住院流程",
+      "locator": "段落4",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "一、子宫腺肌病（全子宫切除术）临床路径标准住院流程"
+    },
+    "entities": [
+      {
+        "mention": "子宫腺肌病（全子宫切除术）",
+        "type": "Disease",
+        "std_id": null,
+        "role": "第一诊断",
+        "conf": 0.95
+      },
+      {
+        "mention": "切除术",
+        "type": "Operation",
+        "std_id": null,
+        "role": "治疗操作",
+        "conf": 0.8
+      }
+    ],
+    "relations": [
+      {
+        "head": "子宫腺肌病（全子宫切除术）",
+        "pred": "推荐治疗",
+        "tail": "治疗/用药集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "一、子宫腺肌病（全子宫切除术）临床路径标准住院流程",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:5f22eb07607213fe"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.74,
+    "created_at": "2026-11-30T12:56:34+00:00"
+  },
+  {
+    "asset_id": "CP-BCE44451-S004",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-BCE44451",
+      "title": "子宫腺肌病（全子宫切除术）",
+      "version": "2019",
+      "section": "（一）适用对象",
+      "locator": "段落5",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（一）适用对象"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（一）适用对象",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:1fa4c1576625704d"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-11-30T12:56:34+00:00"
+  },
+  {
+    "asset_id": "CP-BCE44451-S005",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-BCE44451",
+      "title": "子宫腺肌病（全子宫切除术）",
+      "version": "2019",
+      "section": "（一）适用对象",
+      "locator": "段落6",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "第一诊断为子宫腺肌病（ICD-10：N80.001），行全子宫切除术（ICD-9-CM-3：68.3/68.4/68.5）。"
+    },
+    "entities": [
+      {
+        "mention": "N80.001",
+        "type": "Code",
+        "std_id": "ICD-10:N80.001",
+        "role": "标准编码",
+        "conf": 0.99
+      },
+      {
+        "mention": "68.3/68.4/68.5",
+        "type": "Code",
+        "std_id": "ICD-9-CM-3:68.3/68.4/68.5",
+        "role": "手术操作编码",
+        "conf": 0.99
+      },
+      {
+        "mention": "切除术",
+        "type": "Operation",
+        "std_id": null,
+        "role": "治疗操作",
+        "conf": 0.8
+      }
+    ],
+    "relations": [
+      {
+        "head": "子宫腺肌病（全子宫切除术）",
+        "pred": "推荐治疗",
+        "tail": "治疗/用药集合",
+        "evidence_based": true
+      },
+      {
+        "head": "子宫腺肌病（全子宫切除术）",
+        "pred": "对应标准编码",
+        "tail": "ICD-10:N80.001",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "第一诊断为子宫腺肌病（ICD-10：N80.001），行全子宫切除术（ICD-9-CM-3：68.3/68.4/68.5）。",
+      "page": null,
+      "standard_ref": [
+        "ICD-10:N80.001",
+        "ICD-9-CM-3:68.3/68.4/68.5"
+      ],
+      "source_hash": "sha256:d5085fd77cf9db70"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.86,
+    "created_at": "2026-11-30T12:56:34+00:00"
+  },
+  {
+    "asset_id": "CP-BCE44451-S006",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-BCE44451",
+      "title": "子宫腺肌病（全子宫切除术）",
+      "version": "2019",
+      "section": "（二）诊断依据",
+      "locator": "段落7",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（二）诊断依据"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（二）诊断依据",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:db8c88524d1ecbff"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-11-30T12:56:34+00:00"
+  },
+  {
+    "asset_id": "CP-BCE44451-S007",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-BCE44451",
+      "title": "子宫腺肌病（全子宫切除术）",
+      "version": "2019",
+      "section": "（二）诊断依据",
+      "locator": "段落8",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "根据《临床诊疗指南·妇产科学分册》（中华医学会编著，人民卫生出版社，2007年）和《妇产科学（第9版）》（谢幸、孔北华、段涛主编，人民卫生出版社，2018年）。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "根据《临床诊疗指南·妇产科学分册》（中华医学会编著，人民卫生出版社，2007年）和《妇产科学（第9版）》（谢幸、孔北华、段涛主编，人民卫生出版社，2018年）。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:2b52c0129ae3ae44"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-11-30T12:56:34+00:00"
+  },
+  {
+    "asset_id": "CP-BCE44451-S008",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-BCE44451",
+      "title": "子宫腺肌病（全子宫切除术）",
+      "version": "2019",
+      "section": "1.症状：痛经、月经量增多及经期延长等。",
+      "locator": "段落9",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "1.症状：痛经、月经量增多及经期延长等。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "1.症状：痛经、月经量增多及经期延长等。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:a25a1635d26bf892"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-11-30T12:56:34+00:00"
+  },
+  {
+    "asset_id": "CP-BCE44451-S009",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-BCE44451",
+      "title": "子宫腺肌病（全子宫切除术）",
+      "version": "2019",
+      "section": "2.妇科检查：子宫增大、压痛等。",
+      "locator": "段落10",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "2.妇科检查：子宫增大、压痛等。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "2.妇科检查：子宫增大、压痛等。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:9f33ed677c0041b3"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-11-30T12:56:34+00:00"
+  },
+  {
+    "asset_id": "CP-BCE44451-S010",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-BCE44451",
+      "title": "子宫腺肌病（全子宫切除术）",
+      "version": "2019",
+      "section": "3.辅助检查：盆腔超声及血CA125等提示。",
+      "locator": "段落11",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "3.辅助检查：盆腔超声及血CA125等提示。"
+    },
+    "entities": [
+      {
+        "mention": "超声",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      }
+    ],
+    "relations": [
+      {
+        "head": "子宫腺肌病（全子宫切除术）",
+        "pred": "需检查",
+        "tail": "检查项目集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "3.辅助检查：盆腔超声及血CA125等提示。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:f198c4f9f7e041f5"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-11-30T12:56:34+00:00"
+  },
+  {
+    "asset_id": "CP-BCE44451-S011",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-BCE44451",
+      "title": "子宫腺肌病（全子宫切除术）",
+      "version": "2019",
+      "section": "（三）治疗方案的选择",
+      "locator": "段落12",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（三）治疗方案的选择"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（三）治疗方案的选择",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:9ee35b0b6b85048b"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-11-30T12:56:34+00:00"
+  },
+  {
+    "asset_id": "CP-BCE44451-S012",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-BCE44451",
+      "title": "子宫腺肌病（全子宫切除术）",
+      "version": "2019",
+      "section": "（三）治疗方案的选择",
+      "locator": "段落13",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "根据《临床诊疗指南·妇产科学分册》（中华医学会编著，人民卫生出版社，2007年）和《妇产科学（第9版）》（谢幸、孔北华、段涛主编，人民卫生出版社，2018年）。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "根据《临床诊疗指南·妇产科学分册》（中华医学会编著，人民卫生出版社，2007年）和《妇产科学（第9版）》（谢幸、孔北华、段涛主编，人民卫生出版社，2018年）。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:2b52c0129ae3ae44"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-11-30T12:56:34+00:00"
+  },
+  {
+    "asset_id": "CP-BCE44451-S013",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-BCE44451",
+      "title": "子宫腺肌病（全子宫切除术）",
+      "version": "2019",
+      "section": "1.手术方式：全子宫切除术。",
+      "locator": "段落14",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "1.手术方式：全子宫切除术。"
+    },
+    "entities": [
+      {
+        "mention": "切除术",
+        "type": "Operation",
+        "std_id": null,
+        "role": "治疗操作",
+        "conf": 0.8
+      },
+      {
+        "mention": "手术",
+        "type": "Operation",
+        "std_id": null,
+        "role": "治疗操作",
+        "conf": 0.8
+      }
+    ],
+    "relations": [
+      {
+        "head": "子宫腺肌病（全子宫切除术）",
+        "pred": "推荐治疗",
+        "tail": "治疗/用药集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "1.手术方式：全子宫切除术。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:17bd2e629943e1bc"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.74,
+    "created_at": "2026-11-30T12:56:34+00:00"
+  },
+  {
+    "asset_id": "CP-BCE44451-S014",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-BCE44451",
+      "title": "子宫腺肌病（全子宫切除术）",
+      "version": "2019",
+      "section": "2.手术途径：经腹、经腹腔镜、经阴道。",
+      "locator": "段落15",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "2.手术途径：经腹、经腹腔镜、经阴道。"
+    },
+    "entities": [
+      {
+        "mention": "手术",
+        "type": "Operation",
+        "std_id": null,
+        "role": "治疗操作",
+        "conf": 0.8
+      }
+    ],
+    "relations": [
+      {
+        "head": "子宫腺肌病（全子宫切除术）",
+        "pred": "推荐治疗",
+        "tail": "治疗/用药集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "2.手术途径：经腹、经腹腔镜、经阴道。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:64d3e875c25df339"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-11-30T12:56:34+00:00"
+  },
+  {
+    "asset_id": "CP-BCE44451-S015",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-BCE44451",
+      "title": "子宫腺肌病（全子宫切除术）",
+      "version": "2019",
+      "section": "（四）标准住院日为≤12天",
+      "locator": "段落16",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（四）标准住院日为≤12天"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（四）标准住院日为≤12天",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:af76cbf51dc997e2"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-11-30T12:56:34+00:00"
+  },
+  {
+    "asset_id": "CP-BCE44451-S016",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-BCE44451",
+      "title": "子宫腺肌病（全子宫切除术）",
+      "version": "2019",
+      "section": "（五）进入路径标准",
+      "locator": "段落17",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（五）进入路径标准"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（五）进入路径标准",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:41b9c9c005d257f9"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-11-30T12:56:34+00:00"
+  },
+  {
+    "asset_id": "CP-BCE44451-S017",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-BCE44451",
+      "title": "子宫腺肌病（全子宫切除术）",
+      "version": "2019",
+      "section": "1.第一诊断符合ICD-10：N80.001子宫腺肌病疾病编码。",
+      "locator": "段落18",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "1.第一诊断符合ICD-10：N80.001子宫腺肌病疾病编码。"
+    },
+    "entities": [
+      {
+        "mention": "N80.001",
+        "type": "Code",
+        "std_id": "ICD-10:N80.001",
+        "role": "标准编码",
+        "conf": 0.99
+      }
+    ],
+    "relations": [
+      {
+        "head": "子宫腺肌病（全子宫切除术）",
+        "pred": "对应标准编码",
+        "tail": "ICD-10:N80.001",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "1.第一诊断符合ICD-10：N80.001子宫腺肌病疾病编码。",
+      "page": null,
+      "standard_ref": [
+        "ICD-10:N80.001"
+      ],
+      "source_hash": "sha256:f111c82a293c7d30"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.77,
+    "created_at": "2026-11-30T12:56:34+00:00"
+  },
+  {
+    "asset_id": "CP-BCE44451-S018",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-BCE44451",
+      "title": "子宫腺肌病（全子宫切除术）",
+      "version": "2019",
+      "section": "2.符合手术适应证，无手术禁忌证。",
+      "locator": "段落19",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "2.符合手术适应证，无手术禁忌证。"
+    },
+    "entities": [
+      {
+        "mention": "手术",
+        "type": "Operation",
+        "std_id": null,
+        "role": "治疗操作",
+        "conf": 0.8
+      }
+    ],
+    "relations": [
+      {
+        "head": "子宫腺肌病（全子宫切除术）",
+        "pred": "推荐治疗",
+        "tail": "治疗/用药集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "2.符合手术适应证，无手术禁忌证。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:1eb6fdc330fc29b3"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-11-30T12:56:34+00:00"
+  },
+  {
+    "asset_id": "CP-BCE44451-S019",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-BCE44451",
+      "title": "子宫腺肌病（全子宫切除术）",
+      "version": "2019",
+      "section": "3.当患者同时具有其他疾病诊断，但在住院期间不需要特殊处理也不影响第一诊断的临床路径流程实施时，可以进入路径。",
+      "locator": "段落20",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "3.当患者同时具有其他疾病诊断，但在住院期间不需要特殊处理也不影响第一诊断的临床路径流程实施时，可以进入路径。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "3.当患者同时具有其他疾病诊断，但在住院期间不需要特殊处理也不影响第一诊断的临床路径流程实施时，可以进入路径。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:16ba02f8a16ace18"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-11-30T12:56:34+00:00"
+  },
+  {
+    "asset_id": "CP-BCE44451-S020",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-BCE44451",
+      "title": "子宫腺肌病（全子宫切除术）",
+      "version": "2019",
+      "section": "（六）术前准备（术前评估）入院后1～4天",
+      "locator": "段落21",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（六）术前准备（术前评估）入院后1～4天"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（六）术前准备（术前评估）入院后1～4天",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:dbeae60351d0fc37"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-11-30T12:56:34+00:00"
+  },
+  {
+    "asset_id": "CP-BCE44451-S021",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-BCE44451",
+      "title": "子宫腺肌病（全子宫切除术）",
+      "version": "2019",
+      "section": "1.必须检查的项目：",
+      "locator": "段落22",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "1.必须检查的项目："
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "1.必须检查的项目：",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:8155ae2ad21260d6"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-11-30T12:56:34+00:00"
+  },
+  {
+    "asset_id": "CP-BCE44451-S022",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-BCE44451",
+      "title": "子宫腺肌病（全子宫切除术）",
+      "version": "2019",
+      "section": "1.必须检查的项目：",
+      "locator": "段落23",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（1）血常规、尿常规、便常规。"
+    },
+    "entities": [
+      {
+        "mention": "血常规",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "尿常规",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      }
+    ],
+    "relations": [
+      {
+        "head": "子宫腺肌病（全子宫切除术）",
+        "pred": "需检查",
+        "tail": "检查项目集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "（1）血常规、尿常规、便常规。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:b2d3d5c7d4e785c5"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.74,
+    "created_at": "2026-11-30T12:56:34+00:00"
+  },
+  {
+    "asset_id": "CP-BCE44451-S023",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-BCE44451",
+      "title": "子宫腺肌病（全子宫切除术）",
+      "version": "2019",
+      "section": "1.必须检查的项目：",
+      "locator": "段落24",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（2）肝肾功能、电解质、血糖、血型、凝血功能。"
+    },
+    "entities": [
+      {
+        "mention": "肾功能",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "凝血功能",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      }
+    ],
+    "relations": [
+      {
+        "head": "子宫腺肌病（全子宫切除术）",
+        "pred": "需检查",
+        "tail": "检查项目集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "（2）肝肾功能、电解质、血糖、血型、凝血功能。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:8d65b94dd7b5052b"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.74,
+    "created_at": "2026-11-30T12:56:34+00:00"
+  },
+  {
+    "asset_id": "CP-BCE44451-S024",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-BCE44451",
+      "title": "子宫腺肌病（全子宫切除术）",
+      "version": "2019",
+      "section": "1.必须检查的项目：",
+      "locator": "段落25",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（3）感染性疾病筛查（乙型肝炎、丙型肝炎、艾滋病、梅毒等）。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（3）感染性疾病筛查（乙型肝炎、丙型肝炎、艾滋病、梅毒等）。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:95d03f77f815b722"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-11-30T12:56:34+00:00"
+  },
+  {
+    "asset_id": "CP-BCE44451-S025",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-BCE44451",
+      "title": "子宫腺肌病（全子宫切除术）",
+      "version": "2019",
+      "section": "1.必须检查的项目：",
+      "locator": "段落26",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（4）宫颈细胞学筛查：TCT或巴氏涂片。"
+    },
+    "entities": [
+      {
+        "mention": "CT",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "或巴氏涂",
+        "type": "Drug",
+        "std_id": null,
+        "role": "用药",
+        "conf": 0.75
+      }
+    ],
+    "relations": [
+      {
+        "head": "子宫腺肌病（全子宫切除术）",
+        "pred": "需检查",
+        "tail": "检查项目集合",
+        "evidence_based": true
+      },
+      {
+        "head": "子宫腺肌病（全子宫切除术）",
+        "pred": "推荐治疗",
+        "tail": "治疗/用药集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "（4）宫颈细胞学筛查：TCT或巴氏涂片。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:d34735cb335bf641"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.74,
+    "created_at": "2026-11-30T12:56:34+00:00"
+  },
+  {
+    "asset_id": "CP-BCE44451-S026",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-BCE44451",
+      "title": "子宫腺肌病（全子宫切除术）",
+      "version": "2019",
+      "section": "1.必须检查的项目：",
+      "locator": "段落27",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（5）盆腔超声、心电图、胸部X线片。"
+    },
+    "entities": [
+      {
+        "mention": "超声",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "心电图",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      }
+    ],
+    "relations": [
+      {
+        "head": "子宫腺肌病（全子宫切除术）",
+        "pred": "需检查",
+        "tail": "检查项目集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "（5）盆腔超声、心电图、胸部X线片。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:c28d6383da813ae4"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.74,
+    "created_at": "2026-11-30T12:56:34+00:00"
+  },
+  {
+    "asset_id": "CP-BCE44451-S027",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-BCE44451",
+      "title": "子宫腺肌病（全子宫切除术）",
+      "version": "2019",
+      "section": "2.根据病情需要而定  血清肿瘤标志物，腹部超声，盆腔CT或MRI检查，肠道、泌尿系造影，心、肺功能测定等。",
+      "locator": "段落28",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "2.根据病情需要而定  血清肿瘤标志物，腹部超声，盆腔CT或MRI检查，肠道、泌尿系造影，心、肺功能测定等。"
+    },
+    "entities": [
+      {
+        "mention": "超声",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "CT",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "MRI",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      }
+    ],
+    "relations": [
+      {
+        "head": "子宫腺肌病（全子宫切除术）",
+        "pred": "需检查",
+        "tail": "检查项目集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "2.根据病情需要而定  血清肿瘤标志物，腹部超声，盆腔CT或MRI检查，肠道、泌尿系造影，心、肺功能测定等。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:ecfcecc66f4a59c2"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.76,
+    "created_at": "2026-11-30T12:56:34+00:00"
+  },
+  {
+    "asset_id": "CP-BCE44451-S028",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-BCE44451",
+      "title": "子宫腺肌病（全子宫切除术）",
+      "version": "2019",
+      "section": "（七）预防性抗菌药物选择与使用时机",
+      "locator": "段落29",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（七）预防性抗菌药物选择与使用时机"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（七）预防性抗菌药物选择与使用时机",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:c7d260db347bd3c3"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-11-30T12:56:34+00:00"
+  },
+  {
+    "asset_id": "CP-BCE44451-S029",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-BCE44451",
+      "title": "子宫腺肌病（全子宫切除术）",
+      "version": "2019",
+      "section": "（七）预防性抗菌药物选择与使用时机",
+      "locator": "段落30",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "抗菌药物使用：按照《抗菌药物临床应用指导原则》（卫医发〔2015〕43号）执行，并根据患者的病情决定抗菌药物的选择与使用时间。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "抗菌药物使用：按照《抗菌药物临床应用指导原则》（卫医发〔2015〕43号）执行，并根据患者的病情决定抗菌药物的选择与使用时间。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:3535f08dafaed0d6"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-11-30T12:56:34+00:00"
+  },
+  {
+    "asset_id": "CP-BCE44451-S030",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-BCE44451",
+      "title": "子宫腺肌病（全子宫切除术）",
+      "version": "2019",
+      "section": "（八）手术日为入院后的第2～5天",
+      "locator": "段落31",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（八）手术日为入院后的第2～5天"
+    },
+    "entities": [
+      {
+        "mention": "手术",
+        "type": "Operation",
+        "std_id": null,
+        "role": "治疗操作",
+        "conf": 0.8
+      }
+    ],
+    "relations": [
+      {
+        "head": "子宫腺肌病（全子宫切除术）",
+        "pred": "推荐治疗",
+        "tail": "治疗/用药集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "（八）手术日为入院后的第2～5天",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:a22788f73e39048b"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-11-30T12:56:34+00:00"
+  },
+  {
+    "asset_id": "CP-BCE44451-S031",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-BCE44451",
+      "title": "子宫腺肌病（全子宫切除术）",
+      "version": "2019",
+      "section": "1.麻醉方式：全身麻醉或腰硬联合麻醉。",
+      "locator": "段落32",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "1.麻醉方式：全身麻醉或腰硬联合麻醉。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "1.麻醉方式：全身麻醉或腰硬联合麻醉。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:bdf914fdd844ea4e"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-11-30T12:56:34+00:00"
+  },
+  {
+    "asset_id": "CP-BCE44451-S032",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-BCE44451",
+      "title": "子宫腺肌病（全子宫切除术）",
+      "version": "2019",
+      "section": "2.术中用药：麻醉常规用药、止血药物和其他必需用药。",
+      "locator": "段落33",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "2.术中用药：麻醉常规用药、止血药物和其他必需用药。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "2.术中用药：麻醉常规用药、止血药物和其他必需用药。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:59bcc5ed98a3b7ee"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-11-30T12:56:34+00:00"
+  },
+  {
+    "asset_id": "CP-BCE44451-S033",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-BCE44451",
+      "title": "子宫腺肌病（全子宫切除术）",
+      "version": "2019",
+      "section": "3.输血：视术中情况而定。",
+      "locator": "段落34",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "3.输血：视术中情况而定。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "3.输血：视术中情况而定。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:b390f2d92b32a0f0"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-11-30T12:56:34+00:00"
+  },
+  {
+    "asset_id": "CP-BCE44451-S034",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-BCE44451",
+      "title": "子宫腺肌病（全子宫切除术）",
+      "version": "2019",
+      "section": "4.病理：术后石蜡切片，必要时术中冷冻切片。",
+      "locator": "段落35",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "4.病理：术后石蜡切片，必要时术中冷冻切片。"
+    },
+    "entities": [
+      {
+        "mention": "病理",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "术后石蜡切",
+        "type": "Drug",
+        "std_id": null,
+        "role": "用药",
+        "conf": 0.75
+      },
+      {
+        "mention": "必要时术中冷冻切",
+        "type": "Drug",
+        "std_id": null,
+        "role": "用药",
+        "conf": 0.75
+      }
+    ],
+    "relations": [
+      {
+        "head": "子宫腺肌病（全子宫切除术）",
+        "pred": "需检查",
+        "tail": "检查项目集合",
+        "evidence_based": true
+      },
+      {
+        "head": "子宫腺肌病（全子宫切除术）",
+        "pred": "推荐治疗",
+        "tail": "治疗/用药集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "4.病理：术后石蜡切片，必要时术中冷冻切片。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:42f43f6637f2fe05"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.76,
+    "created_at": "2026-11-30T12:56:34+00:00"
+  },
+  {
+    "asset_id": "CP-BCE44451-S035",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-BCE44451",
+      "title": "子宫腺肌病（全子宫切除术）",
+      "version": "2019",
+      "section": "（九）术后住院恢复≤8天",
+      "locator": "段落36",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（九）术后住院恢复≤8天"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（九）术后住院恢复≤8天",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:b27093b328b9a556"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-11-30T12:56:34+00:00"
+  },
+  {
+    "asset_id": "CP-BCE44451-S036",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-BCE44451",
+      "title": "子宫腺肌病（全子宫切除术）",
+      "version": "2019",
+      "section": "1.必须复查的检查项目  血常规、尿常规等。",
+      "locator": "段落37",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "1.必须复查的检查项目  血常规、尿常规等。"
+    },
+    "entities": [
+      {
+        "mention": "血常规",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "尿常规",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      }
+    ],
+    "relations": [
+      {
+        "head": "子宫腺肌病（全子宫切除术）",
+        "pred": "需检查",
+        "tail": "检查项目集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "1.必须复查的检查项目  血常规、尿常规等。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:a7969fa2a1e0da47"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.74,
+    "created_at": "2026-11-30T12:56:34+00:00"
+  },
+  {
+    "asset_id": "CP-BCE44451-S037",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-BCE44451",
+      "title": "子宫腺肌病（全子宫切除术）",
+      "version": "2019",
+      "section": "2.术后用药：根据情况予镇痛、镇吐、补液、维持水电解质平衡治疗。",
+      "locator": "段落38",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "2.术后用药：根据情况予镇痛、镇吐、补液、维持水电解质平衡治疗。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "2.术后用药：根据情况予镇痛、镇吐、补液、维持水电解质平衡治疗。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:1cb18b03cc4e766f"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-11-30T12:56:34+00:00"
+  },
+  {
+    "asset_id": "CP-BCE44451-S038",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-BCE44451",
+      "title": "子宫腺肌病（全子宫切除术）",
+      "version": "2019",
+      "section": "2.术后用药：根据情况予镇痛、镇吐、补液、维持水电解质平衡治疗。",
+      "locator": "段落39",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "3.抗菌药物使用：按照《抗菌药物临床应用指导原则》（卫医发〔2015〕43号））执行，并根据患者的病情决定抗菌药物的选择与使用时间。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "3.抗菌药物使用：按照《抗菌药物临床应用指导原则》（卫医发〔2015〕43号））执行，并根据患者的病情决定抗菌药物的选择与使用时间。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:b0347d4c5b551579"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-11-30T12:56:34+00:00"
+  },
+  {
+    "asset_id": "CP-BCE44451-S039",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-BCE44451",
+      "title": "子宫腺肌病（全子宫切除术）",
+      "version": "2019",
+      "section": "（十）出院标准",
+      "locator": "段落40",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（十）出院标准"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（十）出院标准",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:9b379c2a4e6cd8c8"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-11-30T12:56:34+00:00"
+  },
+  {
+    "asset_id": "CP-BCE44451-S040",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-BCE44451",
+      "title": "子宫腺肌病（全子宫切除术）",
+      "version": "2019",
+      "section": "1.患者一般情况良好，体温正常，完成复查项目。",
+      "locator": "段落41",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "1.患者一般情况良好，体温正常，完成复查项目。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "1.患者一般情况良好，体温正常，完成复查项目。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:b154ccba90d1a721"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-11-30T12:56:34+00:00"
+  },
+  {
+    "asset_id": "CP-BCE44451-S041",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-BCE44451",
+      "title": "子宫腺肌病（全子宫切除术）",
+      "version": "2019",
+      "section": "2.伤口愈合好。",
+      "locator": "段落42",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "2.伤口愈合好。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "2.伤口愈合好。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:de0ceeffd08ca956"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-11-30T12:56:34+00:00"
+  },
+  {
+    "asset_id": "CP-BCE44451-S042",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-BCE44451",
+      "title": "子宫腺肌病（全子宫切除术）",
+      "version": "2019",
+      "section": "3.无需要住院处理的并发症和（或）合并症。",
+      "locator": "段落43",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "3.无需要住院处理的并发症和（或）合并症。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "3.无需要住院处理的并发症和（或）合并症。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:a07d60804832f91d"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-11-30T12:56:34+00:00"
+  },
+  {
+    "asset_id": "CP-BCE44451-S043",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-BCE44451",
+      "title": "子宫腺肌病（全子宫切除术）",
+      "version": "2019",
+      "section": "（十一）变异及原因分析",
+      "locator": "段落44",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（十一）变异及原因分析"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（十一）变异及原因分析",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:1bb680a537f58388"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-11-30T12:56:34+00:00"
+  },
+  {
+    "asset_id": "CP-BCE44451-S044",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-BCE44451",
+      "title": "子宫腺肌病（全子宫切除术）",
+      "version": "2019",
+      "section": "1. 因实验室检查异常、过期或缺乏，导致术前住院时间延长。",
+      "locator": "段落45",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "1. 因实验室检查异常、过期或缺乏，导致术前住院时间延长。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "1. 因实验室检查异常、过期或缺乏，导致术前住院时间延长。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:cd7ad82bd1a0f2ca"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-11-30T12:56:34+00:00"
+  },
+  {
+    "asset_id": "CP-BCE44451-S045",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-BCE44451",
+      "title": "子宫腺肌病（全子宫切除术）",
+      "version": "2019",
+      "section": "2.有影响手术的合并症，需要进行相关的诊断和治疗，导致术前住院时间延长。",
+      "locator": "段落46",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "2.有影响手术的合并症，需要进行相关的诊断和治疗，导致术前住院时间延长。"
+    },
+    "entities": [
+      {
+        "mention": "手术",
+        "type": "Operation",
+        "std_id": null,
+        "role": "治疗操作",
+        "conf": 0.8
+      }
+    ],
+    "relations": [
+      {
+        "head": "子宫腺肌病（全子宫切除术）",
+        "pred": "推荐治疗",
+        "tail": "治疗/用药集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "2.有影响手术的合并症，需要进行相关的诊断和治疗，导致术前住院时间延长。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:6804f2f0afa9fdc1"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-11-30T12:56:34+00:00"
+  },
+  {
+    "asset_id": "CP-BCE44451-S046",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-BCE44451",
+      "title": "子宫腺肌病（全子宫切除术）",
+      "version": "2019",
+      "section": "3.因手术并发症需要进一步治疗。",
+      "locator": "段落47",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "3.因手术并发症需要进一步治疗。"
+    },
+    "entities": [
+      {
+        "mention": "手术",
+        "type": "Operation",
+        "std_id": null,
+        "role": "治疗操作",
+        "conf": 0.8
+      }
+    ],
+    "relations": [
+      {
+        "head": "子宫腺肌病（全子宫切除术）",
+        "pred": "推荐治疗",
+        "tail": "治疗/用药集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "3.因手术并发症需要进一步治疗。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:83274d8443260fcf"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-11-30T12:56:34+00:00"
+  },
+  {
+    "asset_id": "CP-BCE44451-S047",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-BCE44451",
+      "title": "子宫腺肌病（全子宫切除术）",
+      "version": "2019",
+      "section": "二、子宫腺肌病（全子宫切除术）临床路径表单",
+      "locator": "段落48",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "二、子宫腺肌病（全子宫切除术）临床路径表单"
+    },
+    "entities": [
+      {
+        "mention": "子宫腺肌病（全子宫切除术）",
+        "type": "Disease",
+        "std_id": null,
+        "role": "第一诊断",
+        "conf": 0.95
+      },
+      {
+        "mention": "切除术",
+        "type": "Operation",
+        "std_id": null,
+        "role": "治疗操作",
+        "conf": 0.8
+      }
+    ],
+    "relations": [
+      {
+        "head": "子宫腺肌病（全子宫切除术）",
+        "pred": "推荐治疗",
+        "tail": "治疗/用药集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "二、子宫腺肌病（全子宫切除术）临床路径表单",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:4b95d5818261d1b6"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.74,
+    "created_at": "2026-11-30T12:56:34+00:00"
+  },
+  {
+    "asset_id": "CP-BCE44451-S048",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-BCE44451",
+      "title": "子宫腺肌病（全子宫切除术）",
+      "version": "2019",
+      "section": "二、子宫腺肌病（全子宫切除术）临床路径表单",
+      "locator": "段落49",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "适用对象：第一诊断为子宫腺肌病（ICD-10：N80.001 ）"
+    },
+    "entities": [
+      {
+        "mention": "N80.001",
+        "type": "Code",
+        "std_id": "ICD-10:N80.001",
+        "role": "标准编码",
+        "conf": 0.99
+      }
+    ],
+    "relations": [
+      {
+        "head": "子宫腺肌病（全子宫切除术）",
+        "pred": "对应标准编码",
+        "tail": "ICD-10:N80.001",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "适用对象：第一诊断为子宫腺肌病（ICD-10：N80.001 ）",
+      "page": null,
+      "standard_ref": [
+        "ICD-10:N80.001"
+      ],
+      "source_hash": "sha256:822552985c675abf"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.77,
+    "created_at": "2026-11-30T12:56:34+00:00"
+  },
+  {
+    "asset_id": "CP-BCE44451-S049",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-BCE44451",
+      "title": "子宫腺肌病（全子宫切除术）",
+      "version": "2019",
+      "section": "二、子宫腺肌病（全子宫切除术）临床路径表单",
+      "locator": "段落50",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "行子宫切除术（ICD-9-CM-3：68.3/68.4/68.5）"
+    },
+    "entities": [
+      {
+        "mention": "68.3/68.4/68.5",
+        "type": "Code",
+        "std_id": "ICD-9-CM-3:68.3/68.4/68.5",
+        "role": "手术操作编码",
+        "conf": 0.99
+      },
+      {
+        "mention": "切除术",
+        "type": "Operation",
+        "std_id": null,
+        "role": "治疗操作",
+        "conf": 0.8
+      }
+    ],
+    "relations": [
+      {
+        "head": "子宫腺肌病（全子宫切除术）",
+        "pred": "推荐治疗",
+        "tail": "治疗/用药集合",
+        "evidence_based": true
+      },
+      {
+        "head": "子宫腺肌病（全子宫切除术）",
+        "pred": "对应标准编码",
+        "tail": "ICD-9-CM-3:68.3/68.4/68.5",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "行子宫切除术（ICD-9-CM-3：68.3/68.4/68.5）",
+      "page": null,
+      "standard_ref": [
+        "ICD-9-CM-3:68.3/68.4/68.5"
+      ],
+      "source_hash": "sha256:c4c0dcd024f2e662"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.79,
+    "created_at": "2026-11-30T12:56:34+00:00"
+  },
+  {
+    "asset_id": "CP-BCE44451-S050",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-BCE44451",
+      "title": "子宫腺肌病（全子宫切除术）",
+      "version": "2019",
+      "section": "二、子宫腺肌病（全子宫切除术）临床路径表单",
+      "locator": "段落51",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "患者姓名：       性别：         年龄：       门诊号：       住院号："
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "患者姓名：       性别：         年龄：       门诊号：       住院号：",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:a9d60f3607d00f15"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-11-30T12:56:34+00:00"
+  },
+  {
+    "asset_id": "CP-BCE44451-S051",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-BCE44451",
+      "title": "子宫腺肌病（全子宫切除术）",
+      "version": "2019",
+      "section": "二、子宫腺肌病（全子宫切除术）临床路径表单",
+      "locator": "段落52",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "住院日期：    年   月   日  出院日期：     年   月   日  标准住院日：≤12天"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "住院日期：    年   月   日  出院日期：     年   月   日  标准住院日：≤12天",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:a04c1185c7028f7a"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-11-30T12:56:34+00:00"
+  },
+  {
+    "asset_id": "CP-BCE44451-S052",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-BCE44451",
+      "title": "子宫腺肌病（全子宫切除术）",
+      "version": "2019",
+      "section": "路径表单1",
+      "locator": "表1 行2（表头: 时间 | 住院第1天 | 住院第1～4天 | 住院第2～5天（手术日））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "主要 诊疗 工作 | □ 询问病史及体格检 □ 完成病历书写 □ 开检查单 □上级医师查房与术前评估 □ 初步确定手术方式和日期 | □ 上级医师查房 □ 完成术前准备与术前评估 □ 术前讨论，确定手术方案 □ 完成必要的相关科室会诊 □ 完成术前小结、上级医师查房记录等病历书写 □ 向患者及家属交代病情、围术期注意事项 □ 签署手术知情同意书、自费用品协议书、输血同意书 | □ 上级医师查房 □ 手术标本常规送石蜡组织病理学检查 □ 术中需变更手术方式,签署变更手术同意书 □ 完成术后病程记录 □ 术者完成手术记录"
+    },
+    "entities": [
+      {
+        "mention": "病理",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "手术",
+        "type": "Operation",
+        "std_id": null,
+        "role": "治疗操作",
+        "conf": 0.8
+      }
+    ],
+    "relations": [
+      {
+        "head": "子宫腺肌病（全子宫切除术）",
+        "pred": "需检查",
+        "tail": "检查项目集合",
+        "evidence_based": true
+      },
+      {
+        "head": "子宫腺肌病（全子宫切除术）",
+        "pred": "推荐治疗",
+        "tail": "治疗/用药集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "主要 诊疗 工作 | □ 询问病史及体格检 □ 完成病历书写 □ 开检查单 □上级医师查房与术前评估 □ 初步确定手术方式和日期 | □ 上级医师查房 □ 完成术前准备与术前评估 □ 术前讨论，确定手术方案 □ 完成必要的相关科室会诊 □ 完成术前小结、上级医师查房记录等病历书写 □ 向患者及家属交代病情、围术期注意事项 □ 签署手术知情同意书、自费用品协议书、输血同意书 | □ 上级医师查房 □ 手术标本常规送石蜡组织病理学检查 □ 术中需变更手术方式,签署变更手术同意书 □ 完成术后病程记录 □ 术者完成手术记录",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:861dd16b4d5f98d6"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.74,
+    "created_at": "2026-11-30T12:56:34+00:00"
+  },
+  {
+    "asset_id": "CP-BCE44451-S053",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-BCE44451",
+      "title": "子宫腺肌病（全子宫切除术）",
+      "version": "2019",
+      "section": "路径表单1",
+      "locator": "表1 行3（表头: 时间 | 住院第1天 | 住院第1～4天 | 住院第2～5天（手术日））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "重点 医嘱 | 长期医嘱： □ 妇科二级护理/三级护理常规 □ 饮食 □ 患者既往基础用药 临时医嘱： □ 血常规、尿常规、大便常规 □ 肝肾功能、电解质、血糖、凝血功能、血型、感染性疾病筛查 □ 宫颈TCT或巴氏涂片 □ 盆腔超声、X线胸片、心电图 □ 必要时行血清肿瘤标志物，腹部超声，盆腔CT或MRI，肠道及泌尿系造影，心、肺功能测定 | 长期医嘱： □ 妇科二级护理/三级护理常规 □ 饮食 □ 患者既往基础用药 临时医嘱： □ 术前医嘱：常规准备明日在全身麻醉或腰硬联合麻醉下经腹腔镜或开腹或经阴道行子宫切除术 □ 手术野皮肤准备 □ 备血 □ 术前禁食、禁水 □ 阴道准备 □ 肠道准备 □ 导尿包 □ 其他特殊医嘱 | 长期医嘱： □ 禁食、禁水 □ 一级护理 □ 引流（酌情处理） □ 留置尿管 □ 会阴冲洗 □ 抗菌药物 临时医嘱： □ 今日在全身麻醉或腰硬联合麻醉下经腹腔镜或经开腹或经阴道行子宫切除术 □ 心电监护、吸氧（必要时） □ 补液、维持水电解质平衡 □ 酌情使用镇吐、镇痛药物 □ 其他特殊医嘱"
+    },
+    "entities": [
+      {
+        "mention": "超声",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "CT",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "MRI",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "血常规",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "尿常规",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "肾功能",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "凝血功能",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "心电图",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "胸片",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "或巴氏涂",
+        "type": "Drug",
+        "std_id": null,
+        "role": "用药",
+        "conf": 0.75
+      },
+      {
+        "mention": "线胸",
+        "type": "Drug",
+        "std_id": null,
+        "role": "用药",
+        "conf": 0.75
+      },
+      {
+        "mention": "切除术",
+        "type": "Operation",
+        "std_id": null,
+        "role": "治疗操作",
+        "conf": 0.8
+      },
+      {
+        "mention": "手术",
+        "type": "Operation",
+        "std_id": null,
+        "role": "治疗操作",
+        "conf": 0.8
+      }
+    ],
+    "relations": [
+      {
+        "head": "子宫腺肌病（全子宫切除术）",
+        "pred": "需检查",
+        "tail": "检查项目集合",
+        "evidence_based": true
+      },
+      {
+        "head": "子宫腺肌病（全子宫切除术）",
+        "pred": "推荐治疗",
+        "tail": "治疗/用药集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "重点 医嘱 | 长期医嘱： □ 妇科二级护理/三级护理常规 □ 饮食 □ 患者既往基础用药 临时医嘱： □ 血常规、尿常规、大便常规 □ 肝肾功能、电解质、血糖、凝血功能、血型、感染性疾病筛查 □ 宫颈TCT或巴氏涂片 □ 盆腔超声、X线胸片、心电图 □ 必要时行血清肿瘤标志物，腹部超声，盆腔CT或MRI，肠道及泌尿系造影，心、肺功能测定 | 长期医嘱： □ 妇科二级护理/三级护理常规 □ 饮食 □ 患者既往基础用药 临时医嘱： □ 术前医嘱：常规准备明日在全身麻醉或腰硬联合麻醉下经腹腔镜或开腹或经阴道行子宫切除术 □ 手术野皮肤准备 □ 备血 □ 术前禁食、禁水 □ 阴道准备 □ 肠道准备 ",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:57f39c5d738bdb11"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.96,
+    "created_at": "2026-11-30T12:56:34+00:00"
+  },
+  {
+    "asset_id": "CP-BCE44451-S054",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-BCE44451",
+      "title": "子宫腺肌病（全子宫切除术）",
+      "version": "2019",
+      "section": "路径表单1",
+      "locator": "表1 行4（表头: 时间 | 住院第1天 | 住院第1～4天 | 住院第2～5天（手术日））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "主要 护理 工作 | 入院宣教 介绍病房环境、设施和设备 入院护理评估 | 宣教、备皮等术前准备 通知患者晚22时后禁食水 | 观察患者病情变化 术后心理与生活护理"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "主要 护理 工作 | 入院宣教 介绍病房环境、设施和设备 入院护理评估 | 宣教、备皮等术前准备 通知患者晚22时后禁食水 | 观察患者病情变化 术后心理与生活护理",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:66742d609f3f72b2"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-11-30T12:56:34+00:00"
+  },
+  {
+    "asset_id": "CP-BCE44451-S055",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-BCE44451",
+      "title": "子宫腺肌病（全子宫切除术）",
+      "version": "2019",
+      "section": "路径表单1",
+      "locator": "表1 行5（表头: 时间 | 住院第1天 | 住院第1～4天 | 住院第2～5天（手术日））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "病情 变异 记录 | □ 无  □ 有，原因： 1. 2. | □ 无  □ 有，原因： 1. 2. | □ 无  □ 有，原因： 1. 2."
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "病情 变异 记录 | □ 无  □ 有，原因： 1. 2. | □ 无  □ 有，原因： 1. 2. | □ 无  □ 有，原因： 1. 2.",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:93daa90aecbdbd1a"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-11-30T12:56:34+00:00"
+  },
+  {
+    "asset_id": "CP-BCE44451-S056",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-BCE44451",
+      "title": "子宫腺肌病（全子宫切除术）",
+      "version": "2019",
+      "section": "路径表单1",
+      "locator": "表1 行6（表头: 时间 | 住院第1天 | 住院第1～4天 | 住院第2～5天（手术日））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "护士 签名 |  |  | "
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "护士 签名 |  |  | ",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:71444dc46c840a87"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-11-30T12:56:34+00:00"
+  },
+  {
+    "asset_id": "CP-BCE44451-S057",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-BCE44451",
+      "title": "子宫腺肌病（全子宫切除术）",
+      "version": "2019",
+      "section": "路径表单1",
+      "locator": "表1 行7（表头: 时间 | 住院第1天 | 住院第1～4天 | 住院第2～5天（手术日））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "医师 签名 |  |  | "
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "医师 签名 |  |  | ",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:0eb37740e19a1c96"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-11-30T12:56:34+00:00"
+  },
+  {
+    "asset_id": "CP-BCE44451-S058",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-BCE44451",
+      "title": "子宫腺肌病（全子宫切除术）",
+      "version": "2019",
+      "section": "路径表单2",
+      "locator": "表2 行2（表头: 时间 | 住院第4～6天 （术后第1天） | 住院第5～9天 （术后第2～4天） | 住院第8～12天 （出院日））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "主要 诊疗 工作 | □ 上级医师查房 □ 观察病情变化，交代术后注意事项 □ 完成常规病历书写 □ 注意引流量 □ 注意观察生命体征等 □ 可拔除导尿管 | □ 上级医师查房 □ 完成常规病历书写 □ 根据引流情况明确是否拔除引流管 □ 拔除导尿管 | □ 上级医师查房，进行手术及伤口评估，明确是否出院 □ 完成出院记录、病案首页、出院证明书等 □ 向患者交代出院后的注意事项及后续治疗方案"
+    },
+    "entities": [
+      {
+        "mention": "手术",
+        "type": "Operation",
+        "std_id": null,
+        "role": "治疗操作",
+        "conf": 0.8
+      }
+    ],
+    "relations": [
+      {
+        "head": "子宫腺肌病（全子宫切除术）",
+        "pred": "推荐治疗",
+        "tail": "治疗/用药集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "主要 诊疗 工作 | □ 上级医师查房 □ 观察病情变化，交代术后注意事项 □ 完成常规病历书写 □ 注意引流量 □ 注意观察生命体征等 □ 可拔除导尿管 | □ 上级医师查房 □ 完成常规病历书写 □ 根据引流情况明确是否拔除引流管 □ 拔除导尿管 | □ 上级医师查房，进行手术及伤口评估，明确是否出院 □ 完成出院记录、病案首页、出院证明书等 □ 向患者交代出院后的注意事项及后续治疗方案",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:e467909286e54e35"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-11-30T12:56:34+00:00"
+  },
+  {
+    "asset_id": "CP-BCE44451-S059",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-BCE44451",
+      "title": "子宫腺肌病（全子宫切除术）",
+      "version": "2019",
+      "section": "路径表单2",
+      "locator": "表2 行3（表头: 时间 | 住院第4～6天 （术后第1天） | 住院第5～9天 （术后第2～4天） | 住院第8～12天 （出院日））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "重点 医嘱 | 长期医嘱： □ 一级护理 □ 流质饮食 □ 抗菌药物 □ 可停留置导尿 临时医嘱： □ 换药 □ 酌情使用镇吐、镇痛药物 □ 补液、维持水电解质平衡 □ 其他特殊医嘱 | 长期医嘱： □ 二级护理/三级护理 □ 半流质饮食或普通饮食（根据情况） □ 停引流记量 □ 停留置导尿 □ 酌情停抗菌药物 临时医嘱： □ 换药 □ 复查相关检验（血常规、尿常规等） □ 酌情补液 | 出院医嘱： □ 全休6周 □ 禁性生活及盆浴6周 □ 出院带药"
+    },
+    "entities": [
+      {
+        "mention": "血常规",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "尿常规",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      }
+    ],
+    "relations": [
+      {
+        "head": "子宫腺肌病（全子宫切除术）",
+        "pred": "需检查",
+        "tail": "检查项目集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "重点 医嘱 | 长期医嘱： □ 一级护理 □ 流质饮食 □ 抗菌药物 □ 可停留置导尿 临时医嘱： □ 换药 □ 酌情使用镇吐、镇痛药物 □ 补液、维持水电解质平衡 □ 其他特殊医嘱 | 长期医嘱： □ 二级护理/三级护理 □ 半流质饮食或普通饮食（根据情况） □ 停引流记量 □ 停留置导尿 □ 酌情停抗菌药物 临时医嘱： □ 换药 □ 复查相关检验（血常规、尿常规等） □ 酌情补液 | 出院医嘱： □ 全休6周 □ 禁性生活及盆浴6周 □ 出院带药",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:ff9ffc6882bdf74f"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.74,
+    "created_at": "2026-11-30T12:56:34+00:00"
+  },
+  {
+    "asset_id": "CP-BCE44451-S060",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-BCE44451",
+      "title": "子宫腺肌病（全子宫切除术）",
+      "version": "2019",
+      "section": "路径表单2",
+      "locator": "表2 行4（表头: 时间 | 住院第4～6天 （术后第1天） | 住院第5～9天 （术后第2～4天） | 住院第8～12天 （出院日））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "主要 护理 工作 | 观察患者情况 术后心理与生活护理 指导术后患者功能锻炼 | 观察患者情况 术后心理与生活护理 指导术后患者功能锻炼 | 指导患者术后康复 出院宣教 协助患者办理出院手续"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "主要 护理 工作 | 观察患者情况 术后心理与生活护理 指导术后患者功能锻炼 | 观察患者情况 术后心理与生活护理 指导术后患者功能锻炼 | 指导患者术后康复 出院宣教 协助患者办理出院手续",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:8dd02740a5996753"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-11-30T12:56:34+00:00"
+  },
+  {
+    "asset_id": "CP-BCE44451-S061",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-BCE44451",
+      "title": "子宫腺肌病（全子宫切除术）",
+      "version": "2019",
+      "section": "路径表单2",
+      "locator": "表2 行5（表头: 时间 | 住院第4～6天 （术后第1天） | 住院第5～9天 （术后第2～4天） | 住院第8～12天 （出院日））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "病情 变异 记录 | □ 无  □ 有，原因： 1. 2. | □ 无  □ 有，原因： 1. 2. | □ 无  □ 有，原因： 1. 2."
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "病情 变异 记录 | □ 无  □ 有，原因： 1. 2. | □ 无  □ 有，原因： 1. 2. | □ 无  □ 有，原因： 1. 2.",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:93daa90aecbdbd1a"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-11-30T12:56:34+00:00"
+  },
+  {
+    "asset_id": "CP-BCE44451-S062",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-BCE44451",
+      "title": "子宫腺肌病（全子宫切除术）",
+      "version": "2019",
+      "section": "路径表单2",
+      "locator": "表2 行6（表头: 时间 | 住院第4～6天 （术后第1天） | 住院第5～9天 （术后第2～4天） | 住院第8～12天 （出院日））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "护士 签名 |  |  | "
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "护士 签名 |  |  | ",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:71444dc46c840a87"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-11-30T12:56:34+00:00"
+  },
+  {
+    "asset_id": "CP-BCE44451-S063",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-BCE44451",
+      "title": "子宫腺肌病（全子宫切除术）",
+      "version": "2019",
+      "section": "路径表单2",
+      "locator": "表2 行7（表头: 时间 | 住院第4～6天 （术后第1天） | 住院第5～9天 （术后第2～4天） | 住院第8～12天 （出院日））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "医师 签名 |  |  | "
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "医师 签名 |  |  | ",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:0eb37740e19a1c96"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-11-30T12:56:34+00:00"
+  }
+]

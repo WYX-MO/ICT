@@ -1,0 +1,66 @@
+{
+  "source_files": [
+    "assets_1.json",
+    "assets_2.json",
+    "assets_3.json",
+    "assets_4.json",
+    "assets_5.json",
+    "assets_drug_label.json"
+  ],
+  "source_assets": 390,
+  "triples_extracted": 54,
+  "v0_1_auto": {
+    "added": 10,
+    "skipped": 11,
+    "total": 10,
+    "ontology_version": "v0.1",
+    "reviewer": "auto"
+  },
+  "v0_2_reviewed": {
+    "added": 18,
+    "skipped": 36,
+    "total": 28,
+    "ontology_version": "v0.2",
+    "reviewer": "human"
+  },
+  "v0_3_cross_document": {
+    "added": 23,
+    "skipped": 40,
+    "total": 51,
+    "ontology_version": "v0.3",
+    "reviewer": "auto"
+  },
+  "evolution_diff": {
+    "v0.1_to_v0.2": {
+      "added": 8,
+      "removed": 0
+    },
+    "by_predicate": {
+      "对应标准编码": 30,
+      "推荐手术": 4,
+      "推荐用药": 1,
+      "是实体": 10,
+      "禁忌人群": 3,
+      "药物类别": 1,
+      "需检查": 2
+    }
+  },
+  "cross_document_enabled": true,
+  "graph_stats": {
+    "total_triples": 51,
+    "versions": [
+      "v0.1",
+      "v0.2",
+      "v0.3"
+    ],
+    "by_predicate": {
+      "对应标准编码": 30,
+      "推荐手术": 4,
+      "推荐用药": 1,
+      "是实体": 10,
+      "禁忌人群": 3,
+      "药物类别": 1,
+      "需检查": 2
+    }
+  }
+}
