@@ -1,100 +1,142 @@
 # agent.md — 跨会话交接文档
 
 > **规则：每次修改本仓库任何文件，都必须同步更新本文档的「当前状态」「已完成」「下一步」和「最后更新」。**
-> 最后更新：2026-12-06 23:00
+> 最后更新：2026-12-06 23:40
 
-## 项目
+## 一句话现状（新 agent 从这里开始）
 
-ICT 大赛赛题 3：基于华为 ModelEngine Nexent 打造可进化决策智能体。场景选医疗，主数据源为国家临床路径数据集。
+项目已从"方案设计"推进到**本地+云端双环境全链路跑通、技术实证齐全、可开始写交付文档**的阶段。8 个自研 MCP 工具、本体图谱、Skill 模板、知识库、Agent 全部就位并在华为云真机验证通过。**剩余工作主要是：写第二份交付文档 + 截图 + 补算法创新（25% 评分项目前是空的）+ 队伍信息**。
 
-- **提交截止**：2026-12-15
-- **提交范围**：初赛方案为主。文档是主交付物，代码做关键模块离线验证作为证据；演示视频和 Nexent 端到端部署后移至决赛。
-- **云算力**：决赛才给。12/15 前本地不能起 Docker，只做代码级准备。
+---
 
-## 关键约束
+## 项目背景
 
-- **更新（11/30）**：Nexent 已本地**全量部署成功**（10 容器），Web `http://localhost:3000`。Docker data-root 迁至 E 盘 ext4 镜像 `/mnt/linuxE/nexent-docker.img`（挂 `/mnt/docker-data`）。根分区仍 5.2G，不要再往根分区放镜像。
-- **内存管理（重要）**：宿主仅 15G，全开容器后可用内存只剩 1.5G。用 `bash /mnt/data/ML/nexent-lite.sh {stop|lite|full|parse|status}` 按需开关容器（`docker stop` 秒级释放 ~7G，不必 systemctl stop docker；只要不重启机器 E 盘挂载一直有效）。机器重启后才需 `bash /mnt/data/ML/start-nexent.sh`（会 sudo 挂盘+重启 Docker）。
-- **模型已配**：Qwen `qwen3.7-plus`（LLM）+ `text-embedding-v4`（Embedding），百炼 OpenAI 兼容接口 `https://dashscope.aliyuncs.com/compatible-mode/v1`。Key 用户在界面配置（未入库）。内存优化：ES 堆 512m、DP_PARSE 进程 1/线程 1、RAY_ACTOR_NUM_CPUS=1、DP_PART_PROCESSOR_COUNT=4（避免 Ray CPU=0 导致解析卡死）。
-- Nexent v2.8.5 源码：`/mnt/data/ML/nexent`；自研 MCP venv：`/mnt/data/ML/venvs/nexent-mcp`（fastmcp 4.2.5，已装 python-docx/openpyxl）。脚本里的 LLM 部分必须可插拔。
-- 169 份 `.doc` 需 LibreOffice 转换，本地没有；初赛只用 55 份 `.docx`。
-- GitHub raw 大文件直连经常超时 → 改用 GitHub API base64；甘肃卫健委镜像有反爬 JS → 用 nhc.gov.cn 官网直链；zip 内文件名为 GBK 编码。
+- ICT 大赛赛题 3：基于华为 ModelEngine Nexent 打造可进化决策智能体。
+- 场景：医疗；主数据：国家临床路径数据集（卫健委官方）。
+- **提交截止：2026-12-15。**
+- 交付物两项：
+  1. **开发设计文档 Word**（项目概述/整体方案/知识图谱构建/智能体构建/原始数据说明/数据处理说明）
+  2. **Nexent 智能体设计说明**（Agent 完整配置细节、模型/工具/知识库信息、调用关系图、调试迭代经验、示例问答截图、json/知识库/MCP 文件说明）
+- 技术评分四项各 25%：① MCP/Skill 深度集成 ② 业务价值验证 ③ **算法创新性（低资源本体半自动构建效率优势）** ④ 交互体验与能力沉淀。
+- **重要认知**：赛题不是"设计 MCP 工具"，MCP 是实现手段。工具已够用，别再堆工具；得分瓶颈在③算法创新（目前空白）和交付材料。
 
-## 仓库状态
+## 官方模板硬约束
 
-- 路径：`/mnt/data/ML/比赛 /ICT`
-- 分支：`master`（`main` 与 `origin/main` 同在 `82044a0`）
-- **所有改动尚未 commit**。待提交文件：`README.md`、`agent.md`、`docs/design.md`（由原 `nexent-med-cognition-design.md` 移入）、`data/`、`mcp_server/`、`evaluation/`、官方模板 docx。
+`【赛题3-模板1】...初赛阶段.docx` 结构：队伍基础信息（校名/队名/成员≤3/指导老师/电话/邮箱/合照约2M/分工300字）→ 作品简介（摘要500字/应用技术/展示截图视频链接）→ 第一章设计思路（背景/场景/**数据来源必填**/**agent设计必填**/**MCP及Skills设计必填**）→ 第二章代码说明（**完整代码须作为单独附件一并打包上传**）→ 第三章参考资料。
 
-## 官方模板要求（`【赛题3-模板1】...初赛阶段.docx`）
+## git 状态
 
-结构：队伍基础信息（校名/队名/成员/指导老师/电话/邮箱/合照约 2M/分工 300 字）→ 作品简介（摘要 500 字、应用技术、智能体展示截图/视频/链接）→ 第一章设计思路（背景/场景/**数据来源必填**、**agent 设计必填**、**MCP 及 Skills 设计必填**）→ 第二章代码说明（**完整代码须作为单独附件一并打包上传**）→ 第三章参考资料。
+- 路径：`/mnt/data/ML/比赛 /ICT`，分支 `master`，**工作区干净**。
+- HEAD：`115cfd9`（云端跨文档问答成功案例）。
+- remote：`origin https://github.com/WYX-MO/ICT.git`（本地领先 origin 多个 commit，尚未 push）。
+- 云端仓库：`/root/ICT`（同样 git 管理，HEAD 略滞后于本地，但核心代码一致）。
+
+---
+
+## 关键环境与访问方式
+
+### 本地（开发机）
+- 根分区仅 5.2G；Docker data-root 在 E 盘 ext4 镜像 `/mnt/linuxE/nexent-docker.img`，挂 `/mnt/docker-data`。
+- Nexent v2.8.5 源码 `/mnt/data/ML/nexent`，Web `http://localhost:3000`，超管 `suadmin@nexent.com`/`Nexent@123`（部署前建议改）。
+- **机器重启后**必须先 `bash /mnt/data/ML/start-nexent.sh`（sudo 挂盘+重启 Docker）。
+- **日常按需开关容器**（不用 systemctl stop docker）：`bash /mnt/data/ML/nexent-lite.sh {stop|lite|full|parse|status}`。`stop` 秒级释放 ~7G 内存；`lite` 只启 7 个核心容器；`full` 全 10 个。
+- 本地内存优化已做：ES 堆 512m、DP_PARSE 进程1/线程1、`RAY_ACTOR_NUM_CPUS=1`、`DP_PART_PROCESSOR_COUNT=4`（防 Ray CPU=0 解析卡死）。
+- 自研 MCP venv：`/mnt/data/ML/venvs/nexent-mcp`（fastmcp 4.2.5 + python-docx/openpyxl）。
+- MCP server 启动：`cd 仓库 && /mnt/data/ML/venvs/nexent-mcp/bin/python mcp_server/server.py`（SSE 8000）。
+
+### 云端（华为云，已全量部署验证成功）
+- SSH：`root@223.109.239.11 -p 14824`，密码 `The7teib`（paramiko 连接，无 sshpass）。
+- Nexent **v2.9.0**，Web `http://223.109.239.11:8800`。
+- 账号：超管 `suadmin@nexent.com`/`ICTnexent_2026!Cloud`；成员 `mem1@nexent.com`/`Mem1@ICT2026`、`mem2@nexent.com`/`Mem2@ICT2026`。
+- **mem1/mem2 已提升为 ADMIN 角色**（否则看不到 Agent 创建入口；v2.9.0 的 USER 无 AGENT CREATE 权限）。
+- 真实租户 ID：`f3c4e260-2060-45f8-a008-2b3ba2320610`（mem1/mem2 所属）；另有占位租户 `tenant_id`。配置往两个租户都写了。
+- 云端仓库 `/root/ICT`（含 .git）；venv `/root/venvs/nexent-mcp`（fastmcp **4.1.8** —— 云端 pip 源最高版本，代码兼容）。
+- MCP server systemd 常驻 `medasset-mcp`（端口 8000，`systemctl status medasset-mcp`），容器内经 `http://172.18.0.1:8000/sse` 访问（云端容器无 host.docker.internal 映射）。
+- **v2.9.0 关键坑**：
+  1. 所有 API 经 gateway 双层鉴权（`x-nexent-identity` JWT），直接调 API Automation 困难；配模型/MCP/Agent 用直接写 PG 数据库（库：`nexent-postgresql`，`psql -U root -d nexent`），改完 **必须 `docker restart nexent-config`** 才生效。
+  2. Embedding 模型 `base_url` 必须带 `/embeddings`（v2.8.5 会自动补，v2.9.0 不会，否则 404）。
+  3. 系统提示词必须把 `knowledge_base_search`（Nexent 自带、查 ES）列为**首选检索工具**；我的自研 MCP 工具（`hybrid_search`/`kg_multi_hop_query`）读本地 JSON，不含云端知识库文档——只靠它们会答"未找到证据"。
+  4. 我直接写库建的 Agent 会因缺 v2.9.0 新字段（version_no/is_main_agent/agent_origin 等 NOT NULL、jsonb 字段 NULL）导致前端"加载失败"——**Agent 必须界面新建**，再用 SQL 绑工具/改提示词。
+
+---
 
 ## 数据位置
 
-`/mnt/linuxE/ICT-data/`：
+- `/mnt/linuxE/ICT-data/`：`pathways/224个病种临床路径_2019年版.zip`（55 docx + 169 doc，按19学科）；`standards/ICD-10-国家临床版2.0.xlsx`（35,862 条）。
+- 仓库内自包含样本：`data/raw/pathways/`（肝癌 docx）、`data/raw/drug_labels/`（奥沙利铂说明书）、`data/standards/`（ICD 国标表）、`data/samples/`（7 份资产 JSON）。
+- 云端 PDF：`/root/ICT/data/raw/clinical-pathways/`（11 份 2023 版骨科路径）。
+- 获取脚本 `data/fetch_data.py`，来源声明 `data/SOURCES.md`。
+- 169 份 `.doc` 需 LibreOffice 转换（本地没有），暂不用。
 
-- `pathways/224个病种临床路径_2019年版.zip`（4.7MB，卫健委官方）
-- `pathways/extracted/` — 224 份，55 `.docx` + 169 `.doc`，按 19 个学科分目录，文件名已 GBK 解码
-- `standards/ICD-10-国家临床版2.0.xlsx` — 35,862 条编码→名称
-- 获取脚本：`data/fetch_data.py`；来源声明：`data/SOURCES.md`
+---
 
-## 已完成
+## 已完成（实证清单）
 
-1. 解析官方提交模板，明确结构与硬约束（见上）。
-2. 下载数据到 E 盘，写可复现获取脚本与来源声明。
-3. `mcp_server/med_asset.py`：把 `.docx` 解析为统一资产 JSON（asset_id / modality / source / entities / relations / provenance / confidence）。
-   ```bash
-   python3 mcp_server/med_asset.py \
-     --input "/mnt/linuxE/ICT-data/pathways/extracted/224个病种临床路径（2019年版）/普通外科临床路径（2019年版）/原发性肝细胞癌临床路径（2019年版）.docx" \
-     --output data/samples/hcc_assets.json
-   ```
-   实测：98 个资产单元、94 个实体。
-4. `data/samples/hcc_assets.json` — 真实样例输出（120KB）。
-5. `evaluation/verify_standards.py`：校验抽取编码是否在国标表，实测 C22.0 → C22.000 命中，命中率 100%。
-   ```bash
-   python3 evaluation/verify_standards.py
-   ```
-6. 仓库骨架：`README.md`、`docs/design.md`、`data/`、`mcp_server/`、`evaluation/`。
+### 代码与工具
+1. `mcp_server/med_asset.py`：docx→统一资产 JSON（asset_id/modality/source/entities/relations/provenance/confidence），实测 98 资产/94 实体。
+2. `mcp_server/server.py`：**8 个自研 FastMCP 工具**（parse_medical_asset/extract_ontology_candidates/align_to_standard/kg_upsert/kg_multi_hop_query/hybrid_search/trace_decision_chain/review_candidate）+ 2 辅助（ontology_status/ontology_version_diff）。SSE 8000。
+3. `mcp_server/ontology.py` + `build_graph.py`：SQLite 图库，种子本体 `data/kg/seed_ontology.json`，从 5 份样例（381 资产）构建 **v0.1→v0.2→v0.3** 三版本（v0.1→v0.2 新增 8 边/删除 0 边 = 进化证据；v0.3 加药品说明书跨文档桥接边）。图库 51 边。
+4. `mcp_server/parse_drug_label.py`：奥沙利铂说明书→资产，形成跨文档链。
+5. 4 个 Skill 模板：`skills/{asset-cognition,ontology-evolve,clinical-reasoning,decision-audit}/SKILL.md`（frontmatter 用 `allowed-tools`，已同步云端 `/root/nexent-data/skills/asset_owner_tenant_id/`）。
+6. `evaluation/verify_mcp_tools.py`：**9/9 通过** → `data/evaluation_report.json`；`evaluation/verify_standards.py` 国标校验命中率 100%。
+7. 代码已改为**可移植**（路径基于 `__file__`），内置 ICD 国标表+docx 样本，本地/云端均 9/9 独立复现。
 
-## 已完成（11/30 更新）
+### 本地 Nexent（v2.8.5）
+8. 全量部署 10 容器；知识库 `clinical-pathway-2023`（4 份 PDF 成功、28 切片）；MCP 注册 `mcpserver1`（`http://host.docker.internal:8000/sse`）；Agent `test1` 挂工具+知识库+提示词；验证"肝细胞癌用奥沙利铂禁忌"→ trace_decision_chain 3 跳决策链（conf 0.97、traceable）。
 
-7. **本地全量部署 Nexent**：10 容器，知识库 `clinical-pathway-2023`（12 份卫健委 2023 PDF 中 4 份成功，28 切片），已验证跨文档问答（三踝骨折 ICD 编码回答正确）。
-8. **8 个自研 MCP 工具**：`mcp_server/server.py`（FastMCP SSE 8000），实现 parse/extract/align/upsert/multi_hop/hybrid/trace/review + 2 辅助工具，10/10 注册成功，SSE 端点验证可用。
-9. **种子本体 + 图库**：`mcp_server/ontology.py`（SQLite 图库，版本化），`mcp_server/build_graph.py` 从 5 份样例（381 资产）构建 v0.1→v0.2（新增 8 边、删除 0 边 = 进化证据）。
-10. **4 个 Skill 模板**：`skills/{asset-cognition,ontology-evolve,clinical-reasoning,decision-audit}/SKILL.md`。
-11. **离线验证**：`evaluation/verify_mcp_tools.py` 9/9 通过 → `data/evaluation_report.json`。
-12. **跨文档数据 + 推理链**：补奥沙利铂说明书（`data/raw/drug_labels/`，来源 dayi.org.cn），`parse_drug_label.py` 解析为资产；图库重建为 51 边、v0.1→v0.2→v0.3 三版本，含跨文档桥接边；跨文档决策链证据 `data/evidence/cross_document_decision_chain.json`（肝细胞癌→奥沙利铂→ATC:L01XA03）。
-13. **Nexent 网络打通**：compose 全服务加 `host.docker.internal:host-gateway`，MCP 服务（SSE 8000）可被容器访问。
-14. **MCP 挂载到 Nexent + 端到端验证成功**（11/30 22:20）：用户在界面注册 `mcpserver1`（URL `http://host.docker.internal:8000/sse`），10 个工具同步进工具表；Agent `test1` 配好系统提示词（docs/agent_system_prompt.md，1033 字）、挂 MCP 工具与知识库；用户在 Nexent 里问"肝细胞癌用奥沙利铂禁忌人群"，Agent 调用 `trace_decision_chain` 生成 3 跳决策链（conf 0.97，traceable）。MCP 服务日志确认 nexent-runtime(172.18.0.6)/nexent-config(172.18.0.11) 的 SSE+POST 调用。证据：`data/evidence/{mcp_call_log.txt, oxaliplatin_contraindication_chain.json, cross_document_decision_chain.json}`。
+### 云端 Nexent（v2.9.0，12/6）
+9. 全量部署验证成功：11 份 PDF 入库（ES 索引 `1-681baaad...` **147 切片**）；Agent `test1`（agent_id=5）已挂 `knowledge_base_search` + 10 个自研工具 + 提示词（1208 字，`docs/agent_system_prompt.md`）。
+10. **端到端验证通过**：问"三踝骨折切开复位内固定术的适用对象 ICD-10 编码"→ Agent 答 S82.801/S82.811、ICD-9-CM-3:79.36，带 asset_id `a1` + 原文引用，与官方 PDF 核对一致。证据 `data/evidence/cloud_qa_success.json`。
+11. 其他证据：`data/evidence/{mcp_call_log.txt, oxaliplatin_contraindication_chain.json, cross_document_decision_chain.json}`。
 
-15. **迁移到华为云主机（12/6）**：云主机 `root@223.109.239.11:14824`（Ubuntu 22.04，8核/15G/133G，Nexent v2.9.0，Web 端口 8800，11 容器全 Up，无可用 GPU/NPU）。用 SFTP 把整个仓库（含 .git）上传至 `/root/ICT`，148 文件、git 历史完整（HEAD eff8f02）、工作区干净、md5 校验一致。云端是干净环境（0 模型/0 知识库/0 MCP），尚未配置。
+### 文档
+12. `docs/design.md`（14 章 22KB 设计方案）；`docs/build_docx.py` 已生成 Word 初版 `第十一届华为ICT大赛-开发设计文档（赛题3）.docx`（47K，3 章+实证附录）。
 
-## 云端部署进展（12/6 23:00）
+---
 
-- 云主机 `root@223.109.239.11:14824`，Nexent v2.9.0，Web 8800，超管 `suadmin@nexent.com` / `ICTnexent_2026!Cloud`，成员 mem1/mem2。
-- 代码仓库 `/root/ICT`：148 文件 + git 历史，md5 一致，最新 commit `658da7a`。
-- Python venv `/root/venvs/nexent-mcp`（fastmcp 4.1.8 + python-docx + openpyxl）；MCP server systemd 常驻 `medasset-mcp`（8000），9/9 验证通过。
-- 代码已改为可移植（路径基于 `__file__`），内置 ICD 国标表 + docx 样本，本地/云端均可独立复现。
-- 数据库已写入：Qwen LLM+Embedding（两租户）、MCP 服务 `med_asset_mcp`（URL `http://172.18.0.1:8000/sse`）、10 个 MCP 工具记录、Agent `med_asset_agent`（1033 字提示词 + 10 工具绑定）。
-- 11 份临床路径 PDF 已上传 `/root/ICT/data/raw/clinical-pathways/`。
-- **唯一待办**：云端 v2.9.0 API 有 gateway 双层鉴权，知识库上传必须界面操作（建库 + 传 PDF + 挂到 Agent）。
+## 当前状态总结
 
-## 待补（交付文档用）
+| 维度 | 状态 |
+|---|---|
+| 代码/工具 | ✅ 完成，9/9 验证 |
+| 本地环境 | ✅ 全链路跑通 |
+| 云端环境 | ✅ 全链路跑通（真机验证） |
+| 技术实证 | ✅ 齐全（决策链/调用日志/版本 diff/问答案例） |
+| Word 设计文档 | ⚠️ 初版已生成，需补队伍信息+截图+定稿 |
+| 智能体说明文档（第二份交付物） | ❌ 未写 |
+| 算法创新性（25% 评分） | ❌ **空白，最大得分风险** |
+| 队伍信息 | ❌ 用户未提供 |
+| git push 到 GitHub | ❌ 本地领先 origin 多个 commit，未 push |
 
-- 示例问答截图：在 Nexent 界面截 Agent 回答"肝细胞癌用奥沙利铂禁忌"的完整对话（含决策链）。
-- MCP 注册截图、Agent 配置截图、知识库截图。
-- 队伍信息（学校/队名/成员/指导老师/电话/邮箱/合照/分工）——官方模板必填。
+---
 
-## 下一步（按高分标准，四项 25% 全拿）
+## 下一步（按优先级）
 
-- 补多样化数据：诊疗指南 + 药品说明书 + 带图文文档（形成跨文档推理链与多模态样本）。
-- 把 MCP 服务挂到 Nexent Agent（`med_asset_mcp` → `http://host.docker.internal:8000/sse`），配置 Agent 系统提示词（双驱动协议）。
-- 跑通完整案例：跨文档多跳推理 + 决策链截图 + 本体进化 diff + 调试记录（实证材料）。
-- 编写交付文档：Word 设计文档（6 章）+ Nexent 智能体说明（Agent 配置/调用图/调试经验/示例问答截图/文件说明）。
-- 12/15 前 commit + push。**注意官方模板要求见上（数据来源必填、agent 设计必填、MCP/Skills 设计必填、完整代码单独附件）。**
+1. **写第二份交付物**（Nexent 智能体设计说明）——Agent 配置细节/调用关系图/调试经验/示例问答截图/文件说明。可从 `docs/design.md` + `data/evidence/` 组织。
+2. **补算法创新**（评分③，25%）——推荐"主动学习式本体审核"：候选价值打分（不确定性×图中心性×标准冲突度），只审 Top 20%，用实验证明同人工量下本体 F1 高于随机审。次选"跨文档冲突消解"。这是当前最大得分缺口。
+3. **截图**：用户在 Nexent 界面截 4-6 张（问答含决策链、MCP 注册、Agent 配置、知识库）。云端 `http://223.109.239.11:8800`。
+4. **Word 文档定稿**：补队伍信息（占位符）、插入截图、核对官方模板三章结构。
+5. **commit + push** 到 `origin/main`（或 master），12/15 前完成。
 
-## 待用户提供
+## 用户待提供
 
-- 队伍信息：学校、队名、队员姓名（≤3）、指导老师、队长电话、队长邮箱、团队合照、分工说明。
-- 若不提供，先用占位符写全文，信息后补。
+- 队伍信息：学校、队名、队员姓名（≤3）、指导老师、队长电话/邮箱、团队合照、分工说明。不提供则先用占位符。
+
+## 常用命令速查
+
+```bash
+# 本地环境
+bash /mnt/data/ML/start-nexent.sh              # 机器重启后恢复
+bash /mnt/data/ML/nexent-lite.sh {stop|lite|full|status}
+cd "/mnt/data/ML/比赛 /ICT"
+/mnt/data/ML/venvs/nexent-mcp/bin/python mcp_server/server.py       # MCP server
+/mnt/data/ML/venvs/nexent-mcp/bin/python mcp_server/build_graph.py --reset
+/mnt/data/ML/venvs/nexent-mcp/bin/python evaluation/verify_mcp_tools.py
+/mnt/data/ML/venvs/nexent-mcp/bin/python docs/build_docx.py
+
+# 云端（paramiko，密码 The7teib）
+ssh root@223.109.239.11 -p 14824
+systemctl status medasset-mcp                  # MCP 服务
+docker restart nexent-config                   # 改库后必须重启
+docker exec nexent-postgresql psql -U root -d nexent
+```
