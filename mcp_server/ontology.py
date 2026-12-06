@@ -13,7 +13,7 @@ from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any
 
-DEFAULT_DB = Path("/mnt/data/ML/比赛 /ICT/data/kg/knowledge_graph.db")
+DEFAULT_DB = Path(__file__).resolve().parent.parent / "data/kg/knowledge_graph.db"
 
 # 种子本体骨架：类、关系模式、约束（domain/range）
 SEED_ONTOLOGY: dict[str, Any] = {

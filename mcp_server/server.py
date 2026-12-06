@@ -28,8 +28,12 @@ from ontology import (
 
 mcp = FastMCP("MedAsset MCP Server")
 
-ROOT = Path("/mnt/data/ML/比赛 /ICT")
-ICD_XLSX = Path("/mnt/linuxE/ICT-data/standards/ICD-10-国家临床版2.0.xlsx")
+ROOT = Path(__file__).resolve().parent.parent
+# 标准数据：优先项目内 data/standards/，其次环境变量指定，最后常见数据目录
+ICD_XLSX = Path(os.getenv(
+    "ICD_STANDARD_XLSX",
+    str(ROOT / "data/standards/ICD-10-国家临床版2.0.xlsx"),
+))
 ASSET_DIR = ROOT / "data" / "samples"
 
 
