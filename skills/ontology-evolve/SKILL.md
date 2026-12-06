@@ -2,7 +2,7 @@
 name: ontology-evolve
 description: 低资源本体半自动构建与持续进化——标准种子 + 弱监督候选 + 人在回路 + 版本 diff
 version: 1.0
-mcp_tools:
+allowed-tools:
   - extract_ontology_candidates
   - align_to_standard
   - kg_upsert

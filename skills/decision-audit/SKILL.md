@@ -2,7 +2,7 @@
 name: decision-audit
 description: 决策可溯源与审计——把推理轨迹组装为可点击回原文的证据链
 version: 1.0
-mcp_tools:
+allowed-tools:
   - trace_decision_chain
   - hybrid_search
 ---

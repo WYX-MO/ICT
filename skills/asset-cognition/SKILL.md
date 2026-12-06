@@ -2,7 +2,7 @@
 name: asset-cognition
 description: 多模态异构文档资产认知——把临床路径/指南/说明书统一解析为带 provenance 的资产单元
 version: 1.0
-mcp_tools:
+allowed-tools:
   - parse_medical_asset
   - hybrid_search
 ---

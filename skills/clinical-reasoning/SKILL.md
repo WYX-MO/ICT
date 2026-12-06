@@ -2,7 +2,7 @@
 name: clinical-reasoning
 description: 检索-推理双驱动——向量检索 + 图多跳查询迭代协同，证据不足时自动补检索
 version: 1.0
-mcp_tools:
+allowed-tools:
   - hybrid_search
   - kg_multi_hop_query
   - align_to_standard
