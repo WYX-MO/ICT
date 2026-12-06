@@ -39,11 +39,10 @@ def check(name: str, fn, extract, expect) -> dict:
 def main() -> None:
     results = []
 
+    sample_docx = ROOT / "data/raw/pathways/原发性肝细胞癌临床路径（2019年版）.docx"
     results.append(check(
         "parse_medical_asset",
-        lambda: mcp.tool_parse_medical_asset(
-            "/mnt/linuxE/ICT-data/pathways/extracted/224个病种临床路径（2019年版）/"
-            "普通外科临床路径（2019年版）/原发性肝细胞癌临床路径（2019年版）.docx"),
+        lambda: mcp.tool_parse_medical_asset(str(sample_docx)),
         lambda d: (len(d), sum(len(a["entities"]) for a in d)),
         lambda v: v[0] > 50 and v[1] > 20,
     ))
