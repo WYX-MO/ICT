@@ -1,7 +1,7 @@
 # agent.md — 跨会话交接文档
 
 > **规则：每次修改本仓库任何文件，都必须同步更新本文档的「当前状态」「已完成」「下一步」和「最后更新」。**
-> 最后更新：2026-12-06 22:30
+> 最后更新：2026-12-06 23:00
 
 ## 项目
 
@@ -69,6 +69,16 @@ ICT 大赛赛题 3：基于华为 ModelEngine Nexent 打造可进化决策智能
 14. **MCP 挂载到 Nexent + 端到端验证成功**（11/30 22:20）：用户在界面注册 `mcpserver1`（URL `http://host.docker.internal:8000/sse`），10 个工具同步进工具表；Agent `test1` 配好系统提示词（docs/agent_system_prompt.md，1033 字）、挂 MCP 工具与知识库；用户在 Nexent 里问"肝细胞癌用奥沙利铂禁忌人群"，Agent 调用 `trace_decision_chain` 生成 3 跳决策链（conf 0.97，traceable）。MCP 服务日志确认 nexent-runtime(172.18.0.6)/nexent-config(172.18.0.11) 的 SSE+POST 调用。证据：`data/evidence/{mcp_call_log.txt, oxaliplatin_contraindication_chain.json, cross_document_decision_chain.json}`。
 
 15. **迁移到华为云主机（12/6）**：云主机 `root@223.109.239.11:14824`（Ubuntu 22.04，8核/15G/133G，Nexent v2.9.0，Web 端口 8800，11 容器全 Up，无可用 GPU/NPU）。用 SFTP 把整个仓库（含 .git）上传至 `/root/ICT`，148 文件、git 历史完整（HEAD eff8f02）、工作区干净、md5 校验一致。云端是干净环境（0 模型/0 知识库/0 MCP），尚未配置。
+
+## 云端部署进展（12/6 23:00）
+
+- 云主机 `root@223.109.239.11:14824`，Nexent v2.9.0，Web 8800，超管 `suadmin@nexent.com` / `ICTnexent_2026!Cloud`，成员 mem1/mem2。
+- 代码仓库 `/root/ICT`：148 文件 + git 历史，md5 一致，最新 commit `658da7a`。
+- Python venv `/root/venvs/nexent-mcp`（fastmcp 4.1.8 + python-docx + openpyxl）；MCP server systemd 常驻 `medasset-mcp`（8000），9/9 验证通过。
+- 代码已改为可移植（路径基于 `__file__`），内置 ICD 国标表 + docx 样本，本地/云端均可独立复现。
+- 数据库已写入：Qwen LLM+Embedding（两租户）、MCP 服务 `med_asset_mcp`（URL `http://172.18.0.1:8000/sse`）、10 个 MCP 工具记录、Agent `med_asset_agent`（1033 字提示词 + 10 工具绑定）。
+- 11 份临床路径 PDF 已上传 `/root/ICT/data/raw/clinical-pathways/`。
+- **唯一待办**：云端 v2.9.0 API 有 gateway 双层鉴权，知识库上传必须界面操作（建库 + 传 PDF + 挂到 Agent）。
 
 ## 待补（交付文档用）
 
