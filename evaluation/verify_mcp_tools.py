@@ -1,4 +1,4 @@
-"""8 个自研 MCP 工具的离线验证脚本（作为交付证据）。
+"""9 个自研 MCP 工具的离线验证脚本（作为交付证据）。
 
 不依赖 Nexent 运行，直接调用工具实现函数，验证：
 1. 资产解析（文本/表格统一标识）
@@ -8,6 +8,7 @@
 5. 混合检索
 6. 决策链溯源
 7. 人在回路审核 + 本体进化 diff
+8. 审核优先级排序（ALOR）
 
 用法：python evaluation/verify_mcp_tools.py
 输出：data/evaluation_report.json
@@ -17,10 +18,29 @@ from __future__ import annotations
 
 import json
 import sys
+import types
 from pathlib import Path
 
 ROOT = Path(__file__).parent.parent
 sys.path.insert(0, str(ROOT / "mcp_server"))
+
+# Mock fastmcp so we can import server.py without the real package installed.
+# The @mcp.tool decorator just registers functions; for offline verification
+# we only need the functions to be importable and callable.
+if "fastmcp" not in sys.modules:
+    _mock = types.ModuleType("fastmcp")
+    class _FakeFastMCP:
+        def __init__(self, *a, **kw): pass
+        def tool(self, name=None, description=None):
+            def decorator(fn):
+                fn._mcp_name = name
+                fn._mcp_description = description
+                return fn
+            return decorator
+        def run(self, *a, **kw): pass
+    _mock.FastMCP = _FakeFastMCP
+    sys.modules["fastmcp"] = _mock
+
 import server as mcp  # noqa: E402
 
 
@@ -98,6 +118,28 @@ def main() -> None:
         lambda: mcp.tool_ontology_version_diff("v0.1", "v0.2"),
         lambda d: (len(d.get("added", [])), len(d.get("removed", []))),
         lambda v: v[0] > 0 and v[1] == 0,
+    ))
+
+    # 工具 9：审核优先级排序（ALOR）
+    sample_candidates = json.dumps([
+        {"head": "胃癌", "pred": "推荐用药", "tail": "奥沙利铂",
+         "head_type": "Disease", "tail_type": "Drug",
+         "conf": 0.75, "std_ref": ["ATC:L01XA03"]},  # std_system_mismatch: Disease→ATC
+        {"head": "奥沙利铂", "pred": "需检查", "tail": "胃癌",
+         "head_type": "Drug", "tail_type": "Disease",
+         "conf": 0.65, "std_ref": []},  # constraint_violation: Drug--需检查-->Disease
+        {"head": "原发性肝细胞癌", "pred": "对应标准编码", "tail": "ICD-10:C22.0",
+         "head_type": "Disease", "tail_type": "Code",
+         "conf": 0.95, "std_ref": ["ICD-10:C22.0"]},  # 正常候选
+    ], ensure_ascii=False)
+
+    results.append(check(
+        "review_ontology_candidates",
+        lambda: mcp.tool_review_ontology_candidates(sample_candidates, 0.5),
+        lambda d: (d.get("total_candidates"), d.get("review_batch_size"),
+                   len(d.get("top_k", [])),
+                   all("score" in c and "uncertainty" in c for c in d.get("top_k", []))),
+        lambda v: v[0] == 3 and v[1] > 0 and v[2] > 0 and v[3],
     ))
 
     def cross_doc():

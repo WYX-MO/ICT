@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-06T08:17:33+00:00",
-  "total": 9,
-  "passed": 9,
+  "generated_at": "2026-12-06T10:05:02+00:00",
+  "total": 10,
+  "passed": 10,
   "results": [
     {
       "tool": "parse_medical_asset",
@@ -49,6 +49,12 @@
       "tool": "ontology_version_diff",
       "status": "PASS",
       "detail": "(8, 0)",
+      "error": null
+    },
+    {
+      "tool": "review_ontology_candidates",
+      "status": "PASS",
+      "detail": "(3, 1, 1, True)",
       "error": null
     },
     {

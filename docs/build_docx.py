@@ -54,6 +54,9 @@ def iter_blocks(md: str):
         if in_code:
             code_buf.append(line)
             continue
+        # 水平分隔线不输出，避免 Word 里出现字面量 "---"
+        if re.fullmatch(r"-{3,}|\*{3,}|_{3,}", s):
+            continue
         m = re.match(r"^(#{1,4})\s+(.*)", s)
         if m:
             yield ("heading", m.group(2), len(m.group(1)))
@@ -61,8 +64,16 @@ def iter_blocks(md: str):
         if s.startswith("|") and s.endswith("|"):
             yield ("table_row", s, 0)
             continue
-        if s.startswith("> "):
-            yield ("quote", s[2:], 0)
+        if s.startswith(">"):
+            q = s[1:].lstrip()
+            if q.startswith("```"):
+                continue  # 引用块内的代码围栏标记直接丢弃
+            yield ("quote", q, 0)
+            continue
+        # 无序列表（保留缩进层级）
+        bm = re.match(r"^(\s*)[-*]\s+(.*)", line)
+        if bm:
+            yield ("bullet", bm.group(2), len(bm.group(1)) // 2)
             continue
         if not s:
             yield ("blank", "", 0)
@@ -94,7 +105,7 @@ def main() -> None:
         doc.add_paragraph()
     info = doc.add_paragraph()
     info.alignment = WD_ALIGN_PARAGRAPH.CENTER
-    info.add_run("队伍信息：__________（学校 / 队名 / 队员 / 指导老师 / 联系方式）").font.size = Pt(11)
+    info.add_run("【队伍信息占位】请填写：学校 / 队名 / 队员（≤3 人）/ 指导老师 / 联系方式 / 团队合照").font.size = Pt(11)
     doc.add_page_break()
 
     # 章节标题映射：把原设计文档章节归入官方模板三章
@@ -146,27 +157,59 @@ def main() -> None:
             content = find_section(pfx)
             if not content:
                 continue
-            for kind, text, level in content:
+            i = 0
+            while i < len(content):
+                kind, text, level = content[i]
                 if kind == "heading":
                     doc.add_heading(text, level=min(level + 1, 4))
+                    i += 1
+                elif kind == "table_row":
+                    # 合并连续表格行，生成真正的 Word 表格
+                    rows = []
+                    while i < len(content) and content[i][0] == "table_row":
+                        raw = content[i][1].strip().strip("|")
+                        cells = [c.strip() for c in raw.split("|")]
+                        if not all(re.fullmatch(r":?-{2,}:?", c.replace(" ", "")) for c in cells if c):
+                            rows.append(cells)
+                        i += 1
+                    if rows:
+                        ncol = max(len(r) for r in rows)
+                        tbl = doc.add_table(rows=len(rows), cols=ncol)
+                        tbl.style = "Light Grid Accent 1"
+                        for ri, row in enumerate(rows):
+                            for ci in range(ncol):
+                                cell = tbl.cell(ri, ci)
+                                cell.text = ""
+                                cp = cell.paragraphs[0]
+                                add_md_inline(cp, row[ci] if ci < len(row) else "")
+                                if ri == 0:
+                                    for run in cp.runs:
+                                        run.bold = True
                 elif kind == "text":
                     p = doc.add_paragraph()
                     add_md_inline(p, text)
+                    i += 1
+                elif kind == "bullet":
+                    p = doc.add_paragraph(style="List Bullet")
+                    add_md_inline(p, text)
+                    if level:
+                        p.paragraph_format.left_indent = Pt(18 + level * 12)
+                    i += 1
                 elif kind == "code":
                     p = doc.add_paragraph()
                     r = p.add_run(text)
                     r.font.name = "Consolas"
                     r.font.size = Pt(8)
                     p.paragraph_format.left_indent = Pt(12)
+                    i += 1
                 elif kind == "quote":
                     p = doc.add_paragraph()
                     r = p.add_run(text)
                     r.italic = True
                     r.font.color.rgb = RGBColor(0x66, 0x66, 0x66)
-                elif kind == "table_row":
-                    cells = [c.strip() for c in text.strip("|").split("|")]
-                    p = doc.add_paragraph()
-                    p.add_run(" | ".join(cells)).font.size = Pt(9)
+                    i += 1
+                else:
+                    i += 1
 
     # 附录：实证材料
     doc.add_heading("附录 A：实证材料", level=1)
@@ -219,14 +262,14 @@ def main() -> None:
             cells[4].text = ",".join(s.get("evidence_ref", []))
             cells[5].text = str(s["conf"])
         doc.add_paragraph(f"整体置信度：{c['overall_conf']}，可溯源：{c['traceable']}")
-        doc.add_paragraph("【截图占位】请在此插入 Nexent 界面中该问答的完整截图。")
+        doc.add_paragraph("【此处插入截图 A】Nexent 界面中奥沙利铂禁忌问答与 3 跳决策链的完整截图。")
 
     doc.add_heading("A.4 MCP 调用实证", level=2)
     log_path = ROOT / "data/evidence/mcp_call_log.txt"
     if log_path.exists():
         for line in log_path.read_text(encoding="utf-8").splitlines():
             doc.add_paragraph(line)
-        doc.add_paragraph("【截图占位】请插入 Nexent MCP 服务注册成功截图、工具列表截图。")
+        doc.add_paragraph("【此处插入截图 B】Nexent MCP 服务注册成功截图 + 自研工具列表截图。")
 
     doc.save(OUT)
     print(f"Word 文档已生成 → {OUT}")

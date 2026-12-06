@@ -1,4 +1,4 @@
-"""MedAsset MCP Server — 医疗存量数据资产认知自研工具集（8 个工具）。
+"""MedAsset MCP Server — 医疗存量数据资产认知自研工具集（9 个工具）。
 
 运行：python mcp_server/server.py          # SSE 传输，端口 8000，端点 /sse
 Nexent 注册：服务名 med_asset_mcp，URL http://host.docker.internal:8000/sse
@@ -25,6 +25,7 @@ from ontology import (
     DEFAULT_DB, SEED_ONTOLOGY, get_stats, init_db, multi_hop_query,
     upsert_triples, version_diff,
 )
+from active_learning_review import score_candidates, select_top_k, review_report
 
 mcp = FastMCP("MedAsset MCP Server")
 
@@ -201,6 +202,27 @@ def tool_review_candidate(candidate_id: str, decision: str, note: str = "") -> s
                        "status": "gold" if triggered else "rejected",
                        "new_ontology_version": new_version if triggered else None,
                        "version_bump_triggered": triggered}, ensure_ascii=False, indent=2)
+
+
+# ---------- 工具 9：审核优先级排序（ALOR） ----------
+@mcp.tool(name="review_ontology_candidates", description="对候选三元组按不确定性×中心性×冲突度打分排序，选出最值得人工审核的 Top-K（审核优先级排序，静态规则版本）")
+def tool_review_ontology_candidates(candidates_json: str, review_ratio: float = 0.2, ontology_version: str = "v0.1") -> str:
+    candidates = json.loads(candidates_json) if isinstance(candidates_json, str) else candidates_json
+    if not isinstance(candidates, list):
+        return json.dumps({"error": "candidates_json 必须是 JSON 数组"}, ensure_ascii=False)
+    if not candidates:
+        return json.dumps({"error": "候选列表为空，请先用 extract_ontology_candidates 抽取候选"}, ensure_ascii=False)
+    # 校验必要字段
+    required = {"head", "pred", "tail"}
+    for i, c in enumerate(candidates):
+        missing = required - set(c.keys())
+        if missing:
+            return json.dumps({"error": f"第 {i} 个候选缺少必要字段: {missing}"}, ensure_ascii=False)
+    scored = score_candidates(candidates, db_path=DEFAULT_DB)
+    top_k = select_top_k(scored, ratio=review_ratio)
+    report = review_report(scored, top_k)
+    report["ontology_version"] = ontology_version
+    return json.dumps(report, ensure_ascii=False, indent=2)
 
 
 # ---------- 辅助工具：本体与图库状态 ----------

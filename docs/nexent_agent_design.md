@@ -1,0 +1,670 @@
+# Nexent 智能体设计说明（第二份交付物 · 基础稿）
+
+> 版本：v0.1 ｜ 日期：2026-12-06 ｜ 适用赛题：第十一届华为 ICT 大赛 · 开发赛赛题 3
+> 场景：医疗 ｜ 平台：华为 ModelEngine Nexent（本地 v2.8.5 / 云端 v2.9.0）
+> 配套文档：`docs/design.md`（第一份交付物：整体技术设计方案）、`agent.md`（跨会话交接文档）
+>
+> **撰写原则**：本文只描述仓库代码、`data/evidence/` 实证和 `agent.md` 交接记录中**已经存在**的实现；规划中或尚未落地的内容明确标注为「规划中 / 待补」，不凭空编造。涉及密码、API Key 的位置一律写占位说明，不随提交材料公开。
+
+---
+
+## 0. 导读：本文对应赛题的哪项要求
+
+赛题交付物第 2 项要求：「Nexent 平台上智能体整体设计思路及详细说明，包含 Agent 配置的完整细节描述，例如模型信息、工具信息、知识库信息、调用关系图、调试迭代经验、示例问答截图等等，同时附上需要同步提交的 json 文件、知识库和 MCP 等文件的说明。」
+
+| 赛题要求项 | 本文对应章节 |
+|---|---|
+| 智能体整体设计思路 | 第 2 章 整体架构设计 |
+| Agent 配置完整细节（模型/工具/知识库） | 第 3 章 Agent 配置详解 |
+| MCP / Skill 集成 | 第 4、5 章 |
+| 知识库与 JSON 文件说明 | 第 6 章、第 11 章 |
+| 调用关系图 | 第 2.3、2.4 节，第 8.1 节 |
+| 调试迭代经验 | 第 10 章 |
+| 示例问答与截图 | 第 8 章（含截图占位） |
+| 部署说明 | 第 9 章 |
+
+---
+
+## 1. 智能体定位与能力边界
+
+### 1.1 一句话定位
+
+以国家临床路径数据集、药品说明书、ICD 国家标准为对象，基于 Nexent 构建一个能把异构存量文档转化为**可检索、可推理、可溯源**知识资产的「医疗临床路径资产认知智能体」；在低资源（无标注）条件下，以标准体系为种子让本体持续进化。
+
+### 1.2 角色定位
+
+Agent 在系统中扮演三种角色，按问题类型自动切换：
+
+| 角色 | 触发场景 | 主要工具 |
+|---|---|---|
+| **临床路径问答助手** | 用户询问病种诊疗规范、用药、手术、适用对象与编码 | `knowledge_base_search` + `kg_multi_hop_query` + `trace_decision_chain` |
+| **资产认知工程师** | 用户上传文档，要求解析、标识、检索资产 | `parse_medical_asset` + `hybrid_search` |
+| **本体维护审核员** | 要求构建/更新本体、对齐标准、查看进化 | `extract_ontology_candidates` / `align_to_standard` / `kg_upsert` / `review_candidate` / `ontology_version_diff` |
+
+Agent 不是通用聊天机器人：所有回答以「证据三要素」（`asset_id` + 原文引用 `quote` + 标准编码 `std_ref`）为交付标准，无证据不结论。
+
+### 1.3 能力边界
+
+| 能做 | 不做 / 限制 |
+|---|---|
+| 基于已入库的临床路径 PDF 切片回答诊疗规范、编码、禁忌等问题 | 不回答知识库中不存在的证据；检索不到时明确回复「未找到相关证据」 |
+| 解析 `.docx` 临床路径为统一资产 JSON，标识文本/表格单元 | `.doc` 需先用 LibreOffice 转换；当前离线解析仅支持 `.docx` |
+| 把实体对齐到 ICD-10 / ICD-9-CM-3 标准编码，并用 35,862 条国标表校验 | 不提供患者个体诊断、治疗建议，不用于真实临床决策 |
+| 在图库上做多跳检索并输出每跳可溯源决策链 | 自研 MCP 工具只读本地 JSON/SQLite，**不包含云端知识库文档**；云端问答必须先走 `knowledge_base_search` |
+| 审核候选项、触发本体版本升级并展示 v0.1→v0.3 的 diff | 低置信度候选不自动入库，必须走人工审核；不编造标准编码 |
+| 通过 Skill 模板把工作流迁移到其他行业 | 跨行业迁移需自行替换种子本体与实体词典，不在本次医疗验证范围内 |
+
+### 1.4 设计原则
+
+1. **证据优先**：先检索再推理，结论必须能点回原文。
+2. **标准即骨架**：低资源下不从零标注，用 ICD/ATC 标准生成种子本体。
+3. **工具解耦**：工具实现（`med_asset.py` / `ontology.py`）与 MCP 协议层（`server.py`）分离，可离线独立验证。
+4. **可进化**：本体带版本号，候选审核回写为金标注，版本 diff 让「进化」可演示。
+5. **可迁移**：能力沉淀为 4 个 Skill 模板，换种子标准即可复用至金融/政务/制造。
+
+---
+
+## 2. 整体架构设计
+
+### 2.1 赛题要求 → Nexent 组件 → 本仓库实现的映射
+
+| 赛题要求 | Nexent 平台组件 | 本仓库实现 |
+|---|---|---|
+| 多模态异构数据统一识别/资产标识 | 知识库上传 + 工具调用 | `parse_medical_asset`（文本/表格切分、稳定 `asset_id`、`provenance`） |
+| 低资源本体半自动构建 + 动态更新 + 对齐标准 | Agent 工具编排 + 记忆 | `extract_ontology_candidates`、`align_to_standard`、`kg_upsert`、`review_candidate`、`ontology_version_diff` + SQLite 图库 |
+| MCP + Skills 深度集成，「检索-推理」双驱动 | MCP Configuration、Agent Tools、Skills 挂载 | 自研 FastMCP Server（8+2 工具）+ 4 个 `SKILL.md` + 系统提示词协议 |
+| 跨文档多跳推理、决策可溯源 | 知识库 `knowledge_base_search` + Agent 编排 | `kg_multi_hop_query`、`hybrid_search`、`trace_decision_chain` |
+| 基于 Nexent 平台可运行 | Nexent v2.8.5 / v2.9.0 Docker Compose + Agent/A2A | 本地与云端两套环境全链路跑通（详见第 9 章） |
+
+### 2.2 分层架构图
+
+```mermaid
+flowchart TB
+    subgraph D[数据层：公开权威存量数据]
+        D1[国家临床路径 docx / PDF]
+        D2[药品说明书]
+        D3[ICD-10 国家临床版 2.0 xlsx]
+    end
+
+    subgraph P[资产与知识层：自研 FastMCP Server · SSE 8000]
+        P1[parse_medical_asset<br/>统一资产 JSON]
+        P2[extract_ontology_candidates<br/>align_to_standard]
+        P3[kg_upsert<br/>SQLite 图库 v0.1→v0.3]
+        P4[hybrid_search<br/>kg_multi_hop_query]
+    end
+
+    subgraph N[Nexent 平台层]
+        N1[知识库 ES<br/>本地 28 / 云端 147 切片]
+        N2[knowledge_base_search<br/>Nexent 自带检索工具]
+        N3[AgentOS 编排<br/>系统提示词 + 模型]
+        N4[Skill 模板 ×4]
+        N5[记忆 / 人在回路]
+    end
+
+    subgraph O[输出层]
+        O1[trace_decision_chain<br/>结构化决策链]
+        O2[结论 + 决策依据 + 原文引用 + 标准编码]
+    end
+
+    D1 --> P1
+    D2 --> P1
+    D3 --> P2
+    P1 --> P2 --> P3 --> P4 --> N3
+    D1 -->|PDF 上传入库| N1 --> N2 --> N3
+    N4 -.绑定工具/工作流.-> N3
+    N5 -.审核回写.-> P3
+    N3 --> O1 --> O2
+```
+
+### 2.3 运行时调用关系图（云端端到端案例）
+
+```mermaid
+sequenceDiagram
+    participant U as 用户
+    participant W as Nexent Web (【云端IP，见内部文档】:8800)
+    participant A as Agent test1 (agent_id=5)
+    participant K as knowledge_base_search (ES 知识库)
+    participant M as MedAsset MCP (172.18.0.1:8000/sse)
+    participant L as LLM qwen3.7-plus
+
+    U->>W: 三踝骨折切开复位内固定术的适用对象有哪些 ICD-10 编码？
+    W->>A: 会话请求 + 系统提示词 + 已挂工具列表
+    A->>K: 检索「三踝骨折 切开复位内固定术 适用对象」
+    K-->>A: 官方 PDF 切片（147 切片库命中，evidence asset_id=a1）
+    A->>M: trace_decision_chain(question, reasoning_trace_json)
+    M-->>A: 决策链 JSON（每跳绑定 evidence_ref / quote / std_ref）
+    A->>L: 证据 + 回答协议约束，生成结论
+    L-->>A: S82.801 / S82.811 + ICD-9-CM-3:79.36
+    A-->>U: 简短结论 + 决策依据 + 原文引用 + 标准编码
+```
+
+### 2.4 「检索-推理」双驱动协同流
+
+```
+用户问题
+  ↓
+[检索驱动] knowledge_base_search（Nexent ES，首选）
+           + hybrid_search（本地资产 JSON）
+           + kg_multi_hop_query（SQLite 图库）
+           + align_to_standard（标准编码）
+  ↓ 得到候选证据与子图（每条带 asset_id / quote / std_ref）
+[推理驱动] LLM 在本体约束下判断：
+  - 证据充分 → 组织结论
+  - 证据不足 → 换关键词或增大 max_hops，回到检索
+  ↓ 迭代至满足或达到 max_hops（默认 3，防止无限循环）
+[输出] trace_decision_chain → 决策链 JSON + 自然语言结论
+```
+
+> 关键设计：推理过程不是黑盒。每一步都输出 `{step, entity, relation, target, evidence_ref, std_ref, conf}` 结构化状态，低置信度或空证据强制补检索。
+
+---
+
+## 3. Agent 配置详解
+
+### 3.1 配置项总表
+
+| 配置项 | 本地 v2.8.5 | 云端 v2.9.0 |
+|---|---|---|
+| Agent 名称 | `test1` | `test1`（`agent_id=5`） |
+| 创建方式 | Agent 开发页创建并挂载 | **必须界面新建**，再用 SQL 绑工具/改提示词（见 9.4 节） |
+| 模型 | OpenAI 兼容模型（凭据见 `Operations.md`，本文不公开） | `qwen3.7-plus` |
+| 系统提示词 | `docs/agent_system_prompt.md` | 同左，约 1,208 字 |
+| 知识库 | `clinical-pathway-2023`（4 份 PDF / 28 切片） | ES 索引 `1-681baaad...`（11 份 PDF / 147 切片） |
+| MCP 服务注册名 | `mcpserver1` | 服务进程 `medasset-mcp`（systemd） |
+| MCP URL | `http://host.docker.internal:8000/sse` | `http://172.18.0.1:8000/sse` |
+| 挂载工具 | 自研工具 + 知识库检索 | `knowledge_base_search` + 10 个自研工具（8 主 + 2 辅助） |
+| 租户 | 默认租户 | `【真实租户ID，见内部文档】`，另有占位租户 `tenant_id`；配置对两者都写入 |
+| 成员角色 | 超管 | 超管 + 成员 `mem1`/`mem2` 已提升为 ADMIN（v2.9.0 的 USER 无 Agent 创建权限） |
+
+### 3.2 模型配置
+
+- 模型通过 Nexent「模型管理」接入 OpenAI 兼容接口（华为云 ModelEngine / 代金券算力），做连通性验证后供 Agent 选用。
+- **Embedding 模型坑**：v2.9.0 的 `base_url` 必须显式带 `/embeddings` 后缀；v2.8.5 会自动补，v2.9.0 不会，否则向量化请求 404。
+- API Key 只保存在平台/环境变量中；仓库 `Operations.md` 内记录的密钥**不复制入本文**，提交材料前应确认不外泄。
+- LLM 可插拔：自研工具侧的抽取/对齐实现以规则+词典弱监督为主，可在 `align_to_standard` 中通过 OpenAI 兼容接口注入 LLM 增强，URL/Key 走环境变量，不写死厂商。
+
+### 3.3 工具挂载清单
+
+| 工具名 | 来源 | 类别 | 作用 |
+|---|---|---|---|
+| `knowledge_base_search` | Nexent 自带 | 检索（**首选**） | 检索 Nexent 知识库（ES 切片），云端问答必经入口 |
+| `parse_medical_asset` | 自研 | 资产认知 | 解析 `.docx` 为统一资产 JSON（文本/表格，带 `asset_id` 与 `provenance`） |
+| `extract_ontology_candidates` | 自研 | 弱监督抽取 | 从资产中抽取候选实体/关系，返回证据句与置信度 |
+| `align_to_standard` | 自研 | 标准对齐 | 对齐 ICD-10 / ICD-9-CM-3 / ATC，返回 `std_id` 与相似度 |
+| `kg_upsert` | 自研 | 知识入库 | 三元组版本化写入 SQLite 图库，返回 added/skipped/diff |
+| `kg_multi_hop_query` | 自研 | 图检索 | 从实体 BFS 多跳查询，返回每跳路径与 provenance |
+| `hybrid_search` | 自研 | 混合检索 | 在本地资产 JSON 中按词/实体/编码检索，返回带 `asset_id` 的片段 |
+| `trace_decision_chain` | 自研 | 决策溯源 | 把推理轨迹组装为可溯源决策链 JSON |
+| `review_candidate` | 自研 | 人在回路 | 审核候选，通过后回写金标注并触发新版本 |
+| `ontology_status` | 自研（辅助） | 状态查看 | 查看种子本体、图库统计与版本列表 |
+| `ontology_version_diff` | 自研（辅助） | 进化证据 | 对比两个本体版本的三元组差异 |
+
+> 8 个主工具 + 2 个辅助工具均由 `mcp_server/server.py` 以 `@mcp.tool` 暴露；Nexent 自带 `knowledge_base_search` 不在此文件中。
+
+### 3.4 知识库与记忆
+
+- 知识库挂载见第 6 章。切片侧负责语义召回，图库/资产侧负责精确溯源，两者互补。
+- 人在回路：`review_candidate` 审核通过后将三元组状态改为 `gold` 并触发 `v0.2`；审核轨迹与 `reviewer` 字段写入 SQLite `triples` 表，作为进化证据。
+- 记忆管理：设计文档中规划把用户纠错写入 Nexent 记忆作为长期领域约定（规划中，云端当前主要使用提示词 + 工具链）。
+
+### 3.5 发布方式
+
+- 设计目标：发布为 A2A Agent / 北向 API 供外部系统调用（`docs/design.md` 第 3、9 章）。
+- 当前状态：本地与云端均以 Nexent Web 界面问答完成端到端验证；A2A 发布作为后续演示项（规划中）。
+
+---
+
+## 4. MCP 工具集设计
+
+### 4.1 服务实现与协议
+
+- 实现：`mcp_server/server.py`，`FastMCP("MedAsset MCP Server")`，`mcp.run(transport="sse", host="0.0.0.0", port=8000)`。
+- 端口可通过 `MCP_PORT` 环境变量覆盖；端点 `/sse`。
+- Nexent 注册：服务名只允许字母/数字/下划线/连字符。仓库 README 推荐 `med_asset_mcp`；本地实际注册为 `mcpserver1`。
+- v2.8.5 同时支持 SSE 与 Streamable HTTP：URL 以 `/sse` 结尾走 SSE，以 `/mcp` 结尾走 streamable-http。
+- 依赖版本：本地 venv `fastmcp 4.2.5`，云端 venv `fastmcp 4.1.8`（云端 pip 源最高版本，代码兼容）。
+- 工具实现与协议层分离：`med_asset.py`（解析）、`ontology.py`（图库）可脱离 Nexent 独立运行，便于离线验证。
+
+### 4.2 八个自研工具详解
+
+| 工具 | 关键输入 | 关键输出 | 实现要点 |
+|---|---|---|---|
+| `parse_medical_asset` | `file_uri`, `asset_type="auto"` | 资产 JSON 数组 | 段落按语义切分、表格逐行成资产；`asset_id=doc_id-S序号`，`confidence` 随标准编码/实体数提升 |
+| `extract_ontology_candidates` | `asset_id`, `ontology_version="v0.1"` | 候选实体/关系 + `quote` + `conf` + `status` | 从 `data/samples/*.json` 读资产；每个实体产出「是实体」候选，关系按原资产 relations 产出 |
+| `align_to_standard` | `mention`, `entity_type`, `top_k=3` | `std_id` + `system` + `similarity` + `source` | 三路融合：资产精确命中 → 国标表中文包含匹配（35,862 行）→ 实体类型到标准体系的约束映射 |
+| `kg_upsert` | `triples_json`, `ontology_version`, `reviewer` | `added/skipped/total` + version | 以 `(head,pred,tail,version)` 去重；每条绑定 `asset_id/quote/std_ref/conf/status` |
+| `kg_multi_hop_query` | `start_entity`, `max_hops=3`, `relation_filter` | `paths_found` + 每跳 `head/pred/tail/asset_id/quote/std_ref/conf/hop` | BFS 展开，路径按平均置信度降序，最多返回 10 条 |
+| `hybrid_search` | `query`, `top_k=5`, `filters` | 带 `asset_id` 的证据片段 + `standard_ref` + `source` | 按 token 命中正文与标准编码加权打分（编码命中权重 0.5） |
+| `trace_decision_chain` | `question`, `reasoning_trace_json` | `chain` / `num_hops` / `overall_conf` / `traceable` | 逐跳绑定 `evidence_ref/std_ref/quote/conf`；`traceable = 所有跳均有 evidence_ref` |
+| `review_candidate` | `candidate_id`, `decision`, `note` | `status` / `new_ontology_version` / `version_bump_triggered` | 通过 → `status=gold` 且 `new_ontology_version=v0.2`；拒绝 → `status=rejected` |
+
+### 4.3 两个辅助工具
+
+- `ontology_status()`：返回种子本体类/关系/标准体系字典，以及图库统计（三元组数、版本列表、按关系分布）。
+- `ontology_version_diff(old_version="v0.1", new_version="v0.2")`：返回 `added` / `removed` / `unchanged_count`，是「本体可进化」的直接证据。
+
+### 4.4 工具与 Skill 绑定关系
+
+| Skill | `allowed-tools` |
+|---|---|
+| `asset-cognition` | `parse_medical_asset`, `hybrid_search` |
+| `ontology-evolve` | `extract_ontology_candidates`, `align_to_standard`, `kg_upsert`, `review_candidate`, `ontology_version_diff` |
+| `clinical-reasoning` | `hybrid_search`, `kg_multi_hop_query`, `align_to_standard` |
+| `decision-audit` | `trace_decision_chain`, `hybrid_search` |
+
+### 4.5 离线验证
+
+`evaluation/verify_mcp_tools.py` 不依赖 Nexent，直接调用工具实现函数，输出 `data/evaluation_report.json`：**9/9 PASS**。
+
+| 检查项 | 结果摘要 |
+|---|---|
+| `parse_medical_asset` | 98 个资产 / 94 个实体 |
+| `extract_ontology_candidates` | 候选数 2 |
+| `align_to_standard` | `ICD-10:C22.0` |
+| `kg_upsert + kg_multi_hop_query` | 17 |
+| `hybrid_search` | 43 命中 |
+| `trace_decision_chain` | 1 跳，traceable=true |
+| `review_candidate` | 触发版本升级 |
+| `ontology_version_diff` | 新增 8 / 删除 0 |
+| `cross_document_multi_hop` | 1 条跨文档路径 |
+
+另有 `evaluation/verify_standards.py`：国标校验命中率 100%（`data/samples/alignment_check.json`，35,862 条标准中 `C22.0` 命中 `C22.000`）。
+
+---
+
+## 5. Skill 模板设计
+
+### 5.1 组织方式
+
+每个 Skill 是一个独立目录，核心文件为 `skills/<name>/SKILL.md`，采用 YAML frontmatter 声明 `name` / `description` / `version` / `allowed-tools`（v2.9.0 云端用 `allowed-tools` 字段，已同步至 `/root/nexent-data/skills/asset_owner_tenant_id/`）。正文包含触发条件、工作流、输出规范与复用指南。
+
+### 5.2 四个 Skill
+
+| Skill | 触发条件 | 工作流 | 输出 / 复用价值 |
+|---|---|---|---|
+| **asset-cognition** | 上传医疗文档 / 要求解析标识资产 | `parse_medical_asset` → 校验资产字段 → `hybrid_search` 验证可检索 → 输出统计 | 资产 JSON + 单元/实体统计；换实体词典与 `asset_type` 可迁至金融/政务/制造 |
+| **ontology-evolve** | 构建/更新本体、新标准发布、对齐标准 | 种子本体 → `extract_ontology_candidates` → `align_to_standard` → `kg_upsert` → `review_candidate` → `ontology_version_diff` | 本体版本 + 图库统计 + 版本 diff；换种子标准即可跨行业 |
+| **clinical-reasoning** | 跨文档、多跳医疗问题 | `hybrid_search` + `kg_multi_hop_query` + `align_to_standard` → 判断是否补检索（≤3 跳） | 结论 + 决策链 + 整体置信度；通用「检索-推理」骨架 |
+| **decision-audit** | 「给出依据 / 审计 / 溯源 / 证据是什么」 | `trace_decision_chain` → 逐跳 `hybrid_search` 复核 → 输出证据表 | 决策链 JSON + Markdown 证据表；通用「可溯源输出」骨架 |
+
+### 5.3 编排关系
+
+```mermaid
+flowchart LR
+    Q[用户请求] --> S1[asset-cognition<br/>文档→资产]
+    Q --> S2[ontology-evolve<br/>候选→审核→版本]
+    Q --> S3[clinical-reasoning<br/>检索↔推理]
+    Q --> S4[decision-audit<br/>决策链→证据表]
+    S1 -->|资产 JSON 入知识库| S3
+    S2 -->|图库三元组| S3
+    S3 -->|推理轨迹| S4
+```
+
+### 5.4 迁移方法
+
+- 医疗 → 政务：种子本体换成「政务服务事项分类 + 法规层级」，实体词典换为事项名称，Skill 工作流不变。
+- 医疗 → 金融：种子本体换成行业分类代码 / 监管规则，复用「弱监督候选 + 标准对齐 + 人在回路 + 版本 diff」四步法。
+- 换模态：图文文档增加 OCR 步骤，把描述写入 `content.text`，`modality` 标为 `image/mixed`。
+
+### 5.5 算法创新衔接：ALOR 本体候选审核优先级排序
+
+协作者新增的 `mcp_server/active_learning_review.py` 实现了「本体候选审核优先级排序（ALOR，Assessment of Learned Ontology Reliability）」，**当前为静态规则排序、无反馈闭环**（审核结果不回写调整权重），未来可扩展为真正的主动学习；可作为 `ontology-evolve` Skill 的候选筛选增强：
+
+- 打分公式：`score = 0.4 * U + 0.3 * C + 0.3 * S`。
+  - `U` 不确定性：`1 - conf` + 标准锚点缺失惩罚 + 支撑稀疏惩罚；
+  - `C` 图中心性：head/tail 节点度中心性均值（归一化到 [0,1]）；
+  - `S` 标准冲突度：本体 domain/range 违反、标准编码体系错位、同体系多编码冲突等。
+- 接口：`score_candidates()` / `select_top_k(ratio=0.2)` / `review_report()`，复用现有 SQLite 图库，零外部依赖。
+- 评测设置（`evaluation/eval_active_learning.py` → `evaluation/active_learning_report.json`，10 轮 seed=13~121）：51 条基础三元组注入 20 个合成错误，只审 Top-20%（14/71 条），随机基线约 19.8%（每轮 50 次抽样）。
+- **分层结果（须成对呈现，不可只报总体）**：
+  - **容易类**（约束违反 + 虚假关系，规则可直接判定）：Recall@20% = **98.0% ± 4.0%**，随机基线约 19.9%，**约 5 倍提升**；细分为约束违反 100%、虚假关系 96%。
+  - **困难类**（编码体系错位 + 伪造编码值，需要真正的语义判断）：Recall@20% = **16.0% ± 4.9%**，随机基线约 19.6%，**低于随机（0.86×）**；细分为编码体系错位 32%、伪造编码值 0%。这是当前算法的真实能力边界。
+  - **总体** Recall@20% = 57.0% ± 2.5%（2.91× vs 随机 19.8%）——此数字主要由容易类驱动，**不能单独呈现**，否则会高估算法在困难类上的有效性。
+- **消融实验**：U-only 总体 50.5% / 困难 1%、S-only 总体 48.5% / 困难 0%、C-only 总体 11% / 困难 0%——在当前仅 51 条边的小图上，**图中心性 C 分量贡献很小**（图规模过小，度中心性区分度不足）。
+- **权重敏感性**：默认 (0.4, 0.3, 0.3) 困难类 16%；**(0.5, 0.2, 0.3) 表现最佳**，困难类 23%（唯一超过随机基线的配置，1.22×），说明降低对 C 的依赖、提高 U 权重对困难类更有利。
+- **局限性**：算法对「规则可判定」的错误有效，对「需要判断力」的错误（编码体系错位、伪造编码值）几乎无效；困难类提升需引入完整 ICD 库校验与审核反馈闭环。
+- 当前状态：算法模块与评测脚本已完成，**尚未封装为 MCP 工具接入 Agent**（规划中）；本文不改动该目录代码。
+
+---
+
+## 6. 知识库设计
+
+### 6.1 双库策略
+
+| 库 | 载体 | 职责 | 数据来源 |
+|---|---|---|---|
+| Nexent 知识库（向量/ES） | 本地 `clinical-pathway-2023`；云端 ES 索引 `1-681baaad...` | 语义召回，回答临床路径原文类问题 | 临床路径 PDF（本地 4 份 / 云端 11 份） |
+| 本地结构化资产库 + 图库 | `data/samples/*.json` + `data/kg/knowledge_graph.db`（SQLite） | 精确取回 `asset_id`、多跳推理、版本 diff | 由 `parse_medical_asset` / `parse_drug_label.py` / `build_graph.py` 生成 |
+
+> 重要边界：自研 MCP 的 `hybrid_search` / `kg_multi_hop_query` 读取本地 JSON/SQLite，**看不到云端知识库里的 PDF 切片**。因此系统提示词强制规定：用户问临床路径问题时，`knowledge_base_search` 必须是第一个被调用的检索工具（见 7.3 节）。
+
+### 6.2 统一资产 Schema（结构化侧）
+
+由 `parse_medical_asset` 产出，字段来自 `mcp_server/med_asset.py` 与 `docs/design.md`：
+
+```json
+{
+  "asset_id": "CP-4B080BD9-S001",
+  "modality": "text | table | image | mixed",
+  "asset_type": "guideline_text | pathway_table | drug_label | code_system",
+  "source": {"doc_id": "CP-4B080BD9", "title": "原发性肝细胞癌临床路径",
+             "version": "2019", "section": "…", "locator": "段落1",
+             "effective_date": "2019-12-29"},
+  "content": {"text": "……"},
+  "entities": [{"mention": "原发性肝细胞癌", "type": "Disease",
+                "std_id": "ICD-10:C22.0", "conf": 0.95}],
+  "relations": [{"head": "…", "pred": "对应标准编码", "tail": "ICD-10:C22.0"}],
+  "provenance": {"quote": "……", "page": null,
+                 "standard_ref": ["ICD-10:C22.0"], "source_hash": "sha256:…"},
+  "ontology_version": "v0.1", "confidence": 0.92, "created_at": "…"
+}
+```
+
+`asset_id` 由「来源 doc_id（标题 SHA1 前 8 位）+ 序号」生成，文档更新后可比对；`provenance.quote` 保留原文，是溯源演示的证据弹药。
+
+### 6.3 本地知识库构建（v2.8.5）
+
+1. 在 Nexent 知识库页面新建知识库 `clinical-pathway-2023`。
+2. 上传 4 份临床路径 PDF，使用 Nexent 自带的解析/切片流水线完成入库（具体 chunk size / overlap 由平台默认值决定，仓库中未单独记录，**待从平台导出补录**）。
+3. 入库结果：**4 份 PDF 成功、28 个切片**。
+4. Agent `test1` 挂载该知识库 + MCP 工具 + 系统提示词。
+5. 验证：问「肝细胞癌用奥沙利铂禁忌」→ `trace_decision_chain` 输出 3 跳决策链（overall_conf 0.97、traceable=true）。
+
+### 6.4 云端知识库构建（v2.9.0）
+
+1. 云端数据目录 `/root/ICT/data/raw/clinical-pathways/` 放置 **11 份 2023 版骨科临床路径 PDF**（含「三踝骨折切开复位内固定术」路径）。
+2. 通过 Nexent 知识库上传并解析，ES 索引为 `1-681baaad...`，共 **147 个切片**。
+3. Embedding 配置注意 `base_url` 必须带 `/embeddings`（见 3.2 节）。
+4. Agent `test1`（agent_id=5）挂载 `knowledge_base_search` + 10 个自研工具 + 约 1,208 字系统提示词。
+5. 验证：三踝骨折编码问答，答案与官方 PDF 原文核对一致（见 8.1 节）。
+
+### 6.5 切片 metadata 设计
+
+- 设计目标（`docs/design.md` 第 4、9 章）：每个切片携带 `asset_id / std_id / source / version`，使结论可点回原文。
+- 当前实现状态：云端案例证据片段的 `asset_id` 为 `a1`（平台切片标识），原文引用来自官方 PDF；`design.md` 中规划的「把结构化资产 JSON 连同 metadata 一起入库」尚未在云端全量执行（**待补**）。本文如实区分设计目标与已落地状态。
+
+### 6.6 检索优先级策略
+
+```
+用户问题（临床路径相关）
+  → ① knowledge_base_search（Nexent ES，必须首选）
+  → ② kg_multi_hop_query（图关系补全，max_hops 默认 3）
+  → ③ hybrid_search（本地资产片段补充）
+  → ④ align_to_standard（标准编码校验）
+  → 证据三要素齐全 → 结论 + 决策链
+```
+
+### 6.7 本地/云端知识库对照
+
+| 维度 | 本地 v2.8.5 | 云端 v2.9.0 |
+|---|---|---|
+| 知识库标识 | `clinical-pathway-2023` | ES 索引 `1-681baaad...` |
+| PDF 数 | 4 | 11（2023 版骨科路径） |
+| 切片数 | 28 | 147 |
+| 验证案例 | 奥沙利铂禁忌（3 跳，conf 0.97） | 三踝骨折 ICD 编码（PASS，原文一致） |
+| MCP 访问地址 | `host.docker.internal:8000` | `172.18.0.1:8000` |
+
+---
+
+## 7. 系统提示词设计
+
+### 7.1 设计目标
+
+让 LLM 在 Nexent AgentOS 中按「检索-推理双驱动」协议工作，并把幻觉风险压到最低：先检索、后推理、证据齐全才结论。
+
+### 7.2 提示词结构（源自 `docs/agent_system_prompt.md`）
+
+| 模块 | 设计意图 |
+|---|---|
+| 角色声明 | 「医疗临床路径资产认知智能体」，限定领域为临床路径与用药问题 |
+| 工具清单与分类 | 明确区分【检索驱动工具】与【推理驱动工具】，并标注 `knowledge_base_search` 为**首选** |
+| 回答协议（5 条） | ①先检索知识库 ②检查证据三要素 ③证据不足换词/增跳 ④固定答案结构（结论→决策依据→决策链 JSON）⑤严禁无证据结论 |
+| 回答风格 | 专业、简洁、可溯源；保留 ICD/ATC 编码；每个结论能点回 `asset_id` |
+| 示例 | 以「肝细胞癌患者用奥沙利铂有哪些禁忌」演示完整调用流程 |
+
+答案结构的强制格式：
+
+```
+[简短结论 2-4 句]
+
+决策依据：
+[实体] --关系--> [目标]（依据：asset_id，原文："..."）
+...
+
+[调用 trace_decision_chain 输出结构化决策链 JSON]
+```
+
+### 7.3 关键设计决策与迭代
+
+1. **首选工具声明（云端踩坑后加入）**：自研 MCP 工具读本地 JSON，不含云端知识库文档。若提示词不强制 `knowledge_base_search` 优先，Agent 会只调自研工具并回答「未找到证据」。对应提交 `383827f`（`feat: 提示词加入 knowledge_base_search 为首选检索工具`）。
+2. **工具数与挂载方式**：至少勾选 4 个核心工具（`kg_multi_hop_query`、`hybrid_search`、`align_to_standard`、`trace_decision_chain`）；云端实际挂载 `knowledge_base_search` + 10 个自研工具。
+3. **Skill frontmatter 兼容**：cloud v2.9.0 不识别旧字段，改为 `allowed-tools`（提交 `c819717`）。
+4. **禁止无证据结论**：检索不到时明确说「知识库中未找到相关证据」，不允许模型自由发挥。
+
+> 提示词全文见 `docs/agent_system_prompt.md`；该文件可直接复制到 Nexent Agent 配置的「系统提示词」框。
+
+---
+
+## 8. 典型交互示例
+
+### 8.1 案例 A（云端端到端）：三踝骨折切开复位内固定术的 ICD 编码
+
+**问题**：三踝骨折切开复位内固定术的适用对象有哪些 ICD-10 编码？
+
+**工具链**：`knowledge_base_search`（147 切片 ES 知识库）→ `trace_decision_chain`（结构化决策链）。
+
+**Agent 回答**（实证原文，`data/evidence/cloud_qa_success.json`）：
+
+> 三踝骨折（ICD-10：S82.801）、开放性三踝骨折（ICD-10：S82.811），第一诊断，拟行三踝骨折切开复位内固定术（ICD-9-CM-3：79.36）
+
+**证据**：
+
+- `asset_id`: `a1`
+- 原文引用：「适用对象：第一诊断为：三踝骨折（ICD:S82.801）；开放性三踝骨折（ICD:S82.811）。拟行三踝骨折切开复位内固定术（ICD-9-CM-3：79.36）。」
+- 准确性核对：与卫健委官方 PDF 原文一致（S82.801 / S82.811 / 79.36）。
+- 结论：`PASS — 云端端到端检索-推理-溯源链路验证成功`（2026-12-06）。
+
+【截图占位 A】Nexent v2.9.0 界面中该问答的完整截图（问题、回答、调用的工具轨迹）。
+
+### 8.2 案例 B（本地）：奥沙利铂禁忌人群 3 跳决策链
+
+**问题**：肝细胞癌患者用奥沙利铂时有哪些禁忌人群？
+
+**决策链**（`data/evidence/oxaliplatin_contraindication_chain.json`）：
+
+| 跳 | 实体 | 关系 | 目标 | 证据 | 标准编码 | conf |
+|---|---|---|---|---|---|---|
+| 1 | 奥沙利铂 | 禁忌人群 | 铂类过敏者 | `DRUG-OXALI-S005`「已知对奥沙利铂或其它铂类化合物过敏者」 | ATC:L01XA03 | 1.0 |
+| 2 | 奥沙利铂 | 禁忌人群 | 哺乳期妇女 | `DRUG-OXALI-S005`「哺乳期妇女」 | ATC:L01XA03 | 1.0 |
+| 3 | 奥沙利铂 | 剂量限制/慎用 | 严重肾功能受损者 | `DRUG-OXALI-S004`「起始剂量降至 65mg/m²」 | ATC:L01XA03 | 0.9 |
+
+`num_hops=3`，`overall_conf=0.97`，`traceable=true`。
+
+【截图占位 B】本地 Nexent v2.8.5 的决策链 JSON 输出截图。
+
+### 8.3 案例 C：跨文档多跳（临床路径 + 药品说明书）
+
+**问题**：肝细胞癌患者用奥沙利铂时有哪些禁忌人群？（跨文档路径验证）
+
+**链路**（`data/evidence/cross_document_decision_chain.json`）：
+
+1. `原发性肝细胞癌 --推荐用药--> 奥沙利铂`，证据 `CP-4B080BD9-S020`「FOLFOX4方案：奥沙利铂85mg/m² 每2周重复一次」，编码 `ICD-10:C22.0` / `ATC:L01XA03`，conf 0.9。
+2. `奥沙利铂 --药物类别--> ATC:L01XA03`，证据 `DRUG-OXALI-S001`（说明书药品标识），conf 0.9。
+
+`num_hops=2`，`overall_conf=0.9`，`cross_document=true`，跨两份文档：`原发性肝细胞癌临床路径（2019）` + `注射用奥沙利铂说明书（2022）`。
+
+【截图占位 C】`kg_multi_hop_query` 返回跨文档路径的截图。
+
+### 8.4 案例 D：本体进化演示
+
+`data/kg/graph_report.json` 记录：
+
+- 来源资产 390 条，抽取三元组 54 条；
+- `v0.1` 自动入库 10 条 → `v0.2` 人工审核后累计 28 条 → `v0.3` 跨文档桥接后累计 51 条；
+- `v0.1 → v0.2` 进化 diff：**新增 8 条、删除 0 条**；
+- 51 条边按关系分布：`对应标准编码` 30、`是实体` 10、`推荐手术` 4、`禁忌人群` 3、`需检查` 2、`推荐用药` 1、`药物类别` 1。
+
+【截图占位 D】`ontology_version_diff` 输出截图 + 图库统计截图。
+
+### 8.5 截图清单（待用户从 Nexent 界面截取）
+
+| 编号 | 截图内容 | 状态 |
+|---|---|---|
+| A | 云端三踝骨折问答（含回答与工具轨迹） | 待补 |
+| B | 本地奥沙利铂禁忌决策链 JSON | 待补 |
+| C | 跨文档多跳路径 | 待补 |
+| D | 本体版本 diff / 图库统计 | 待补 |
+| E | MCP 服务注册与工具列表 | 待补 |
+| F | Agent 配置页（模型/工具/知识库/提示词） | 待补 |
+
+云端界面：`http://【云端IP，见内部文档】:8800`。
+
+---
+
+## 9. 部署说明
+
+### 9.1 环境对照
+
+| 维度 | 本地（开发机） | 云端（华为云主机） |
+|---|---|---|
+| Nexent 版本 | v2.8.5 | v2.9.0 |
+| Web 地址 | `http://localhost:3000` | `http://【云端IP，见内部文档】:8800` |
+| 源码/仓库 | `/mnt/data/ML/nexent`；仓库 `/mnt/data/ML/比赛 /ICT` | `/root/ICT`（含 .git） |
+| Docker 数据 | E 盘 ext4 镜像 `/mnt/linuxE/nexent-docker.img`，挂 `/mnt/docker-data`（根分区仅 5.2G） | 平台默认 |
+| venv | `/mnt/data/ML/venvs/nexent-mcp`（fastmcp 4.2.5） | `/root/venvs/nexent-mcp`（fastmcp 4.1.8） |
+| MCP 常驻方式 | 手动启动 SSE 8000 | systemd `medasset-mcp` |
+| 容器访问 MCP | `http://host.docker.internal:8000/sse` | `http://172.18.0.1:8000/sse`（无 host.docker.internal 映射） |
+| 数据库操作 | 平台界面 | `docker exec nexent-postgresql psql -U root -d nexent`，改完必须 `docker restart nexent-config` |
+| 账号 | 超管 `suadmin@nexent.com`（密码见 `agent.md`，提交时勿公开） | 超管 + 成员 `mem1`/`mem2`（均为 ADMIN；密码见 `agent.md`） |
+
+### 9.2 本地部署步骤
+
+1. 机器重启后先恢复平台：`bash /mnt/data/ML/start-nexent.sh`（sudo 挂盘 + 重启 Docker）。
+2. 日常按需控制容器：`bash /mnt/data/ML/nexent-lite.sh {stop|lite|full|parse|status}`。`stop` 秒级释放约 7G 内存；`lite` 启 7 个核心容器；`full` 启全部 10 个。
+3. 内存优化已落地：ES 堆 512m、DP_PARSE 进程/线程各 1、`RAY_ACTOR_NUM_CPUS=1`、`DP_PART_PROCESSOR_COUNT=4`（防 Ray CPU=0 导致解析卡死）。
+4. 启动 MCP：`cd 仓库 && /mnt/data/ML/venvs/nexent-mcp/bin/python mcp_server/server.py`（SSE 8000）。
+5. Nexent 中注册 MCP：Agent 开发页 → 工具 → MCP Configuration → 填名称与 URL → 连通性校验 → 勾选工具。
+6. 新建知识库 `clinical-pathway-2023` 并上传 4 份 PDF（28 切片）。
+7. 新建 Agent `test1`，挂载工具 + 知识库，粘贴 `docs/agent_system_prompt.md` 中的系统提示词并保存。
+8. 验证：问答「肝细胞癌用奥沙利铂禁忌」并检查决策链。
+
+### 9.3 云端部署步骤
+
+1. SSH 连接：`root@【云端IP】 -p 【SSH端口，见内部文档】`（使用 paramiko，密码见 `agent.md`；无 sshpass）。
+2. 仓库位于 `/root/ICT`，venv 位于 `/root/venvs/nexent-mcp`；MCP 服务由 systemd 管理：`systemctl status medasset-mcp`。
+3. 上传 11 份骨科 PDF 至 `/root/ICT/data/raw/clinical-pathways/`，在 Nexent 知识库页面入库，得到 147 切片（索引 `1-681baaad...`）。
+4. **Agent 必须通过界面新建**（`test1`，agent_id=5）；随后用 SQL 绑定工具与系统提示词，改完执行 `docker restart nexent-config`。
+5. 配置对两个租户都写入：真实租户 `【真实租户ID，见内部文档】` 与占位租户 `tenant_id`。
+6. 确认 `mem1` / `mem2` 为 ADMIN，否则看不到 Agent 创建入口。
+7. 验证：三踝骨折编码问答（见 8.1）并检查证据与官方 PDF 一致。
+
+### 9.4 v2.9.0 关键坑与规避
+
+| 问题 | 规避方式 |
+|---|---|
+| 所有 API 经 gateway 双层鉴权（`x-nexent-identity` JWT），直接调 API Automation 困难 | 配模型/MCP/Agent 改为直接写 PG（`nexent-postgresql`，库 `nexent`），改完 `docker restart nexent-config` |
+| Embedding `base_url` 不带 `/embeddings` 导致 404 | v2.9.0 必须显式补齐（v2.8.5 会自动补） |
+| 自研 MCP 工具看不到云端知识库文档，Agent 答「未找到证据」 | 系统提示词强制 `knowledge_base_search` 为首选检索工具 |
+| 直接写库建的 Agent 缺 v2.9.0 新字段（`version_no`/`is_main_agent`/`agent_origin` 等 NOT NULL、jsonb 为 NULL），前端「加载失败」 | Agent 必须界面新建，再用 SQL 绑工具/改提示词 |
+| 容器内无法访问 `host.docker.internal` | 云端 MCP URL 用 `http://172.18.0.1:8000/sse` |
+| Skill frontmatter 字段不兼容 | 使用 `allowed-tools`（已同步云端 skills 目录） |
+
+### 9.5 复现验证命令
+
+```bash
+# 本地：离线工具验证（不依赖 Nexent）
+cd "/mnt/data/ML/比赛 /ICT"
+/mnt/data/ML/venvs/nexent-mcp/bin/python mcp_server/build_graph.py --reset
+/mnt/data/ML/venvs/nexent-mcp/bin/python evaluation/verify_mcp_tools.py
+/mnt/data/ML/venvs/nexent-mcp/bin/python evaluation/verify_standards.py
+
+# 云端
+systemctl status medasset-mcp
+docker restart nexent-config
+docker exec nexent-postgresql psql -U root -d nexent
+```
+
+> 仓库中的代码已改为可移植（路径基于 `__file__`），内置 ICD 国标表与 docx 样本，本地/云端均可独立复现 9/9 验证。
+
+---
+
+## 10. 调试迭代经验
+
+1. **先跑离线验证再上平台**：`evaluation/verify_mcp_tools.py` 直接调实现函数，能在没有 Nexent 的情况下定位工具层问题；9/9 通过后再做平台挂载。
+2. **知识库与自研工具的数据边界**：这是云端第一次端到端失败的根因——自研工具读本地 JSON，不含 PDF 切片。修复方式是把 `knowledge_base_search` 写进提示词并被强制首选（提交 `383827f`）。
+3. **v2.9.0 Agent 不能写库创建**：新字段 NOT NULL 导致前端加载失败，必须界面新建（见 9.4）。
+4. **改库必重启**：`nexent-config` 缓存配置，SQL 修改后不重启不生效。
+5. **Embedding URL 后缀差异**：v2.8.5 与 v2.9.0 行为不同，云端需显式 `/embeddings`。
+6. **容器网络差异**：本地 `host.docker.internal`，云端 `172.18.0.1`，MCP URL 不能照抄。
+7. **Ray CPU=0 解析卡死**：通过 `RAY_ACTOR_NUM_CPUS=1` 与 `DP_PART_PROCESSOR_COUNT=4` 规避。
+8. **文本证据可移植性**：`data/raw/` 内置 docx 样本、`data/standards/` 内置 ICD 国标表，保证换机器仍可复现。
+9. **.doc 处理**：169 份 `.doc` 需 LibreOffice 转换，当前环境未安装，暂不使用；仅用 55 份 `.docx` 与 11 份云端 PDF。
+10. **Skill 字段兼容**：云端 frontmatter 用 `allowed-tools`（提交 `c819717`），避免 Skill 不生效。
+
+---
+
+## 11. 需同步提交的文件与说明
+
+> 官方模板要求：完整代码须作为单独附件一并打包上传。以下为建议随本文提交的文件清单。
+
+| 路径 | 类型 | 说明 / 提交建议 |
+|---|---|---|
+| `docs/nexent_agent_design.md` | 文档 | 本文，第二份交付物基础稿 |
+| `docs/design.md` | 文档 | 第一份交付物：14 章整体技术设计方案 |
+| `docs/agent_system_prompt.md` | 配置 | Agent 系统提示词全文，可直接粘贴到 Nexent |
+| `mcp_server/server.py` | 代码 | FastMCP Server：8 主工具 + 2 辅助工具 |
+| `mcp_server/med_asset.py` | 代码 | 文档→统一资产 JSON 解析器 |
+| `mcp_server/ontology.py` | 代码 | 种子本体 + SQLite 图库 + 多跳/diff |
+| `mcp_server/build_graph.py` | 代码 | 从 5 份样例构建 v0.1→v0.3 图库 |
+| `mcp_server/parse_drug_label.py` | 代码 | 药品说明书→资产，形成跨文档桥 |
+| `mcp_server/README.md` | 文档 | MCP 服务启动与挂载说明 |
+| `skills/*/SKILL.md` | 配置 | 4 个可复用 Skill 模板（含 `allowed-tools`） |
+| `data/kg/seed_ontology.json` | JSON | 种子本体骨架（类/关系/标准体系） |
+| `data/kg/knowledge_graph.db` | 数据库 | 51 条三元组的 SQLite 图库（可点击溯源） |
+| `data/kg/graph_report.json` | JSON | 图库构建与版本 diff 报告 |
+| `data/samples/*.json` | JSON | 7 份资产样本 + 标准对齐校验结果 |
+| `data/evidence/*.json` / `*.txt` | 证据 | 云端问答成功案例、决策链、MCP 调用日志 |
+| `data/evaluation_report.json` | JSON | 工具验证 9/9 报告 |
+| `evaluation/verify_mcp_tools.py` / `verify_standards.py` | 代码 | 离线验证脚本 |
+| `mcp_server/active_learning_review.py` | 代码 | ALOR 审核优先级排序算法（当前为静态规则排序、无反馈闭环，未来可扩展为真正的主动学习；协作者新增，本文未修改） |
+| `evaluation/eval_active_learning.py` | 代码 | ALOR 评测脚本（合成错误注入 + Top-20% 对比随机基线） |
+| `evaluation/active_learning_report.json` | JSON | ALOR 评测报告（分层：容易类 98% / 困难类 16%；总体 57.0%、2.91× 由容易类驱动） |
+| `data/raw/` 样本 | 数据 | 肝癌临床路径 docx + 奥沙利铂说明书（不提交完整原始数据压缩包） |
+| `data/SOURCES.md` | 文档 | 数据来源与合规声明 |
+| `README.md` / `Operations.md` / `agent.md` | 文档 | 项目说明 / 运维命令 / 交接文档（提交前删除密钥等敏感信息） |
+
+**待补占位符**：
+
+- 【队伍信息】学校、队名、队员姓名（≤3）、指导老师、队长电话/邮箱、团队合照、分工说明——用户尚未提供；提交时在本文与 Word 文档同一位置填写。
+- 【截图 A–F】见 8.5 节，需从本地/云端 Nexent 界面截取。
+- 【知识库切片参数】本地 28 / 云端 147 切片的 chunk size / overlap 等平台参数，需从平台导出后补入 6.3 / 6.4 节。
+
+---
+
+## 12. 风险与后续补充
+
+| 项 | 状态 | 说明 |
+|---|---|---|
+| 算法创新性（评分 25%） | ✅ ALOR 已完成（尚未接入 MCP 工具链）；⚠️ 困难类错误识别能力不足 | `mcp_server/active_learning_review.py` + `evaluation/eval_active_learning.py`：Top-20% 审核中，**容易类**（约束违反/虚假关系）Recall 98.0% ± 4.0%（约 5× 随机 19.9%），**困难类**（编码体系错位/伪造编码值）仅 16.0% ± 4.9%（低于随机 19.6%）；总体 57.0% ± 2.5%（2.91×）由容易类驱动，不可单独引用。困难类提升需接入完整 ICD 库校验 + 审核反馈闭环。详见 5.5 节 |
+| 截图 | ❌ 待补 | 见 8.5 节 |
+| 队伍信息 | ❌ 待补 | 见第 11 章占位符 |
+| Word 文档定稿 | ⚠️ 初版已生成 | `docs/build_docx.py` 可重新生成；需补队伍信息、插入截图、核对官方模板三章结构 |
+| git push | ❌ 未 push | 本地领先 origin 多个 commit，需在 2026-12-15 截止前提交 |
+| A2A 发布 | ⚠️ 规划中 | 当前验证以 Web 问答完成 |
+| 用户纠错写入 Nexent 记忆 | ⚠️ 规划中 | 当前主要靠提示词 + 工具链 |
+
+---
+
+## 附录 A：证据文件索引
+
+| 文件 | 内容 |
+|---|---|
+| `data/evidence/cloud_qa_success.json` | 云端三踝骨折编码问答成功案例（PASS） |
+| `data/evidence/oxaliplatin_contraindication_chain.json` | 奥沙利铂禁忌 3 跳决策链（conf 0.97） |
+| `data/evidence/cross_document_decision_chain.json` | 跨文档 2 跳决策链（conf 0.9） |
+| `data/evidence/mcp_call_log.txt` | MCP 服务端/SSE 调用实证 |
+| `data/kg/graph_report.json` | 390 资产 / 54 三元组 / v0.1→v0.3 版本 diff |
+| `data/evaluation_report.json` | 9/9 工具验证结果 |
+| `data/samples/alignment_check.json` | 国标校验命中率 100% |
+| `docs/agent_system_prompt.md` | Agent 系统提示词全文 |
+| `agent.md` | 跨会话交接文档（环境、账号、已完成清单、下一步） |

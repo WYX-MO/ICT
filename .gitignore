@@ -1,6 +1,12 @@
 .vscode
-.workbudy
+.workbuddy
 
 __pycache__/
 *.pyc
 *.pyo
+
+# 敏感/本地文件
+agent.md
+.env
+.env.*
+*.local.md
