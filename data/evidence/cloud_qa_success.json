@@ -1,0 +1,16 @@
+{
+  "question": "三踝骨折切开复位内固定术的适用对象有哪些 ICD-10 编码？",
+  "environment": "华为云主机 Nexent v2.9.0 (223.109.239.11:8800)",
+  "answer": "三踝骨折（ICD-10：S82.801）、开放性三踝骨折（ICD-10：S82.811），第一诊断，拟行三踝骨折切开复位内固定术（ICD-9-CM-3：79.36）",
+  "evidence": {
+    "asset_id": "a1",
+    "quote": "适用对象：第一诊断为：三踝骨折（ICD:S82.801）；开放性三踝骨折（ICD:S82.811）。拟行三踝骨折切开复位内固定术（ICD-9-CM-3：79.36）。"
+  },
+  "accuracy_check": "与卫健委官方PDF原文核对一致（S82.801/S82.811/79.36）",
+  "chain_of_tools": [
+    "knowledge_base_search (Nexent ES 知识库, 147 切片)",
+    "trace_decision_chain (可溯源决策链)"
+  ],
+  "result": "PASS — 云端端到端检索-推理-溯源链路验证成功",
+  "date": "2026-12-06"
+}
