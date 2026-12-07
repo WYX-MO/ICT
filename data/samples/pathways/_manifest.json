@@ -1,0 +1,813 @@
+[
+  {
+    "doc_id": "CP-899C8619",
+    "title": "原发性骨质疏松症",
+    "file": "原发性骨质疏松症临床路径（2019年版）.docx",
+    "out": "CP-899C8619.json",
+    "assets": 72,
+    "entities": 26,
+    "type_dist": {
+      "Disease": 9,
+      "Code": 1,
+      "Exam": 14,
+      "Drug": 2
+    }
+  },
+  {
+    "doc_id": "CP-898D6867",
+    "title": "口腔念珠菌病",
+    "file": "口腔念珠菌病临床路径（2019年版）.docx",
+    "out": "CP-898D6867.json",
+    "assets": 72,
+    "entities": 20,
+    "type_dist": {
+      "Disease": 10,
+      "Code": 3,
+      "Drug": 4,
+      "Operation": 3
+    }
+  },
+  {
+    "doc_id": "CP-46C0A629",
+    "title": "医疗性引产",
+    "file": "医疗性引产临床路径（2019年版）.docx",
+    "out": "CP-46C0A629.json",
+    "assets": 66,
+    "entities": 26,
+    "type_dist": {
+      "Disease": 6,
+      "Code": 5,
+      "Operation": 2,
+      "Exam": 13
+    }
+  },
+  {
+    "doc_id": "CP-BCE44451",
+    "title": "子宫腺肌病（全子宫切除术）",
+    "file": "子宫腺肌病（全子宫切除术）临床路径（2019年版）.docx",
+    "out": "CP-BCE44451.json",
+    "assets": 63,
+    "entities": 55,
+    "type_dist": {
+      "Disease": 3,
+      "Operation": 16,
+      "Code": 5,
+      "Exam": 26,
+      "Drug": 5
+    }
+  },
+  {
+    "doc_id": "CP-0E6F84E7",
+    "title": "儿童成熟B细胞淋巴瘤",
+    "file": "儿童成熟B细胞淋巴瘤临床路径（2019年版）.docx",
+    "out": "CP-0E6F84E7.json",
+    "assets": 426,
+    "entities": 154,
+    "type_dist": {
+      "Disease": 8,
+      "Code": 1,
+      "Exam": 141,
+      "Operation": 1,
+      "Drug": 3
+    }
+  },
+  {
+    "doc_id": "CP-3CE9484A",
+    "title": "先天性巨结肠",
+    "file": "先天性巨结肠临床路径（2019年版）.docx",
+    "out": "CP-3CE9484A.json",
+    "assets": 70,
+    "entities": 49,
+    "type_dist": {
+      "Disease": 10,
+      "Code": 5,
+      "Operation": 13,
+      "Exam": 19,
+      "Drug": 2
+    }
+  },
+  {
+    "doc_id": "CP-6B0AC0C0",
+    "title": "先天性幽门肥厚性狭窄",
+    "file": "先天性幽门肥厚性狭窄临床路径（2019年版）.docx",
+    "out": "CP-6B0AC0C0.json",
+    "assets": 62,
+    "entities": 35,
+    "type_dist": {
+      "Disease": 6,
+      "Code": 5,
+      "Exam": 16,
+      "Drug": 2,
+      "Operation": 6
+    }
+  },
+  {
+    "doc_id": "CP-35D9313F",
+    "title": "先天性肌性斜颈",
+    "file": "先天性肌性斜颈临床路径（2019年版）.docx",
+    "out": "CP-35D9313F.json",
+    "assets": 63,
+    "entities": 33,
+    "type_dist": {
+      "Disease": 6,
+      "Code": 5,
+      "Exam": 12,
+      "Drug": 4,
+      "Operation": 6
+    }
+  },
+  {
+    "doc_id": "CP-3F745B81",
+    "title": "先天性肛门直肠畸形（中低位）",
+    "file": "先天性肛门直肠畸形（中低位）临床路径（2019年版）.docx",
+    "out": "CP-3F745B81.json",
+    "assets": 73,
+    "entities": 59,
+    "type_dist": {
+      "Disease": 3,
+      "Code": 12,
+      "Operation": 19,
+      "Drug": 5,
+      "Exam": 20
+    }
+  },
+  {
+    "doc_id": "CP-EE0F7D84",
+    "title": "先天性肠旋转不良",
+    "file": "先天性肠旋转不良临床路径（2019年版）.docx",
+    "out": "CP-EE0F7D84.json",
+    "assets": 76,
+    "entities": 56,
+    "type_dist": {
+      "Disease": 6,
+      "Code": 6,
+      "Operation": 16,
+      "Drug": 5,
+      "Exam": 23
+    }
+  },
+  {
+    "doc_id": "CP-6A3CD67D",
+    "title": "先天性马蹄内翻足",
+    "file": "先天性马蹄内翻足临床路径（2019年版）.docx",
+    "out": "CP-6A3CD67D.json",
+    "assets": 72,
+    "entities": 31,
+    "type_dist": {
+      "Disease": 6,
+      "Code": 4,
+      "Operation": 9,
+      "Exam": 10,
+      "Drug": 2
+    }
+  },
+  {
+    "doc_id": "CP-0919D088",
+    "title": "尿道下裂",
+    "file": "尿道下裂临床路径（2019年版）.docx",
+    "out": "CP-0919D088.json",
+    "assets": 61,
+    "entities": 50,
+    "type_dist": {
+      "Disease": 10,
+      "Code": 6,
+      "Operation": 13,
+      "Exam": 18,
+      "Drug": 3
+    }
+  },
+  {
+    "doc_id": "CP-D1C4A2E9",
+    "title": "急性化脓性阑尾炎",
+    "file": "急性化脓性阑尾炎临床路径（2019年版）.docx",
+    "out": "CP-D1C4A2E9.json",
+    "assets": 63,
+    "entities": 40,
+    "type_dist": {
+      "Disease": 6,
+      "Code": 6,
+      "Operation": 8,
+      "Exam": 17,
+      "Drug": 3
+    }
+  },
+  {
+    "doc_id": "CP-8187D059",
+    "title": "急性肠套叠",
+    "file": "急性肠套叠临床路径（2019年版）.docx",
+    "out": "CP-8187D059.json",
+    "assets": 60,
+    "entities": 43,
+    "type_dist": {
+      "Disease": 7,
+      "Code": 5,
+      "Operation": 10,
+      "Exam": 17,
+      "Drug": 4
+    }
+  },
+  {
+    "doc_id": "CP-D9764308",
+    "title": "梅克尔憩室",
+    "file": "梅克尔憩室临床路径（2019年版）.docx",
+    "out": "CP-D9764308.json",
+    "assets": 67,
+    "entities": 41,
+    "type_dist": {
+      "Disease": 7,
+      "Code": 6,
+      "Exam": 19,
+      "Drug": 2,
+      "Operation": 7
+    }
+  },
+  {
+    "doc_id": "CP-5597C910",
+    "title": "甲状舌管囊肿或鳃源性囊肿",
+    "file": "甲状舌管囊肿或鳃源性囊肿临床路径（2019年版）.docx",
+    "out": "CP-5597C910.json",
+    "assets": 60,
+    "entities": 56,
+    "type_dist": {
+      "Disease": 4,
+      "Code": 14,
+      "Operation": 14,
+      "Exam": 20,
+      "Drug": 4
+    }
+  },
+  {
+    "doc_id": "CP-91156E56",
+    "title": "隐睾",
+    "file": "隐睾临床路径（2019年版）.docx",
+    "out": "CP-91156E56.json",
+    "assets": 50,
+    "entities": 39,
+    "type_dist": {
+      "Disease": 7,
+      "Code": 6,
+      "Exam": 17,
+      "Drug": 3,
+      "Operation": 6
+    }
+  },
+  {
+    "doc_id": "CP-47A5CB97",
+    "title": "主动脉瓣病变人工机械瓣置换术",
+    "file": "主动脉瓣病变人工机械瓣置换术临床路径（2019年版）.docx",
+    "out": "CP-47A5CB97.json",
+    "assets": 85,
+    "entities": 54,
+    "type_dist": {
+      "Disease": 3,
+      "Code": 3,
+      "Operation": 12,
+      "Exam": 32,
+      "Drug": 4
+    }
+  },
+  {
+    "doc_id": "CP-4A99D43A",
+    "title": "主动脉瓣置换术+冠状动脉旁路移植术",
+    "file": "主动脉瓣置换术+冠状动脉旁路移植术（2019年版）.docx",
+    "out": "CP-4A99D43A.json",
+    "assets": 84,
+    "entities": 78,
+    "type_dist": {
+      "Disease": 2,
+      "Operation": 25,
+      "Code": 11,
+      "Exam": 35,
+      "Drug": 5
+    }
+  },
+  {
+    "doc_id": "CP-A1C1E04F",
+    "title": "二尖瓣置换术+冠状动脉旁路移植术",
+    "file": "二尖瓣置换术+冠状动脉旁路移植术（2019年版）.docx",
+    "out": "CP-A1C1E04F.json",
+    "assets": 84,
+    "entities": 74,
+    "type_dist": {
+      "Disease": 2,
+      "Operation": 24,
+      "Code": 8,
+      "Exam": 35,
+      "Drug": 5
+    }
+  },
+  {
+    "doc_id": "CP-9CEB8497",
+    "title": "冠状动脉旁路移植术",
+    "file": "冠状动脉旁路移植术临床路径（2019年版）.docx",
+    "out": "CP-9CEB8497.json",
+    "assets": 74,
+    "entities": 61,
+    "type_dist": {
+      "Disease": 6,
+      "Operation": 20,
+      "Exam": 29,
+      "Code": 2,
+      "Drug": 4
+    }
+  },
+  {
+    "doc_id": "CP-4A460D66",
+    "title": "不稳定型心绞痛介入治疗",
+    "file": "不稳定型心绞痛介入治疗临床路径（2019年版）.docx",
+    "out": "CP-4A460D66.json",
+    "assets": 93,
+    "entities": 65,
+    "type_dist": {
+      "Disease": 3,
+      "Code": 5,
+      "Exam": 43,
+      "Operation": 11,
+      "Drug": 3
+    }
+  },
+  {
+    "doc_id": "CP-F69E68FD",
+    "title": "病态窦房结综合征",
+    "file": "病态窦房结综合征临床路径（2019年版）.docx",
+    "out": "CP-F69E68FD.json",
+    "assets": 95,
+    "entities": 43,
+    "type_dist": {
+      "Disease": 7,
+      "Code": 5,
+      "Exam": 22,
+      "Drug": 4,
+      "Operation": 5
+    }
+  },
+  {
+    "doc_id": "CP-83E8D936",
+    "title": "乳腺良性肿瘤",
+    "file": "乳腺良性肿瘤临床路径（2019年版）.docx",
+    "out": "CP-83E8D936.json",
+    "assets": 67,
+    "entities": 51,
+    "type_dist": {
+      "Disease": 6,
+      "Code": 10,
+      "Operation": 14,
+      "Exam": 20,
+      "Drug": 1
+    }
+  },
+  {
+    "doc_id": "CP-4B080BD9",
+    "title": "原发性肝细胞癌",
+    "file": "原发性肝细胞癌临床路径（2019年版）.docx",
+    "out": "CP-4B080BD9.json",
+    "assets": 98,
+    "entities": 94,
+    "type_dist": {
+      "Disease": 7,
+      "Code": 6,
+      "Operation": 22,
+      "Exam": 55,
+      "Drug": 4
+    }
+  },
+  {
+    "doc_id": "CP-2FFEA393",
+    "title": "慢性胆囊炎(双版本）",
+    "file": "慢性胆囊炎(双版本）临床路径（2019年版）.docx",
+    "out": "CP-2FFEA393.json",
+    "assets": 140,
+    "entities": 98,
+    "type_dist": {
+      "Code": 10,
+      "Operation": 30,
+      "Exam": 52,
+      "Drug": 6
+    }
+  },
+  {
+    "doc_id": "CP-F8E84B80",
+    "title": "前列腺癌（开放前列腺癌根治术）",
+    "file": "前列腺癌（开放前列腺癌根治术）临床路径（2019年版）.docx",
+    "out": "CP-F8E84B80.json",
+    "assets": 71,
+    "entities": 35,
+    "type_dist": {
+      "Disease": 1,
+      "Code": 5,
+      "Exam": 21,
+      "Operation": 6,
+      "Drug": 2
+    }
+  },
+  {
+    "doc_id": "CP-58C79F60",
+    "title": "肾上腺无功能腺瘤（腹腔镜肾上腺无功能腺瘤切除术）",
+    "file": "肾上腺无功能腺瘤（腹腔镜肾上腺无功能腺瘤切除术）临床路径（2019年版）.docx",
+    "out": "CP-58C79F60.json",
+    "assets": 70,
+    "entities": 38,
+    "type_dist": {
+      "Disease": 1,
+      "Operation": 12,
+      "Code": 5,
+      "Exam": 18,
+      "Drug": 2
+    }
+  },
+  {
+    "doc_id": "CP-DB5FCCD1",
+    "title": "肾盂癌（腹腔镜肾输尿管全长及膀胱部分切除术）",
+    "file": "肾盂癌（腹腔镜肾输尿管全长及膀胱部分切除术）临床路径（2019年版）.docx",
+    "out": "CP-DB5FCCD1.json",
+    "assets": 75,
+    "entities": 40,
+    "type_dist": {
+      "Operation": 11,
+      "Code": 4,
+      "Exam": 23,
+      "Drug": 2
+    }
+  },
+  {
+    "doc_id": "CP-C4228B25",
+    "title": "膀胱肿瘤经尿道等离子电切术",
+    "file": "膀胱肿瘤经尿道等离子电切术临床路径（2019年版）.docx",
+    "out": "CP-C4228B25.json",
+    "assets": 66,
+    "entities": 32,
+    "type_dist": {
+      "Disease": 2,
+      "Code": 3,
+      "Exam": 18,
+      "Operation": 7,
+      "Drug": 2
+    }
+  },
+  {
+    "doc_id": "CP-C895DC9B",
+    "title": "良性前列腺增生经尿道前列腺电切术",
+    "file": "良性前列腺增生经尿道前列腺电切术临床路径（2019年版）.docx",
+    "out": "CP-C895DC9B.json",
+    "assets": 62,
+    "entities": 29,
+    "type_dist": {
+      "Code": 5,
+      "Operation": 5,
+      "Exam": 17,
+      "Drug": 2
+    }
+  },
+  {
+    "doc_id": "CP-FE02B623",
+    "title": "良性前列腺增生经尿道前列腺等离子电切术",
+    "file": "良性前列腺增生经尿道前列腺等离子电切术临床路径（2019年版）.docx",
+    "out": "CP-FE02B623.json",
+    "assets": 67,
+    "entities": 30,
+    "type_dist": {
+      "Disease": 1,
+      "Code": 3,
+      "Exam": 18,
+      "Operation": 6,
+      "Drug": 2
+    }
+  },
+  {
+    "doc_id": "CP-57389171",
+    "title": "输尿管癌（腹腔镜机器人辅助腹腔镜切除术）",
+    "file": "输尿管癌（腹腔镜机器人辅助腹腔镜切除术）临床路径（2019年版）.docx",
+    "out": "CP-57389171.json",
+    "assets": 69,
+    "entities": 42,
+    "type_dist": {
+      "Operation": 11,
+      "Code": 6,
+      "Exam": 23,
+      "Drug": 2
+    }
+  },
+  {
+    "doc_id": "CP-E7DC6A25",
+    "title": "上消化道出血",
+    "file": "上消化道出血临床路径（2019年版）.docx",
+    "out": "CP-E7DC6A25.json",
+    "assets": 79,
+    "entities": 44,
+    "type_dist": {
+      "Disease": 11,
+      "Code": 7,
+      "Exam": 24,
+      "Drug": 2
+    }
+  },
+  {
+    "doc_id": "CP-EBE13D80",
+    "title": "内镜下胃息肉切除术",
+    "file": "内镜下胃息肉切除术临床路径（2019年版）.docx",
+    "out": "CP-EBE13D80.json",
+    "assets": 74,
+    "entities": 47,
+    "type_dist": {
+      "Disease": 4,
+      "Operation": 10,
+      "Code": 7,
+      "Exam": 24,
+      "Drug": 2
+    }
+  },
+  {
+    "doc_id": "CP-00206730",
+    "title": "十二指肠溃疡出血",
+    "file": "十二指肠溃疡出血临床路径（2019年版）.docx",
+    "out": "CP-00206730.json",
+    "assets": 87,
+    "entities": 41,
+    "type_dist": {
+      "Disease": 8,
+      "Code": 6,
+      "Operation": 2,
+      "Exam": 23,
+      "Drug": 2
+    }
+  },
+  {
+    "doc_id": "CP-F13CF31B",
+    "title": "大肠息肉",
+    "file": "大肠息肉临床路径（2019年版）.docx",
+    "out": "CP-F13CF31B.json",
+    "assets": 57,
+    "entities": 36,
+    "type_dist": {
+      "Disease": 7,
+      "Code": 8,
+      "Exam": 18,
+      "Drug": 2,
+      "Operation": 1
+    }
+  },
+  {
+    "doc_id": "CP-CFD7BC65",
+    "title": "溃疡性结肠炎中度",
+    "file": "溃疡性结肠炎中度临床路径（2019年版）.docx",
+    "out": "CP-CFD7BC65.json",
+    "assets": 104,
+    "entities": 38,
+    "type_dist": {
+      "Code": 3,
+      "Exam": 28,
+      "Drug": 5,
+      "Operation": 2
+    }
+  },
+  {
+    "doc_id": "CP-8054EA21",
+    "title": "经内镜胆管支架置入术",
+    "file": "经内镜胆管支架置入术临床路径（2019年版）.docx",
+    "out": "CP-8054EA21.json",
+    "assets": 75,
+    "entities": 43,
+    "type_dist": {
+      "Code": 5,
+      "Exam": 30,
+      "Operation": 2,
+      "Drug": 4,
+      "Disease": 2
+    }
+  },
+  {
+    "doc_id": "CP-08064DD9",
+    "title": "肝硬化并发肝性脑病",
+    "file": "肝硬化并发肝性脑病临床路径（2019年版）.docx",
+    "out": "CP-08064DD9.json",
+    "assets": 82,
+    "entities": 50,
+    "type_dist": {
+      "Disease": 5,
+      "Code": 14,
+      "Exam": 28,
+      "Drug": 3
+    }
+  },
+  {
+    "doc_id": "CP-AFA4330A",
+    "title": "肝硬化腹水",
+    "file": "肝硬化腹水临床路径（2019年版）.docx",
+    "out": "CP-AFA4330A.json",
+    "assets": 67,
+    "entities": 46,
+    "type_dist": {
+      "Disease": 8,
+      "Code": 9,
+      "Exam": 28,
+      "Drug": 1
+    }
+  },
+  {
+    "doc_id": "CP-D2CD71FC",
+    "title": "胃溃疡合并出血（药物治疗）",
+    "file": "胃溃疡合并出血（药物治疗）临床路径（2019年版）.docx",
+    "out": "CP-D2CD71FC.json",
+    "assets": 83,
+    "entities": 34,
+    "type_dist": {
+      "Disease": 3,
+      "Code": 6,
+      "Operation": 2,
+      "Exam": 20,
+      "Drug": 3
+    }
+  },
+  {
+    "doc_id": "CP-EE4CDDFA",
+    "title": "胆总管结石",
+    "file": "胆总管结石临床路径（2019年版）.docx",
+    "out": "CP-EE4CDDFA.json",
+    "assets": 66,
+    "entities": 43,
+    "type_dist": {
+      "Disease": 7,
+      "Code": 5,
+      "Exam": 29,
+      "Drug": 2
+    }
+  },
+  {
+    "doc_id": "CP-AE68B239",
+    "title": "贲门失弛症内镜下气囊扩张术",
+    "file": "贲门失弛症内镜下气囊扩张术临床路径（2019年版）.docx",
+    "out": "CP-AE68B239.json",
+    "assets": 74,
+    "entities": 29,
+    "type_dist": {
+      "Disease": 3,
+      "Code": 5,
+      "Operation": 2,
+      "Exam": 17,
+      "Drug": 2
+    }
+  },
+  {
+    "doc_id": "CP-F15572C1",
+    "title": "慢性泪囊炎泪囊鼻腔吻合术",
+    "file": "慢性泪囊炎泪囊鼻腔吻合术临床路径（2019年版）.docx",
+    "out": "CP-F15572C1.json",
+    "assets": 64,
+    "entities": 29,
+    "type_dist": {
+      "Disease": 3,
+      "Code": 5,
+      "Exam": 13,
+      "Operation": 8
+    }
+  },
+  {
+    "doc_id": "CP-1ED7D443",
+    "title": "角膜裂伤",
+    "file": "角膜裂伤临床路径（2019年版）.docx",
+    "out": "CP-1ED7D443.json",
+    "assets": 63,
+    "entities": 30,
+    "type_dist": {
+      "Disease": 9,
+      "Code": 6,
+      "Exam": 9,
+      "Operation": 6
+    }
+  },
+  {
+    "doc_id": "CP-CBF09383",
+    "title": "难治性青光眼睫状体冷凝术",
+    "file": "难治性青光眼睫状体冷凝术临床路径（2019年版）.docx",
+    "out": "CP-CBF09383.json",
+    "assets": 60,
+    "entities": 29,
+    "type_dist": {
+      "Disease": 3,
+      "Code": 5,
+      "Exam": 11,
+      "Operation": 9,
+      "Drug": 1
+    }
+  },
+  {
+    "doc_id": "CP-C9804452",
+    "title": "大脑凸面脑膜瘤",
+    "file": "大脑凸面脑膜瘤临床路径（2019年版）.docx",
+    "out": "CP-C9804452.json",
+    "assets": 81,
+    "entities": 70,
+    "type_dist": {
+      "Disease": 12,
+      "Code": 5,
+      "Operation": 20,
+      "Exam": 32,
+      "Drug": 1
+    }
+  },
+  {
+    "doc_id": "CP-9805D34C",
+    "title": "大脑半球胶质瘤",
+    "file": "大脑半球胶质瘤临床路径（2019年版）.docx",
+    "out": "CP-9805D34C.json",
+    "assets": 92,
+    "entities": 84,
+    "type_dist": {
+      "Disease": 13,
+      "Code": 4,
+      "Operation": 23,
+      "Exam": 42,
+      "Drug": 2
+    }
+  },
+  {
+    "doc_id": "CP-11963C6B",
+    "title": "慢性化脓性中耳炎",
+    "file": "慢性化脓性中耳炎临床路径（2019年版）.docx",
+    "out": "CP-11963C6B.json",
+    "assets": 73,
+    "entities": 45,
+    "type_dist": {
+      "Disease": 6,
+      "Code": 5,
+      "Operation": 14,
+      "Exam": 18,
+      "Drug": 2
+    }
+  },
+  {
+    "doc_id": "CP-6334F79A",
+    "title": "甲状腺肿瘤",
+    "file": "甲状腺肿瘤临床路径（2019年版） .docx",
+    "out": "CP-6334F79A.json",
+    "assets": 68,
+    "entities": 54,
+    "type_dist": {
+      "Disease": 8,
+      "Code": 5,
+      "Operation": 11,
+      "Exam": 28,
+      "Drug": 2
+    }
+  },
+  {
+    "doc_id": "CP-E2D2309B",
+    "title": "腺样体肥大",
+    "file": "腺样体肥大临床路径（2019年版）.docx",
+    "out": "CP-E2D2309B.json",
+    "assets": 62,
+    "entities": 40,
+    "type_dist": {
+      "Disease": 8,
+      "Code": 5,
+      "Operation": 11,
+      "Exam": 14,
+      "Drug": 2
+    }
+  },
+  {
+    "doc_id": "CP-2D3AC16A",
+    "title": "自身免疫性溶血性贫血",
+    "file": "自身免疫性溶血性贫血临床路径（2019年版）.docx",
+    "out": "CP-2D3AC16A.json",
+    "assets": 84,
+    "entities": 38,
+    "type_dist": {
+      "Disease": 10,
+      "Code": 5,
+      "Exam": 20,
+      "Drug": 2,
+      "Operation": 1
+    }
+  },
+  {
+    "doc_id": "CP-5477537C",
+    "title": "血友病A",
+    "file": "血友病A临床路径（2019年版）.docx",
+    "out": "CP-5477537C.json",
+    "assets": 82,
+    "entities": 38,
+    "type_dist": {
+      "Disease": 7,
+      "Code": 2,
+      "Operation": 5,
+      "Exam": 20,
+      "Drug": 4
+    }
+  },
+  {
+    "doc_id": "CP-3D74065A",
+    "title": "股骨干骨折",
+    "file": "股骨干骨折临床路径（2019年版）.docx",
+    "out": "CP-3D74065A.json",
+    "assets": 93,
+    "entities": 55,
+    "type_dist": {
+      "Disease": 12,
+      "Code": 5,
+      "Operation": 11,
+      "Exam": 26,
+      "Drug": 1
+    }
+  }
+]

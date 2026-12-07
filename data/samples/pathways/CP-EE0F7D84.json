@@ -1,0 +1,2703 @@
+[
+  {
+    "asset_id": "CP-EE0F7D84-S001",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-EE0F7D84",
+      "title": "先天性肠旋转不良",
+      "version": "2019",
+      "section": "文档开头",
+      "locator": "段落1",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "先天性肠旋转不良临床路径"
+    },
+    "entities": [
+      {
+        "mention": "先天性肠旋转不良",
+        "type": "Disease",
+        "std_id": null,
+        "role": "第一诊断",
+        "conf": 0.95
+      }
+    ],
+    "relations": [],
+    "provenance": {
+      "quote": "先天性肠旋转不良临床路径",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:b5fef880667d7a84"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-EE0F7D84-S002",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-EE0F7D84",
+      "title": "先天性肠旋转不良",
+      "version": "2019",
+      "section": "文档开头",
+      "locator": "段落2",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（2019年版）"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（2019年版）",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:cfef7e8e7ea5a19b"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-EE0F7D84-S003",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-EE0F7D84",
+      "title": "先天性肠旋转不良",
+      "version": "2019",
+      "section": "一、先天性肠旋转不良临床路径标准住院流程",
+      "locator": "段落4",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "一、先天性肠旋转不良临床路径标准住院流程"
+    },
+    "entities": [
+      {
+        "mention": "先天性肠旋转不良",
+        "type": "Disease",
+        "std_id": null,
+        "role": "第一诊断",
+        "conf": 0.95
+      }
+    ],
+    "relations": [],
+    "provenance": {
+      "quote": "一、先天性肠旋转不良临床路径标准住院流程",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:02f2f3ca392af8b2"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-EE0F7D84-S004",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-EE0F7D84",
+      "title": "先天性肠旋转不良",
+      "version": "2019",
+      "section": "（一）适用对象",
+      "locator": "段落5",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（一）适用对象"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（一）适用对象",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:1fa4c1576625704d"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-EE0F7D84-S005",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-EE0F7D84",
+      "title": "先天性肠旋转不良",
+      "version": "2019",
+      "section": "（一）适用对象",
+      "locator": "段落6",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "第一诊断为先天性肠旋转不良（ICD-10:Q43.301）。"
+    },
+    "entities": [
+      {
+        "mention": "先天性肠旋转不良",
+        "type": "Disease",
+        "std_id": "ICD-10:Q43.301",
+        "role": "第一诊断",
+        "conf": 0.95
+      },
+      {
+        "mention": "Q43.301",
+        "type": "Code",
+        "std_id": "ICD-10:Q43.301",
+        "role": "标准编码",
+        "conf": 0.99
+      }
+    ],
+    "relations": [
+      {
+        "head": "先天性肠旋转不良",
+        "pred": "对应标准编码",
+        "tail": "ICD-10:Q43.301",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "第一诊断为先天性肠旋转不良（ICD-10:Q43.301）。",
+      "page": null,
+      "standard_ref": [
+        "ICD-10:Q43.301"
+      ],
+      "source_hash": "sha256:baba233b623905c4"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.79,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-EE0F7D84-S006",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-EE0F7D84",
+      "title": "先天性肠旋转不良",
+      "version": "2019",
+      "section": "（一）适用对象",
+      "locator": "段落7",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "行拉德手术（ICD-9-CM-3：54.9501）。"
+    },
+    "entities": [
+      {
+        "mention": "54.9501",
+        "type": "Code",
+        "std_id": "ICD-9-CM-3:54.9501",
+        "role": "手术操作编码",
+        "conf": 0.99
+      },
+      {
+        "mention": "手术",
+        "type": "Operation",
+        "std_id": null,
+        "role": "治疗操作",
+        "conf": 0.8
+      }
+    ],
+    "relations": [
+      {
+        "head": "先天性肠旋转不良",
+        "pred": "推荐治疗",
+        "tail": "治疗/用药集合",
+        "evidence_based": true
+      },
+      {
+        "head": "先天性肠旋转不良",
+        "pred": "对应标准编码",
+        "tail": "ICD-9-CM-3:54.9501",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "行拉德手术（ICD-9-CM-3：54.9501）。",
+      "page": null,
+      "standard_ref": [
+        "ICD-9-CM-3:54.9501"
+      ],
+      "source_hash": "sha256:df47424614a80a7e"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.79,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-EE0F7D84-S007",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-EE0F7D84",
+      "title": "先天性肠旋转不良",
+      "version": "2019",
+      "section": "（二）诊断依据",
+      "locator": "段落8",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（二）诊断依据"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（二）诊断依据",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:db8c88524d1ecbff"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-EE0F7D84-S008",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-EE0F7D84",
+      "title": "先天性肠旋转不良",
+      "version": "2019",
+      "section": "（二）诊断依据",
+      "locator": "段落9",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "根据《张金哲小儿外科学》（张金哲主编，人民卫生出版社，2013年），《临床诊疗指南·小儿外科学分册》（中华医学会编著，人民卫生出版社，2005年），《临床技术操作规范·小儿外科学分册》（中华医学会编著，人民军医出版社，2005年），《小儿外科学》（施诚仁等主编，人民卫生出版社，2010年）。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "根据《张金哲小儿外科学》（张金哲主编，人民卫生出版社，2013年），《临床诊疗指南·小儿外科学分册》（中华医学会编著，人民卫生出版社，2005年），《临床技术操作规范·小儿外科学分册》（中华医学会编著，人民军医出版社，2005年），《小儿外科学》（施诚仁等主编，人民卫生出版社，2010年）。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:8d1e7d1a3142b6d8"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-EE0F7D84-S009",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-EE0F7D84",
+      "title": "先天性肠旋转不良",
+      "version": "2019",
+      "section": "（二）诊断依据",
+      "locator": "段落10",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "1.临床表现：多发于新生儿期，以胆汁性呕吐最为突出，并发肠扭转时可以出现完全性梗阻，进而出现血便、腹胀等。婴幼儿病程较长，呈间歇发作的中上腹疼痛，并发肠扭转时产生急性腹痛和剧烈呕吐。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "1.临床表现：多发于新生儿期，以胆汁性呕吐最为突出，并发肠扭转时可以出现完全性梗阻，进而出现血便、腹胀等。婴幼儿病程较长，呈间歇发作的中上腹疼痛，并发肠扭转时产生急性腹痛和剧烈呕吐。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:fb5efea9e54fa9de"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-EE0F7D84-S010",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-EE0F7D84",
+      "title": "先天性肠旋转不良",
+      "version": "2019",
+      "section": "2.体格检查：早期腹部无特殊体征，并发肠扭转时可出现腹部膨胀、肠鸣音减弱或消失、腹膜刺激征和休克。",
+      "locator": "段落11",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "2.体格检查：早期腹部无特殊体征，并发肠扭转时可出现腹部膨胀、肠鸣音减弱或消失、腹膜刺激征和休克。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "2.体格检查：早期腹部无特殊体征，并发肠扭转时可出现腹部膨胀、肠鸣音减弱或消失、腹膜刺激征和休克。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:1e84ce7d9ea3f856"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-EE0F7D84-S011",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-EE0F7D84",
+      "title": "先天性肠旋转不良",
+      "version": "2019",
+      "section": "3.腹部平片：胃及十二指肠扩大，有液平，并发肠扭转时小肠内无气体。",
+      "locator": "段落12",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "3.腹部平片：胃及十二指肠扩大，有液平，并发肠扭转时小肠内无气体。"
+    },
+    "entities": [
+      {
+        "mention": "腹部平",
+        "type": "Drug",
+        "std_id": null,
+        "role": "用药",
+        "conf": 0.75
+      }
+    ],
+    "relations": [
+      {
+        "head": "先天性肠旋转不良",
+        "pred": "推荐治疗",
+        "tail": "治疗/用药集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "3.腹部平片：胃及十二指肠扩大，有液平，并发肠扭转时小肠内无气体。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:c902052556c4ea1e"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-EE0F7D84-S012",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-EE0F7D84",
+      "title": "先天性肠旋转不良",
+      "version": "2019",
+      "section": "3.腹部平片：胃及十二指肠扩大，有液平，并发肠扭转时小肠内无气体。",
+      "locator": "段落13",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "4.上消化道造影：十二指肠C状弯曲消失，呈部分梗阻，十二指肠空肠交界部位于脊柱右侧，并发肠扭转时十二指肠和空肠上端呈螺旋状走向。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "4.上消化道造影：十二指肠C状弯曲消失，呈部分梗阻，十二指肠空肠交界部位于脊柱右侧，并发肠扭转时十二指肠和空肠上端呈螺旋状走向。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:456637f326f1d9e5"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-EE0F7D84-S013",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-EE0F7D84",
+      "title": "先天性肠旋转不良",
+      "version": "2019",
+      "section": "5.钡剂灌肠造影：盲肠位于上腹部或左侧腹部。",
+      "locator": "段落14",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "5.钡剂灌肠造影：盲肠位于上腹部或左侧腹部。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "5.钡剂灌肠造影：盲肠位于上腹部或左侧腹部。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:282168670d8ce28f"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-EE0F7D84-S014",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-EE0F7D84",
+      "title": "先天性肠旋转不良",
+      "version": "2019",
+      "section": "6.腹部超声或CT（必要时）：肠扭转病例，可显示肠系膜呈螺旋状排列（漩涡征），肠系膜上动、静脉位置异常。",
+      "locator": "段落15",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "6.腹部超声或CT（必要时）：肠扭转病例，可显示肠系膜呈螺旋状排列（漩涡征），肠系膜上动、静脉位置异常。"
+    },
+    "entities": [
+      {
+        "mention": "超声",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "CT",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      }
+    ],
+    "relations": [
+      {
+        "head": "先天性肠旋转不良",
+        "pred": "需检查",
+        "tail": "检查项目集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "6.腹部超声或CT（必要时）：肠扭转病例，可显示肠系膜呈螺旋状排列（漩涡征），肠系膜上动、静脉位置异常。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:3b6eaae46469d04f"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.74,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-EE0F7D84-S015",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-EE0F7D84",
+      "title": "先天性肠旋转不良",
+      "version": "2019",
+      "section": "（三）选择治疗方案的依据",
+      "locator": "段落16",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（三）选择治疗方案的依据"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（三）选择治疗方案的依据",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:e037e4a77018a0a2"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-EE0F7D84-S016",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-EE0F7D84",
+      "title": "先天性肠旋转不良",
+      "version": "2019",
+      "section": "（三）选择治疗方案的依据",
+      "locator": "段落17",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "根据《张金哲小儿外科学》（张金哲主编，人民卫生出版社，2013年），《临床诊疗指南·小儿外科学分册》（中华医学会编著，人民卫生出版社，2005年），《临床技术操作规范·小儿外科学分册》（中华医学会编著，人民军医出版社，2005年），《小儿外科学》（施诚仁等主编，人民卫生出版社，2010年）。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "根据《张金哲小儿外科学》（张金哲主编，人民卫生出版社，2013年），《临床诊疗指南·小儿外科学分册》（中华医学会编著，人民卫生出版社，2005年），《临床技术操作规范·小儿外科学分册》（中华医学会编著，人民军医出版社，2005年），《小儿外科学》（施诚仁等主编，人民卫生出版社，2010年）。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:8d1e7d1a3142b6d8"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-EE0F7D84-S017",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-EE0F7D84",
+      "title": "先天性肠旋转不良",
+      "version": "2019",
+      "section": "（三）选择治疗方案的依据",
+      "locator": "段落18",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "行拉德手术（ICD-9-CM-3：54.9501）。"
+    },
+    "entities": [
+      {
+        "mention": "54.9501",
+        "type": "Code",
+        "std_id": "ICD-9-CM-3:54.9501",
+        "role": "手术操作编码",
+        "conf": 0.99
+      },
+      {
+        "mention": "手术",
+        "type": "Operation",
+        "std_id": null,
+        "role": "治疗操作",
+        "conf": 0.8
+      }
+    ],
+    "relations": [
+      {
+        "head": "先天性肠旋转不良",
+        "pred": "推荐治疗",
+        "tail": "治疗/用药集合",
+        "evidence_based": true
+      },
+      {
+        "head": "先天性肠旋转不良",
+        "pred": "对应标准编码",
+        "tail": "ICD-9-CM-3:54.9501",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "行拉德手术（ICD-9-CM-3：54.9501）。",
+      "page": null,
+      "standard_ref": [
+        "ICD-9-CM-3:54.9501"
+      ],
+      "source_hash": "sha256:df47424614a80a7e"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.79,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-EE0F7D84-S018",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-EE0F7D84",
+      "title": "先天性肠旋转不良",
+      "version": "2019",
+      "section": "（四）标准住院日为10天",
+      "locator": "段落19",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（四）标准住院日为10天"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（四）标准住院日为10天",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:3ebcaa093ad8979d"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-EE0F7D84-S019",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-EE0F7D84",
+      "title": "先天性肠旋转不良",
+      "version": "2019",
+      "section": "（五）进入路径标准",
+      "locator": "段落20",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（五）进入路径标准"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（五）进入路径标准",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:41b9c9c005d257f9"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-EE0F7D84-S020",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-EE0F7D84",
+      "title": "先天性肠旋转不良",
+      "version": "2019",
+      "section": "1.第一诊断必须符合ICD-10:Q43.301先天性肠旋转不良疾病编码。",
+      "locator": "段落21",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "1.第一诊断必须符合ICD-10:Q43.301先天性肠旋转不良疾病编码。"
+    },
+    "entities": [
+      {
+        "mention": "先天性肠旋转不良",
+        "type": "Disease",
+        "std_id": "ICD-10:Q43.301",
+        "role": "第一诊断",
+        "conf": 0.95
+      },
+      {
+        "mention": "Q43.301",
+        "type": "Code",
+        "std_id": "ICD-10:Q43.301",
+        "role": "标准编码",
+        "conf": 0.99
+      }
+    ],
+    "relations": [
+      {
+        "head": "先天性肠旋转不良",
+        "pred": "对应标准编码",
+        "tail": "ICD-10:Q43.301",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "1.第一诊断必须符合ICD-10:Q43.301先天性肠旋转不良疾病编码。",
+      "page": null,
+      "standard_ref": [
+        "ICD-10:Q43.301"
+      ],
+      "source_hash": "sha256:aff8cecddab64a8b"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.79,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-EE0F7D84-S021",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-EE0F7D84",
+      "title": "先天性肠旋转不良",
+      "version": "2019",
+      "section": "2.当患儿合并其他疾病，但住院期间不需特殊处理，也不影响第一诊断的临床路径实施时，可以进入路径。",
+      "locator": "段落22",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "2.当患儿合并其他疾病，但住院期间不需特殊处理，也不影响第一诊断的临床路径实施时，可以进入路径。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "2.当患儿合并其他疾病，但住院期间不需特殊处理，也不影响第一诊断的临床路径实施时，可以进入路径。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:108c4ce3af06e831"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-EE0F7D84-S022",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-EE0F7D84",
+      "title": "先天性肠旋转不良",
+      "version": "2019",
+      "section": "3.因肠扭转发生肠坏死，需行肠切除、肠吻合或肠造瘘者不进入路径。",
+      "locator": "段落23",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "3.因肠扭转发生肠坏死，需行肠切除、肠吻合或肠造瘘者不进入路径。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "3.因肠扭转发生肠坏死，需行肠切除、肠吻合或肠造瘘者不进入路径。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:181014c61f35b58d"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-EE0F7D84-S023",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-EE0F7D84",
+      "title": "先天性肠旋转不良",
+      "version": "2019",
+      "section": "（六）术前准备1～2天",
+      "locator": "段落24",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（六）术前准备1～2天"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（六）术前准备1～2天",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:c1fb52210df63e75"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-EE0F7D84-S024",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-EE0F7D84",
+      "title": "先天性肠旋转不良",
+      "version": "2019",
+      "section": "1.必需的检查项目：",
+      "locator": "段落25",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "1.必需的检查项目："
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "1.必需的检查项目：",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:ee80bc2ecf9dc1fd"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-EE0F7D84-S025",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-EE0F7D84",
+      "title": "先天性肠旋转不良",
+      "version": "2019",
+      "section": "1.必需的检查项目：",
+      "locator": "段落26",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（1）实验室检查：血常规、C反应蛋白、血型、尿常规、便常规+隐血试验、肝肾功能、血电解质、血气分析、凝血功能、感染性疾病筛查；"
+    },
+    "entities": [
+      {
+        "mention": "血常规",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "尿常规",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "肾功能",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "凝血功能",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      }
+    ],
+    "relations": [
+      {
+        "head": "先天性肠旋转不良",
+        "pred": "需检查",
+        "tail": "检查项目集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "（1）实验室检查：血常规、C反应蛋白、血型、尿常规、便常规+隐血试验、肝肾功能、血电解质、血气分析、凝血功能、感染性疾病筛查；",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:bd2741755e86d306"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.78,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-EE0F7D84-S026",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-EE0F7D84",
+      "title": "先天性肠旋转不良",
+      "version": "2019",
+      "section": "1.必需的检查项目：",
+      "locator": "段落27",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（2）X线胸片(正位)、心电图、腹部超声或上消化道造影、钡剂灌肠造影。"
+    },
+    "entities": [
+      {
+        "mention": "超声",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "心电图",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "胸片",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "线胸",
+        "type": "Drug",
+        "std_id": null,
+        "role": "用药",
+        "conf": 0.75
+      }
+    ],
+    "relations": [
+      {
+        "head": "先天性肠旋转不良",
+        "pred": "需检查",
+        "tail": "检查项目集合",
+        "evidence_based": true
+      },
+      {
+        "head": "先天性肠旋转不良",
+        "pred": "推荐治疗",
+        "tail": "治疗/用药集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "（2）X线胸片(正位)、心电图、腹部超声或上消化道造影、钡剂灌肠造影。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:b5e0fd2ae4767088"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.78,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-EE0F7D84-S027",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-EE0F7D84",
+      "title": "先天性肠旋转不良",
+      "version": "2019",
+      "section": "2.消化道造影不明确时可选择超声或CT检查。",
+      "locator": "段落28",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "2.消化道造影不明确时可选择超声或CT检查。"
+    },
+    "entities": [
+      {
+        "mention": "超声",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "CT",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      }
+    ],
+    "relations": [
+      {
+        "head": "先天性肠旋转不良",
+        "pred": "需检查",
+        "tail": "检查项目集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "2.消化道造影不明确时可选择超声或CT检查。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:fb4a50b6105ead75"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.74,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-EE0F7D84-S028",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-EE0F7D84",
+      "title": "先天性肠旋转不良",
+      "version": "2019",
+      "section": "（七）预防性抗菌药物选择与使用时机",
+      "locator": "段落29",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（七）预防性抗菌药物选择与使用时机"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（七）预防性抗菌药物选择与使用时机",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:c7d260db347bd3c3"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-EE0F7D84-S029",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-EE0F7D84",
+      "title": "先天性肠旋转不良",
+      "version": "2019",
+      "section": "1.按照《抗菌药物临床应用指导原则》（卫医发〔2015〕43号），并结合患儿病情决定选择。",
+      "locator": "段落30",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "1.按照《抗菌药物临床应用指导原则》（卫医发〔2015〕43号），并结合患儿病情决定选择。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "1.按照《抗菌药物临床应用指导原则》（卫医发〔2015〕43号），并结合患儿病情决定选择。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:e2c1c0739acf185d"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-EE0F7D84-S030",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-EE0F7D84",
+      "title": "先天性肠旋转不良",
+      "version": "2019",
+      "section": "2.推荐药物治疗方案（使用《国家基本药物》的药物）。",
+      "locator": "段落31",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "2.推荐药物治疗方案（使用《国家基本药物》的药物）。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "2.推荐药物治疗方案（使用《国家基本药物》的药物）。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:7d6ab41b67869a79"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-EE0F7D84-S031",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-EE0F7D84",
+      "title": "先天性肠旋转不良",
+      "version": "2019",
+      "section": "3.肠壁因血供障碍出现水肿增厚和紫色瘀斑者不在此列。",
+      "locator": "段落32",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "3.肠壁因血供障碍出现水肿增厚和紫色瘀斑者不在此列。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "3.肠壁因血供障碍出现水肿增厚和紫色瘀斑者不在此列。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:f3fe58de01488371"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-EE0F7D84-S032",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-EE0F7D84",
+      "title": "先天性肠旋转不良",
+      "version": "2019",
+      "section": "（八）手术日为入院后1～2天",
+      "locator": "段落33",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（八）手术日为入院后1～2天"
+    },
+    "entities": [
+      {
+        "mention": "手术",
+        "type": "Operation",
+        "std_id": null,
+        "role": "治疗操作",
+        "conf": 0.8
+      }
+    ],
+    "relations": [
+      {
+        "head": "先天性肠旋转不良",
+        "pred": "推荐治疗",
+        "tail": "治疗/用药集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "（八）手术日为入院后1～2天",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:eeda11b544a898ad"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-EE0F7D84-S033",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-EE0F7D84",
+      "title": "先天性肠旋转不良",
+      "version": "2019",
+      "section": "1.麻醉方式：气管插管全身麻醉。",
+      "locator": "段落34",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "1.麻醉方式：气管插管全身麻醉。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "1.麻醉方式：气管插管全身麻醉。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:5925f34aebd9ad1d"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-EE0F7D84-S034",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-EE0F7D84",
+      "title": "先天性肠旋转不良",
+      "version": "2019",
+      "section": "1.麻醉方式：气管插管全身麻醉。",
+      "locator": "段落35",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "2.预防性抗菌药物的给药方法：可选择二代头孢类（如头孢呋辛）等静脉输入，切开皮肤前30分钟开始给药，如有明显感染高危因素，可再用1次或数次，一般不超过2天。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "2.预防性抗菌药物的给药方法：可选择二代头孢类（如头孢呋辛）等静脉输入，切开皮肤前30分钟开始给药，如有明显感染高危因素，可再用1次或数次，一般不超过2天。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:b78327a5ac57af4d"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-EE0F7D84-S035",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-EE0F7D84",
+      "title": "先天性肠旋转不良",
+      "version": "2019",
+      "section": "3.手术方式：拉德手术。",
+      "locator": "段落36",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "3.手术方式：拉德手术。"
+    },
+    "entities": [
+      {
+        "mention": "手术",
+        "type": "Operation",
+        "std_id": null,
+        "role": "治疗操作",
+        "conf": 0.8
+      }
+    ],
+    "relations": [
+      {
+        "head": "先天性肠旋转不良",
+        "pred": "推荐治疗",
+        "tail": "治疗/用药集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "3.手术方式：拉德手术。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:744b1b3378285b47"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-EE0F7D84-S036",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-EE0F7D84",
+      "title": "先天性肠旋转不良",
+      "version": "2019",
+      "section": "4.手术内置物：无。",
+      "locator": "段落37",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "4.手术内置物：无。"
+    },
+    "entities": [
+      {
+        "mention": "手术",
+        "type": "Operation",
+        "std_id": null,
+        "role": "治疗操作",
+        "conf": 0.8
+      }
+    ],
+    "relations": [
+      {
+        "head": "先天性肠旋转不良",
+        "pred": "推荐治疗",
+        "tail": "治疗/用药集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "4.手术内置物：无。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:80d6c9d0be4c0082"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-EE0F7D84-S037",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-EE0F7D84",
+      "title": "先天性肠旋转不良",
+      "version": "2019",
+      "section": "5.输血：必要时。",
+      "locator": "段落38",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "5.输血：必要时。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "5.输血：必要时。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:f704ced72b9b5d35"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-EE0F7D84-S038",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-EE0F7D84",
+      "title": "先天性肠旋转不良",
+      "version": "2019",
+      "section": "（九）术后住院恢复7～8天",
+      "locator": "段落39",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（九）术后住院恢复7～8天"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（九）术后住院恢复7～8天",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:7dd91d0ac53b5645"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-EE0F7D84-S039",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-EE0F7D84",
+      "title": "先天性肠旋转不良",
+      "version": "2019",
+      "section": "1.必须复查的检查项目：血常规、血生化（必要时）、尿常规、便常规（必要时）。",
+      "locator": "段落40",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "1.必须复查的检查项目：血常规、血生化（必要时）、尿常规、便常规（必要时）。"
+    },
+    "entities": [
+      {
+        "mention": "血常规",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "尿常规",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      }
+    ],
+    "relations": [
+      {
+        "head": "先天性肠旋转不良",
+        "pred": "需检查",
+        "tail": "检查项目集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "1.必须复查的检查项目：血常规、血生化（必要时）、尿常规、便常规（必要时）。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:304bdcbefab07b39"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.74,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-EE0F7D84-S040",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-EE0F7D84",
+      "title": "先天性肠旋转不良",
+      "version": "2019",
+      "section": "2.术后用药：抗菌药物的使用按照《抗菌药物临床应用指导原则》（卫医发〔2015〕43号）执行。",
+      "locator": "段落41",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "2.术后用药：抗菌药物的使用按照《抗菌药物临床应用指导原则》（卫医发〔2015〕43号）执行。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "2.术后用药：抗菌药物的使用按照《抗菌药物临床应用指导原则》（卫医发〔2015〕43号）执行。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:2ac87f5f65be279a"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-EE0F7D84-S041",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-EE0F7D84",
+      "title": "先天性肠旋转不良",
+      "version": "2019",
+      "section": "（十）出院标准",
+      "locator": "段落42",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（十）出院标准"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（十）出院标准",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:9b379c2a4e6cd8c8"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-EE0F7D84-S042",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-EE0F7D84",
+      "title": "先天性肠旋转不良",
+      "version": "2019",
+      "section": "1.伤口愈合好：局部无红肿、无皮下积液。",
+      "locator": "段落43",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "1.伤口愈合好：局部无红肿、无皮下积液。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "1.伤口愈合好：局部无红肿、无皮下积液。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:21609665e74e98ea"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-EE0F7D84-S043",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-EE0F7D84",
+      "title": "先天性肠旋转不良",
+      "version": "2019",
+      "section": "2.胃纳好，排便正常。",
+      "locator": "段落44",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "2.胃纳好，排便正常。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "2.胃纳好，排便正常。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:40351330d91f6661"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-EE0F7D84-S044",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-EE0F7D84",
+      "title": "先天性肠旋转不良",
+      "version": "2019",
+      "section": "3.没有需要处理的并发症。",
+      "locator": "段落45",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "3.没有需要处理的并发症。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "3.没有需要处理的并发症。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:a564e39a8b269f69"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-EE0F7D84-S045",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-EE0F7D84",
+      "title": "先天性肠旋转不良",
+      "version": "2019",
+      "section": "（十一）变异及原因分析",
+      "locator": "段落46",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（十一）变异及原因分析"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（十一）变异及原因分析",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:1bb680a537f58388"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-EE0F7D84-S046",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-EE0F7D84",
+      "title": "先天性肠旋转不良",
+      "version": "2019",
+      "section": "1.有影响手术的合并症，需要进行相关的诊断和治疗。",
+      "locator": "段落47",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "1.有影响手术的合并症，需要进行相关的诊断和治疗。"
+    },
+    "entities": [
+      {
+        "mention": "手术",
+        "type": "Operation",
+        "std_id": null,
+        "role": "治疗操作",
+        "conf": 0.8
+      }
+    ],
+    "relations": [
+      {
+        "head": "先天性肠旋转不良",
+        "pred": "推荐治疗",
+        "tail": "治疗/用药集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "1.有影响手术的合并症，需要进行相关的诊断和治疗。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:fff90764ac2210bb"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-EE0F7D84-S047",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-EE0F7D84",
+      "title": "先天性肠旋转不良",
+      "version": "2019",
+      "section": "2.存在其他系统的先天畸形，不能耐受手术的患儿，转入相应的路径治疗。",
+      "locator": "段落48",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "2.存在其他系统的先天畸形，不能耐受手术的患儿，转入相应的路径治疗。"
+    },
+    "entities": [
+      {
+        "mention": "手术",
+        "type": "Operation",
+        "std_id": null,
+        "role": "治疗操作",
+        "conf": 0.8
+      }
+    ],
+    "relations": [
+      {
+        "head": "先天性肠旋转不良",
+        "pred": "推荐治疗",
+        "tail": "治疗/用药集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "2.存在其他系统的先天畸形，不能耐受手术的患儿，转入相应的路径治疗。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:af47502d7529351c"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-EE0F7D84-S048",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-EE0F7D84",
+      "title": "先天性肠旋转不良",
+      "version": "2019",
+      "section": "二、先天性肠旋转不良临床治疗路径",
+      "locator": "段落52",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "二、先天性肠旋转不良临床治疗路径"
+    },
+    "entities": [
+      {
+        "mention": "先天性肠旋转不良",
+        "type": "Disease",
+        "std_id": null,
+        "role": "第一诊断",
+        "conf": 0.95
+      }
+    ],
+    "relations": [],
+    "provenance": {
+      "quote": "二、先天性肠旋转不良临床治疗路径",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:f151f9c1830896b9"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-EE0F7D84-S049",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-EE0F7D84",
+      "title": "先天性肠旋转不良",
+      "version": "2019",
+      "section": "二、先天性肠旋转不良临床治疗路径",
+      "locator": "段落53",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "适用对象：第一诊断为先天性肠旋转不良（ICD-10：Q43.301）"
+    },
+    "entities": [
+      {
+        "mention": "先天性肠旋转不良",
+        "type": "Disease",
+        "std_id": "ICD-10:Q43.301",
+        "role": "第一诊断",
+        "conf": 0.95
+      },
+      {
+        "mention": "Q43.301",
+        "type": "Code",
+        "std_id": "ICD-10:Q43.301",
+        "role": "标准编码",
+        "conf": 0.99
+      }
+    ],
+    "relations": [
+      {
+        "head": "先天性肠旋转不良",
+        "pred": "对应标准编码",
+        "tail": "ICD-10:Q43.301",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "适用对象：第一诊断为先天性肠旋转不良（ICD-10：Q43.301）",
+      "page": null,
+      "standard_ref": [
+        "ICD-10:Q43.301"
+      ],
+      "source_hash": "sha256:1c709d12e9a8bf8e"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.79,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-EE0F7D84-S050",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-EE0F7D84",
+      "title": "先天性肠旋转不良",
+      "version": "2019",
+      "section": "二、先天性肠旋转不良临床治疗路径",
+      "locator": "段落54",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "行拉德手术（ICD-9-CM-3：54.9501）"
+    },
+    "entities": [
+      {
+        "mention": "54.9501",
+        "type": "Code",
+        "std_id": "ICD-9-CM-3:54.9501",
+        "role": "手术操作编码",
+        "conf": 0.99
+      },
+      {
+        "mention": "手术",
+        "type": "Operation",
+        "std_id": null,
+        "role": "治疗操作",
+        "conf": 0.8
+      }
+    ],
+    "relations": [
+      {
+        "head": "先天性肠旋转不良",
+        "pred": "推荐治疗",
+        "tail": "治疗/用药集合",
+        "evidence_based": true
+      },
+      {
+        "head": "先天性肠旋转不良",
+        "pred": "对应标准编码",
+        "tail": "ICD-9-CM-3:54.9501",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "行拉德手术（ICD-9-CM-3：54.9501）",
+      "page": null,
+      "standard_ref": [
+        "ICD-9-CM-3:54.9501"
+      ],
+      "source_hash": "sha256:87662a89384b4070"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.79,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-EE0F7D84-S051",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-EE0F7D84",
+      "title": "先天性肠旋转不良",
+      "version": "2019",
+      "section": "二、先天性肠旋转不良临床治疗路径",
+      "locator": "段落55",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "患者姓名：          性别：    年龄：      门诊号：       住院号："
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "患者姓名：          性别：    年龄：      门诊号：       住院号：",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:3d68fb81553016ac"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-EE0F7D84-S052",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-EE0F7D84",
+      "title": "先天性肠旋转不良",
+      "version": "2019",
+      "section": "二、先天性肠旋转不良临床治疗路径",
+      "locator": "段落56",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "住院日期：____年____月____日，出院日期：____年____月____日,  标准住院日：10天"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "住院日期：____年____月____日，出院日期：____年____月____日,  标准住院日：10天",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:1e0ce57db6268aeb"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-EE0F7D84-S053",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-EE0F7D84",
+      "title": "先天性肠旋转不良",
+      "version": "2019",
+      "section": "路径表单1",
+      "locator": "表1 行2（表头: 日期 | 住院第1天 | 住院第2天 （手术日））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "主 要 诊 疗 工 作 | 询问病史与体格检查 完成首次病程录和大病历 开出常规检查、化验单 上级医师查房 完成上级医师查房记录 完成腹部平片(正侧位) 完成上消化道造影或钡灌肠造影（必要时） 多普勒超声检查 维持水电解质平衡 确定诊断和手术时间 患儿家长签署相关医疗文书 向患儿家长交代手术前注意事项 | 手术(拉德手术) 术者完成手术记录 完成手术日病程记录 上级医师查房 向患儿家长交代病情"
+    },
+    "entities": [
+      {
+        "mention": "超声",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "完成腹部平",
+        "type": "Drug",
+        "std_id": null,
+        "role": "用药",
+        "conf": 0.75
+      },
+      {
+        "mention": "手术",
+        "type": "Operation",
+        "std_id": null,
+        "role": "治疗操作",
+        "conf": 0.8
+      }
+    ],
+    "relations": [
+      {
+        "head": "先天性肠旋转不良",
+        "pred": "需检查",
+        "tail": "检查项目集合",
+        "evidence_based": true
+      },
+      {
+        "head": "先天性肠旋转不良",
+        "pred": "推荐治疗",
+        "tail": "治疗/用药集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "主 要 诊 疗 工 作 | 询问病史与体格检查 完成首次病程录和大病历 开出常规检查、化验单 上级医师查房 完成上级医师查房记录 完成腹部平片(正侧位) 完成上消化道造影或钡灌肠造影（必要时） 多普勒超声检查 维持水电解质平衡 确定诊断和手术时间 患儿家长签署相关医疗文书 向患儿家长交代手术前注意事项 | 手术(拉德手术) 术者完成手术记录 完成手术日病程记录 上级医师查房 向患儿家长交代病情",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:e92a336f0dec70d1"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.76,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-EE0F7D84-S054",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-EE0F7D84",
+      "title": "先天性肠旋转不良",
+      "version": "2019",
+      "section": "路径表单1",
+      "locator": "表1 行3（表头: 日期 | 住院第1天 | 住院第2天 （手术日））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "重 点 医 嘱 | 长期医嘱： 一级护理 禁食 胃肠减压 临时医嘱： 血常规+CRP、血型、尿常规、便常规+隐血试验、肝功能、肾功能 凝血常规、输血前常规 血电解质、血气分析 感染性疾病筛查 心电图、X线胸片(正位)，超声心动（必要时） 用血申请书 腹部平片(正侧位) 上消化道造影（或钡剂灌肠造影）（必要时） 肠系膜血管多普勒超声 行拉德手术 | 长期医嘱： 一级护理 禁食 胃肠减压 心电、经皮氧监护 头罩吸氧（4小时） 急查血常规、血气分析、血电解质（必要时） 补充液体和电解质 行拉德手术 抗菌药物：二代头孢(术前30分钟用)"
+    },
+    "entities": [
+      {
+        "mention": "超声",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "血常规",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "尿常规",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "肝功能",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "肾功能",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "心电图",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "胸片",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "线胸",
+        "type": "Drug",
+        "std_id": null,
+        "role": "用药",
+        "conf": 0.75
+      },
+      {
+        "mention": "腹部平",
+        "type": "Drug",
+        "std_id": null,
+        "role": "用药",
+        "conf": 0.75
+      },
+      {
+        "mention": "手术",
+        "type": "Operation",
+        "std_id": null,
+        "role": "治疗操作",
+        "conf": 0.8
+      }
+    ],
+    "relations": [
+      {
+        "head": "先天性肠旋转不良",
+        "pred": "需检查",
+        "tail": "检查项目集合",
+        "evidence_based": true
+      },
+      {
+        "head": "先天性肠旋转不良",
+        "pred": "推荐治疗",
+        "tail": "治疗/用药集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "重 点 医 嘱 | 长期医嘱： 一级护理 禁食 胃肠减压 临时医嘱： 血常规+CRP、血型、尿常规、便常规+隐血试验、肝功能、肾功能 凝血常规、输血前常规 血电解质、血气分析 感染性疾病筛查 心电图、X线胸片(正位)，超声心动（必要时） 用血申请书 腹部平片(正侧位) 上消化道造影（或钡剂灌肠造影）（必要时） 肠系膜血管多普勒超声 行拉德手术 | 长期医嘱： 一级护理 禁食 胃肠减压 心电、经皮氧监护 头罩吸氧（4小时） 急查血常规、血气分析、血电解质（必要时） 补充液体和电解质 行拉德手术 抗菌药物：二代头孢(术前30分钟用)",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:817f6c8aa0e6e8f0"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.9,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-EE0F7D84-S055",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-EE0F7D84",
+      "title": "先天性肠旋转不良",
+      "version": "2019",
+      "section": "路径表单1",
+      "locator": "表1 行4（表头: 日期 | 住院第1天 | 住院第2天 （手术日））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "主要护理工作 | 介绍病房环境、设施和设备 入院护理评估 护理计划 静脉采血 指导患儿家长带患儿到相关科室进行心电图、胸片等检查 | 随时观察患儿情况 手术后生活护理 夜间巡视"
+    },
+    "entities": [
+      {
+        "mention": "心电图",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "胸片",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "手术",
+        "type": "Operation",
+        "std_id": null,
+        "role": "治疗操作",
+        "conf": 0.8
+      }
+    ],
+    "relations": [
+      {
+        "head": "先天性肠旋转不良",
+        "pred": "需检查",
+        "tail": "检查项目集合",
+        "evidence_based": true
+      },
+      {
+        "head": "先天性肠旋转不良",
+        "pred": "推荐治疗",
+        "tail": "治疗/用药集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "主要护理工作 | 介绍病房环境、设施和设备 入院护理评估 护理计划 静脉采血 指导患儿家长带患儿到相关科室进行心电图、胸片等检查 | 随时观察患儿情况 手术后生活护理 夜间巡视",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:2d950b729f968c8c"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.76,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-EE0F7D84-S056",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-EE0F7D84",
+      "title": "先天性肠旋转不良",
+      "version": "2019",
+      "section": "路径表单1",
+      "locator": "表1 行5（表头: 日期 | 住院第1天 | 住院第2天 （手术日））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "病情变异记录 | 无  有，原因： 1. 2. | 无  有，原因： 1. 2."
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "病情变异记录 | 无  有，原因： 1. 2. | 无  有，原因： 1. 2.",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:70307fe175ab35e2"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-EE0F7D84-S057",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-EE0F7D84",
+      "title": "先天性肠旋转不良",
+      "version": "2019",
+      "section": "路径表单1",
+      "locator": "表1 行6（表头: 日期 | 住院第1天 | 住院第2天 （手术日））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "护士签名 |  | "
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "护士签名 |  | ",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:75920570d87e8006"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-EE0F7D84-S058",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-EE0F7D84",
+      "title": "先天性肠旋转不良",
+      "version": "2019",
+      "section": "路径表单1",
+      "locator": "表1 行7（表头: 日期 | 住院第1天 | 住院第2天 （手术日））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "医师签名 |  | "
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "医师签名 |  | ",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:907610c8130e3760"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-EE0F7D84-S059",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-EE0F7D84",
+      "title": "先天性肠旋转不良",
+      "version": "2019",
+      "section": "路径表单2",
+      "locator": "表2 行2（表头: 日期 | 住院第3天 （术后第1天） | 住院第4天 （术后第2天） | 住院第5天 （术后第3天））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "主 要 诊 疗 工 作 | 上级医师查房，对手术及切口进行评估 完成日常病程记录 确认胃肠减压引流液性质及肠蠕动恢复情况 评估营养状况，应用肠外营养 向家长交代病情 | 上级医师查房，对手术及切口进行评估 完成日常病程记录 确认胃肠减压引流液性质及肠蠕动恢复情况 向家长交代病情 | 上级医师查房，确认是否可停心电监护 完成日常病程记录 确认胃肠减压引流液性质及肠蠕动恢复情况 向家长交代病情"
+    },
+    "entities": [
+      {
+        "mention": "手术",
+        "type": "Operation",
+        "std_id": null,
+        "role": "治疗操作",
+        "conf": 0.8
+      }
+    ],
+    "relations": [
+      {
+        "head": "先天性肠旋转不良",
+        "pred": "推荐治疗",
+        "tail": "治疗/用药集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "主 要 诊 疗 工 作 | 上级医师查房，对手术及切口进行评估 完成日常病程记录 确认胃肠减压引流液性质及肠蠕动恢复情况 评估营养状况，应用肠外营养 向家长交代病情 | 上级医师查房，对手术及切口进行评估 完成日常病程记录 确认胃肠减压引流液性质及肠蠕动恢复情况 向家长交代病情 | 上级医师查房，确认是否可停心电监护 完成日常病程记录 确认胃肠减压引流液性质及肠蠕动恢复情况 向家长交代病情",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:c23ad3cfac767f16"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-EE0F7D84-S060",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-EE0F7D84",
+      "title": "先天性肠旋转不良",
+      "version": "2019",
+      "section": "路径表单2",
+      "locator": "表2 行3（表头: 日期 | 住院第3天 （术后第1天） | 住院第4天 （术后第2天） | 住院第5天 （术后第3天））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "重 点 医 嘱 | 长期医嘱： 一级护理 禁食、胃肠减压 心电、血压、血氧饱和度监护 抗菌药物：二代头孢等 临时医嘱： 补充液体和电解质 肠外营养全合一制剂（必要时） | 长期医嘱： 一级护理 禁食、胃肠减压 心电、血压、血氧饱和度监护 补充液体和电解质，必要时肠外营养全合一制剂 临时医嘱： 乳酸林格液补充胃肠减压丧失液量（必要时） | 长期医嘱： 二级护理 禁食、胃肠减压 补充液体和电解质，必要时肠外营养全合一制剂 临时医嘱： 乳酸林格氏液补充胃肠减压丧失液量（必要时） 伤口换敷料"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "重 点 医 嘱 | 长期医嘱： 一级护理 禁食、胃肠减压 心电、血压、血氧饱和度监护 抗菌药物：二代头孢等 临时医嘱： 补充液体和电解质 肠外营养全合一制剂（必要时） | 长期医嘱： 一级护理 禁食、胃肠减压 心电、血压、血氧饱和度监护 补充液体和电解质，必要时肠外营养全合一制剂 临时医嘱： 乳酸林格液补充胃肠减压丧失液量（必要时） | 长期医嘱： 二级护理 禁食、胃肠减压 补充液体和电解质，必要时肠外营养全合一制剂 临时医嘱： 乳酸林格氏液补充胃肠减压丧失液量（必要时） 伤口换敷料",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:7c1b5cf24e4d3a7c"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-EE0F7D84-S061",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-EE0F7D84",
+      "title": "先天性肠旋转不良",
+      "version": "2019",
+      "section": "路径表单2",
+      "locator": "表2 行4（表头: 日期 | 住院第3天 （术后第1天） | 住院第4天 （术后第2天） | 住院第5天 （术后第3天））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "主要护理工作 | 随时观察患儿情况 手术后生活护理 夜间巡视 | 随时观察患儿情况 手术后生活护理 夜间巡视 | 随时观察患儿情况 手术后生活护理 夜间巡视"
+    },
+    "entities": [
+      {
+        "mention": "手术",
+        "type": "Operation",
+        "std_id": null,
+        "role": "治疗操作",
+        "conf": 0.8
+      }
+    ],
+    "relations": [
+      {
+        "head": "先天性肠旋转不良",
+        "pred": "推荐治疗",
+        "tail": "治疗/用药集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "主要护理工作 | 随时观察患儿情况 手术后生活护理 夜间巡视 | 随时观察患儿情况 手术后生活护理 夜间巡视 | 随时观察患儿情况 手术后生活护理 夜间巡视",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:ca8c0f38c2148a9c"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-EE0F7D84-S062",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-EE0F7D84",
+      "title": "先天性肠旋转不良",
+      "version": "2019",
+      "section": "路径表单2",
+      "locator": "表2 行5（表头: 日期 | 住院第3天 （术后第1天） | 住院第4天 （术后第2天） | 住院第5天 （术后第3天））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "病情变异记录 | □无  □有，原因： 1. 2. | □无  □有，原因： 1. 2. | □无  □有，原因： 1. 2."
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "病情变异记录 | □无  □有，原因： 1. 2. | □无  □有，原因： 1. 2. | □无  □有，原因： 1. 2.",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:ed2ebe590c663f78"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-EE0F7D84-S063",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-EE0F7D84",
+      "title": "先天性肠旋转不良",
+      "version": "2019",
+      "section": "路径表单2",
+      "locator": "表2 行6（表头: 日期 | 住院第3天 （术后第1天） | 住院第4天 （术后第2天） | 住院第5天 （术后第3天））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "护士签名 |  |  | "
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "护士签名 |  |  | ",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:a015e53e0beacbb4"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-EE0F7D84-S064",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-EE0F7D84",
+      "title": "先天性肠旋转不良",
+      "version": "2019",
+      "section": "路径表单2",
+      "locator": "表2 行7（表头: 日期 | 住院第3天 （术后第1天） | 住院第4天 （术后第2天） | 住院第5天 （术后第3天））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "医师签名 |  |  | "
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "医师签名 |  |  | ",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:58409fa7e64df130"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-EE0F7D84-S065",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-EE0F7D84",
+      "title": "先天性肠旋转不良",
+      "version": "2019",
+      "section": "路径表单3",
+      "locator": "表3 行2（表头: 日期 | 住院第6天 （术后第4天） | 住院第7天 （术后第5天））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "主 要 诊 疗 工 作 | 上级医师查房，对手术及切口进行评估 完成日常病程记录 确认胃肠减压引流液性质及肠蠕动恢复情况，允许时可停用胃肠减压 向患儿家长交代病情 | 上级医师查房 完成日常病程记录 确认肠蠕动恢复情况，允许时可予半流质饮食 向患儿家长交代病情"
+    },
+    "entities": [
+      {
+        "mention": "手术",
+        "type": "Operation",
+        "std_id": null,
+        "role": "治疗操作",
+        "conf": 0.8
+      }
+    ],
+    "relations": [
+      {
+        "head": "先天性肠旋转不良",
+        "pred": "推荐治疗",
+        "tail": "治疗/用药集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "主 要 诊 疗 工 作 | 上级医师查房，对手术及切口进行评估 完成日常病程记录 确认胃肠减压引流液性质及肠蠕动恢复情况，允许时可停用胃肠减压 向患儿家长交代病情 | 上级医师查房 完成日常病程记录 确认肠蠕动恢复情况，允许时可予半流质饮食 向患儿家长交代病情",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:96e823ebf37fad6b"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-EE0F7D84-S066",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-EE0F7D84",
+      "title": "先天性肠旋转不良",
+      "version": "2019",
+      "section": "路径表单3",
+      "locator": "表3 行3（表头: 日期 | 住院第6天 （术后第4天） | 住院第7天 （术后第5天））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "重 点 医 嘱 | 长期医嘱： 二级护理 少量饮水，母乳或婴奶（情况允许） 补充液体和电解质，必要时肠外营养全合一制剂 临时医嘱： 乳酸林格氏液补充胃肠减压丧失液量（必要时） | 长期医嘱： 二级护理 母乳或婴奶 酌情补液"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "重 点 医 嘱 | 长期医嘱： 二级护理 少量饮水，母乳或婴奶（情况允许） 补充液体和电解质，必要时肠外营养全合一制剂 临时医嘱： 乳酸林格氏液补充胃肠减压丧失液量（必要时） | 长期医嘱： 二级护理 母乳或婴奶 酌情补液",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:226da44f10fd0ed3"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-EE0F7D84-S067",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-EE0F7D84",
+      "title": "先天性肠旋转不良",
+      "version": "2019",
+      "section": "路径表单3",
+      "locator": "表3 行4（表头: 日期 | 住院第6天 （术后第4天） | 住院第7天 （术后第5天））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "主要护理 工作 | 随时观察患儿情况 手术后生活护理 夜间巡视 | 随时观察患儿情况 手术后生活护理 夜间巡视"
+    },
+    "entities": [
+      {
+        "mention": "手术",
+        "type": "Operation",
+        "std_id": null,
+        "role": "治疗操作",
+        "conf": 0.8
+      }
+    ],
+    "relations": [
+      {
+        "head": "先天性肠旋转不良",
+        "pred": "推荐治疗",
+        "tail": "治疗/用药集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "主要护理 工作 | 随时观察患儿情况 手术后生活护理 夜间巡视 | 随时观察患儿情况 手术后生活护理 夜间巡视",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:0787c8c3da7bbfc5"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-EE0F7D84-S068",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-EE0F7D84",
+      "title": "先天性肠旋转不良",
+      "version": "2019",
+      "section": "路径表单3",
+      "locator": "表3 行5（表头: 日期 | 住院第6天 （术后第4天） | 住院第7天 （术后第5天））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "病情变异记录 | □无  □有，原因： 1. 2. | □无  □有，原因： 1. 2."
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "病情变异记录 | □无  □有，原因： 1. 2. | □无  □有，原因： 1. 2.",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:e9fa88b308676d35"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-EE0F7D84-S069",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-EE0F7D84",
+      "title": "先天性肠旋转不良",
+      "version": "2019",
+      "section": "路径表单3",
+      "locator": "表3 行6（表头: 日期 | 住院第6天 （术后第4天） | 住院第7天 （术后第5天））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "护士签名 |  | "
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "护士签名 |  | ",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:75920570d87e8006"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-EE0F7D84-S070",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-EE0F7D84",
+      "title": "先天性肠旋转不良",
+      "version": "2019",
+      "section": "路径表单3",
+      "locator": "表3 行7（表头: 日期 | 住院第6天 （术后第4天） | 住院第7天 （术后第5天））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "医师签名 |  | "
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "医师签名 |  | ",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:907610c8130e3760"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-EE0F7D84-S071",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-EE0F7D84",
+      "title": "先天性肠旋转不良",
+      "version": "2019",
+      "section": "路径表单4",
+      "locator": "表4 行2（表头: 日期 | 住院第8天 （术后第6天） | 住院第9天 （术后第7天） | 第10天 （术后第8天，出院日））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "主 要 诊 疗 工 作 | 上级医师查房 完成日常病程记录 确认肠蠕动恢复情况，允许时可予全量饮食 复查血尿便常规，了解术后感染情况 向患儿家长交代病情 | 上级医师查房 完成日常病程记录 了解所有化验报告 确认肠蠕动恢复情况，确认奶量完成情况 确认伤口恢复情况，酌情拆线 决定患儿是否可以出院 如果可以出院： 完成“出院小结”、病史首页 通知患儿家长明天出院 向患儿家长交代出院的注意事项，预约复诊日期 | 如果该患儿可以出院： 向患儿家长交代出院的注意事项，预约复诊日期 将出院小结交于患儿家长 如果该患儿需继续住院： 上级医师查房，确定进食及排便情况，作相应处理 完成日常病程记录"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "主 要 诊 疗 工 作 | 上级医师查房 完成日常病程记录 确认肠蠕动恢复情况，允许时可予全量饮食 复查血尿便常规，了解术后感染情况 向患儿家长交代病情 | 上级医师查房 完成日常病程记录 了解所有化验报告 确认肠蠕动恢复情况，确认奶量完成情况 确认伤口恢复情况，酌情拆线 决定患儿是否可以出院 如果可以出院： 完成“出院小结”、病史首页 通知患儿家长明天出院 向患儿家长交代出院的注意事项，预约复诊日期 | 如果该患儿可以出院： 向患儿家长交代出院的注意事项，预约复诊日期 将出院小结交于患儿家长 如果该患儿需继续住院： 上级医师查房，确定进食及排便情况，作相应处理 完成日常病程记录",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:2d2e62ab1360b154"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-EE0F7D84-S072",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-EE0F7D84",
+      "title": "先天性肠旋转不良",
+      "version": "2019",
+      "section": "路径表单4",
+      "locator": "表4 行3（表头: 日期 | 住院第8天 （术后第6天） | 住院第9天 （术后第7天） | 第10天 （术后第8天，出院日））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "重 点 医 嘱 | 长期医嘱： 二级护理 母乳或婴奶 | 长期医嘱： 二级护理 母乳或婴奶 临时医嘱： 明日出院 | 出院医嘱： 定期复查 在院医嘱： 二级护理 母乳或婴奶"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "重 点 医 嘱 | 长期医嘱： 二级护理 母乳或婴奶 | 长期医嘱： 二级护理 母乳或婴奶 临时医嘱： 明日出院 | 出院医嘱： 定期复查 在院医嘱： 二级护理 母乳或婴奶",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:6f1765e17b6da661"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-EE0F7D84-S073",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-EE0F7D84",
+      "title": "先天性肠旋转不良",
+      "version": "2019",
+      "section": "路径表单4",
+      "locator": "表4 行4（表头: 日期 | 住院第8天 （术后第6天） | 住院第9天 （术后第7天） | 第10天 （术后第8天，出院日））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "主要护理 工作 | 随时观察患儿情况 手术后生活护理 夜间巡视 | 随时观察患儿情况 手术后生活护理 夜间巡视 | 如果该患儿可以出院： 帮助办理出院手续 将出院小结交给患儿家长 如果该患儿需继续住院： 随时观察患儿情况 手术后生活护理 夜间巡视"
+    },
+    "entities": [
+      {
+        "mention": "手术",
+        "type": "Operation",
+        "std_id": null,
+        "role": "治疗操作",
+        "conf": 0.8
+      }
+    ],
+    "relations": [
+      {
+        "head": "先天性肠旋转不良",
+        "pred": "推荐治疗",
+        "tail": "治疗/用药集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "主要护理 工作 | 随时观察患儿情况 手术后生活护理 夜间巡视 | 随时观察患儿情况 手术后生活护理 夜间巡视 | 如果该患儿可以出院： 帮助办理出院手续 将出院小结交给患儿家长 如果该患儿需继续住院： 随时观察患儿情况 手术后生活护理 夜间巡视",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:b7a79ab94294a122"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-EE0F7D84-S074",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-EE0F7D84",
+      "title": "先天性肠旋转不良",
+      "version": "2019",
+      "section": "路径表单4",
+      "locator": "表4 行5（表头: 日期 | 住院第8天 （术后第6天） | 住院第9天 （术后第7天） | 第10天 （术后第8天，出院日））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "病情变异记录 | □无  □有，原因： 1. 2. | □无  □有，原因： 1. 2. | □无  □有，原因： 1. 2."
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "病情变异记录 | □无  □有，原因： 1. 2. | □无  □有，原因： 1. 2. | □无  □有，原因： 1. 2.",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:ed2ebe590c663f78"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-EE0F7D84-S075",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-EE0F7D84",
+      "title": "先天性肠旋转不良",
+      "version": "2019",
+      "section": "路径表单4",
+      "locator": "表4 行6（表头: 日期 | 住院第8天 （术后第6天） | 住院第9天 （术后第7天） | 第10天 （术后第8天，出院日））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "护士签名 |  |  | "
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "护士签名 |  |  | ",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:a015e53e0beacbb4"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-EE0F7D84-S076",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-EE0F7D84",
+      "title": "先天性肠旋转不良",
+      "version": "2019",
+      "section": "路径表单4",
+      "locator": "表4 行7（表头: 日期 | 住院第8天 （术后第6天） | 住院第9天 （术后第7天） | 第10天 （术后第8天，出院日））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "医师签名 |  |  | "
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "医师签名 |  |  | ",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:58409fa7e64df130"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  }
+]

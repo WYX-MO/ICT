@@ -1,0 +1,2340 @@
+[
+  {
+    "asset_id": "CP-AE68B239-S001",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-AE68B239",
+      "title": "贲门失弛症内镜下气囊扩张术",
+      "version": "2019",
+      "section": "文档开头",
+      "locator": "段落1",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "贲门失弛症内镜下气囊扩张术临床路径"
+    },
+    "entities": [
+      {
+        "mention": "贲门失弛症内镜下气囊扩张术",
+        "type": "Disease",
+        "std_id": null,
+        "role": "第一诊断",
+        "conf": 0.95
+      }
+    ],
+    "relations": [],
+    "provenance": {
+      "quote": "贲门失弛症内镜下气囊扩张术临床路径",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:879c669993ddd3b8"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-AE68B239-S002",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-AE68B239",
+      "title": "贲门失弛症内镜下气囊扩张术",
+      "version": "2019",
+      "section": "文档开头",
+      "locator": "段落2",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（2019年版）"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（2019年版）",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:cfef7e8e7ea5a19b"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-AE68B239-S003",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-AE68B239",
+      "title": "贲门失弛症内镜下气囊扩张术",
+      "version": "2019",
+      "section": "一、贲门失弛症内镜下气囊扩张术临床路径标准住院流程",
+      "locator": "段落4",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "一、贲门失弛症内镜下气囊扩张术临床路径标准住院流程"
+    },
+    "entities": [
+      {
+        "mention": "贲门失弛症内镜下气囊扩张术",
+        "type": "Disease",
+        "std_id": null,
+        "role": "第一诊断",
+        "conf": 0.95
+      }
+    ],
+    "relations": [],
+    "provenance": {
+      "quote": "一、贲门失弛症内镜下气囊扩张术临床路径标准住院流程",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:23f0ff9f82b9b356"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-AE68B239-S004",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-AE68B239",
+      "title": "贲门失弛症内镜下气囊扩张术",
+      "version": "2019",
+      "section": "（一）适用对象",
+      "locator": "段落5",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（一）适用对象"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（一）适用对象",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:1fa4c1576625704d"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-AE68B239-S005",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-AE68B239",
+      "title": "贲门失弛症内镜下气囊扩张术",
+      "version": "2019",
+      "section": "（一）适用对象",
+      "locator": "段落6",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "第一诊断为贲门失弛症（ICD-10：K22.0）。"
+    },
+    "entities": [
+      {
+        "mention": "K22.0",
+        "type": "Code",
+        "std_id": "ICD-10:K22.0",
+        "role": "标准编码",
+        "conf": 0.99
+      }
+    ],
+    "relations": [
+      {
+        "head": "贲门失弛症内镜下气囊扩张术",
+        "pred": "对应标准编码",
+        "tail": "ICD-10:K22.0",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "第一诊断为贲门失弛症（ICD-10：K22.0）。",
+      "page": null,
+      "standard_ref": [
+        "ICD-10:K22.0"
+      ],
+      "source_hash": "sha256:ad7b63fa2e635e6b"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.77,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-AE68B239-S006",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-AE68B239",
+      "title": "贲门失弛症内镜下气囊扩张术",
+      "version": "2019",
+      "section": "（一）适用对象",
+      "locator": "段落7",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "行内镜下气囊扩张术（ICD-9-CM-3:42.92）。"
+    },
+    "entities": [
+      {
+        "mention": "42.92",
+        "type": "Code",
+        "std_id": "ICD-9-CM-3:42.92",
+        "role": "手术操作编码",
+        "conf": 0.99
+      }
+    ],
+    "relations": [
+      {
+        "head": "贲门失弛症内镜下气囊扩张术",
+        "pred": "对应标准编码",
+        "tail": "ICD-9-CM-3:42.92",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "行内镜下气囊扩张术（ICD-9-CM-3:42.92）。",
+      "page": null,
+      "standard_ref": [
+        "ICD-9-CM-3:42.92"
+      ],
+      "source_hash": "sha256:ead56441827cd04e"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.77,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-AE68B239-S007",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-AE68B239",
+      "title": "贲门失弛症内镜下气囊扩张术",
+      "version": "2019",
+      "section": "（二）诊断依据",
+      "locator": "段落8",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（二）诊断依据"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（二）诊断依据",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:db8c88524d1ecbff"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-AE68B239-S008",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-AE68B239",
+      "title": "贲门失弛症内镜下气囊扩张术",
+      "version": "2019",
+      "section": "（二）诊断依据",
+      "locator": "段落9",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "根据《临床诊疗指南·消化系统疾病分册》（中华医学会编著，人民卫生出版社，2007年，第2版）。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "根据《临床诊疗指南·消化系统疾病分册》（中华医学会编著，人民卫生出版社，2007年，第2版）。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:9068a135ef11d023"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-AE68B239-S009",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-AE68B239",
+      "title": "贲门失弛症内镜下气囊扩张术",
+      "version": "2019",
+      "section": "1.症状：吞咽困难，可伴有反食、胸痛、夜间呛咳、体质量减轻。病程长，病情反复，时轻时重。",
+      "locator": "段落10",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "1.症状：吞咽困难，可伴有反食、胸痛、夜间呛咳、体质量减轻。病程长，病情反复，时轻时重。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "1.症状：吞咽困难，可伴有反食、胸痛、夜间呛咳、体质量减轻。病程长，病情反复，时轻时重。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:8a163cd176dcf8f7"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-AE68B239-S010",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-AE68B239",
+      "title": "贲门失弛症内镜下气囊扩张术",
+      "version": "2019",
+      "section": "2.体征：可无特殊体征或有营养不良的体征。",
+      "locator": "段落11",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "2.体征：可无特殊体征或有营养不良的体征。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "2.体征：可无特殊体征或有营养不良的体征。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:4a89ebea6df042b2"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-AE68B239-S011",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-AE68B239",
+      "title": "贲门失弛症内镜下气囊扩张术",
+      "version": "2019",
+      "section": "3.辅助检查：食管造影或上消化道造影、食管压力测定等符合贲门失弛症，胃镜检查除外食管下段、贲门部其他病变。",
+      "locator": "段落12",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "3.辅助检查：食管造影或上消化道造影、食管压力测定等符合贲门失弛症，胃镜检查除外食管下段、贲门部其他病变。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "3.辅助检查：食管造影或上消化道造影、食管压力测定等符合贲门失弛症，胃镜检查除外食管下段、贲门部其他病变。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:2a4fe42e28e6fc27"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-AE68B239-S012",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-AE68B239",
+      "title": "贲门失弛症内镜下气囊扩张术",
+      "version": "2019",
+      "section": "（三）治疗方案的选择",
+      "locator": "段落13",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（三）治疗方案的选择"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（三）治疗方案的选择",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:9ee35b0b6b85048b"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-AE68B239-S013",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-AE68B239",
+      "title": "贲门失弛症内镜下气囊扩张术",
+      "version": "2019",
+      "section": "（三）治疗方案的选择",
+      "locator": "段落14",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "根据《临床诊疗指南·消化系统疾病分册》（中华医学会编著，人民卫生出版社，2007年，第2版）。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "根据《临床诊疗指南·消化系统疾病分册》（中华医学会编著，人民卫生出版社，2007年，第2版）。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:9068a135ef11d023"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-AE68B239-S014",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-AE68B239",
+      "title": "贲门失弛症内镜下气囊扩张术",
+      "version": "2019",
+      "section": "1.一般治疗：改变进食方式，包括流质饮食或半流质饮食、缓慢进食等。",
+      "locator": "段落15",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "1.一般治疗：改变进食方式，包括流质饮食或半流质饮食、缓慢进食等。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "1.一般治疗：改变进食方式，包括流质饮食或半流质饮食、缓慢进食等。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:b90d8ab34f41d27c"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-AE68B239-S015",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-AE68B239",
+      "title": "贲门失弛症内镜下气囊扩张术",
+      "version": "2019",
+      "section": "2.药物治疗：钙离子拮抗剂、硝酸盐制剂、营养治疗药物等。",
+      "locator": "段落16",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "2.药物治疗：钙离子拮抗剂、硝酸盐制剂、营养治疗药物等。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "2.药物治疗：钙离子拮抗剂、硝酸盐制剂、营养治疗药物等。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:9b323251e80d32c9"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-AE68B239-S016",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-AE68B239",
+      "title": "贲门失弛症内镜下气囊扩张术",
+      "version": "2019",
+      "section": "3.内镜下扩张或肉毒杆菌毒素局部注射。",
+      "locator": "段落17",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "3.内镜下扩张或肉毒杆菌毒素局部注射。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "3.内镜下扩张或肉毒杆菌毒素局部注射。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:b5f07e48220ce0ef"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-AE68B239-S017",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-AE68B239",
+      "title": "贲门失弛症内镜下气囊扩张术",
+      "version": "2019",
+      "section": "3.内镜下扩张或肉毒杆菌毒素局部注射。",
+      "locator": "段落18",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "4.病情影响生活质量或以上治疗无效者，可考虑经口内镜下肌切开术（peroral endoscopic myotomy, POEM）或外科手术治疗。"
+    },
+    "entities": [
+      {
+        "mention": "手术",
+        "type": "Operation",
+        "std_id": null,
+        "role": "治疗操作",
+        "conf": 0.8
+      }
+    ],
+    "relations": [
+      {
+        "head": "贲门失弛症内镜下气囊扩张术",
+        "pred": "推荐治疗",
+        "tail": "治疗/用药集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "4.病情影响生活质量或以上治疗无效者，可考虑经口内镜下肌切开术（peroral endoscopic myotomy, POEM）或外科手术治疗。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:7df2cf40174dbc50"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-AE68B239-S018",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-AE68B239",
+      "title": "贲门失弛症内镜下气囊扩张术",
+      "version": "2019",
+      "section": "（四）标准住院日为6～7天",
+      "locator": "段落19",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（四）标准住院日为6～7天"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（四）标准住院日为6～7天",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:93987ddcd70554a3"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-AE68B239-S019",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-AE68B239",
+      "title": "贲门失弛症内镜下气囊扩张术",
+      "version": "2019",
+      "section": "（五）进入路径标准",
+      "locator": "段落20",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（五）进入路径标准"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（五）进入路径标准",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:41b9c9c005d257f9"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-AE68B239-S020",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-AE68B239",
+      "title": "贲门失弛症内镜下气囊扩张术",
+      "version": "2019",
+      "section": "1.第一诊断必须符合ICD-10：K22.0贲门失弛症疾病编码。",
+      "locator": "段落21",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "1.第一诊断必须符合ICD-10：K22.0贲门失弛症疾病编码。"
+    },
+    "entities": [
+      {
+        "mention": "K22.0",
+        "type": "Code",
+        "std_id": "ICD-10:K22.0",
+        "role": "标准编码",
+        "conf": 0.99
+      }
+    ],
+    "relations": [
+      {
+        "head": "贲门失弛症内镜下气囊扩张术",
+        "pred": "对应标准编码",
+        "tail": "ICD-10:K22.0",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "1.第一诊断必须符合ICD-10：K22.0贲门失弛症疾病编码。",
+      "page": null,
+      "standard_ref": [
+        "ICD-10:K22.0"
+      ],
+      "source_hash": "sha256:9c258f842126c6fb"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.77,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-AE68B239-S021",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-AE68B239",
+      "title": "贲门失弛症内镜下气囊扩张术",
+      "version": "2019",
+      "section": "2.如患者同时具有其他疾病诊断，但住院期间不需要特殊处理，也不影响第一诊断临床路径流程的实施时，可以进入路径。",
+      "locator": "段落22",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "2.如患者同时具有其他疾病诊断，但住院期间不需要特殊处理，也不影响第一诊断临床路径流程的实施时，可以进入路径。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "2.如患者同时具有其他疾病诊断，但住院期间不需要特殊处理，也不影响第一诊断临床路径流程的实施时，可以进入路径。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:1bb2a6b93c8e671a"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-AE68B239-S022",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-AE68B239",
+      "title": "贲门失弛症内镜下气囊扩张术",
+      "version": "2019",
+      "section": "（六）住院期间检查项目",
+      "locator": "段落23",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（六）住院期间检查项目"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（六）住院期间检查项目",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:e0d36c7ab24b64c6"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-AE68B239-S023",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-AE68B239",
+      "title": "贲门失弛症内镜下气囊扩张术",
+      "version": "2019",
+      "section": "1.必需的检查项目",
+      "locator": "段落24",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "1.必需的检查项目"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "1.必需的检查项目",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:186e12928281bc36"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-AE68B239-S024",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-AE68B239",
+      "title": "贲门失弛症内镜下气囊扩张术",
+      "version": "2019",
+      "section": "1.必需的检查项目",
+      "locator": "段落25",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（1）血常规、尿常规、便常规+潜血。"
+    },
+    "entities": [
+      {
+        "mention": "血常规",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "尿常规",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      }
+    ],
+    "relations": [
+      {
+        "head": "贲门失弛症内镜下气囊扩张术",
+        "pred": "需检查",
+        "tail": "检查项目集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "（1）血常规、尿常规、便常规+潜血。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:e458140b983210de"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.74,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-AE68B239-S025",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-AE68B239",
+      "title": "贲门失弛症内镜下气囊扩张术",
+      "version": "2019",
+      "section": "1.必需的检查项目",
+      "locator": "段落26",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（2）血生化检查：肝功能、肾功能、电解质、血糖、凝血时间和活动度。"
+    },
+    "entities": [
+      {
+        "mention": "肝功能",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "肾功能",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      }
+    ],
+    "relations": [
+      {
+        "head": "贲门失弛症内镜下气囊扩张术",
+        "pred": "需检查",
+        "tail": "检查项目集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "（2）血生化检查：肝功能、肾功能、电解质、血糖、凝血时间和活动度。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:02c936dc922e995e"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.74,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-AE68B239-S026",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-AE68B239",
+      "title": "贲门失弛症内镜下气囊扩张术",
+      "version": "2019",
+      "section": "1.必需的检查项目",
+      "locator": "段落27",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（3）感染性疾病筛查（乙型肝炎、丙型肝炎、艾滋病、梅毒等）。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（3）感染性疾病筛查（乙型肝炎、丙型肝炎、艾滋病、梅毒等）。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:95d03f77f815b722"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-AE68B239-S027",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-AE68B239",
+      "title": "贲门失弛症内镜下气囊扩张术",
+      "version": "2019",
+      "section": "1.必需的检查项目",
+      "locator": "段落28",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（4）X线胸片、心电图、腹部超声检查。"
+    },
+    "entities": [
+      {
+        "mention": "超声",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "心电图",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "胸片",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "线胸",
+        "type": "Drug",
+        "std_id": null,
+        "role": "用药",
+        "conf": 0.75
+      }
+    ],
+    "relations": [
+      {
+        "head": "贲门失弛症内镜下气囊扩张术",
+        "pred": "需检查",
+        "tail": "检查项目集合",
+        "evidence_based": true
+      },
+      {
+        "head": "贲门失弛症内镜下气囊扩张术",
+        "pred": "推荐治疗",
+        "tail": "治疗/用药集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "（4）X线胸片、心电图、腹部超声检查。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:fc3dc645657d4a2d"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.78,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-AE68B239-S028",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-AE68B239",
+      "title": "贲门失弛症内镜下气囊扩张术",
+      "version": "2019",
+      "section": "1.必需的检查项目",
+      "locator": "段落29",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（5）食管造影或上消化道造影、食管压力测定、胃镜检查。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（5）食管造影或上消化道造影、食管压力测定、胃镜检查。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:01b6157373ff5c41"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-AE68B239-S029",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-AE68B239",
+      "title": "贲门失弛症内镜下气囊扩张术",
+      "version": "2019",
+      "section": "1.必需的检查项目",
+      "locator": "段落30",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（6）营养筛查与评估：入院后24小时内完成。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（6）营养筛查与评估：入院后24小时内完成。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:c5b70bcbf1baca04"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-AE68B239-S030",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-AE68B239",
+      "title": "贲门失弛症内镜下气囊扩张术",
+      "version": "2019",
+      "section": "2.根据患者病情可选择的检查项目",
+      "locator": "段落31",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "2.根据患者病情可选择的检查项目"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "2.根据患者病情可选择的检查项目",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:644b99377a3b2477"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-AE68B239-S031",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-AE68B239",
+      "title": "贲门失弛症内镜下气囊扩张术",
+      "version": "2019",
+      "section": "2.根据患者病情可选择的检查项目",
+      "locator": "段落32",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（1）胃镜检查时如遇可疑病变，应作活检送病理学检查，以除外食管下段、贲门部其他病变，特别是恶性病变。"
+    },
+    "entities": [
+      {
+        "mention": "病理",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      }
+    ],
+    "relations": [
+      {
+        "head": "贲门失弛症内镜下气囊扩张术",
+        "pred": "需检查",
+        "tail": "检查项目集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "（1）胃镜检查时如遇可疑病变，应作活检送病理学检查，以除外食管下段、贲门部其他病变，特别是恶性病变。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:b54ae90d380480c6"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-AE68B239-S032",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-AE68B239",
+      "title": "贲门失弛症内镜下气囊扩张术",
+      "version": "2019",
+      "section": "2.根据患者病情可选择的检查项目",
+      "locator": "段落33",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（2）胸腹CT。"
+    },
+    "entities": [
+      {
+        "mention": "CT",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      }
+    ],
+    "relations": [
+      {
+        "head": "贲门失弛症内镜下气囊扩张术",
+        "pred": "需检查",
+        "tail": "检查项目集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "（2）胸腹CT。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:37b30d398f46f758"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-AE68B239-S033",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-AE68B239",
+      "title": "贲门失弛症内镜下气囊扩张术",
+      "version": "2019",
+      "section": "2.根据患者病情可选择的检查项目",
+      "locator": "段落34",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "以上检查可在住院前完成，也可在住院后进行。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "以上检查可在住院前完成，也可在住院后进行。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:0e8178e99bfb09e5"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-AE68B239-S034",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-AE68B239",
+      "title": "贲门失弛症内镜下气囊扩张术",
+      "version": "2019",
+      "section": "（七）治疗方案和药物选择",
+      "locator": "段落35",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（七）治疗方案和药物选择"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（七）治疗方案和药物选择",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:bdf3bba66b4cb5a1"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-AE68B239-S035",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-AE68B239",
+      "title": "贲门失弛症内镜下气囊扩张术",
+      "version": "2019",
+      "section": "1.术前需纠正电解质紊乱，维持酸碱平衡。",
+      "locator": "段落36",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "1.术前需纠正电解质紊乱，维持酸碱平衡。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "1.术前需纠正电解质紊乱，维持酸碱平衡。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:2b03dd70a76d3994"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-AE68B239-S036",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-AE68B239",
+      "title": "贲门失弛症内镜下气囊扩张术",
+      "version": "2019",
+      "section": "1.术前需纠正电解质紊乱，维持酸碱平衡。",
+      "locator": "段落37",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "2.术前内镜显示合并食管炎患者给予抑酸剂（质子泵抑制剂/H2受体拮抗剂）及黏膜保护剂，修复食管黏膜，减低术后穿孔、出血和感染风险。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "2.术前内镜显示合并食管炎患者给予抑酸剂（质子泵抑制剂/H2受体拮抗剂）及黏膜保护剂，修复食管黏膜，减低术后穿孔、出血和感染风险。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:c21edf026f4ef21a"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-AE68B239-S037",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-AE68B239",
+      "title": "贲门失弛症内镜下气囊扩张术",
+      "version": "2019",
+      "section": "3.术后给予抑酸剂（质子泵抑制剂/H2受体拮抗剂）及黏膜保护剂（必要时）。",
+      "locator": "段落38",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "3.术后给予抑酸剂（质子泵抑制剂/H2受体拮抗剂）及黏膜保护剂（必要时）。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "3.术后给予抑酸剂（质子泵抑制剂/H2受体拮抗剂）及黏膜保护剂（必要时）。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:a528b447bcbbec3f"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-AE68B239-S038",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-AE68B239",
+      "title": "贲门失弛症内镜下气囊扩张术",
+      "version": "2019",
+      "section": "4.术后给予抗菌药物（必要时）。",
+      "locator": "段落39",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "4.术后给予抗菌药物（必要时）。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "4.术后给予抗菌药物（必要时）。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:a855d8f687d1b52a"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-AE68B239-S039",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-AE68B239",
+      "title": "贲门失弛症内镜下气囊扩张术",
+      "version": "2019",
+      "section": "4.术后给予抗菌药物（必要时）。",
+      "locator": "段落40",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "5.营养治疗药物：有营养风险或营养不良的患者，入院24～48小时尽早启动肠内营养。肠内营养不能达到目标量60%时，可选全合一的方式实施肠外营养。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "5.营养治疗药物：有营养风险或营养不良的患者，入院24～48小时尽早启动肠内营养。肠内营养不能达到目标量60%时，可选全合一的方式实施肠外营养。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:bb787aaea92f06ad"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-AE68B239-S040",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-AE68B239",
+      "title": "贲门失弛症内镜下气囊扩张术",
+      "version": "2019",
+      "section": "（八）出院标准",
+      "locator": "段落41",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（八）出院标准"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（八）出院标准",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:9021c47a7764f0bd"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-AE68B239-S041",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-AE68B239",
+      "title": "贲门失弛症内镜下气囊扩张术",
+      "version": "2019",
+      "section": "1.诊断已明确。",
+      "locator": "段落42",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "1.诊断已明确。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "1.诊断已明确。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:d96c24172052e33a"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-AE68B239-S042",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-AE68B239",
+      "title": "贲门失弛症内镜下气囊扩张术",
+      "version": "2019",
+      "section": "2.治疗后症状减轻，营养摄入状况改善或营养状态稳定。",
+      "locator": "段落43",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "2.治疗后症状减轻，营养摄入状况改善或营养状态稳定。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "2.治疗后症状减轻，营养摄入状况改善或营养状态稳定。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:908c3d40a82d737d"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-AE68B239-S043",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-AE68B239",
+      "title": "贲门失弛症内镜下气囊扩张术",
+      "version": "2019",
+      "section": "3.无操作相关严重并发症。",
+      "locator": "段落44",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "3.无操作相关严重并发症。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "3.无操作相关严重并发症。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:e65d1b38d157b342"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-AE68B239-S044",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-AE68B239",
+      "title": "贲门失弛症内镜下气囊扩张术",
+      "version": "2019",
+      "section": "（九）变异及原因分析",
+      "locator": "段落45",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（九）变异及原因分析"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（九）变异及原因分析",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:d99159dbde2417ef"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-AE68B239-S045",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-AE68B239",
+      "title": "贲门失弛症内镜下气囊扩张术",
+      "version": "2019",
+      "section": "1.食管造影或上消化道造影、胃镜检查提示其他病变，如肿瘤等，不进入本路径。",
+      "locator": "段落46",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "1.食管造影或上消化道造影、胃镜检查提示其他病变，如肿瘤等，不进入本路径。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "1.食管造影或上消化道造影、胃镜检查提示其他病变，如肿瘤等，不进入本路径。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:c8b370da64e9fc75"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-AE68B239-S046",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-AE68B239",
+      "title": "贲门失弛症内镜下气囊扩张术",
+      "version": "2019",
+      "section": "1.食管造影或上消化道造影、胃镜检查提示其他病变，如肿瘤等，不进入本路径。",
+      "locator": "段落47",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "2.“必需的检查项目”中食管造影或上消化道造影、食管压力测定或胃镜检查，如安排在住院后完成，住院时间可在此路径基础上延长2天。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "2.“必需的检查项目”中食管造影或上消化道造影、食管压力测定或胃镜检查，如安排在住院后完成，住院时间可在此路径基础上延长2天。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:6fbf4072a4fd8210"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-AE68B239-S047",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-AE68B239",
+      "title": "贲门失弛症内镜下气囊扩张术",
+      "version": "2019",
+      "section": "1.食管造影或上消化道造影、胃镜检查提示其他病变，如肿瘤等，不进入本路径。",
+      "locator": "段落48",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "3.伴明显营养不良、高龄、接受过介入或手术治疗的贲门失弛症患者，需延长住院时间，全面检查评估食管、贲门解剖功能，适当改善营养状况，建议不进入本路径。"
+    },
+    "entities": [
+      {
+        "mention": "手术",
+        "type": "Operation",
+        "std_id": null,
+        "role": "治疗操作",
+        "conf": 0.8
+      }
+    ],
+    "relations": [
+      {
+        "head": "贲门失弛症内镜下气囊扩张术",
+        "pred": "推荐治疗",
+        "tail": "治疗/用药集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "3.伴明显营养不良、高龄、接受过介入或手术治疗的贲门失弛症患者，需延长住院时间，全面检查评估食管、贲门解剖功能，适当改善营养状况，建议不进入本路径。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:1da72e38febf6d5d"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-AE68B239-S048",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-AE68B239",
+      "title": "贲门失弛症内镜下气囊扩张术",
+      "version": "2019",
+      "section": "4.贲门失弛症内镜下气囊扩张术合并食管贲门出血、穿孔等风险大。如出现以上并发症，退出本路径，并进入相应的临床路径处理。",
+      "locator": "段落49",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "4.贲门失弛症内镜下气囊扩张术合并食管贲门出血、穿孔等风险大。如出现以上并发症，退出本路径，并进入相应的临床路径处理。"
+    },
+    "entities": [
+      {
+        "mention": "贲门失弛症内镜下气囊扩张术",
+        "type": "Disease",
+        "std_id": null,
+        "role": "第一诊断",
+        "conf": 0.95
+      }
+    ],
+    "relations": [],
+    "provenance": {
+      "quote": "4.贲门失弛症内镜下气囊扩张术合并食管贲门出血、穿孔等风险大。如出现以上并发症，退出本路径，并进入相应的临床路径处理。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:7b5cb18364fdd498"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-AE68B239-S049",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-AE68B239",
+      "title": "贲门失弛症内镜下气囊扩张术",
+      "version": "2019",
+      "section": "4.贲门失弛症内镜下气囊扩张术合并食管贲门出血、穿孔等风险大。如出现以上并发症，退出本路径，并进入相应的临床路径处理。",
+      "locator": "段落50",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "5.贲门失弛症经内镜下气囊扩张和肉毒杆菌毒素治疗无效者，可重复食管压力测定，分析治疗无效的原因，制定严格的内科保守治疗方案，必要时考虑其他治疗，不进入本路径。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "5.贲门失弛症经内镜下气囊扩张和肉毒杆菌毒素治疗无效者，可重复食管压力测定，分析治疗无效的原因，制定严格的内科保守治疗方案，必要时考虑其他治疗，不进入本路径。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:1b75188bb25ac17b"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-AE68B239-S050",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-AE68B239",
+      "title": "贲门失弛症内镜下气囊扩张术",
+      "version": "2019",
+      "section": "6. 术前胃镜检查如有食物潴留在胃、食管中，则建议推出路径。",
+      "locator": "段落51",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "6. 术前胃镜检查如有食物潴留在胃、食管中，则建议推出路径。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "6. 术前胃镜检查如有食物潴留在胃、食管中，则建议推出路径。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:d2249533cc99a8a1"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-AE68B239-S051",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-AE68B239",
+      "title": "贲门失弛症内镜下气囊扩张术",
+      "version": "2019",
+      "section": "7. 因食物反流误吸入气管导致肺部感染，退出本路径。",
+      "locator": "段落52",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "7. 因食物反流误吸入气管导致肺部感染，退出本路径。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "7. 因食物反流误吸入气管导致肺部感染，退出本路径。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:4df723cb8f7a40c0"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-AE68B239-S052",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-AE68B239",
+      "title": "贲门失弛症内镜下气囊扩张术",
+      "version": "2019",
+      "section": "二、贲门失弛缓症内镜下气囊扩张术临床路径表单",
+      "locator": "段落53",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "二、贲门失弛缓症内镜下气囊扩张术临床路径表单"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "二、贲门失弛缓症内镜下气囊扩张术临床路径表单",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:91e2b1f8f5f5c7b1"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-AE68B239-S053",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-AE68B239",
+      "title": "贲门失弛症内镜下气囊扩张术",
+      "version": "2019",
+      "section": "二、贲门失弛缓症内镜下气囊扩张术临床路径表单",
+      "locator": "段落54",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "适用对象：第一诊断为贲门失弛缓症（ICD-10：K22.0）"
+    },
+    "entities": [
+      {
+        "mention": "K22.0",
+        "type": "Code",
+        "std_id": "ICD-10:K22.0",
+        "role": "标准编码",
+        "conf": 0.99
+      }
+    ],
+    "relations": [
+      {
+        "head": "贲门失弛症内镜下气囊扩张术",
+        "pred": "对应标准编码",
+        "tail": "ICD-10:K22.0",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "适用对象：第一诊断为贲门失弛缓症（ICD-10：K22.0）",
+      "page": null,
+      "standard_ref": [
+        "ICD-10:K22.0"
+      ],
+      "source_hash": "sha256:72f1c8e2117e221f"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.77,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-AE68B239-S054",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-AE68B239",
+      "title": "贲门失弛症内镜下气囊扩张术",
+      "version": "2019",
+      "section": "二、贲门失弛缓症内镜下气囊扩张术临床路径表单",
+      "locator": "段落55",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "行内镜下气囊扩张术（ICD-9-CM-3: 42.92）"
+    },
+    "entities": [
+      {
+        "mention": "42.92",
+        "type": "Code",
+        "std_id": "ICD-9-CM-3:42.92",
+        "role": "手术操作编码",
+        "conf": 0.99
+      }
+    ],
+    "relations": [
+      {
+        "head": "贲门失弛症内镜下气囊扩张术",
+        "pred": "对应标准编码",
+        "tail": "ICD-9-CM-3:42.92",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "行内镜下气囊扩张术（ICD-9-CM-3: 42.92）",
+      "page": null,
+      "standard_ref": [
+        "ICD-9-CM-3:42.92"
+      ],
+      "source_hash": "sha256:e30a8d6733765718"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.77,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-AE68B239-S055",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-AE68B239",
+      "title": "贲门失弛症内镜下气囊扩张术",
+      "version": "2019",
+      "section": "二、贲门失弛缓症内镜下气囊扩张术临床路径表单",
+      "locator": "段落56",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "患者姓名：          性别：         年龄：     门诊号：         住院号："
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "患者姓名：          性别：         年龄：     门诊号：         住院号：",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:4bbf13e7e0e8e389"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-AE68B239-S056",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-AE68B239",
+      "title": "贲门失弛症内镜下气囊扩张术",
+      "version": "2019",
+      "section": "二、贲门失弛缓症内镜下气囊扩张术临床路径表单",
+      "locator": "段落57",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "住院日期：     年    月    日  出院日期：     年    月    日 标准住院日：6～7天"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "住院日期：     年    月    日  出院日期：     年    月    日 标准住院日：6～7天",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:d534f514c458d1fb"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-AE68B239-S057",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-AE68B239",
+      "title": "贲门失弛症内镜下气囊扩张术",
+      "version": "2019",
+      "section": "路径表单1",
+      "locator": "表1 行2（表头: 日期 | 住院第1天）",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "主要 诊疗 工作 | □ 采集病史及体格检查 □ 完成病历书写 □ 安排化验检查 □ 进行营养筛查与评估"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "主要 诊疗 工作 | □ 采集病史及体格检查 □ 完成病历书写 □ 安排化验检查 □ 进行营养筛查与评估",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:3b37861d177f4968"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-AE68B239-S058",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-AE68B239",
+      "title": "贲门失弛症内镜下气囊扩张术",
+      "version": "2019",
+      "section": "路径表单1",
+      "locator": "表1 行3（表头: 日期 | 住院第1天）",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "重 点 医 嘱 | 长期医嘱 □ 内科二级护理常规 □ 流食/半流食 □ 如存在食管潴留，需要禁食、必要时放置胃管、盐水清洗食管 □ 营养治疗药物（视评估情况） □ 其他（视基础疾病而定） □ 患者既往基础用药 临时医嘱 静脉输液：纠正电解质、酸碱平衡紊乱，营养支持（必要时） 对合并食管炎者给予抑酸剂及黏膜保护剂 □ 血、尿常规、粪便常规+隐血、感染指标、肝功能、肾功能、血糖、电解质、凝血功能（非空腹可次日查肝功及血糖） □ X线胸片、心电图、腹部超声"
+    },
+    "entities": [
+      {
+        "mention": "超声",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "尿常规",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "肝功能",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "肾功能",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "凝血功能",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "心电图",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "胸片",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "线胸",
+        "type": "Drug",
+        "std_id": null,
+        "role": "用药",
+        "conf": 0.75
+      }
+    ],
+    "relations": [
+      {
+        "head": "贲门失弛症内镜下气囊扩张术",
+        "pred": "需检查",
+        "tail": "检查项目集合",
+        "evidence_based": true
+      },
+      {
+        "head": "贲门失弛症内镜下气囊扩张术",
+        "pred": "推荐治疗",
+        "tail": "治疗/用药集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "重 点 医 嘱 | 长期医嘱 □ 内科二级护理常规 □ 流食/半流食 □ 如存在食管潴留，需要禁食、必要时放置胃管、盐水清洗食管 □ 营养治疗药物（视评估情况） □ 其他（视基础疾病而定） □ 患者既往基础用药 临时医嘱 静脉输液：纠正电解质、酸碱平衡紊乱，营养支持（必要时） 对合并食管炎者给予抑酸剂及黏膜保护剂 □ 血、尿常规、粪便常规+隐血、感染指标、肝功能、肾功能、血糖、电解质、凝血功能（非空腹可次日查肝功及血糖） □ X线胸片、心电图、腹部超声",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:58431cc108c42b30"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.86,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-AE68B239-S059",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-AE68B239",
+      "title": "贲门失弛症内镜下气囊扩张术",
+      "version": "2019",
+      "section": "路径表单1",
+      "locator": "表1 行4（表头: 日期 | 住院第1天）",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "主要 护理 工作 | □ 入院宣教（环境、设施、人员等） □ 入院护理评估：二级护理 □ 注意事项（调整饮食，抬高床头，睡前3小时不进食） 填写营养筛查评估表 营养治疗护理（遵医嘱）"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "主要 护理 工作 | □ 入院宣教（环境、设施、人员等） □ 入院护理评估：二级护理 □ 注意事项（调整饮食，抬高床头，睡前3小时不进食） 填写营养筛查评估表 营养治疗护理（遵医嘱）",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:f1f502a528a25902"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-AE68B239-S060",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-AE68B239",
+      "title": "贲门失弛症内镜下气囊扩张术",
+      "version": "2019",
+      "section": "路径表单1",
+      "locator": "表1 行5（表头: 日期 | 住院第1天）",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "病情 变异 记录 | □无  □有，原因： 1． 2．"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "病情 变异 记录 | □无  □有，原因： 1． 2．",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:ac79250ef50ccddc"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-AE68B239-S061",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-AE68B239",
+      "title": "贲门失弛症内镜下气囊扩张术",
+      "version": "2019",
+      "section": "路径表单1",
+      "locator": "表1 行6（表头: 日期 | 住院第1天）",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "护士 签名 | "
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "护士 签名 | ",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:35463db73e53b10e"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-AE68B239-S062",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-AE68B239",
+      "title": "贲门失弛症内镜下气囊扩张术",
+      "version": "2019",
+      "section": "路径表单1",
+      "locator": "表1 行7（表头: 日期 | 住院第1天）",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "医师 签名 | "
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "医师 签名 | ",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:be1ddd01da0d7cef"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-AE68B239-S063",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-AE68B239",
+      "title": "贲门失弛症内镜下气囊扩张术",
+      "version": "2019",
+      "section": "路径表单2",
+      "locator": "表2 行2（表头: 日期 | 住院第2天 | 住院第3天）",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "主 要 诊 疗 工 作 | □ 上级医师查房，完成上级医师查房记录 □ 完善必需的化验和检查 □ 向患者及家属交代病情，签署内镜下治疗知情同意书 | □ 完成三级医师查房记录 □ 内镜下治疗 □ 术后密切监测并发症 □ 完成术后病程记录 □ 进一步完善相关检查"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "主 要 诊 疗 工 作 | □ 上级医师查房，完成上级医师查房记录 □ 完善必需的化验和检查 □ 向患者及家属交代病情，签署内镜下治疗知情同意书 | □ 完成三级医师查房记录 □ 内镜下治疗 □ 术后密切监测并发症 □ 完成术后病程记录 □ 进一步完善相关检查",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:b877c58cb98a4d65"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-AE68B239-S064",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-AE68B239",
+      "title": "贲门失弛症内镜下气囊扩张术",
+      "version": "2019",
+      "section": "路径表单2",
+      "locator": "表2 行3（表头: 日期 | 住院第2天 | 住院第3天）",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "重 点 医 嘱 | 长期医嘱 □ 内科二级护理常规 □ 流食/半流食 □ 营养治疗药物 □ 如存在食管潴留，需要禁食、必要时放置胃管、盐水清洗食管 □ 明日早禁食、禁水 □ 其他（视基础疾病而定） □ 患者既往基础用药 临时医嘱 □ 明日行内镜下治疗 □ 对合并食管炎者给予抑酸剂及黏膜保护剂 □ 食管压力测定（必要时） □ 上消化道造影（必要时） □超声內镜（必要时） | 长期医嘱 □ 内科特级/一级护理常规 □ 内镜下扩张术后禁食、禁水24小时，密切观察情变化，尤其是有无食管穿孔、出血并发症 □ 如无穿孔并发症，口服硫糖铝或其他黏膜保护剂1周 □ 营养治疗药物 临时医嘱 □ 术后静脉输液，使用抑酸剂 □ 如无穿孔、出血等并发症，术后4小时可进流食、半流食 □  □ 抗菌药物（必要时）"
+    },
+    "entities": [
+      {
+        "mention": "超声",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      }
+    ],
+    "relations": [
+      {
+        "head": "贲门失弛症内镜下气囊扩张术",
+        "pred": "需检查",
+        "tail": "检查项目集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "重 点 医 嘱 | 长期医嘱 □ 内科二级护理常规 □ 流食/半流食 □ 营养治疗药物 □ 如存在食管潴留，需要禁食、必要时放置胃管、盐水清洗食管 □ 明日早禁食、禁水 □ 其他（视基础疾病而定） □ 患者既往基础用药 临时医嘱 □ 明日行内镜下治疗 □ 对合并食管炎者给予抑酸剂及黏膜保护剂 □ 食管压力测定（必要时） □ 上消化道造影（必要时） □超声內镜（必要时） | 长期医嘱 □ 内科特级/一级护理常规 □ 内镜下扩张术后禁食、禁水24小时，密切观察情变化，尤其是有无食管穿孔、出血并发症 □ 如无穿孔并发症，口服硫糖铝或其他黏膜保护剂1周 □ 营养治疗药物 临时医嘱 □ 术后静脉输液，使",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:557752dc0d85872e"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-AE68B239-S065",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-AE68B239",
+      "title": "贲门失弛症内镜下气囊扩张术",
+      "version": "2019",
+      "section": "路径表单2",
+      "locator": "表2 行4（表头: 日期 | 住院第2天 | 住院第3天）",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "主要 护理 工作 | 内科二级护理常规 注意事项（进少量清流食） 营养治疗护理 | □ 内科特级/一级护理常规 □ 注意事项：观察术后并发症，观察进食情况 □ 无并发症进流食/半流食 □ 营养治疗护理"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "主要 护理 工作 | 内科二级护理常规 注意事项（进少量清流食） 营养治疗护理 | □ 内科特级/一级护理常规 □ 注意事项：观察术后并发症，观察进食情况 □ 无并发症进流食/半流食 □ 营养治疗护理",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:37e96c6b5c4b9085"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-AE68B239-S066",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-AE68B239",
+      "title": "贲门失弛症内镜下气囊扩张术",
+      "version": "2019",
+      "section": "路径表单2",
+      "locator": "表2 行5（表头: 日期 | 住院第2天 | 住院第3天）",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "病情 变异 记录 | □无  □有，原因： 1． 2． | □无  □有，原因： 1． 2．"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "病情 变异 记录 | □无  □有，原因： 1． 2． | □无  □有，原因： 1． 2．",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:f75da94534fd9cf1"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-AE68B239-S067",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-AE68B239",
+      "title": "贲门失弛症内镜下气囊扩张术",
+      "version": "2019",
+      "section": "路径表单2",
+      "locator": "表2 行6（表头: 日期 | 住院第2天 | 住院第3天）",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "护士 签名 |  | "
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "护士 签名 |  | ",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:ba2f2c2b33aeb858"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-AE68B239-S068",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-AE68B239",
+      "title": "贲门失弛症内镜下气囊扩张术",
+      "version": "2019",
+      "section": "路径表单2",
+      "locator": "表2 行7（表头: 日期 | 住院第2天 | 住院第3天）",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "医师 签名 |  | "
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "医师 签名 |  | ",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:090375de01b650b7"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-AE68B239-S069",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-AE68B239",
+      "title": "贲门失弛症内镜下气囊扩张术",
+      "version": "2019",
+      "section": "路径表单3",
+      "locator": "表3 行2（表头: 日期 | 住院第4～5天 | 住院第6～7天 （出院日））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "主 要 诊 疗 工 作 | □ 上级医师查房 □ 观察疗效 □ 密切监测并发症 □ 完成病程记录 | □ 继续观察疗效 □ 上级医师查房，决定是否可以出院。拟定出院后门诊随诊计划、出院后注意事项 □ 完成出院记录、病案首页、出院证明书等"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "主 要 诊 疗 工 作 | □ 上级医师查房 □ 观察疗效 □ 密切监测并发症 □ 完成病程记录 | □ 继续观察疗效 □ 上级医师查房，决定是否可以出院。拟定出院后门诊随诊计划、出院后注意事项 □ 完成出院记录、病案首页、出院证明书等",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:45527efe7a67fc45"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-AE68B239-S070",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-AE68B239",
+      "title": "贲门失弛症内镜下气囊扩张术",
+      "version": "2019",
+      "section": "路径表单3",
+      "locator": "表3 行3（表头: 日期 | 住院第4～5天 | 住院第6～7天 （出院日））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "重 点 医 嘱 | 长期医嘱 □ 内科二级护理常规 □ 半流食或普通饮食 □ 患者既往基础用药 □ 口服抑酸剂和黏膜保护剂 □ 营养治疗药物 | 长期医嘱 □ 内科三级护理常规 □ 普通饮食 □ 出院带药 □ 继续口服抑酸剂和黏膜保护剂 临时医嘱 □ 今日出院"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "重 点 医 嘱 | 长期医嘱 □ 内科二级护理常规 □ 半流食或普通饮食 □ 患者既往基础用药 □ 口服抑酸剂和黏膜保护剂 □ 营养治疗药物 | 长期医嘱 □ 内科三级护理常规 □ 普通饮食 □ 出院带药 □ 继续口服抑酸剂和黏膜保护剂 临时医嘱 □ 今日出院",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:37db6591b04c8ccf"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-AE68B239-S071",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-AE68B239",
+      "title": "贲门失弛症内镜下气囊扩张术",
+      "version": "2019",
+      "section": "路径表单3",
+      "locator": "表3 行4（表头: 日期 | 住院第4～5天 | 住院第6～7天 （出院日））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "主要 护理 工作 | □ 内科二级护理常规 □ 观察进食情况 □ 营养治疗护理 | □ 内科三级护理常规 □ 观察进食情况 □ 营养、防护等健康宣教"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "主要 护理 工作 | □ 内科二级护理常规 □ 观察进食情况 □ 营养治疗护理 | □ 内科三级护理常规 □ 观察进食情况 □ 营养、防护等健康宣教",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:9e9d3cdb34ce95fb"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-AE68B239-S072",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-AE68B239",
+      "title": "贲门失弛症内镜下气囊扩张术",
+      "version": "2019",
+      "section": "路径表单3",
+      "locator": "表3 行5（表头: 日期 | 住院第4～5天 | 住院第6～7天 （出院日））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "病情 变异 记录 | □无  □有，原因： 1． 2． | □无  □有，原因： 1.  2."
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "病情 变异 记录 | □无  □有，原因： 1． 2． | □无  □有，原因： 1.  2.",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:e756fb0425650dec"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-AE68B239-S073",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-AE68B239",
+      "title": "贲门失弛症内镜下气囊扩张术",
+      "version": "2019",
+      "section": "路径表单3",
+      "locator": "表3 行6（表头: 日期 | 住院第4～5天 | 住院第6～7天 （出院日））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "护士 签名 |  | "
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "护士 签名 |  | ",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:ba2f2c2b33aeb858"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-AE68B239-S074",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-AE68B239",
+      "title": "贲门失弛症内镜下气囊扩张术",
+      "version": "2019",
+      "section": "路径表单3",
+      "locator": "表3 行7（表头: 日期 | 住院第4～5天 | 住院第6～7天 （出院日））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "医师 签名 |  | "
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "医师 签名 |  | ",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:090375de01b650b7"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  }
+]

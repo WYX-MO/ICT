@@ -1,0 +1,2659 @@
+[
+  {
+    "asset_id": "CP-2D3AC16A-S001",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-2D3AC16A",
+      "title": "自身免疫性溶血性贫血",
+      "version": "2019",
+      "section": "文档开头",
+      "locator": "段落1",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "自身免疫性溶血性贫血临床路径"
+    },
+    "entities": [
+      {
+        "mention": "自身免疫性溶血性贫血",
+        "type": "Disease",
+        "std_id": null,
+        "role": "第一诊断",
+        "conf": 0.95
+      }
+    ],
+    "relations": [],
+    "provenance": {
+      "quote": "自身免疫性溶血性贫血临床路径",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:b5faa064960dcb35"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-2D3AC16A-S002",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-2D3AC16A",
+      "title": "自身免疫性溶血性贫血",
+      "version": "2019",
+      "section": "文档开头",
+      "locator": "段落2",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（2019年版）"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（2019年版）",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:cfef7e8e7ea5a19b"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-2D3AC16A-S003",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-2D3AC16A",
+      "title": "自身免疫性溶血性贫血",
+      "version": "2019",
+      "section": "一、自身免疫性溶血性贫血临床路径标准住院流程",
+      "locator": "段落4",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "一、自身免疫性溶血性贫血临床路径标准住院流程"
+    },
+    "entities": [
+      {
+        "mention": "自身免疫性溶血性贫血",
+        "type": "Disease",
+        "std_id": null,
+        "role": "第一诊断",
+        "conf": 0.95
+      }
+    ],
+    "relations": [],
+    "provenance": {
+      "quote": "一、自身免疫性溶血性贫血临床路径标准住院流程",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:478e57018f52ec77"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-2D3AC16A-S004",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-2D3AC16A",
+      "title": "自身免疫性溶血性贫血",
+      "version": "2019",
+      "section": "（一）适用对象",
+      "locator": "段落5",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（一）适用对象"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（一）适用对象",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:1fa4c1576625704d"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-2D3AC16A-S005",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-2D3AC16A",
+      "title": "自身免疫性溶血性贫血",
+      "version": "2019",
+      "section": "（一）适用对象",
+      "locator": "段落6",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "第一诊断为药物性自身免疫性溶血性贫血（ICD-10:D59.001），自身免疫性溶血性贫血（ICD-10:D59.102）、冷凝集综合征（ICD-10:D59.101）。"
+    },
+    "entities": [
+      {
+        "mention": "自身免疫性溶血性贫血",
+        "type": "Disease",
+        "std_id": "ICD-10:D59.001",
+        "role": "第一诊断",
+        "conf": 0.95
+      },
+      {
+        "mention": "D59.001",
+        "type": "Code",
+        "std_id": "ICD-10:D59.001",
+        "role": "标准编码",
+        "conf": 0.99
+      },
+      {
+        "mention": "D59.102",
+        "type": "Code",
+        "std_id": "ICD-10:D59.102",
+        "role": "标准编码",
+        "conf": 0.99
+      },
+      {
+        "mention": "D59.101",
+        "type": "Code",
+        "std_id": "ICD-10:D59.101",
+        "role": "标准编码",
+        "conf": 0.99
+      }
+    ],
+    "relations": [
+      {
+        "head": "自身免疫性溶血性贫血",
+        "pred": "对应标准编码",
+        "tail": "ICD-10:D59.001",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "第一诊断为药物性自身免疫性溶血性贫血（ICD-10:D59.001），自身免疫性溶血性贫血（ICD-10:D59.102）、冷凝集综合征（ICD-10:D59.101）。",
+      "page": null,
+      "standard_ref": [
+        "ICD-10:D59.001",
+        "ICD-10:D59.102",
+        "ICD-10:D59.101"
+      ],
+      "source_hash": "sha256:b5ddb2d969a71c08"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.93,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-2D3AC16A-S006",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-2D3AC16A",
+      "title": "自身免疫性溶血性贫血",
+      "version": "2019",
+      "section": "（二）诊断依据",
+      "locator": "段落7",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（二）诊断依据"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（二）诊断依据",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:db8c88524d1ecbff"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-2D3AC16A-S007",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-2D3AC16A",
+      "title": "自身免疫性溶血性贫血",
+      "version": "2019",
+      "section": "（二）诊断依据",
+      "locator": "段落8",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "根据《血液病诊断和疗效标准》（沈悌、赵永强主编，科学出版社，2018年，第4版），《自身免疫性溶血性贫血诊断与治疗中国专家共识（2017年版）》[中华血液学杂志，2017，38（4）：265-267.]。"
+    },
+    "entities": [
+      {
+        "mention": "自身免疫性溶血性贫血",
+        "type": "Disease",
+        "std_id": null,
+        "role": "第一诊断",
+        "conf": 0.95
+      }
+    ],
+    "relations": [],
+    "provenance": {
+      "quote": "根据《血液病诊断和疗效标准》（沈悌、赵永强主编，科学出版社，2018年，第4版），《自身免疫性溶血性贫血诊断与治疗中国专家共识（2017年版）》[中华血液学杂志，2017，38（4）：265-267.]。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:e2f655a4d320a95a"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-2D3AC16A-S008",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-2D3AC16A",
+      "title": "自身免疫性溶血性贫血",
+      "version": "2019",
+      "section": "1.温抗体型自身免疫性溶血性贫血(AIHA)",
+      "locator": "段落9",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "1.温抗体型自身免疫性溶血性贫血(AIHA)"
+    },
+    "entities": [
+      {
+        "mention": "自身免疫性溶血性贫血",
+        "type": "Disease",
+        "std_id": null,
+        "role": "第一诊断",
+        "conf": 0.95
+      }
+    ],
+    "relations": [],
+    "provenance": {
+      "quote": "1.温抗体型自身免疫性溶血性贫血(AIHA)",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:3c583b9589a7d3bb"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-2D3AC16A-S009",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-2D3AC16A",
+      "title": "自身免疫性溶血性贫血",
+      "version": "2019",
+      "section": "1.温抗体型自身免疫性溶血性贫血(AIHA)",
+      "locator": "段落10",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（1）符合溶血性贫血的临床和实验室表现。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（1）符合溶血性贫血的临床和实验室表现。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:01203083bf0b0872"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-2D3AC16A-S010",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-2D3AC16A",
+      "title": "自身免疫性溶血性贫血",
+      "version": "2019",
+      "section": "1.温抗体型自身免疫性溶血性贫血(AIHA)",
+      "locator": "段落11",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（2）库姆斯试验（Coombs test）阳性，通常为IgG、IgG+C3型，偶尔为IgA型。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（2）库姆斯试验（Coombs test）阳性，通常为IgG、IgG+C3型，偶尔为IgA型。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:080e73d454b39d80"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-2D3AC16A-S011",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-2D3AC16A",
+      "title": "自身免疫性溶血性贫血",
+      "version": "2019",
+      "section": "1.温抗体型自身免疫性溶血性贫血(AIHA)",
+      "locator": "段落12",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（3）如果库姆斯试验阴性，但临床表现符合，糖皮质激素等免疫抑制剂治疗有效，又能除外其他溶血性贫血，可考虑为库姆斯试验阴性的自身免疫性溶血性贫血。"
+    },
+    "entities": [
+      {
+        "mention": "自身免疫性溶血性贫血",
+        "type": "Disease",
+        "std_id": null,
+        "role": "第一诊断",
+        "conf": 0.95
+      }
+    ],
+    "relations": [],
+    "provenance": {
+      "quote": "（3）如果库姆斯试验阴性，但临床表现符合，糖皮质激素等免疫抑制剂治疗有效，又能除外其他溶血性贫血，可考虑为库姆斯试验阴性的自身免疫性溶血性贫血。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:f3844aae5cefe2e5"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-2D3AC16A-S012",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-2D3AC16A",
+      "title": "自身免疫性溶血性贫血",
+      "version": "2019",
+      "section": "1.温抗体型自身免疫性溶血性贫血(AIHA)",
+      "locator": "段落13",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（4）需进一步追查是否继发于：风湿性疾病（尤其是系统性红斑狼疮)、淋巴增殖性疾病（慢性淋巴细胞白血病、淋巴瘤)、慢性炎症（溃疡性结肠炎、慢性肝炎）、感染（细菌、病毒、支原体）、非淋巴系肿瘤（卵巢囊肿、肝癌）和药物（青霉素类、奎尼丁）。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（4）需进一步追查是否继发于：风湿性疾病（尤其是系统性红斑狼疮)、淋巴增殖性疾病（慢性淋巴细胞白血病、淋巴瘤)、慢性炎症（溃疡性结肠炎、慢性肝炎）、感染（细菌、病毒、支原体）、非淋巴系肿瘤（卵巢囊肿、肝癌）和药物（青霉素类、奎尼丁）。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:7d83f4050c5e7c93"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-2D3AC16A-S013",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-2D3AC16A",
+      "title": "自身免疫性溶血性贫血",
+      "version": "2019",
+      "section": "2.冷凝集素综合征（CAS）",
+      "locator": "段落14",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "2.冷凝集素综合征（CAS）"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "2.冷凝集素综合征（CAS）",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:36719dfa27494e2b"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-2D3AC16A-S014",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-2D3AC16A",
+      "title": "自身免疫性溶血性贫血",
+      "version": "2019",
+      "section": "2.冷凝集素综合征（CAS）",
+      "locator": "段落15",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（1）符合溶血性贫血的临床和实验室表现：寒冷环境下出现耳廓、鼻尖及手指发绀，加温后消失，可有贫血或黄疸的体征；实验室检查发现总胆红素和间接胆红素升高，反复发作者有含铁血黄素尿等。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（1）符合溶血性贫血的临床和实验室表现：寒冷环境下出现耳廓、鼻尖及手指发绀，加温后消失，可有贫血或黄疸的体征；实验室检查发现总胆红素和间接胆红素升高，反复发作者有含铁血黄素尿等。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:e56bfb34105d270d"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-2D3AC16A-S015",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-2D3AC16A",
+      "title": "自身免疫性溶血性贫血",
+      "version": "2019",
+      "section": "2.冷凝集素综合征（CAS）",
+      "locator": "段落16",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（2）冷凝集素试验阳性。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（2）冷凝集素试验阳性。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:137e28c14ee49389"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-2D3AC16A-S016",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-2D3AC16A",
+      "title": "自身免疫性溶血性贫血",
+      "version": "2019",
+      "section": "2.冷凝集素综合征（CAS）",
+      "locator": "段落17",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（3）库姆斯试验几乎均为补体C3型。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（3）库姆斯试验几乎均为补体C3型。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:5f821f7a30dfca34"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-2D3AC16A-S017",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-2D3AC16A",
+      "title": "自身免疫性溶血性贫血",
+      "version": "2019",
+      "section": "3.阵发性冷性血红蛋白尿（PCH）",
+      "locator": "段落18",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "3.阵发性冷性血红蛋白尿（PCH）"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "3.阵发性冷性血红蛋白尿（PCH）",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:406c1e103a31941f"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-2D3AC16A-S018",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-2D3AC16A",
+      "title": "自身免疫性溶血性贫血",
+      "version": "2019",
+      "section": "3.阵发性冷性血红蛋白尿（PCH）",
+      "locator": "段落19",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（1）符合溶血性贫血的临床和实验室表现：如受凉后血红蛋白尿发作，发作时出现贫血且进展迅速，实验室检查发现总胆红素和间接胆红素升高，反复发作者有含铁血黄素尿等。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（1）符合溶血性贫血的临床和实验室表现：如受凉后血红蛋白尿发作，发作时出现贫血且进展迅速，实验室检查发现总胆红素和间接胆红素升高，反复发作者有含铁血黄素尿等。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:7d33cde04f375fb2"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-2D3AC16A-S019",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-2D3AC16A",
+      "title": "自身免疫性溶血性贫血",
+      "version": "2019",
+      "section": "3.阵发性冷性血红蛋白尿（PCH）",
+      "locator": "段落20",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（2）冷-热溶血试验阳性。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（2）冷-热溶血试验阳性。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:f959a8f5dd7a8f64"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-2D3AC16A-S020",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-2D3AC16A",
+      "title": "自身免疫性溶血性贫血",
+      "version": "2019",
+      "section": "3.阵发性冷性血红蛋白尿（PCH）",
+      "locator": "段落21",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（3）库姆斯试验为补体C3型。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（3）库姆斯试验为补体C3型。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:f7aa2e859296b140"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-2D3AC16A-S021",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-2D3AC16A",
+      "title": "自身免疫性溶血性贫血",
+      "version": "2019",
+      "section": "（三）治疗方案的选择",
+      "locator": "段落22",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（三）治疗方案的选择"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（三）治疗方案的选择",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:9ee35b0b6b85048b"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-2D3AC16A-S022",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-2D3AC16A",
+      "title": "自身免疫性溶血性贫血",
+      "version": "2019",
+      "section": "（三）治疗方案的选择",
+      "locator": "段落23",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "根据《邓家栋临床血液学》（邓家栋主编，上海科学技术出版社，2001年，第1版），《临床诊疗指南·血液病学分册》（中华医学会编著，人民卫生出版社，2006年，第1版），《自身免疫性溶血性贫血诊断与治疗中国专家共识（2017年版）》（中华血液学杂志，2017，38(4): 265-267），《Guidelines on the management of drug-induced immune and secondary autoimmune, haemolytic anaemia（2017）》(British Journal of Haematology, 2017, 177(2): 208-220)。"
+    },
+    "entities": [
+      {
+        "mention": "自身免疫性溶血性贫血",
+        "type": "Disease",
+        "std_id": null,
+        "role": "第一诊断",
+        "conf": 0.95
+      }
+    ],
+    "relations": [],
+    "provenance": {
+      "quote": "根据《邓家栋临床血液学》（邓家栋主编，上海科学技术出版社，2001年，第1版），《临床诊疗指南·血液病学分册》（中华医学会编著，人民卫生出版社，2006年，第1版），《自身免疫性溶血性贫血诊断与治疗中国专家共识（2017年版）》（中华血液学杂志，2017，38(4): 265-267），《Guidelines on the management of drug-induced immune and secondary autoimmune, haemolytic anaemia（2017）》(British Journal of Haematology, 2017, 177(2): 208-2",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:04d4541a0ea8f83e"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-2D3AC16A-S023",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-2D3AC16A",
+      "title": "自身免疫性溶血性贫血",
+      "version": "2019",
+      "section": "1.糖皮质激素。",
+      "locator": "段落24",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "1.糖皮质激素。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "1.糖皮质激素。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:c56f4956ffa884d9"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-2D3AC16A-S024",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-2D3AC16A",
+      "title": "自身免疫性溶血性贫血",
+      "version": "2019",
+      "section": "2.其他免疫抑制剂：CD20单克隆抗体、环孢菌素、环磷酰胺、硫唑嘌呤、长春新碱等。",
+      "locator": "段落25",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "2.其他免疫抑制剂：CD20单克隆抗体、环孢菌素、环磷酰胺、硫唑嘌呤、长春新碱等。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "2.其他免疫抑制剂：CD20单克隆抗体、环孢菌素、环磷酰胺、硫唑嘌呤、长春新碱等。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:d4ffd9614cedea49"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-2D3AC16A-S025",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-2D3AC16A",
+      "title": "自身免疫性溶血性贫血",
+      "version": "2019",
+      "section": "3.脾切除：药物治疗效果不满意，且反复发作者。",
+      "locator": "段落26",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "3.脾切除：药物治疗效果不满意，且反复发作者。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "3.脾切除：药物治疗效果不满意，且反复发作者。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:82e2bbee7bf3e759"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-2D3AC16A-S026",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-2D3AC16A",
+      "title": "自身免疫性溶血性贫血",
+      "version": "2019",
+      "section": "4.输血：输血须谨慎，必要时输注洗涤红细胞。",
+      "locator": "段落27",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "4.输血：输血须谨慎，必要时输注洗涤红细胞。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "4.输血：输血须谨慎，必要时输注洗涤红细胞。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:19fc69c2053d46a0"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-2D3AC16A-S027",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-2D3AC16A",
+      "title": "自身免疫性溶血性贫血",
+      "version": "2019",
+      "section": "5.其他治疗",
+      "locator": "段落28",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "5.其他治疗"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "5.其他治疗",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:56d7c99757c5b857"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-2D3AC16A-S028",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-2D3AC16A",
+      "title": "自身免疫性溶血性贫血",
+      "version": "2019",
+      "section": "5.其他治疗",
+      "locator": "段落29",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（1）达那唑。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（1）达那唑。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:70dc3282f8ae9726"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-2D3AC16A-S029",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-2D3AC16A",
+      "title": "自身免疫性溶血性贫血",
+      "version": "2019",
+      "section": "5.其他治疗",
+      "locator": "段落30",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（2）静脉输注大剂量免疫球蛋白。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（2）静脉输注大剂量免疫球蛋白。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:77fac97a0c22d00e"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-2D3AC16A-S030",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-2D3AC16A",
+      "title": "自身免疫性溶血性贫血",
+      "version": "2019",
+      "section": "5.其他治疗",
+      "locator": "段落31",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（3）血浆置换疗法。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（3）血浆置换疗法。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:a4656f4180d5c43d"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-2D3AC16A-S031",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-2D3AC16A",
+      "title": "自身免疫性溶血性贫血",
+      "version": "2019",
+      "section": "5.其他治疗",
+      "locator": "段落32",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（4）补充叶酸。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（4）补充叶酸。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:097bb7cf842b9aad"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-2D3AC16A-S032",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-2D3AC16A",
+      "title": "自身免疫性溶血性贫血",
+      "version": "2019",
+      "section": "5.其他治疗",
+      "locator": "段落33",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（5）网织红细胞减低的患者可考虑使用EPO。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（5）网织红细胞减低的患者可考虑使用EPO。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:c8659b89006e76e1"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-2D3AC16A-S033",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-2D3AC16A",
+      "title": "自身免疫性溶血性贫血",
+      "version": "2019",
+      "section": "（四）标准住院日为14天内",
+      "locator": "段落34",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（四）标准住院日为14天内"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（四）标准住院日为14天内",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:5eead3256c402cc8"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-2D3AC16A-S034",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-2D3AC16A",
+      "title": "自身免疫性溶血性贫血",
+      "version": "2019",
+      "section": "（五）进入路径标准",
+      "locator": "段落35",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（五）进入路径标准"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（五）进入路径标准",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:41b9c9c005d257f9"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-2D3AC16A-S035",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-2D3AC16A",
+      "title": "自身免疫性溶血性贫血",
+      "version": "2019",
+      "section": "1.第一诊断必须符合ICD-10：D59.001/D59.101/D59.102自身免疫性溶血性贫血疾病编码。",
+      "locator": "段落36",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "1.第一诊断必须符合ICD-10：D59.001/D59.101/D59.102自身免疫性溶血性贫血疾病编码。"
+    },
+    "entities": [
+      {
+        "mention": "自身免疫性溶血性贫血",
+        "type": "Disease",
+        "std_id": "ICD-10:D59.001",
+        "role": "第一诊断",
+        "conf": 0.95
+      },
+      {
+        "mention": "D59.001",
+        "type": "Code",
+        "std_id": "ICD-10:D59.001",
+        "role": "标准编码",
+        "conf": 0.99
+      }
+    ],
+    "relations": [
+      {
+        "head": "自身免疫性溶血性贫血",
+        "pred": "对应标准编码",
+        "tail": "ICD-10:D59.001",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "1.第一诊断必须符合ICD-10：D59.001/D59.101/D59.102自身免疫性溶血性贫血疾病编码。",
+      "page": null,
+      "standard_ref": [
+        "ICD-10:D59.001"
+      ],
+      "source_hash": "sha256:e84355d6b2f1ae4e"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.79,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-2D3AC16A-S036",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-2D3AC16A",
+      "title": "自身免疫性溶血性贫血",
+      "version": "2019",
+      "section": "2.当患者同时具有其他疾病诊断，但在住院期间不需要特殊处理，也不影响第一诊断的临床路径流程实施时，可以进入路径。",
+      "locator": "段落37",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "2.当患者同时具有其他疾病诊断，但在住院期间不需要特殊处理，也不影响第一诊断的临床路径流程实施时，可以进入路径。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "2.当患者同时具有其他疾病诊断，但在住院期间不需要特殊处理，也不影响第一诊断的临床路径流程实施时，可以进入路径。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:155158e9439f9c32"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-2D3AC16A-S037",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-2D3AC16A",
+      "title": "自身免疫性溶血性贫血",
+      "version": "2019",
+      "section": "（六）住院期间检查项目",
+      "locator": "段落38",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（六）住院期间检查项目"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（六）住院期间检查项目",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:e0d36c7ab24b64c6"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-2D3AC16A-S038",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-2D3AC16A",
+      "title": "自身免疫性溶血性贫血",
+      "version": "2019",
+      "section": "1.必需的检查项目",
+      "locator": "段落39",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "1.必需的检查项目"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "1.必需的检查项目",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:186e12928281bc36"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-2D3AC16A-S039",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-2D3AC16A",
+      "title": "自身免疫性溶血性贫血",
+      "version": "2019",
+      "section": "1.必需的检查项目",
+      "locator": "段落40",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（1）血常规+分类、网织红细胞、尿常规、大便常规+隐血。"
+    },
+    "entities": [
+      {
+        "mention": "血常规",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "尿常规",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      }
+    ],
+    "relations": [
+      {
+        "head": "自身免疫性溶血性贫血",
+        "pred": "需检查",
+        "tail": "检查项目集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "（1）血常规+分类、网织红细胞、尿常规、大便常规+隐血。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:ea68a18a367f3c3d"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.74,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-2D3AC16A-S040",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-2D3AC16A",
+      "title": "自身免疫性溶血性贫血",
+      "version": "2019",
+      "section": "1.必需的检查项目",
+      "locator": "段落41",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（2）肝功能（包括乳酸脱氢酶、直接和间接胆红素）、肾功能、电解质、输血前检查、红细胞沉降率、凝血功能、C反应蛋白、血型鉴定、自身抗体谱筛查。"
+    },
+    "entities": [
+      {
+        "mention": "肝功能",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "肾功能",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "凝血功能",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      }
+    ],
+    "relations": [
+      {
+        "head": "自身免疫性溶血性贫血",
+        "pred": "需检查",
+        "tail": "检查项目集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "（2）肝功能（包括乳酸脱氢酶、直接和间接胆红素）、肾功能、电解质、输血前检查、红细胞沉降率、凝血功能、C反应蛋白、血型鉴定、自身抗体谱筛查。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:6dc521364f737f4a"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.76,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-2D3AC16A-S041",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-2D3AC16A",
+      "title": "自身免疫性溶血性贫血",
+      "version": "2019",
+      "section": "1.必需的检查项目",
+      "locator": "段落42",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（3）血浆游离血红蛋白和结合珠蛋白、尿胆原、尿含铁血黄素。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（3）血浆游离血红蛋白和结合珠蛋白、尿胆原、尿含铁血黄素。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:e069527404c5aa42"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-2D3AC16A-S042",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-2D3AC16A",
+      "title": "自身免疫性溶血性贫血",
+      "version": "2019",
+      "section": "1.必需的检查项目",
+      "locator": "段落43",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（4）免疫球蛋白、补体、抗人球蛋白试验(直接和间接试验)、冷凝集素试验、冷-热溶血试验。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（4）免疫球蛋白、补体、抗人球蛋白试验(直接和间接试验)、冷凝集素试验、冷-热溶血试验。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:fbc5cd72e15d3fa7"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-2D3AC16A-S043",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-2D3AC16A",
+      "title": "自身免疫性溶血性贫血",
+      "version": "2019",
+      "section": "1.必需的检查项目",
+      "locator": "段落44",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（5）叶酸和维生素B12水平测定。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（5）叶酸和维生素B12水平测定。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:6d7f3a55621bbdfe"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-2D3AC16A-S044",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-2D3AC16A",
+      "title": "自身免疫性溶血性贫血",
+      "version": "2019",
+      "section": "1.必需的检查项目",
+      "locator": "段落45",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（6）流式细胞仪检测外周血细胞CD55、CD59、Flear。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（6）流式细胞仪检测外周血细胞CD55、CD59、Flear。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:de09866fd9311896"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-2D3AC16A-S045",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-2D3AC16A",
+      "title": "自身免疫性溶血性贫血",
+      "version": "2019",
+      "section": "1.必需的检查项目",
+      "locator": "段落46",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（7）骨髓形态学检查。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（7）骨髓形态学检查。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:5a971e4d3b98d845"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-2D3AC16A-S046",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-2D3AC16A",
+      "title": "自身免疫性溶血性贫血",
+      "version": "2019",
+      "section": "1.必需的检查项目",
+      "locator": "段落47",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（8）流式细胞仪检测外周血和骨髓淋巴细胞表型，排除淋巴细胞增殖性肿瘤。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（8）流式细胞仪检测外周血和骨髓淋巴细胞表型，排除淋巴细胞增殖性肿瘤。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:5753147e92bb0cc6"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-2D3AC16A-S047",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-2D3AC16A",
+      "title": "自身免疫性溶血性贫血",
+      "version": "2019",
+      "section": "1.必需的检查项目",
+      "locator": "段落48",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（9）X线胸片、心电图、腹部超声。"
+    },
+    "entities": [
+      {
+        "mention": "超声",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "心电图",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "胸片",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "线胸",
+        "type": "Drug",
+        "std_id": null,
+        "role": "用药",
+        "conf": 0.75
+      }
+    ],
+    "relations": [
+      {
+        "head": "自身免疫性溶血性贫血",
+        "pred": "需检查",
+        "tail": "检查项目集合",
+        "evidence_based": true
+      },
+      {
+        "head": "自身免疫性溶血性贫血",
+        "pred": "推荐治疗",
+        "tail": "治疗/用药集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "（9）X线胸片、心电图、腹部超声。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:4aa17e39b1d7b86b"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.78,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-2D3AC16A-S048",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-2D3AC16A",
+      "title": "自身免疫性溶血性贫血",
+      "version": "2019",
+      "section": "2.根据患者病情可选择的检查项目",
+      "locator": "段落49",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "2.根据患者病情可选择的检查项目"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "2.根据患者病情可选择的检查项目",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:644b99377a3b2477"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-2D3AC16A-S049",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-2D3AC16A",
+      "title": "自身免疫性溶血性贫血",
+      "version": "2019",
+      "section": "2.根据患者病情可选择的检查项目",
+      "locator": "段落50",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（1）检测红细胞自身抗体IgG、A、M和补体C3。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（1）检测红细胞自身抗体IgG、A、M和补体C3。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:a48751cdb808373f"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-2D3AC16A-S050",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-2D3AC16A",
+      "title": "自身免疫性溶血性贫血",
+      "version": "2019",
+      "section": "2.根据患者病情可选择的检查项目",
+      "locator": "段落51",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（2）冷-热溶血试验若阳性应做梅毒、病毒等有关检查。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（2）冷-热溶血试验若阳性应做梅毒、病毒等有关检查。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:1d1db3e04a161462"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-2D3AC16A-S051",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-2D3AC16A",
+      "title": "自身免疫性溶血性贫血",
+      "version": "2019",
+      "section": "2.根据患者病情可选择的检查项目",
+      "locator": "段落52",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（3）凝血功能、尿游离血红蛋白。"
+    },
+    "entities": [
+      {
+        "mention": "凝血功能",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      }
+    ],
+    "relations": [
+      {
+        "head": "自身免疫性溶血性贫血",
+        "pred": "需检查",
+        "tail": "检查项目集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "（3）凝血功能、尿游离血红蛋白。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:394410775c1f98b2"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-2D3AC16A-S052",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-2D3AC16A",
+      "title": "自身免疫性溶血性贫血",
+      "version": "2019",
+      "section": "3.发热或疑有感染者可选择：病原微生物培养、影像学检查。",
+      "locator": "段落53",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "3.发热或疑有感染者可选择：病原微生物培养、影像学检查。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "3.发热或疑有感染者可选择：病原微生物培养、影像学检查。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:73315bfbde79f85d"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-2D3AC16A-S053",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-2D3AC16A",
+      "title": "自身免疫性溶血性贫血",
+      "version": "2019",
+      "section": "（七）治疗开始于诊断第1天",
+      "locator": "段落54",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（七）治疗开始于诊断第1天"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（七）治疗开始于诊断第1天",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:732493f9e054f576"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-2D3AC16A-S054",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-2D3AC16A",
+      "title": "自身免疫性溶血性贫血",
+      "version": "2019",
+      "section": "（八）治疗方案与药物选择",
+      "locator": "段落55",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（八）治疗方案与药物选择"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（八）治疗方案与药物选择",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:fb4b9de55c69ec0b"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-2D3AC16A-S055",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-2D3AC16A",
+      "title": "自身免疫性溶血性贫血",
+      "version": "2019",
+      "section": "1.糖皮质激素作为首选治疗",
+      "locator": "段落56",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "1.糖皮质激素作为首选治疗"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "1.糖皮质激素作为首选治疗",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:77185f4583bc8119"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-2D3AC16A-S056",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-2D3AC16A",
+      "title": "自身免疫性溶血性贫血",
+      "version": "2019",
+      "section": "1.糖皮质激素作为首选治疗",
+      "locator": "段落57",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（1）常规起始剂量[泼尼松0.5～1.5mg/（kg·d）]。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（1）常规起始剂量[泼尼松0.5～1.5mg/（kg·d）]。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:32486f13482af5ef"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-2D3AC16A-S057",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-2D3AC16A",
+      "title": "自身免疫性溶血性贫血",
+      "version": "2019",
+      "section": "1.糖皮质激素作为首选治疗",
+      "locator": "段落58",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（2）视病情可选用短疗程大剂量给药。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（2）视病情可选用短疗程大剂量给药。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:0091542a93574391"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-2D3AC16A-S058",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-2D3AC16A",
+      "title": "自身免疫性溶血性贫血",
+      "version": "2019",
+      "section": "2.CD20单克隆抗体治疗：对于不能耐受糖皮质激素副作用的患者可首选CD20单克隆抗体治疗。",
+      "locator": "段落59",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "2.CD20单克隆抗体治疗：对于不能耐受糖皮质激素副作用的患者可首选CD20单克隆抗体治疗。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "2.CD20单克隆抗体治疗：对于不能耐受糖皮质激素副作用的患者可首选CD20单克隆抗体治疗。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:608666a1d3a79331"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-2D3AC16A-S059",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-2D3AC16A",
+      "title": "自身免疫性溶血性贫血",
+      "version": "2019",
+      "section": "3.若CD20单克隆抗体过敏，可以选用其它免疫抑制剂：如环孢菌素、环磷酰胺、长春新碱、硫唑嘌呤等。",
+      "locator": "段落60",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "3.若CD20单克隆抗体过敏，可以选用其它免疫抑制剂：如环孢菌素、环磷酰胺、长春新碱、硫唑嘌呤等。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "3.若CD20单克隆抗体过敏，可以选用其它免疫抑制剂：如环孢菌素、环磷酰胺、长春新碱、硫唑嘌呤等。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:f3e3eca0a609c2eb"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-2D3AC16A-S060",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-2D3AC16A",
+      "title": "自身免疫性溶血性贫血",
+      "version": "2019",
+      "section": "4.急症治疗：适用于严重贫血、溶血危象、需要紧急手术或分娩者",
+      "locator": "段落61",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "4.急症治疗：适用于严重贫血、溶血危象、需要紧急手术或分娩者"
+    },
+    "entities": [
+      {
+        "mention": "手术",
+        "type": "Operation",
+        "std_id": null,
+        "role": "治疗操作",
+        "conf": 0.8
+      }
+    ],
+    "relations": [
+      {
+        "head": "自身免疫性溶血性贫血",
+        "pred": "推荐治疗",
+        "tail": "治疗/用药集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "4.急症治疗：适用于严重贫血、溶血危象、需要紧急手术或分娩者",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:e40940099ecb1821"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-2D3AC16A-S061",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-2D3AC16A",
+      "title": "自身免疫性溶血性贫血",
+      "version": "2019",
+      "section": "4.急症治疗：适用于严重贫血、溶血危象、需要紧急手术或分娩者",
+      "locator": "段落62",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（1）输注洗涤红细胞。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（1）输注洗涤红细胞。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:b164950e5e40f2d9"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-2D3AC16A-S062",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-2D3AC16A",
+      "title": "自身免疫性溶血性贫血",
+      "version": "2019",
+      "section": "4.急症治疗：适用于严重贫血、溶血危象、需要紧急手术或分娩者",
+      "locator": "段落63",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（2）血浆置换：对IgM型冷抗体效果较好（时80% IgM型抗体呈游离状态），但对其他吸附在红细胞上温抗体效果不佳，且置换带入大量补体。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（2）血浆置换：对IgM型冷抗体效果较好（时80% IgM型抗体呈游离状态），但对其他吸附在红细胞上温抗体效果不佳，且置换带入大量补体。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:a5747d50ff1d4ec2"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-2D3AC16A-S063",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-2D3AC16A",
+      "title": "自身免疫性溶血性贫血",
+      "version": "2019",
+      "section": "4.急症治疗：适用于严重贫血、溶血危象、需要紧急手术或分娩者",
+      "locator": "段落64",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（3）其他药物：静脉大剂量免疫球蛋白对部分AIHA患者有效。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（3）其他药物：静脉大剂量免疫球蛋白对部分AIHA患者有效。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:765317167c10fae8"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-2D3AC16A-S064",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-2D3AC16A",
+      "title": "自身免疫性溶血性贫血",
+      "version": "2019",
+      "section": "（九）出院标准",
+      "locator": "段落65",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（九）出院标准"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（九）出院标准",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:df2ca5122828ce04"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-2D3AC16A-S065",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-2D3AC16A",
+      "title": "自身免疫性溶血性贫血",
+      "version": "2019",
+      "section": "1.一般情况良好。",
+      "locator": "段落66",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "1.一般情况良好。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "1.一般情况良好。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:0ed3492f6f53102d"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-2D3AC16A-S066",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-2D3AC16A",
+      "title": "自身免疫性溶血性贫血",
+      "version": "2019",
+      "section": "2.无需要住院处理的并发症和（或）合并症。",
+      "locator": "段落67",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "2.无需要住院处理的并发症和（或）合并症。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "2.无需要住院处理的并发症和（或）合并症。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:23b417b804ce906c"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-2D3AC16A-S067",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-2D3AC16A",
+      "title": "自身免疫性溶血性贫血",
+      "version": "2019",
+      "section": "（十）变异及原因分析",
+      "locator": "段落68",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（十）变异及原因分析"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（十）变异及原因分析",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:15a86fc63fdbe641"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-2D3AC16A-S068",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-2D3AC16A",
+      "title": "自身免疫性溶血性贫血",
+      "version": "2019",
+      "section": "（十）变异及原因分析",
+      "locator": "段落69",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "溶血危象、再障危象、常规治疗无效、发生严重并发症等，则退出该路径。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "溶血危象、再障危象、常规治疗无效、发生严重并发症等，则退出该路径。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:4189de9a0a0a0487"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-2D3AC16A-S069",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-2D3AC16A",
+      "title": "自身免疫性溶血性贫血",
+      "version": "2019",
+      "section": "二、自身免疫性溶血性贫血临床路径表单",
+      "locator": "段落71",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "二、自身免疫性溶血性贫血临床路径表单"
+    },
+    "entities": [
+      {
+        "mention": "自身免疫性溶血性贫血",
+        "type": "Disease",
+        "std_id": null,
+        "role": "第一诊断",
+        "conf": 0.95
+      }
+    ],
+    "relations": [],
+    "provenance": {
+      "quote": "二、自身免疫性溶血性贫血临床路径表单",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:910cfb3149389054"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-2D3AC16A-S070",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-2D3AC16A",
+      "title": "自身免疫性溶血性贫血",
+      "version": "2019",
+      "section": "二、自身免疫性溶血性贫血临床路径表单",
+      "locator": "段落72",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "适用对象：第一诊断为自身免疫性溶血性贫血（ICD-10：D59.001/D59.101/D59.102）"
+    },
+    "entities": [
+      {
+        "mention": "自身免疫性溶血性贫血",
+        "type": "Disease",
+        "std_id": "ICD-10:D59.001",
+        "role": "第一诊断",
+        "conf": 0.95
+      },
+      {
+        "mention": "D59.001",
+        "type": "Code",
+        "std_id": "ICD-10:D59.001",
+        "role": "标准编码",
+        "conf": 0.99
+      }
+    ],
+    "relations": [
+      {
+        "head": "自身免疫性溶血性贫血",
+        "pred": "对应标准编码",
+        "tail": "ICD-10:D59.001",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "适用对象：第一诊断为自身免疫性溶血性贫血（ICD-10：D59.001/D59.101/D59.102）",
+      "page": null,
+      "standard_ref": [
+        "ICD-10:D59.001"
+      ],
+      "source_hash": "sha256:5306f428d832a4e8"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.79,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-2D3AC16A-S071",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-2D3AC16A",
+      "title": "自身免疫性溶血性贫血",
+      "version": "2019",
+      "section": "二、自身免疫性溶血性贫血临床路径表单",
+      "locator": "段落73",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "患者姓名：\t\t\t性别：\t    年龄：    门诊号：\t\t住院号："
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "患者姓名：\t\t\t性别：\t    年龄：    门诊号：\t\t住院号：",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:e9170667250bd813"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-2D3AC16A-S072",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-2D3AC16A",
+      "title": "自身免疫性溶血性贫血",
+      "version": "2019",
+      "section": "二、自身免疫性溶血性贫血临床路径表单",
+      "locator": "段落74",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "住院日期：     年   月   日   出院日期：     年   月   日 标准住院日：14天内"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "住院日期：     年   月   日   出院日期：     年   月   日 标准住院日：14天内",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:52f714f864fd142b"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-2D3AC16A-S073",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-2D3AC16A",
+      "title": "自身免疫性溶血性贫血",
+      "version": "2019",
+      "section": "路径表单1",
+      "locator": "表1 行2（表头: 时间 | 住院第1天 | 住院第2天）",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "主 要 诊 疗 工 作 | 询问病史及体格检查 完成病历书写 开实验室检查单 对症支持治疗 病情告知，必要时向患者家属告病重或病危通知，并签署病重或病危通知书 患者家属签署输血及骨穿知情同意书 | 上级医师查房 完成入院检查 骨髓穿刺术（形态学检查） 继续对症支持治疗 完成必要的相关科室会诊 完成上级医师查房记录等病历书写 向患者及家属交待病情及其注意事项"
+    },
+    "entities": [
+      {
+        "mention": "穿刺",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      }
+    ],
+    "relations": [
+      {
+        "head": "自身免疫性溶血性贫血",
+        "pred": "需检查",
+        "tail": "检查项目集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "主 要 诊 疗 工 作 | 询问病史及体格检查 完成病历书写 开实验室检查单 对症支持治疗 病情告知，必要时向患者家属告病重或病危通知，并签署病重或病危通知书 患者家属签署输血及骨穿知情同意书 | 上级医师查房 完成入院检查 骨髓穿刺术（形态学检查） 继续对症支持治疗 完成必要的相关科室会诊 完成上级医师查房记录等病历书写 向患者及家属交待病情及其注意事项",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:9ead8518936b58cf"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-2D3AC16A-S074",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-2D3AC16A",
+      "title": "自身免疫性溶血性贫血",
+      "version": "2019",
+      "section": "路径表单1",
+      "locator": "表1 行3（表头: 时间 | 住院第1天 | 住院第2天）",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "重 点 医 嘱 | 长期医嘱 血液病护理常规 一级护理 饮食 视病情通知病重或病危 其他医嘱 临时医嘱 血常规+分类、网织红细胞、尿常规、大便常规+隐血 肝功能、肾功能、电解质、血沉、凝血功能、抗“O”、C反应蛋白、血型、输血前检查 X线胸片、心电图、腹部B超 输洗涤注红细胞（有指征时） 血浆置换（必要时） 其他医嘱 | 长期医嘱 患者既往基础用药 其他医嘱 临时医嘱 血常规+分类、网织红细胞 骨髓穿刺：骨髓形态学 输注红细胞（有指征时） 自身抗体筛查 溶血相关检查：网织红细胞、血浆游离血红蛋白和结合珠蛋白、胆红素、尿胆原、尿含铁血黄素；免疫球蛋白和补体、抗人球蛋白试验、冷凝集试验；单价抗体测红细胞膜附着的IgG、A、M和C3；尿游离血红蛋白、冷-热溶血试验 梅毒、病毒等有关检查； 凝血功能 病原微生物培养、影像学检查（必要时） 其他医嘱"
+    },
+    "entities": [
+      {
+        "mention": "穿刺",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "血常规",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "尿常规",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "肝功能",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "肾功能",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "凝血功能",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "心电图",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "胸片",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "线胸",
+        "type": "Drug",
+        "std_id": null,
+        "role": "用药",
+        "conf": 0.75
+      }
+    ],
+    "relations": [
+      {
+        "head": "自身免疫性溶血性贫血",
+        "pred": "需检查",
+        "tail": "检查项目集合",
+        "evidence_based": true
+      },
+      {
+        "head": "自身免疫性溶血性贫血",
+        "pred": "推荐治疗",
+        "tail": "治疗/用药集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "重 点 医 嘱 | 长期医嘱 血液病护理常规 一级护理 饮食 视病情通知病重或病危 其他医嘱 临时医嘱 血常规+分类、网织红细胞、尿常规、大便常规+隐血 肝功能、肾功能、电解质、血沉、凝血功能、抗“O”、C反应蛋白、血型、输血前检查 X线胸片、心电图、腹部B超 输洗涤注红细胞（有指征时） 血浆置换（必要时） 其他医嘱 | 长期医嘱 患者既往基础用药 其他医嘱 临时医嘱 血常规+分类、网织红细胞 骨髓穿刺：骨髓形态学 输注红细胞（有指征时） 自身抗体筛查 溶血相关检查：网织红细胞、血浆游离血红蛋白和结合珠蛋白、胆红素、尿胆原、尿含铁血黄素；免疫球蛋白和补体、抗人球蛋白试验、冷凝集试验；单价抗体测",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:9873e6a4d5c5baa5"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.88,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-2D3AC16A-S075",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-2D3AC16A",
+      "title": "自身免疫性溶血性贫血",
+      "version": "2019",
+      "section": "路径表单1",
+      "locator": "表1 行4（表头: 时间 | 住院第1天 | 住院第2天）",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "主要 护理 工作 | 介绍病房环境、设施和设备 入院护理评估 宣教 | 观察患者病情变化"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "主要 护理 工作 | 介绍病房环境、设施和设备 入院护理评估 宣教 | 观察患者病情变化",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:23dc30dba23404bb"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-2D3AC16A-S076",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-2D3AC16A",
+      "title": "自身免疫性溶血性贫血",
+      "version": "2019",
+      "section": "路径表单1",
+      "locator": "表1 行5（表头: 时间 | 住院第1天 | 住院第2天）",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "病情 变异 记录 | □无  □有，原因： 1. 2. | □无  □有，原因： 1. 2."
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "病情 变异 记录 | □无  □有，原因： 1. 2. | □无  □有，原因： 1. 2.",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:049e972035debc49"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-2D3AC16A-S077",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-2D3AC16A",
+      "title": "自身免疫性溶血性贫血",
+      "version": "2019",
+      "section": "路径表单1",
+      "locator": "表1 行6（表头: 时间 | 住院第1天 | 住院第2天）",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "护士 签名 |  | "
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "护士 签名 |  | ",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:ba2f2c2b33aeb858"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-2D3AC16A-S078",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-2D3AC16A",
+      "title": "自身免疫性溶血性贫血",
+      "version": "2019",
+      "section": "路径表单1",
+      "locator": "表1 行7（表头: 时间 | 住院第1天 | 住院第2天）",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "医师 签名 |  | "
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "医师 签名 |  | ",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:090375de01b650b7"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-2D3AC16A-S079",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-2D3AC16A",
+      "title": "自身免疫性溶血性贫血",
+      "version": "2019",
+      "section": "路径表单2",
+      "locator": "表2 行2（表头: 时间 | 住院第3～13天 | 住院第14天 （出院日））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "主 要 诊 疗 工 作 | 上级医师查房 复查血常规+分类、网织红细胞，观察血红蛋白变化 根据体检、辅助检查、骨髓检查结果和既往资料，进行鉴别诊断和确定诊断 根据其他检查结果进行鉴别诊断，判断是否合并其他疾病 开始治疗 保护重要脏器功能 注意观察糖皮质激素的副作用，并对症处理 完成病程记录 | 上级医师查房，进行评估，确定有无并发症情况，明确是否出院 完成出院记录、病案首页、出院证明书等 向患者交代出院后的注意事项，如返院复诊的时间、地点、发生紧急情况时的处理等"
+    },
+    "entities": [
+      {
+        "mention": "血常规",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      }
+    ],
+    "relations": [
+      {
+        "head": "自身免疫性溶血性贫血",
+        "pred": "需检查",
+        "tail": "检查项目集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "主 要 诊 疗 工 作 | 上级医师查房 复查血常规+分类、网织红细胞，观察血红蛋白变化 根据体检、辅助检查、骨髓检查结果和既往资料，进行鉴别诊断和确定诊断 根据其他检查结果进行鉴别诊断，判断是否合并其他疾病 开始治疗 保护重要脏器功能 注意观察糖皮质激素的副作用，并对症处理 完成病程记录 | 上级医师查房，进行评估，确定有无并发症情况，明确是否出院 完成出院记录、病案首页、出院证明书等 向患者交代出院后的注意事项，如返院复诊的时间、地点、发生紧急情况时的处理等",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:fc324e77a73719dd"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-2D3AC16A-S080",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-2D3AC16A",
+      "title": "自身免疫性溶血性贫血",
+      "version": "2019",
+      "section": "路径表单2",
+      "locator": "表2 行3（表头: 时间 | 住院第3～13天 | 住院第14天 （出院日））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "重 点 医 嘱 | 长期医嘱（视情况可第1天起开始治疗） 糖皮质激素：常规起始剂量[泼尼松0.5~1.5mg/（kg·d）]或短疗程大剂量给药 静脉大剂量免疫球蛋白/（kg·d）×5d或/（kg·d）×2d（必要时） 达那唑 重要脏器保护：抑酸、补钙等 其他医嘱 临时医嘱 复查血常规 复查血生化、电解质 输洗涤注红细胞（有指征时） 血浆置换（必要时） 对症支持 其他医嘱 | 出院医嘱 出院带药 定期门诊随访 监测血常规和网织红细胞"
+    },
+    "entities": [
+      {
+        "mention": "血常规",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      }
+    ],
+    "relations": [
+      {
+        "head": "自身免疫性溶血性贫血",
+        "pred": "需检查",
+        "tail": "检查项目集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "重 点 医 嘱 | 长期医嘱（视情况可第1天起开始治疗） 糖皮质激素：常规起始剂量[泼尼松0.5~1.5mg/（kg·d）]或短疗程大剂量给药 静脉大剂量免疫球蛋白/（kg·d）×5d或/（kg·d）×2d（必要时） 达那唑 重要脏器保护：抑酸、补钙等 其他医嘱 临时医嘱 复查血常规 复查血生化、电解质 输洗涤注红细胞（有指征时） 血浆置换（必要时） 对症支持 其他医嘱 | 出院医嘱 出院带药 定期门诊随访 监测血常规和网织红细胞",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:ef576d059089efe6"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-2D3AC16A-S081",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-2D3AC16A",
+      "title": "自身免疫性溶血性贫血",
+      "version": "2019",
+      "section": "路径表单2",
+      "locator": "表2 行4（表头: 时间 | 住院第3～13天 | 住院第14天 （出院日））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "主要护理 工作 | 观察患者病情变化 | 指导患者办理出院手续"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "主要护理 工作 | 观察患者病情变化 | 指导患者办理出院手续",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:d52ca5db481e55e1"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-2D3AC16A-S082",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-2D3AC16A",
+      "title": "自身免疫性溶血性贫血",
+      "version": "2019",
+      "section": "路径表单2",
+      "locator": "表2 行5（表头: 时间 | 住院第3～13天 | 住院第14天 （出院日））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "病情 变异 记录 | □无  □有，原因： 1. 2. | □无  □有，原因： 1. 2."
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "病情 变异 记录 | □无  □有，原因： 1. 2. | □无  □有，原因： 1. 2.",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:049e972035debc49"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-2D3AC16A-S083",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-2D3AC16A",
+      "title": "自身免疫性溶血性贫血",
+      "version": "2019",
+      "section": "路径表单2",
+      "locator": "表2 行6（表头: 时间 | 住院第3～13天 | 住院第14天 （出院日））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "护士 签名 |  | "
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "护士 签名 |  | ",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:ba2f2c2b33aeb858"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-2D3AC16A-S084",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-2D3AC16A",
+      "title": "自身免疫性溶血性贫血",
+      "version": "2019",
+      "section": "路径表单2",
+      "locator": "表2 行7（表头: 时间 | 住院第3～13天 | 住院第14天 （出院日））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "医师 签名 |  | "
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "医师 签名 |  | ",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:090375de01b650b7"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  }
+]

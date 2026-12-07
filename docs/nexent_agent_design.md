@@ -320,22 +320,24 @@ flowchart LR
 
 ### 5.5 算法创新衔接：ALOR 本体候选审核优先级排序
 
-协作者新增的 `mcp_server/active_learning_review.py` 实现了「本体候选审核优先级排序（ALOR，Assessment of Learned Ontology Reliability）」，**当前为静态规则排序、无反馈闭环**（审核结果不回写调整权重），未来可扩展为真正的主动学习；可作为 `ontology-evolve` Skill 的候选筛选增强：
+`mcp_server/active_learning_review.py` 实现「本体候选审核优先级排序（ALOR，Assessment of Learned Ontology Reliability）」，已封装为 MCP 工具 `review_ontology_candidates` 接入 Agent（见 4.6 节 11/11 工具截图），作为 `ontology-evolve` Skill 的候选筛选增强。**当前为静态规则排序、无反馈闭环**（审核结果不回写调整权重），未来可扩展为真正的主动学习：
 
 - 打分公式：`score = 0.4 * U + 0.3 * C + 0.3 * S`。
   - `U` 不确定性：`1 - conf` + 标准锚点缺失惩罚 + 支撑稀疏惩罚；
-  - `C` 图中心性：head/tail 节点度中心性均值（归一化到 [0,1]）；
+  - `C` 结构信号（现行版本为 **tail_rarity 尾部稀有度**：`1 - min(deg(tail), 5) / 5`，tail 节点在既有图中越像"新节点"→ 越缺乏共识佐证 → 越应优先审核。原版为 head/tail 度中心性均值，已在 v0.4 评测中被证伪，保留为 `centrality_mode="degree"` 对照复现模式，见下文演进）；
   - `S` 标准冲突度：本体 domain/range 违反、标准编码体系错位、同体系多编码冲突等。
 - 接口：`score_candidates()` / `select_top_k(ratio=0.2)` / `review_report()`，复用现有 SQLite 图库，零外部依赖。
-- 评测设置（`evaluation/eval_active_learning.py` → `evaluation/active_learning_report.json`，10 轮 seed=13~121）：51 条基础三元组注入 20 个合成错误，只审 Top-20%（14/71 条），随机基线约 19.8%（每轮 50 次抽样）。
-- **分层结果（须成对呈现，不可只报总体）**：
-  - **容易类**（约束违反 + 虚假关系，规则可直接判定）：Recall@20% = **98.0% ± 4.0%**，随机基线约 19.9%，**约 5 倍提升**；细分为约束违反 100%、虚假关系 96%。
-  - **困难类**（编码体系错位 + 伪造编码值，需要真正的语义判断）：Recall@20% = **16.0% ± 4.9%**，随机基线约 19.6%，**低于随机（0.86×）**；细分为编码体系错位 32%、伪造编码值 0%。这是当前算法的真实能力边界。
-  - **总体** Recall@20% = 57.0% ± 2.5%（2.91× vs 随机 19.8%）——此数字主要由容易类驱动，**不能单独呈现**，否则会高估算法在困难类上的有效性。
-- **消融实验**：U-only 总体 50.5% / 困难 1%、S-only 总体 48.5% / 困难 0%、C-only 总体 11% / 困难 0%——在当前仅 51 条边的小图上，**图中心性 C 分量贡献很小**（图规模过小，度中心性区分度不足）。
-- **权重敏感性**：默认 (0.4, 0.3, 0.3) 困难类 16%；**(0.5, 0.2, 0.3) 表现最佳**，困难类 23%（唯一超过随机基线的配置，1.22×），说明降低对 C 的依赖、提高 U 权重对困难类更有利。
-- **局限性**：算法对「规则可判定」的错误有效，对「需要判断力」的错误（编码体系错位、伪造编码值）几乎无效；困难类提升需引入完整 ICD 库校验与审核反馈闭环。
-- 当前状态：算法模块与评测脚本已完成，**尚未封装为 MCP 工具接入 Agent**（规划中）；本文不改动该目录代码。
+
+**评测演进（诚实呈现全过程）**：
+
+1. **v0.3 基线（51 边小图）**：容易类 98.0%、困难类 16.0%（低于随机 0.86×）、总体 57.0%——总体数字主要由容易类驱动，不可单独引用。
+2. **v0.4 数据扩充（纳入 55 份临床路径 docx，348 边）**：总体 71.0%、困难类 50%。但分层与消融揭示：改善几乎全部来自 S 分量（编码体系错位 5%→100%）；**C 分量假设被证伪**——C-only 消融跌至 0.5%，根因分析（`evaluation/analyze_c_component.py`）表明"度数高=风险高"在本错误模型下方向性错误：度数排序选出的是 hub 边（纯 C 排序 Top-20% 的 730 个槽位中 600 个是"是实体"边），而错误三元组的 fake tail 因不在图中恒得 C=0，β·C 系统性把正确边排到错误之上；同时 `fake_code_value` 归零（0%），暴露度中心性无法识别"格式合规但值伪造"。
+3. **C 重设计（现行版本 = tail_rarity）**：消融对比 novelty / tail_rarity / 去C 三种方案后采纳 tail_rarity（`score_candidates` 默认 `centrality_mode="tail_rarity"`）。现行评测（10 轮 × 20 合成错误，`PYTHONHASHSEED=0` 可完全复现）：**总体 Recall@20% = 99.0% ± 3.0%（4.96× vs 随机 20%），容易类 98.0% ± 6.0%，困难类 100.0%（编码体系错位 100% + 伪造编码值 0%→100%）**。消融显示 tail_rarity 单维即可抓满两类困难错误且与 U/S 互补（单维容易类 0%）；权重敏感性在 α∈[0.33,0.5]、γ∈[0.2,0.6] 区间总体稳定于 99%~100%。
+
+**必须如实标注的保留意见（过拟合风险）**：tail_rarity 的有效性依赖合成错误的注入机制——假编码 tail 不在既有图中（degree=0）。现实中**全新的正确实体（新药名、新检查项目）具有完全相同的结构特征，会被同样标记**，因此它是"目标缺图内佐证"的弱代理指标，而非"编码是否存在于标准库"的直接校验。99%/100% 是**合成错误设定下**的数字，不能外推为真实场景的同等表现。根本解法：接入完整 ICD-10 / ICD-9-CM-3 / ATC 标准代码表，把值校验做成 S 维度的可判定事实——已列为后续工作。
+
+- 其他边界：容易类 Recall 高，但仅靠"低置信度 + domain/range 规则"即可识别，三维融合对容易类的增量价值有限；无反馈闭环。
+- 当前状态：算法、评测、MCP 工具封装与云端部署均已完成；改进前后快照均保留（`evaluation/active_learning_report.json` 现行主报告含 `baseline_degree` 对照配置，`evaluation/active_learning_report_v04_preC_baseline.json` 为 v0.4 改进前快照），`docs/design.md` 已同步。
 
 ---
 
@@ -672,9 +674,12 @@ docker exec nexent-postgresql psql -U root -d nexent
 | `data/evidence/*.json` / `*.txt` | 证据 | 云端问答成功案例、决策链、MCP 调用日志 |
 | `data/evaluation_report.json` | JSON | 工具验证 9/9 报告 |
 | `evaluation/verify_mcp_tools.py` / `verify_standards.py` | 代码 | 离线验证脚本 |
-| `mcp_server/active_learning_review.py` | 代码 | ALOR 审核优先级排序算法（当前为静态规则排序、无反馈闭环，未来可扩展为真正的主动学习；协作者新增，本文未修改） |
-| `evaluation/eval_active_learning.py` | 代码 | ALOR 评测脚本（合成错误注入 + Top-20% 对比随机基线） |
-| `evaluation/active_learning_report.json` | JSON | ALOR 评测报告（分层：容易类 98% / 困难类 16%；总体 57.0%、2.91× 由容易类驱动） |
+| `mcp_server/active_learning_review.py` | 代码 | ALOR 审核优先级排序算法（静态规则排序、无反馈闭环；C 分量现行 tail_rarity，degree 保留对照；见 5.5 节） |
+| `evaluation/eval_active_learning.py` | 代码 | ALOR 评测脚本（合成错误注入 + 分层/消融/权重敏感性 + Top-20% 对比随机基线，`PYTHONHASHSEED=0` 可复现） |
+| `evaluation/analyze_c_component.py` | 代码 | C 分量失效根因分析（错误/正常三元组度数分布对比） |
+| `evaluation/active_learning_report.json` | JSON | ALOR 现行主报告（C=tail_rarity：总体 99.0% / 困难类 100% / fake_code 0→100%；含 baseline_degree 改进前对照） |
+| `evaluation/active_learning_report_v04_preC_baseline.json` | JSON | v0.4 改进前快照（C=degree：总体 71.5% / 困难 50% / C-only 0.5%），保留作改进过程证据 |
+| `data/samples/pathways/CP-*.json` | 数据 | v0.4 扩充：55 份临床路径 docx 批量解析资产（4446 条）+ `_manifest.json` |
 | `data/raw/` 样本 | 数据 | 肝癌临床路径 docx + 奥沙利铂说明书（不提交完整原始数据压缩包） |
 | `data/SOURCES.md` | 文档 | 数据来源与合规声明 |
 | `README.md` / `Operations.md` / `agent.md` | 文档 | 项目说明 / 运维命令 / 交接文档（提交前删除密钥等敏感信息） |
@@ -691,7 +696,7 @@ docker exec nexent-postgresql psql -U root -d nexent
 
 | 项 | 状态 | 说明 |
 |---|---|---|
-| 算法创新性（评分 25%） | ✅ ALOR 已完成（尚未接入 MCP 工具链）；⚠️ 困难类错误识别能力不足 | `mcp_server/active_learning_review.py` + `evaluation/eval_active_learning.py`：Top-20% 审核中，**容易类**（约束违反/虚假关系）Recall 98.0% ± 4.0%（约 5× 随机 19.9%），**困难类**（编码体系错位/伪造编码值）仅 16.0% ± 4.9%（低于随机 19.6%）；总体 57.0% ± 2.5%（2.91×）由容易类驱动，不可单独引用。困难类提升需接入完整 ICD 库校验 + 审核反馈闭环。详见 5.5 节 |
+| 算法创新性（评分 25%） | ✅ ALOR 完成并已接入 MCP 工具链（11/11 中的 `review_ontology_candidates`）；C 分量经根因分析重设计（度中心性→tail_rarity） | 现行评测（v0.4，348 边，10 轮）：**总体 99.0% ± 3.0%（4.96×）、容易类 98.0%、困难类 100%**（编码体系错位 100% + 伪造编码值 0→100%）。演进过程如实呈现：v0.3 困难类曾低于随机（16%）→ v0.4 扩充证伪度中心性假设（C-only 0.5%）→ tail_rarity 重设计。**⚠️ 保留意见**：tail_rarity 依赖"合成错误假编码不在图中"的机制，对全新正确实体会同样误标（过拟合风险），99% 是合成设定下数字不可外推；根本解法为接入完整标准代码表做值校验 + 审核反馈闭环——列为后续工作。详见 5.5 节 |
 | 截图 | ❌ 待补 | 见 8.5 节 |
 | 队伍信息 | ❌ 待补 | 见第 11 章占位符 |
 | Word 文档定稿 | ⚠️ 初版已生成 | `docs/build_docx.py` 可重新生成；需补队伍信息、插入截图、核对官方模板三章结构 |

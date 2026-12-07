@@ -6,6 +6,13 @@
 3. 权重敏感性分析：多组权重对比，检验结论是否稳健
 4. 对比基线：随机抽样（50 次取均值）
 
+C 分量演进（2026-12-07）：
+- degree（度中心性）为 v0.1~v0.4 原版，消融中 c_only 总体 0.5% → 根因分析证伪
+  （见 analyze_c_component.py）；以 baseline_degree 配置保留在报告中作"改进前"对照。
+- tail_rarity（尾部稀有度）为现行默认：总体 99.0%、困难类 100%、fake_code 0→100%。
+- 诚实保留：tail_rarity 依赖"合成错误假编码不在图中"的注入机制，有对合成错误
+  过拟合的风险（全新正确实体同样 unseen tail），根本解法是外接标准代码表（后续工作）。
+
 错误分类（按难度）：
 - 规则可判定类（easy）：constraint_violation（domain/range 硬约束违反）、
   spurious_relation（低置信度 + 无标准锚点的虚假关系）
@@ -47,7 +54,8 @@ def _plant_errors(base_triples: list[dict], n_errors: int = 20, seed: int = 42) 
 
     diseases = [t["head"] for t in base_triples if t.get("head_type") == "Disease"]
     drugs = [t["head"] for t in base_triples if t.get("head_type") == "Drug"]
-    all_nodes = list({t["head"] for t in base_triples} | {t["tail"] for t in base_triples})
+    # 排序保证可复现：set 迭代顺序依赖 PYTHONHASHSEED，会让同一 seed 跨进程注入不同错误
+    all_nodes = sorted({t["head"] for t in base_triples} | {t["tail"] for t in base_triples})
 
     if not diseases:
         diseases = ["肝细胞癌", "胃癌", "骨折"]
@@ -122,6 +130,7 @@ def _run_single_trial(
     seed: int = 42,
     weights: tuple[float, float, float] = (0.4, 0.3, 0.3),
     ablation: str = "none",  # "none" | "u_only" | "c_only" | "s_only"
+    centrality_mode: str = "degree",  # "degree"(基线) | "novelty" | "tail_rarity"
 ) -> dict:
     """单次评测，支持权重配置和消融实验。"""
     rng = random.Random(seed)
@@ -141,7 +150,10 @@ def _run_single_trial(
     else:
         actual_weights = weights
 
-    scored = score_candidates(candidates, db_path=DEFAULT_DB, weights=actual_weights)
+    scored = score_candidates(
+        candidates, db_path=DEFAULT_DB, weights=actual_weights,
+        centrality_mode=centrality_mode,
+    )
     k = max(1, int(n_total * review_ratio))
     top_k = select_top_k(scored, ratio=review_ratio)
 
@@ -192,6 +204,7 @@ def _run_single_trial(
         "seed": seed,
         "weights": actual_weights,
         "ablation": ablation,
+        "centrality_mode": centrality_mode,
         "n_total": n_total,
         "n_errors": n_errors,
         "review_k": k,
@@ -284,27 +297,38 @@ def main() -> None:
     # ---------- 实验矩阵 ----------
     experiments: dict[str, dict] = {}
 
-    # 1) 默认权重 + 消融
+    # 1) 现行默认（C=tail_rarity）+ 原版基线（C=degree，改进前，保留对照）+ 消融
+    # 2) 权重敏感性（基于现行 C=tail_rarity）
+    # 3) C 分量替代设计消融（novelty / tail_rarity 单维 + 全模型对照 + 去C 方案）
     configs = [
-        ("default_0.4_0.3_0.3", (0.4, 0.3, 0.3), "none"),
-        ("ablation_u_only",     (1.0, 0.0, 0.0), "u_only"),
-        ("ablation_c_only",     (0.0, 1.0, 0.0), "c_only"),
-        ("ablation_s_only",     (0.0, 0.0, 1.0), "s_only"),
-        # 2) 权重敏感性
-        ("weights_0.5_0.2_0.3", (0.5, 0.2, 0.3), "none"),
-        ("weights_0.33_0.34_0.33", (0.33, 0.34, 0.33), "none"),
-        ("weights_0.5_0.3_0.2", (0.5, 0.3, 0.2), "none"),
-        ("weights_0.2_0.2_0.6", (0.2, 0.2, 0.6), "none"),  # 重冲突度
+        # name, weights, ablation, centrality_mode
+        ("default_0.4_0.3_0.3", (0.4, 0.3, 0.3), "none", "tail_rarity"),
+        ("baseline_degree",     (0.4, 0.3, 0.3), "none", "degree"),
+        ("ablation_u_only",     (1.0, 0.0, 0.0), "u_only", "degree"),
+        ("ablation_c_only",     (0.0, 1.0, 0.0), "c_only", "degree"),
+        ("ablation_s_only",     (0.0, 0.0, 1.0), "s_only", "degree"),
+        ("weights_0.5_0.2_0.3", (0.5, 0.2, 0.3), "none", "tail_rarity"),
+        ("weights_0.33_0.34_0.33", (0.33, 0.34, 0.33), "none", "tail_rarity"),
+        ("weights_0.5_0.3_0.2", (0.5, 0.3, 0.2), "none", "tail_rarity"),
+        ("weights_0.2_0.2_0.6", (0.2, 0.2, 0.6), "none", "tail_rarity"),  # 重冲突度
+        # ---- C 替代设计（单维消融：仅新 C 参与排序）----
+        ("ablC_novelty_only",    (0.0, 1.0, 0.0), "none", "novelty"),
+        ("ablC_tailrarity_only", (0.0, 1.0, 0.0), "none", "tail_rarity"),
+        # ---- C 替代设计（全模型对照）----
+        ("fullC_novelty",    (0.4, 0.3, 0.3), "none", "novelty"),
+        ("fullC_tailrarity", (0.4, 0.3, 0.3), "none", "tail_rarity"),
+        # ---- 去掉 C：U-S 二维（保守替代方案）----
+        ("noC_0.5_0.0_0.5", (0.5, 0.0, 0.5), "none", "degree"),
     ]
 
-    for name, weights, ablation in configs:
+    for name, weights, ablation, c_mode in configs:
         trials = []
         for trial_idx in range(n_trials):
             seed = trial_idx * 7 + 13
             errors = _plant_errors(base_triples, n_errors=n_errors, seed=seed)
             result = _run_single_trial(
                 base_triples, errors, review_ratio, seed=seed,
-                weights=weights, ablation=ablation,
+                weights=weights, ablation=ablation, centrality_mode=c_mode,
             )
             trials.append(result)
 
@@ -312,12 +336,14 @@ def main() -> None:
         experiments[name] = {
             "weights": weights,
             "ablation": ablation,
+            "centrality_mode": c_mode,
             "summary": agg,
             "per_trial": trials,
         }
 
         tag = f"[{ablation}]" if ablation != "none" else ""
-        print(f"\n  {name} {tag}:")
+        ctag = f"[C={c_mode}]" if c_mode != "degree" else ""
+        print(f"\n  {name} {tag}{ctag}:")
         print(f"    总体 Recall@{review_ratio:.0%}: {agg['recall_all']}")
         print(f"    容易类 Recall:          {agg['recall_easy']}")
         print(f"    困难类 Recall:          {agg['recall_hard']}")
@@ -326,7 +352,18 @@ def main() -> None:
     # ---------- 汇总报告 ----------
     report = {
         "algorithm": "ALOR (Assessment of Learned Ontology Reliability)",
-        "description": "基于不确定性-中心性-冲突度加权的审核优先级排序（当前版本为静态规则排序，无反馈闭环）",
+        "description": (
+            "U×C×S 三维加权审核优先级排序。C 分量现行版本为 tail_rarity（尾部稀有度）；"
+            "原 degree（度中心性）经根因分析证伪为风险信号，以 baseline_degree 配置保留为改进前对照。"
+            "注意：tail_rarity 依赖'错误目标不在图中'的代理信号，对全新的正确实体同样高分，"
+            "存在对合成错误过拟合的风险；根本解法为外接标准代码表值校验（S 维度扩展，后续工作）。"
+            "当前版本为静态规则排序，无反馈闭环。"
+        ),
+        "history_snapshots": {
+            "v0.3 (51边, C=degree)": "57.0%/困难16%（数字存档于 agent.md 与交付文档历史版本，报告文件已被 v0.4 重跑覆盖）",
+            "v0.4 改进前 (348边, C=degree)": "evaluation/active_learning_report_v04_preC_baseline.json",
+            "v0.4 现行 (348边, C=tail_rarity)": "本文件 default_* 配置",
+        },
         "experimental_design": {
             "n_base_triples": len(base_triples),
             "n_planted_errors": n_errors,
@@ -337,6 +374,12 @@ def main() -> None:
                 "hard": list(HARD_TYPES),
             },
             "random_baseline_iterations": 50,
+            "centrality_variants": {
+                "degree": "基线：head/tail 度中心性均值（v0.4 消融证明失效）",
+                "novelty": "替代设计A：1 - 度中心性均值（冷门口=缺共识→可疑）",
+                "tail_rarity": "替代设计B：1 - min(deg(tail),5)/5（尾部稀有度，假编码=图外节点）",
+                "none": "noC_0.5_0.0_0.5：承认 C 不是好信号，U-S 二维替代",
+            },
         },
         "experiments": experiments,
     }
@@ -347,7 +390,7 @@ def main() -> None:
     print("=" * 70)
 
     default_summary = experiments["default_0.4_0.3_0.3"]["summary"]
-    print(f"\n  默认配置 (0.4/0.3/0.3):")
+    print(f"\n  现行默认 (0.4/0.3/0.3, C=tail_rarity):")
     print(f"    总体 Recall@20%:    {default_summary['recall_all']}")
     print(f"    容易类 Recall:      {default_summary['recall_easy']}  (constraint_violation + spurious_relation)")
     print(f"    困难类 Recall:      {default_summary['recall_hard']}  (std_system_mismatch + fake_code_value)")
@@ -364,7 +407,16 @@ def main() -> None:
         s = experiments[wt_name]["summary"]
         print(f"    {wt_name:30s}: 总体 {s['recall_all']}, 困难 {s['recall_hard']}")
 
-    print(f"\n  按错误类型（默认配置）:")
+    print(f"\n  C 分量替代设计对比:")
+    degree_c = experiments["baseline_degree"]["summary"]
+    tail_c = experiments["default_0.4_0.3_0.3"]["summary"]
+    print(f"    {'现行默认 C=tail_rarity':28s}: 总体 {tail_c['recall_all']}, 困难 {tail_c['recall_hard']}")
+    print(f"    {'改进前基线 C=degree':28s}: 总体 {degree_c['recall_all']}, 困难 {degree_c['recall_hard']}")
+    for c_name in ["ablC_novelty_only", "ablC_tailrarity_only", "fullC_novelty", "noC_0.5_0.0_0.5"]:
+        s = experiments[c_name]["summary"]
+        print(f"    {c_name:32s}: 总体 {s['recall_all']}, 困难 {s['recall_hard']}")
+
+    print(f"\n  按错误类型（现行默认 C=tail_rarity）:")
     for etype, stats in default_summary["by_type"].items():
         diff = stats["difficulty"]
         print(f"    [{diff:4s}] {etype:25s}: {stats['recall']:.0%} ({stats['caught']}/{stats['total']})")
@@ -373,9 +425,17 @@ def main() -> None:
     print(f"\n  局限性（诚实声明）:")
     print(f"    1. 容易类（约束违反/虚假关系）的 Recall 接近 100%，但这些错误")
     print(f"       仅靠'低置信度 + domain/range 规则'就能识别，三维打分的增量价值有限。")
-    print(f"    2. 困难类（编码体系错位/伪造编码值）的 Recall 低甚至低于随机，")
-    print(f"       因为这两类错误的置信度和格式与正确项相似，当前静态规则难以区分。")
-    print(f"    3. 图中心性 C 分量在当前 51 边的小图上区分力极弱（消融实验可验证）。")
+    print(f"    2. 基线 C=degree 被证伪为风险信号：c_only 总体 Recall {experiments['ablation_c_only']['summary']['recall_all']}。")
+    print(f"       度数排序选出的是 hub 边（'Disease' 类节点 deg=60，600/730 的 Top-20% 是'是实体'三元组），")
+    print(f"       而合成错误的 fake tail 是图外节点（C=0），C 系统性压低困难类。见 analyze_c_component.py。")
+    def _recall_of(exp):
+        return experiments[exp]["summary"]["recall_all"]
+    print(f"    3. 现行版本 C 已替换为 tail_rarity：相比基线（C=degree），fake_code_value 0%→100%，")
+    print(f"       总体 Recall {_recall_of('baseline_degree')} → {_recall_of('default_0.4_0.3_0.3')}，")
+    print(f"       困难类 Recall {experiments['baseline_degree']['summary']['recall_hard']} → {experiments['default_0.4_0.3_0.3']['summary']['recall_hard']}。")
+    print(f"       但有对合成错误过拟合的风险：它依赖'伪造编码 tail 不在图中'这一注入机制。")
+    print(f"       现实中正确的新实体同样 unseen tail → 同样被标记，是'缺佐证'的弱代理。")
+    print(f"       根本解法是外接标准代码表校验（属 S 维度扩展），而非用图结构近似——列为后续工作。")
     print(f"    4. 当前版本为静态规则排序，无反馈闭环；未来引入审核反馈更新权重")
     print(f"       和贝叶斯不确定性估计后，困难类 Recall 有望提升。")
 

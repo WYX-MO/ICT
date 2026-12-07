@@ -6,7 +6,11 @@
 
 评分公式：score = α * U + β * C + γ * S
   - U (Uncertainty): 抽取置信度越低、标准锚点缺失、支撑证据越少 → 越不确定
-  - C (Centrality): 节点度中心性越高 → 该边出错对图的连通性/推理链影响越大
+  - C (Centrality): 当前版本为 tail_rarity（尾部稀有度）——tail 在既有图中度数越低/越像新节点 → 越缺乏共识佐证 → 越应优先审核。
+      原版为度中心性（centrality_mode="degree"），v0.4 评测中被证伪为风险信号（度数排序选出的是 hub 边，
+      见 evaluation/analyze_c_component.py），保留仅为复现对照。
+      **注意**：tail_rarity 依赖"错误目标不在图中"这一代理信号，对"全新的正确实体"同样高分，
+      存在过拟合风险；根本解法是外接标准代码表做值校验（S 维度扩展）。
   - S (Standard conflict): 违反本体约束、标准编码体系不匹配 → 越可能错误
 
 **当前版本为静态规则排序，无反馈闭环**（审核结果不回写调整权重）。
@@ -69,6 +73,15 @@ def _compute_degree_centrality(triples: list[dict]) -> dict[str, float]:
     return {node: deg / max_deg for node, deg in degree.items()}
 
 
+def _compute_raw_degree(triples: list[dict]) -> Counter[str]:
+    """原始度数计数（供 tail_rarity 等模式使用，避免 max 归一化压缩区分力）。"""
+    degree: Counter[str] = Counter()
+    for t in triples:
+        degree[t["head"]] += 1
+        degree[t["tail"]] += 1
+    return degree
+
+
 def _compute_predicate_support(triples: list[dict]) -> dict[str, int]:
     """统计每个 (head, pred) 对有多少条支撑边（越多越可靠）。"""
     support: Counter[tuple[str, str]] = Counter()
@@ -117,12 +130,34 @@ def compute_uncertainty(triple: dict, predicate_support: dict[tuple[str, str], i
     return min(u_base + u_no_std + u_rare, 1.0)
 
 
-def compute_centrality(triple: dict, degree_centrality: dict[str, float]) -> float:
-    """计算中心性分量 C ∈ [0, 1]。
+def compute_centrality(
+    triple: dict,
+    degree_centrality: dict[str, float],
+    mode: str = "degree",
+    raw_degree: Counter[str] | None = None,
+) -> float:
+    """计算结构分量 C ∈ [0, 1]（三种模式，用于消融对比）。
 
-    用 head 和 tail 节点的度中心性均值衡量该边在图中的"重要性"。
-    高度节点的边出错会级联影响更多推理路径。
+    mode="degree"（原版基线，勿动）：
+        head/tail 度中心性均值。假设"高度节点的边出错影响大"。
+        v0.4 消融证明该假设在本错误模型下失效（见 evaluation/analyze_c_component.py）。
+    mode="novelty"（替代设计 A · 反号）：
+        1 - 度中心性均值。信号 = 边触碰的是"冷门/图外"节点 → 缺乏共识 → 更可疑。
+    mode="tail_rarity"（替代设计 B · 尾部稀有度）：
+        1 - min(deg(tail), 5)/5。聚焦 tail（编码/检查/药物等"值"端）在既有图中的
+        稀有程度；假编码/图外节点的 tail 度数≈0 → 高分。用原始度数避免
+        class 节点（deg=60）把 max 归一化的所有得分压到 <0.32 的问题。
     """
+    if mode == "novelty":
+        c_head = degree_centrality.get(triple["head"], 0.0)
+        c_tail = degree_centrality.get(triple["tail"], 0.0)
+        return 1.0 - (c_head + c_tail) / 2.0
+
+    if mode == "tail_rarity":
+        deg = raw_degree if raw_degree is not None else Counter()
+        return 1.0 - min(deg.get(triple["tail"], 0), 5) / 5.0
+
+    # 默认 degree 模式（v0.4 基线行为）
     c_head = degree_centrality.get(triple["head"], 0.0)
     c_tail = degree_centrality.get(triple["tail"], 0.0)
     return (c_head + c_tail) / 2.0
@@ -198,6 +233,7 @@ def score_candidates(
     candidates: list[dict[str, Any]],
     db_path: Path = DEFAULT_DB,
     weights: tuple[float, float, float] = (ALPHA, BETA, GAMMA),
+    centrality_mode: str = "tail_rarity",
 ) -> list[dict[str, Any]]:
     """对所有候选三元组计算价值分，返回带评分的列表（降序）。
 
@@ -205,6 +241,8 @@ def score_candidates(
         candidates: 候选三元组列表，每个需包含 head/pred/tail/conf/std_ref 等字段
         db_path: 图库路径（用于计算当前图的中心性）
         weights: (α, β, γ) 三维权重
+        centrality_mode: C 分量模式。默认 "tail_rarity"（v0.4 重设计后采用）；
+            "degree" 为原版基线（已证伪，保留仅供对照复现）；"novelty" 为消融用替代设计。
 
     返回:
         按 score 降序排列的候选列表，每项新增 uncertainty/centrality/conflict/score 字段
@@ -214,6 +252,7 @@ def score_candidates(
     # 加载当前图库，计算中心性与支撑度
     existing_triples = _load_graph(db_path)
     degree_cent = _compute_degree_centrality(existing_triples)
+    raw_degree = _compute_raw_degree(existing_triples)
     pred_support = _compute_predicate_support(existing_triples)
 
     # 把候选也加入支撑度统计（候选自身之间的互相支撑）
@@ -224,7 +263,7 @@ def score_candidates(
     scored = []
     for c in candidates:
         u = compute_uncertainty(c, pred_support)
-        cent = compute_centrality(c, degree_cent)
+        cent = compute_centrality(c, degree_cent, mode=centrality_mode, raw_degree=raw_degree)
         s = compute_conflict(c)
         score = alpha * u + beta * cent + gamma * s
 

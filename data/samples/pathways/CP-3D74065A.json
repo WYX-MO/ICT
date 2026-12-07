@@ -1,0 +1,3149 @@
+[
+  {
+    "asset_id": "CP-3D74065A-S001",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-3D74065A",
+      "title": "股骨干骨折",
+      "version": "2019",
+      "section": "文档开头",
+      "locator": "段落1",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "股骨干骨折临床路径"
+    },
+    "entities": [
+      {
+        "mention": "股骨干骨折",
+        "type": "Disease",
+        "std_id": null,
+        "role": "第一诊断",
+        "conf": 0.95
+      }
+    ],
+    "relations": [],
+    "provenance": {
+      "quote": "股骨干骨折临床路径",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:feb4dc6c1bb9ac83"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-3D74065A-S002",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-3D74065A",
+      "title": "股骨干骨折",
+      "version": "2019",
+      "section": "文档开头",
+      "locator": "段落2",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（2019版）"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（2019版）",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:3449a45b680f4a9a"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-3D74065A-S003",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-3D74065A",
+      "title": "股骨干骨折",
+      "version": "2019",
+      "section": "一、股骨干骨折临床路径标准住院流程",
+      "locator": "段落4",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "一、股骨干骨折临床路径标准住院流程"
+    },
+    "entities": [
+      {
+        "mention": "股骨干骨折",
+        "type": "Disease",
+        "std_id": null,
+        "role": "第一诊断",
+        "conf": 0.95
+      }
+    ],
+    "relations": [],
+    "provenance": {
+      "quote": "一、股骨干骨折临床路径标准住院流程",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:caeb41a2e4415cac"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-3D74065A-S004",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-3D74065A",
+      "title": "股骨干骨折",
+      "version": "2019",
+      "section": "（一）适用对象",
+      "locator": "段落5",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（一）适用对象"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（一）适用对象",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:1fa4c1576625704d"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-3D74065A-S005",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-3D74065A",
+      "title": "股骨干骨折",
+      "version": "2019",
+      "section": "（一）适用对象",
+      "locator": "段落6",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "第一诊断为股骨干骨折（ICD-10:S72.3）。"
+    },
+    "entities": [
+      {
+        "mention": "股骨干骨折",
+        "type": "Disease",
+        "std_id": "ICD-10:S72.3",
+        "role": "第一诊断",
+        "conf": 0.95
+      },
+      {
+        "mention": "S72.3",
+        "type": "Code",
+        "std_id": "ICD-10:S72.3",
+        "role": "标准编码",
+        "conf": 0.99
+      }
+    ],
+    "relations": [
+      {
+        "head": "股骨干骨折",
+        "pred": "对应标准编码",
+        "tail": "ICD-10:S72.3",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "第一诊断为股骨干骨折（ICD-10:S72.3）。",
+      "page": null,
+      "standard_ref": [
+        "ICD-10:S72.3"
+      ],
+      "source_hash": "sha256:d16f83b4433e4425"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.79,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-3D74065A-S006",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-3D74065A",
+      "title": "股骨干骨折",
+      "version": "2019",
+      "section": "（一）适用对象",
+      "locator": "段落7",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "行股骨干骨折内固定术（ICD-9-CM-3:79.35）。"
+    },
+    "entities": [
+      {
+        "mention": "股骨干骨折",
+        "type": "Disease",
+        "std_id": null,
+        "role": "第一诊断",
+        "conf": 0.95
+      },
+      {
+        "mention": "79.35",
+        "type": "Code",
+        "std_id": "ICD-9-CM-3:79.35",
+        "role": "手术操作编码",
+        "conf": 0.99
+      }
+    ],
+    "relations": [
+      {
+        "head": "股骨干骨折",
+        "pred": "对应标准编码",
+        "tail": "ICD-9-CM-3:79.35",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "行股骨干骨折内固定术（ICD-9-CM-3:79.35）。",
+      "page": null,
+      "standard_ref": [
+        "ICD-9-CM-3:79.35"
+      ],
+      "source_hash": "sha256:6fde6307dde9bf73"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.79,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-3D74065A-S007",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-3D74065A",
+      "title": "股骨干骨折",
+      "version": "2019",
+      "section": "（二）诊断依据",
+      "locator": "段落8",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（二）诊断依据"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（二）诊断依据",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:db8c88524d1ecbff"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-3D74065A-S008",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-3D74065A",
+      "title": "股骨干骨折",
+      "version": "2019",
+      "section": "（二）诊断依据",
+      "locator": "段落9",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "根据《临床诊疗指南·外科学分册》（中华医学会编著，人民卫生出版社，2007）。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "根据《临床诊疗指南·外科学分册》（中华医学会编著，人民卫生出版社，2007）。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:744d4b2d6d1696f3"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-3D74065A-S009",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-3D74065A",
+      "title": "股骨干骨折",
+      "version": "2019",
+      "section": "1.病史：外伤史。",
+      "locator": "段落10",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "1.病史：外伤史。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "1.病史：外伤史。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:040c905835d8752f"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-3D74065A-S010",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-3D74065A",
+      "title": "股骨干骨折",
+      "version": "2019",
+      "section": "2.体格检查：患肢肿胀、疼痛、活动受限、畸形、反常活动。",
+      "locator": "段落11",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "2.体格检查：患肢肿胀、疼痛、活动受限、畸形、反常活动。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "2.体格检查：患肢肿胀、疼痛、活动受限、畸形、反常活动。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:909930b2f4adf6ef"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-3D74065A-S011",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-3D74065A",
+      "title": "股骨干骨折",
+      "version": "2019",
+      "section": "3.辅助检查：X线检查发现股骨干骨折。",
+      "locator": "段落12",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "3.辅助检查：X线检查发现股骨干骨折。"
+    },
+    "entities": [
+      {
+        "mention": "股骨干骨折",
+        "type": "Disease",
+        "std_id": null,
+        "role": "第一诊断",
+        "conf": 0.95
+      }
+    ],
+    "relations": [],
+    "provenance": {
+      "quote": "3.辅助检查：X线检查发现股骨干骨折。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:1591d1438f675096"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-3D74065A-S012",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-3D74065A",
+      "title": "股骨干骨折",
+      "version": "2019",
+      "section": "（三）治疗方案选择的依据",
+      "locator": "段落13",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（三）治疗方案选择的依据"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（三）治疗方案选择的依据",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:d3eabf1433a0f15a"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-3D74065A-S013",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-3D74065A",
+      "title": "股骨干骨折",
+      "version": "2019",
+      "section": "（三）治疗方案选择的依据",
+      "locator": "段落14",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "根据《临床诊疗指南·外科学分册》（中华医学会编著，人民卫生出版社，2007）。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "根据《临床诊疗指南·外科学分册》（中华医学会编著，人民卫生出版社，2007）。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:744d4b2d6d1696f3"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-3D74065A-S014",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-3D74065A",
+      "title": "股骨干骨折",
+      "version": "2019",
+      "section": "1.年龄在14岁以上。",
+      "locator": "段落15",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "1.年龄在14岁以上。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "1.年龄在14岁以上。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:bf7649656d5b96aa"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-3D74065A-S015",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-3D74065A",
+      "title": "股骨干骨折",
+      "version": "2019",
+      "section": "2.伤前生活质量及活动水平。",
+      "locator": "段落16",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "2.伤前生活质量及活动水平。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "2.伤前生活质量及活动水平。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:8a99d10eb27b5ae6"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-3D74065A-S016",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-3D74065A",
+      "title": "股骨干骨折",
+      "version": "2019",
+      "section": "3.全身状况允许手术。",
+      "locator": "段落17",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "3.全身状况允许手术。"
+    },
+    "entities": [
+      {
+        "mention": "手术",
+        "type": "Operation",
+        "std_id": null,
+        "role": "治疗操作",
+        "conf": 0.8
+      }
+    ],
+    "relations": [
+      {
+        "head": "股骨干骨折",
+        "pred": "推荐治疗",
+        "tail": "治疗/用药集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "3.全身状况允许手术。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:2721d09615d3d2e5"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-3D74065A-S017",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-3D74065A",
+      "title": "股骨干骨折",
+      "version": "2019",
+      "section": "4.首选髓内针固定，也可根据具体情况选择其他固定方式。",
+      "locator": "段落18",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "4.首选髓内针固定，也可根据具体情况选择其他固定方式。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "4.首选髓内针固定，也可根据具体情况选择其他固定方式。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:e85cd98a792bcad2"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-3D74065A-S018",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-3D74065A",
+      "title": "股骨干骨折",
+      "version": "2019",
+      "section": "（四）标准住院日为≤16天",
+      "locator": "段落19",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（四）标准住院日为≤16天"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（四）标准住院日为≤16天",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:e7fb9224d4283fbb"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-3D74065A-S019",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-3D74065A",
+      "title": "股骨干骨折",
+      "version": "2019",
+      "section": "（五）进入路径标准。",
+      "locator": "段落20",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（五）进入路径标准。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（五）进入路径标准。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:981d060260eac36f"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-3D74065A-S020",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-3D74065A",
+      "title": "股骨干骨折",
+      "version": "2019",
+      "section": "1.第一诊断必须符合ICD-10:S72.3股骨干骨折疾病编码。",
+      "locator": "段落21",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "1.第一诊断必须符合ICD-10:S72.3股骨干骨折疾病编码。"
+    },
+    "entities": [
+      {
+        "mention": "股骨干骨折",
+        "type": "Disease",
+        "std_id": "ICD-10:S72.3",
+        "role": "第一诊断",
+        "conf": 0.95
+      },
+      {
+        "mention": "S72.3",
+        "type": "Code",
+        "std_id": "ICD-10:S72.3",
+        "role": "标准编码",
+        "conf": 0.99
+      }
+    ],
+    "relations": [
+      {
+        "head": "股骨干骨折",
+        "pred": "对应标准编码",
+        "tail": "ICD-10:S72.3",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "1.第一诊断必须符合ICD-10:S72.3股骨干骨折疾病编码。",
+      "page": null,
+      "standard_ref": [
+        "ICD-10:S72.3"
+      ],
+      "source_hash": "sha256:eb9212ff910626d6"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.79,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-3D74065A-S021",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-3D74065A",
+      "title": "股骨干骨折",
+      "version": "2019",
+      "section": "2.外伤引起的单纯性、闭合性、新鲜股骨干骨折。",
+      "locator": "段落22",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "2.外伤引起的单纯性、闭合性、新鲜股骨干骨折。"
+    },
+    "entities": [
+      {
+        "mention": "股骨干骨折",
+        "type": "Disease",
+        "std_id": null,
+        "role": "第一诊断",
+        "conf": 0.95
+      }
+    ],
+    "relations": [],
+    "provenance": {
+      "quote": "2.外伤引起的单纯性、闭合性、新鲜股骨干骨折。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:57fbc4c940390137"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-3D74065A-S022",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-3D74065A",
+      "title": "股骨干骨折",
+      "version": "2019",
+      "section": "3.除外病理性骨折。",
+      "locator": "段落23",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "3.除外病理性骨折。"
+    },
+    "entities": [
+      {
+        "mention": "病理",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      }
+    ],
+    "relations": [
+      {
+        "head": "股骨干骨折",
+        "pred": "需检查",
+        "tail": "检查项目集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "3.除外病理性骨折。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:228813f69be80bc3"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-3D74065A-S023",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-3D74065A",
+      "title": "股骨干骨折",
+      "version": "2019",
+      "section": "4.除外合并其他部位的骨折和损伤。",
+      "locator": "段落24",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "4.除外合并其他部位的骨折和损伤。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "4.除外合并其他部位的骨折和损伤。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:834165325f23729f"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-3D74065A-S024",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-3D74065A",
+      "title": "股骨干骨折",
+      "version": "2019",
+      "section": "5.当患者合并其他疾病，但住院期间不需要特殊处理也不影响第一诊断的临床路径流程实施时，可以进入路径。",
+      "locator": "段落25",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "5.当患者合并其他疾病，但住院期间不需要特殊处理也不影响第一诊断的临床路径流程实施时，可以进入路径。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "5.当患者合并其他疾病，但住院期间不需要特殊处理也不影响第一诊断的临床路径流程实施时，可以进入路径。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:8da459b813028582"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-3D74065A-S025",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-3D74065A",
+      "title": "股骨干骨折",
+      "version": "2019",
+      "section": "（六）术前准备（术前评估）3～7天",
+      "locator": "段落26",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（六）术前准备（术前评估）3～7天"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（六）术前准备（术前评估）3～7天",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:edd76186127beb8d"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-3D74065A-S026",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-3D74065A",
+      "title": "股骨干骨折",
+      "version": "2019",
+      "section": "1.必需的检查项目：",
+      "locator": "段落27",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "1.必需的检查项目："
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "1.必需的检查项目：",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:ee80bc2ecf9dc1fd"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-3D74065A-S027",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-3D74065A",
+      "title": "股骨干骨折",
+      "version": "2019",
+      "section": "1.必需的检查项目：",
+      "locator": "段落28",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（1）血常规、血型、尿常规+镜检；"
+    },
+    "entities": [
+      {
+        "mention": "血常规",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "尿常规",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      }
+    ],
+    "relations": [
+      {
+        "head": "股骨干骨折",
+        "pred": "需检查",
+        "tail": "检查项目集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "（1）血常规、血型、尿常规+镜检；",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:3fab492c5af0ed90"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.74,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-3D74065A-S028",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-3D74065A",
+      "title": "股骨干骨折",
+      "version": "2019",
+      "section": "1.必需的检查项目：",
+      "locator": "段落29",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（2）肝功能、肾功能、电解质检查、凝血功能、感染性疾病筛查（乙型肝炎、丙型肝炎、梅毒、艾滋病等）；"
+    },
+    "entities": [
+      {
+        "mention": "肝功能",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "肾功能",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "凝血功能",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      }
+    ],
+    "relations": [
+      {
+        "head": "股骨干骨折",
+        "pred": "需检查",
+        "tail": "检查项目集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "（2）肝功能、肾功能、电解质检查、凝血功能、感染性疾病筛查（乙型肝炎、丙型肝炎、梅毒、艾滋病等）；",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:7b62e31077b77aa2"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.76,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-3D74065A-S029",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-3D74065A",
+      "title": "股骨干骨折",
+      "version": "2019",
+      "section": "1.必需的检查项目：",
+      "locator": "段落30",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（3）胸部X线片、心电图；"
+    },
+    "entities": [
+      {
+        "mention": "心电图",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      }
+    ],
+    "relations": [
+      {
+        "head": "股骨干骨折",
+        "pred": "需检查",
+        "tail": "检查项目集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "（3）胸部X线片、心电图；",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:c7571f8f36058316"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-3D74065A-S030",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-3D74065A",
+      "title": "股骨干骨折",
+      "version": "2019",
+      "section": "1.必需的检查项目：",
+      "locator": "段落31",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（4）骨科X线检查（需包括骨折上、下关节）。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（4）骨科X线检查（需包括骨折上、下关节）。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:7cd218d535864827"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-3D74065A-S031",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-3D74065A",
+      "title": "股骨干骨折",
+      "version": "2019",
+      "section": "2.根据患者病情可选择检查项目：如骨科CT检查、双下肢血管彩色超声等。",
+      "locator": "段落32",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "2.根据患者病情可选择检查项目：如骨科CT检查、双下肢血管彩色超声等。"
+    },
+    "entities": [
+      {
+        "mention": "超声",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "CT",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      }
+    ],
+    "relations": [
+      {
+        "head": "股骨干骨折",
+        "pred": "需检查",
+        "tail": "检查项目集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "2.根据患者病情可选择检查项目：如骨科CT检查、双下肢血管彩色超声等。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:2ad5255e81a75df6"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.74,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-3D74065A-S032",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-3D74065A",
+      "title": "股骨干骨折",
+      "version": "2019",
+      "section": "3.根据患者病情，使用预防下肢深静脉血栓形成的药物（术前24～48小时停止用药）。",
+      "locator": "段落33",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "3.根据患者病情，使用预防下肢深静脉血栓形成的药物（术前24～48小时停止用药）。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "3.根据患者病情，使用预防下肢深静脉血栓形成的药物（术前24～48小时停止用药）。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:996917705973ae18"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-3D74065A-S033",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-3D74065A",
+      "title": "股骨干骨折",
+      "version": "2019",
+      "section": "（七）预防性抗菌药物选择与使用时机",
+      "locator": "段落34",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（七）预防性抗菌药物选择与使用时机"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（七）预防性抗菌药物选择与使用时机",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:c7d260db347bd3c3"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-3D74065A-S034",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-3D74065A",
+      "title": "股骨干骨折",
+      "version": "2019",
+      "section": "（七）预防性抗菌药物选择与使用时机",
+      "locator": "段落35",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "1.抗菌药物：按照《抗菌药物临床应用指导原则》（卫医发〔2015〕43号）执行。建议使用第一、二代头孢菌素，头孢曲松；明确感染患者，可根据药敏试验结果调整抗菌药物。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "1.抗菌药物：按照《抗菌药物临床应用指导原则》（卫医发〔2015〕43号）执行。建议使用第一、二代头孢菌素，头孢曲松；明确感染患者，可根据药敏试验结果调整抗菌药物。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:9825b1c6b4c41ad7"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-3D74065A-S035",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-3D74065A",
+      "title": "股骨干骨折",
+      "version": "2019",
+      "section": "（七）预防性抗菌药物选择与使用时机",
+      "locator": "段落36",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（1）推荐使用头孢唑林钠肌内或静脉注射："
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（1）推荐使用头孢唑林钠肌内或静脉注射：",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:ab92e6f147a234bc"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-3D74065A-S036",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-3D74065A",
+      "title": "股骨干骨折",
+      "version": "2019",
+      "section": "（七）预防性抗菌药物选择与使用时机",
+      "locator": "段落37",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "①成人：0.5～/次，一日2～3次；"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "①成人：0.5～/次，一日2～3次；",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:42d4143f0361b25a"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-3D74065A-S037",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-3D74065A",
+      "title": "股骨干骨折",
+      "version": "2019",
+      "section": "（七）预防性抗菌药物选择与使用时机",
+      "locator": "段落38",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "②对本药或其他头孢菌素类药过敏者，对青霉素类药有过敏性休克史者禁用；肝肾功能不全者、有胃肠道疾病史者慎用；"
+    },
+    "entities": [
+      {
+        "mention": "肾功能",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      }
+    ],
+    "relations": [
+      {
+        "head": "股骨干骨折",
+        "pred": "需检查",
+        "tail": "检查项目集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "②对本药或其他头孢菌素类药过敏者，对青霉素类药有过敏性休克史者禁用；肝肾功能不全者、有胃肠道疾病史者慎用；",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:530c30eeb956c20b"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-3D74065A-S038",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-3D74065A",
+      "title": "股骨干骨折",
+      "version": "2019",
+      "section": "（七）预防性抗菌药物选择与使用时机",
+      "locator": "段落39",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "③使用本药前须进行皮试。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "③使用本药前须进行皮试。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:169383646ee0af89"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-3D74065A-S039",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-3D74065A",
+      "title": "股骨干骨折",
+      "version": "2019",
+      "section": "（七）预防性抗菌药物选择与使用时机",
+      "locator": "段落40",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（2）推荐头孢呋辛钠肌内或静脉注射："
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（2）推荐头孢呋辛钠肌内或静脉注射：",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:dc92ed2598656dc2"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-3D74065A-S040",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-3D74065A",
+      "title": "股骨干骨折",
+      "version": "2019",
+      "section": "（七）预防性抗菌药物选择与使用时机",
+      "locator": "段落41",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "①成人：0.75～/次，一日3次；"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "①成人：0.75～/次，一日3次；",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:6ae87f2b7efe0037"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-3D74065A-S041",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-3D74065A",
+      "title": "股骨干骨折",
+      "version": "2019",
+      "section": "（七）预防性抗菌药物选择与使用时机",
+      "locator": "段落42",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "②肾功能不全患者按照肌酐清除率制订给药方案：肌酐清除率>20ml/min者，每日3次，每次0.75～；肌酐清除率10～20ml/min患者，每次，一日2次；肌酐清除率<10ml/min患者，每次，一日1次；"
+    },
+    "entities": [
+      {
+        "mention": "肾功能",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      }
+    ],
+    "relations": [
+      {
+        "head": "股骨干骨折",
+        "pred": "需检查",
+        "tail": "检查项目集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "②肾功能不全患者按照肌酐清除率制订给药方案：肌酐清除率>20ml/min者，每日3次，每次0.75～；肌酐清除率10～20ml/min患者，每次，一日2次；肌酐清除率<10ml/min患者，每次，一日1次；",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:dfb9eec9d58424a9"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-3D74065A-S042",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-3D74065A",
+      "title": "股骨干骨折",
+      "version": "2019",
+      "section": "（七）预防性抗菌药物选择与使用时机",
+      "locator": "段落43",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "③对本药或其他头孢菌素类药过敏者，对青霉素类药有过敏性休克史者禁用；肝肾功能不全者、有胃肠道疾病史者慎用；"
+    },
+    "entities": [
+      {
+        "mention": "肾功能",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      }
+    ],
+    "relations": [
+      {
+        "head": "股骨干骨折",
+        "pred": "需检查",
+        "tail": "检查项目集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "③对本药或其他头孢菌素类药过敏者，对青霉素类药有过敏性休克史者禁用；肝肾功能不全者、有胃肠道疾病史者慎用；",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:146f4a9c95ca8c27"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-3D74065A-S043",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-3D74065A",
+      "title": "股骨干骨折",
+      "version": "2019",
+      "section": "（七）预防性抗菌药物选择与使用时机",
+      "locator": "段落44",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "④使用本药前须进行皮试。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "④使用本药前须进行皮试。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:df8407bf0614d6fa"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-3D74065A-S044",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-3D74065A",
+      "title": "股骨干骨折",
+      "version": "2019",
+      "section": "（七）预防性抗菌药物选择与使用时机",
+      "locator": "段落45",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（3）推荐头孢曲松钠肌内注射、静脉注射或静脉滴注："
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（3）推荐头孢曲松钠肌内注射、静脉注射或静脉滴注：",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:27e0e6fd6d9968b8"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-3D74065A-S045",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-3D74065A",
+      "title": "股骨干骨折",
+      "version": "2019",
+      "section": "（七）预防性抗菌药物选择与使用时机",
+      "locator": "段落46",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "①成人：/次，1次肌内注射或静脉滴注；"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "①成人：/次，1次肌内注射或静脉滴注；",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:965219bf79551eab"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-3D74065A-S046",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-3D74065A",
+      "title": "股骨干骨折",
+      "version": "2019",
+      "section": "（七）预防性抗菌药物选择与使用时机",
+      "locator": "段落47",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "②对本药或其他头孢菌素类药过敏者，对青霉素类药有过敏性休克史者禁用；肝肾功能不全者、有胃肠道疾病史者慎用。"
+    },
+    "entities": [
+      {
+        "mention": "肾功能",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      }
+    ],
+    "relations": [
+      {
+        "head": "股骨干骨折",
+        "pred": "需检查",
+        "tail": "检查项目集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "②对本药或其他头孢菌素类药过敏者，对青霉素类药有过敏性休克史者禁用；肝肾功能不全者、有胃肠道疾病史者慎用。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:6561233735fab73a"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-3D74065A-S047",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-3D74065A",
+      "title": "股骨干骨折",
+      "version": "2019",
+      "section": "（七）预防性抗菌药物选择与使用时机",
+      "locator": "段落48",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "2.预防性用抗菌药物，时间为术前0.5小时，手术超过3小时加用1次抗菌药物；总预防性用药时间一般不超过24小时，个别情况可延长至48小时。"
+    },
+    "entities": [
+      {
+        "mention": "手术",
+        "type": "Operation",
+        "std_id": null,
+        "role": "治疗操作",
+        "conf": 0.8
+      }
+    ],
+    "relations": [
+      {
+        "head": "股骨干骨折",
+        "pred": "推荐治疗",
+        "tail": "治疗/用药集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "2.预防性用抗菌药物，时间为术前0.5小时，手术超过3小时加用1次抗菌药物；总预防性用药时间一般不超过24小时，个别情况可延长至48小时。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:3941bc361274f59b"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-3D74065A-S048",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-3D74065A",
+      "title": "股骨干骨折",
+      "version": "2019",
+      "section": "（八）手术日为入院第3～7天",
+      "locator": "段落49",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（八）手术日为入院第3～7天"
+    },
+    "entities": [
+      {
+        "mention": "手术",
+        "type": "Operation",
+        "std_id": null,
+        "role": "治疗操作",
+        "conf": 0.8
+      }
+    ],
+    "relations": [
+      {
+        "head": "股骨干骨折",
+        "pred": "推荐治疗",
+        "tail": "治疗/用药集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "（八）手术日为入院第3～7天",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:8a5dc6ce596e4a6d"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-3D74065A-S049",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-3D74065A",
+      "title": "股骨干骨折",
+      "version": "2019",
+      "section": "1.麻醉方式：椎管内麻醉或全身麻醉。",
+      "locator": "段落50",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "1.麻醉方式：椎管内麻醉或全身麻醉。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "1.麻醉方式：椎管内麻醉或全身麻醉。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:46fd37824e848ab4"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-3D74065A-S050",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-3D74065A",
+      "title": "股骨干骨折",
+      "version": "2019",
+      "section": "2.手术方式：股骨干骨折内固定术，必要时植骨。",
+      "locator": "段落51",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "2.手术方式：股骨干骨折内固定术，必要时植骨。"
+    },
+    "entities": [
+      {
+        "mention": "股骨干骨折",
+        "type": "Disease",
+        "std_id": null,
+        "role": "第一诊断",
+        "conf": 0.95
+      },
+      {
+        "mention": "手术",
+        "type": "Operation",
+        "std_id": null,
+        "role": "治疗操作",
+        "conf": 0.8
+      }
+    ],
+    "relations": [
+      {
+        "head": "股骨干骨折",
+        "pred": "推荐治疗",
+        "tail": "治疗/用药集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "2.手术方式：股骨干骨折内固定术，必要时植骨。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:8f7df61928fa224c"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.74,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-3D74065A-S051",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-3D74065A",
+      "title": "股骨干骨折",
+      "version": "2019",
+      "section": "3.手术内固定物：带锁髓内针或钢板螺钉。",
+      "locator": "段落52",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "3.手术内固定物：带锁髓内针或钢板螺钉。"
+    },
+    "entities": [
+      {
+        "mention": "手术",
+        "type": "Operation",
+        "std_id": null,
+        "role": "治疗操作",
+        "conf": 0.8
+      }
+    ],
+    "relations": [
+      {
+        "head": "股骨干骨折",
+        "pred": "推荐治疗",
+        "tail": "治疗/用药集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "3.手术内固定物：带锁髓内针或钢板螺钉。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:cff4b3d95fc2f062"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-3D74065A-S052",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-3D74065A",
+      "title": "股骨干骨折",
+      "version": "2019",
+      "section": "4.术中用药：麻醉用药、抗菌药物。",
+      "locator": "段落53",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "4.术中用药：麻醉用药、抗菌药物。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "4.术中用药：麻醉用药、抗菌药物。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:454aa923e663a4b7"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-3D74065A-S053",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-3D74065A",
+      "title": "股骨干骨折",
+      "version": "2019",
+      "section": "5.输血：根据出血情况决定。",
+      "locator": "段落54",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "5.输血：根据出血情况决定。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "5.输血：根据出血情况决定。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:1d66be6bf1afa68b"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-3D74065A-S054",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-3D74065A",
+      "title": "股骨干骨折",
+      "version": "2019",
+      "section": "（九）术后住院恢复9～13天",
+      "locator": "段落55",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（九）术后住院恢复9～13天"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（九）术后住院恢复9～13天",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:a4278ea0bbf89a2f"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-3D74065A-S055",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-3D74065A",
+      "title": "股骨干骨折",
+      "version": "2019",
+      "section": "1.必须复查的项目：血常规、凝血功能、X线检查。",
+      "locator": "段落56",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "1.必须复查的项目：血常规、凝血功能、X线检查。"
+    },
+    "entities": [
+      {
+        "mention": "血常规",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "凝血功能",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      }
+    ],
+    "relations": [
+      {
+        "head": "股骨干骨折",
+        "pred": "需检查",
+        "tail": "检查项目集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "1.必须复查的项目：血常规、凝血功能、X线检查。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:194ec39e5bd3da75"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.74,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-3D74065A-S056",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-3D74065A",
+      "title": "股骨干骨折",
+      "version": "2019",
+      "section": "2.必要时复查的项目：电解质、肝功能、肾功能、CT。",
+      "locator": "段落57",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "2.必要时复查的项目：电解质、肝功能、肾功能、CT。"
+    },
+    "entities": [
+      {
+        "mention": "CT",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "肝功能",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "肾功能",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      }
+    ],
+    "relations": [
+      {
+        "head": "股骨干骨折",
+        "pred": "需检查",
+        "tail": "检查项目集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "2.必要时复查的项目：电解质、肝功能、肾功能、CT。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:a594d0784db72bae"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.76,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-3D74065A-S057",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-3D74065A",
+      "title": "股骨干骨折",
+      "version": "2019",
+      "section": "3.术后用药：",
+      "locator": "段落58",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "3.术后用药："
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "3.术后用药：",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:a142f96860ac23fb"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-3D74065A-S058",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-3D74065A",
+      "title": "股骨干骨折",
+      "version": "2019",
+      "section": "3.术后用药：",
+      "locator": "段落59",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（1）抗菌药物：按《抗菌药物临床应用指导原则》（卫医发〔2015〕43号）执行；"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（1）抗菌药物：按《抗菌药物临床应用指导原则》（卫医发〔2015〕43号）执行；",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:1d5f25eb496cbd62"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-3D74065A-S059",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-3D74065A",
+      "title": "股骨干骨折",
+      "version": "2019",
+      "section": "3.术后用药：",
+      "locator": "段落60",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（2）预防下肢静脉血栓形成药物：参照《中国骨科大手术后静脉血栓栓塞症预防指南》（《中华骨科杂志》，2016，36（2）：65-71），根据患者病情酌情使用；"
+    },
+    "entities": [
+      {
+        "mention": "手术",
+        "type": "Operation",
+        "std_id": null,
+        "role": "治疗操作",
+        "conf": 0.8
+      }
+    ],
+    "relations": [
+      {
+        "head": "股骨干骨折",
+        "pred": "推荐治疗",
+        "tail": "治疗/用药集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "（2）预防下肢静脉血栓形成药物：参照《中国骨科大手术后静脉血栓栓塞症预防指南》（《中华骨科杂志》，2016，36（2）：65-71），根据患者病情酌情使用；",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:f313af7f3a4a59c9"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-3D74065A-S060",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-3D74065A",
+      "title": "股骨干骨折",
+      "version": "2019",
+      "section": "3.术后用药：",
+      "locator": "段落61",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（3）其他对症药物：消肿、镇痛、预防应激性溃疡等。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（3）其他对症药物：消肿、镇痛、预防应激性溃疡等。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:658f85e8f014d4a3"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-3D74065A-S061",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-3D74065A",
+      "title": "股骨干骨折",
+      "version": "2019",
+      "section": "4.保护下功能锻炼。",
+      "locator": "段落62",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "4.保护下功能锻炼。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "4.保护下功能锻炼。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:363fa96a5f31e8cf"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-3D74065A-S062",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-3D74065A",
+      "title": "股骨干骨折",
+      "version": "2019",
+      "section": "（十）出院标准",
+      "locator": "段落63",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（十）出院标准"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（十）出院标准",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:9b379c2a4e6cd8c8"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-3D74065A-S063",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-3D74065A",
+      "title": "股骨干骨折",
+      "version": "2019",
+      "section": "1.体温正常、常规实验室检查无明显异常。",
+      "locator": "段落64",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "1.体温正常、常规实验室检查无明显异常。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "1.体温正常、常规实验室检查无明显异常。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:f89a023e30da9849"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-3D74065A-S064",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-3D74065A",
+      "title": "股骨干骨折",
+      "version": "2019",
+      "section": "2.术后X线片证实复位固定满意。",
+      "locator": "段落65",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "2.术后X线片证实复位固定满意。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "2.术后X线片证实复位固定满意。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:b28036a34148657e"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-3D74065A-S065",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-3D74065A",
+      "title": "股骨干骨折",
+      "version": "2019",
+      "section": "3.切口无异常。",
+      "locator": "段落66",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "3.切口无异常。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "3.切口无异常。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:422172f2b1ebe01d"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-3D74065A-S066",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-3D74065A",
+      "title": "股骨干骨折",
+      "version": "2019",
+      "section": "4.没有需要住院处理的并发症和（或）合并症。",
+      "locator": "段落67",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "4.没有需要住院处理的并发症和（或）合并症。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "4.没有需要住院处理的并发症和（或）合并症。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:9df56ea76f49fcac"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-3D74065A-S067",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-3D74065A",
+      "title": "股骨干骨折",
+      "version": "2019",
+      "section": "（十一）变异及原因分析",
+      "locator": "段落68",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（十一）变异及原因分析"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（十一）变异及原因分析",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:1bb680a537f58388"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-3D74065A-S068",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-3D74065A",
+      "title": "股骨干骨折",
+      "version": "2019",
+      "section": "（十一）变异及原因分析",
+      "locator": "段落69",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "1.并发症：本病可伴有其他损伤，应严格掌握入选标准。部分患者因骨折本身的合并症而延期治疗，如大量出血需术前输血、血栓形成、血肿引起体温增高等。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "1.并发症：本病可伴有其他损伤，应严格掌握入选标准。部分患者因骨折本身的合并症而延期治疗，如大量出血需术前输血、血栓形成、血肿引起体温增高等。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:20bc174e7f990c64"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-3D74065A-S069",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-3D74065A",
+      "title": "股骨干骨折",
+      "version": "2019",
+      "section": "2.合并症：老年患者易有合并症，如骨质疏松、糖尿病、心脑血管疾病等，骨折后合并症可能加重，需同时治疗，住院时间延长。",
+      "locator": "段落70",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "2.合并症：老年患者易有合并症，如骨质疏松、糖尿病、心脑血管疾病等，骨折后合并症可能加重，需同时治疗，住院时间延长。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "2.合并症：老年患者易有合并症，如骨质疏松、糖尿病、心脑血管疾病等，骨折后合并症可能加重，需同时治疗，住院时间延长。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:e349bce0451a2484"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-3D74065A-S070",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-3D74065A",
+      "title": "股骨干骨折",
+      "version": "2019",
+      "section": "3.内固定物选择：根据骨折类型选择适当的内固定物。",
+      "locator": "段落71",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "3.内固定物选择：根据骨折类型选择适当的内固定物。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "3.内固定物选择：根据骨折类型选择适当的内固定物。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:6404151826b770a7"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-3D74065A-S071",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-3D74065A",
+      "title": "股骨干骨折",
+      "version": "2019",
+      "section": "二、股骨干骨折临床路径表单",
+      "locator": "段落74",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "二、股骨干骨折临床路径表单"
+    },
+    "entities": [
+      {
+        "mention": "股骨干骨折",
+        "type": "Disease",
+        "std_id": null,
+        "role": "第一诊断",
+        "conf": 0.95
+      }
+    ],
+    "relations": [],
+    "provenance": {
+      "quote": "二、股骨干骨折临床路径表单",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:af1d9be1f5e5248a"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-3D74065A-S072",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-3D74065A",
+      "title": "股骨干骨折",
+      "version": "2019",
+      "section": "二、股骨干骨折临床路径表单",
+      "locator": "段落75",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "适用对象：第一诊断为股骨干骨折（ICD-10：S72.3）"
+    },
+    "entities": [
+      {
+        "mention": "股骨干骨折",
+        "type": "Disease",
+        "std_id": "ICD-10:S72.3",
+        "role": "第一诊断",
+        "conf": 0.95
+      },
+      {
+        "mention": "S72.3",
+        "type": "Code",
+        "std_id": "ICD-10:S72.3",
+        "role": "标准编码",
+        "conf": 0.99
+      }
+    ],
+    "relations": [
+      {
+        "head": "股骨干骨折",
+        "pred": "对应标准编码",
+        "tail": "ICD-10:S72.3",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "适用对象：第一诊断为股骨干骨折（ICD-10：S72.3）",
+      "page": null,
+      "standard_ref": [
+        "ICD-10:S72.3"
+      ],
+      "source_hash": "sha256:9a071f4cc44162f9"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.79,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-3D74065A-S073",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-3D74065A",
+      "title": "股骨干骨折",
+      "version": "2019",
+      "section": "二、股骨干骨折临床路径表单",
+      "locator": "段落76",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "行股骨干骨折内固定术（ICD-9-CM-3：79.35）"
+    },
+    "entities": [
+      {
+        "mention": "股骨干骨折",
+        "type": "Disease",
+        "std_id": null,
+        "role": "第一诊断",
+        "conf": 0.95
+      },
+      {
+        "mention": "79.35",
+        "type": "Code",
+        "std_id": "ICD-9-CM-3:79.35",
+        "role": "手术操作编码",
+        "conf": 0.99
+      }
+    ],
+    "relations": [
+      {
+        "head": "股骨干骨折",
+        "pred": "对应标准编码",
+        "tail": "ICD-9-CM-3:79.35",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "行股骨干骨折内固定术（ICD-9-CM-3：79.35）",
+      "page": null,
+      "standard_ref": [
+        "ICD-9-CM-3:79.35"
+      ],
+      "source_hash": "sha256:c0a0e530c53191ce"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.79,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-3D74065A-S074",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-3D74065A",
+      "title": "股骨干骨折",
+      "version": "2019",
+      "section": "二、股骨干骨折临床路径表单",
+      "locator": "段落77",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "患者姓名：        性别：        年龄：        住院号：        门诊号："
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "患者姓名：        性别：        年龄：        住院号：        门诊号：",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:0f5b26dbf6de4da9"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-3D74065A-S075",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-3D74065A",
+      "title": "股骨干骨折",
+      "version": "2019",
+      "section": "二、股骨干骨折临床路径表单",
+      "locator": "段落78",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "住院日期：    年    月    日  出院日期：    年    月    日  标准住院日：≤16天"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "住院日期：    年    月    日  出院日期：    年    月    日  标准住院日：≤16天",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:d7ec93219668ae80"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-3D74065A-S076",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-3D74065A",
+      "title": "股骨干骨折",
+      "version": "2019",
+      "section": "路径表单1",
+      "locator": "表1 行2（表头: 时间 | 住院第1天 | 住院第2～4天 | 住院第3～5天）",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "主 要 诊 疗 工 作 | 询问病史与体格检查 完成首次病程记录 完成大病历 开具常规检查单 上级医师查房 确定诊断 行患肢牵引或制动 | 上级医师查房与手术前评估 确定诊断和手术方案 完成上级医师查房记录 实施所有需要检查的项目 收回实验室检查结果 请相关科室会诊 | 完成所需检查 对影响手术进行的异常检查结果进行复查 上级医师查房与术前评估 有并发症时请相关科室会诊"
+    },
+    "entities": [
+      {
+        "mention": "手术",
+        "type": "Operation",
+        "std_id": null,
+        "role": "治疗操作",
+        "conf": 0.8
+      }
+    ],
+    "relations": [
+      {
+        "head": "股骨干骨折",
+        "pred": "推荐治疗",
+        "tail": "治疗/用药集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "主 要 诊 疗 工 作 | 询问病史与体格检查 完成首次病程记录 完成大病历 开具常规检查单 上级医师查房 确定诊断 行患肢牵引或制动 | 上级医师查房与手术前评估 确定诊断和手术方案 完成上级医师查房记录 实施所有需要检查的项目 收回实验室检查结果 请相关科室会诊 | 完成所需检查 对影响手术进行的异常检查结果进行复查 上级医师查房与术前评估 有并发症时请相关科室会诊",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:732f610bc66ffd7f"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-3D74065A-S077",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-3D74065A",
+      "title": "股骨干骨折",
+      "version": "2019",
+      "section": "路径表单1",
+      "locator": "表1 行3（表头: 时间 | 住院第1天 | 住院第2～4天 | 住院第3～5天）",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "重 点 医 嘱 | 长期医嘱： 骨科常规护理 饮食（普通饮食/流质饮食/糖尿病饮食） 患肢牵引、制动 临时医嘱： 血常规、血型 尿常规＋镜检 凝血功能 电解质、肝肾功能 感染性疾病筛查 血气分析（必要时） 胸部X线检查 心电图 肢体拍片（必要时） | 临时医嘱： 超声心动图 肺功能测定（必要时） 24小时动态心电图（必要时） 动态血压监测（必要时） 双下肢血管彩色超声 长期医嘱： 同前 | 临时医嘱： 对影响手术进行的异常检查结果进行复查 长期医嘱： 同前"
+    },
+    "entities": [
+      {
+        "mention": "超声",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "血常规",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "尿常规",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "肾功能",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "凝血功能",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "心电图",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "肢体拍",
+        "type": "Drug",
+        "std_id": null,
+        "role": "用药",
+        "conf": 0.75
+      },
+      {
+        "mention": "手术",
+        "type": "Operation",
+        "std_id": null,
+        "role": "治疗操作",
+        "conf": 0.8
+      }
+    ],
+    "relations": [
+      {
+        "head": "股骨干骨折",
+        "pred": "需检查",
+        "tail": "检查项目集合",
+        "evidence_based": true
+      },
+      {
+        "head": "股骨干骨折",
+        "pred": "推荐治疗",
+        "tail": "治疗/用药集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "重 点 医 嘱 | 长期医嘱： 骨科常规护理 饮食（普通饮食/流质饮食/糖尿病饮食） 患肢牵引、制动 临时医嘱： 血常规、血型 尿常规＋镜检 凝血功能 电解质、肝肾功能 感染性疾病筛查 血气分析（必要时） 胸部X线检查 心电图 肢体拍片（必要时） | 临时医嘱： 超声心动图 肺功能测定（必要时） 24小时动态心电图（必要时） 动态血压监测（必要时） 双下肢血管彩色超声 长期医嘱： 同前 | 临时医嘱： 对影响手术进行的异常检查结果进行复查 长期医嘱： 同前",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:33385c40771b36b4"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.86,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-3D74065A-S078",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-3D74065A",
+      "title": "股骨干骨折",
+      "version": "2019",
+      "section": "路径表单1",
+      "locator": "表1 行4（表头: 时间 | 住院第1天 | 住院第2～4天 | 住院第3～5天）",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "主要 护理 工作 | 入院介绍（病房环境、设施等） 入院护理评估 观察患肢牵引、制动情况及护理 指导功能锻炼 | 观察患者情况 心理与生活护理 指导功能锻炼 术前宣教 夜间巡视 | 观察患者情况 心理与生活护理 指导功能锻炼 术前宣教 夜间巡视"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "主要 护理 工作 | 入院介绍（病房环境、设施等） 入院护理评估 观察患肢牵引、制动情况及护理 指导功能锻炼 | 观察患者情况 心理与生活护理 指导功能锻炼 术前宣教 夜间巡视 | 观察患者情况 心理与生活护理 指导功能锻炼 术前宣教 夜间巡视",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:78c190d41e636574"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-3D74065A-S079",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-3D74065A",
+      "title": "股骨干骨折",
+      "version": "2019",
+      "section": "路径表单1",
+      "locator": "表1 行5（表头: 时间 | 住院第1天 | 住院第2～4天 | 住院第3～5天）",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "病情 变异 记录 | □无  □有，原因： 1. 2. | □无 □有，原因： 1. 2. | □无  □有，原因： 1. 2."
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "病情 变异 记录 | □无  □有，原因： 1. 2. | □无 □有，原因： 1. 2. | □无  □有，原因： 1. 2.",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:bc67c2487e029773"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-3D74065A-S080",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-3D74065A",
+      "title": "股骨干骨折",
+      "version": "2019",
+      "section": "路径表单1",
+      "locator": "表1 行6（表头: 时间 | 住院第1天 | 住院第2～4天 | 住院第3～5天）",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "护士 签名 |  |  | "
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "护士 签名 |  |  | ",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:71444dc46c840a87"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-3D74065A-S081",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-3D74065A",
+      "title": "股骨干骨折",
+      "version": "2019",
+      "section": "路径表单1",
+      "locator": "表1 行7（表头: 时间 | 住院第1天 | 住院第2～4天 | 住院第3～5天）",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "医师 签名 |  |  | "
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "医师 签名 |  |  | ",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:0eb37740e19a1c96"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-3D74065A-S082",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-3D74065A",
+      "title": "股骨干骨折",
+      "version": "2019",
+      "section": "路径表单2",
+      "locator": "表2 行2（表头: 时间 | 住院第4～6日 | 住院第5～7日 （手术日） | 住院第6～8日 （术后第1日））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "主 要 诊 疗 工 作 | 向患者及其家属交代术前注意事项 签署手术知情同意书 麻醉师术前访视并签署知情同意书 签署自费项目协议书 签署输血知情同意书 □ 完成手术前各项准备 | 实施手术 完成术后病程记录 24小时内完成手术记录 向患者及其家属交代手术后注意事项 检查有无手术并发症 麻醉科医师随访，检查麻醉并发症 | 查看患者 上级医师查房 完成术后病程记录 向患者及其家属交代手术后注意事项 复查血常规 复查电解质（必要时） 指导患肢功能锻炼"
+    },
+    "entities": [
+      {
+        "mention": "血常规",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "手术",
+        "type": "Operation",
+        "std_id": null,
+        "role": "治疗操作",
+        "conf": 0.8
+      }
+    ],
+    "relations": [
+      {
+        "head": "股骨干骨折",
+        "pred": "需检查",
+        "tail": "检查项目集合",
+        "evidence_based": true
+      },
+      {
+        "head": "股骨干骨折",
+        "pred": "推荐治疗",
+        "tail": "治疗/用药集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "主 要 诊 疗 工 作 | 向患者及其家属交代术前注意事项 签署手术知情同意书 麻醉师术前访视并签署知情同意书 签署自费项目协议书 签署输血知情同意书 □ 完成手术前各项准备 | 实施手术 完成术后病程记录 24小时内完成手术记录 向患者及其家属交代手术后注意事项 检查有无手术并发症 麻醉科医师随访，检查麻醉并发症 | 查看患者 上级医师查房 完成术后病程记录 向患者及其家属交代手术后注意事项 复查血常规 复查电解质（必要时） 指导患肢功能锻炼",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:273eb9aa567ebd61"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.74,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-3D74065A-S083",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-3D74065A",
+      "title": "股骨干骨折",
+      "version": "2019",
+      "section": "路径表单2",
+      "locator": "表2 行3（表头: 时间 | 住院第4～6日 | 住院第5～7日 （手术日） | 住院第6～8日 （术后第1日））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "重 点 医 嘱 | 临时医嘱： 明日在椎管内麻醉或全身麻醉下行股骨干骨折内固定术 术晨禁食、禁水 术区备皮 抗菌药物皮试 配血（必要时） | 长期医嘱： 骨科常规护理 普通饮食或流质饮食（术后6小时后） 留置引流管并记引流量 患肢制动、抬高 心电监护或生命体征监测 补液+抗菌药物应用 临时医嘱： 急查血常规（必要时） 输血（必要时） | 长期医嘱： 骨科常规护理 普通饮食或流质饮食 留置引流管并记引流量 患肢制动、抬高 补液+抗菌药物应用 临时医嘱： 复查血常规及生化检查 输血（必要时）"
+    },
+    "entities": [
+      {
+        "mention": "股骨干骨折",
+        "type": "Disease",
+        "std_id": null,
+        "role": "第一诊断",
+        "conf": 0.95
+      },
+      {
+        "mention": "血常规",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      }
+    ],
+    "relations": [
+      {
+        "head": "股骨干骨折",
+        "pred": "需检查",
+        "tail": "检查项目集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "重 点 医 嘱 | 临时医嘱： 明日在椎管内麻醉或全身麻醉下行股骨干骨折内固定术 术晨禁食、禁水 术区备皮 抗菌药物皮试 配血（必要时） | 长期医嘱： 骨科常规护理 普通饮食或流质饮食（术后6小时后） 留置引流管并记引流量 患肢制动、抬高 心电监护或生命体征监测 补液+抗菌药物应用 临时医嘱： 急查血常规（必要时） 输血（必要时） | 长期医嘱： 骨科常规护理 普通饮食或流质饮食 留置引流管并记引流量 患肢制动、抬高 补液+抗菌药物应用 临时医嘱： 复查血常规及生化检查 输血（必要时）",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:f9495b7357c299b5"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.74,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-3D74065A-S084",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-3D74065A",
+      "title": "股骨干骨折",
+      "version": "2019",
+      "section": "路径表单2",
+      "locator": "表2 行4（表头: 时间 | 住院第4～6日 | 住院第5～7日 （手术日） | 住院第6～8日 （术后第1日））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "主要 护理 工作 | 术前患者准备（手术前沐浴  更衣备皮） 手术前物品准备 手术前心理护理 提醒患者术晨禁食水 肠道准备（必要时） | 术前给予麻醉前用药 观察患者情况 手术后心理与生活护理 指导功能锻炼 观察并记录引流情况 夜间巡视 | 观察患者情况 手术后心理与生活护理 指导并监督患者活动 观察并记录引流情况（必要  时） 夜间巡视"
+    },
+    "entities": [
+      {
+        "mention": "手术",
+        "type": "Operation",
+        "std_id": null,
+        "role": "治疗操作",
+        "conf": 0.8
+      }
+    ],
+    "relations": [
+      {
+        "head": "股骨干骨折",
+        "pred": "推荐治疗",
+        "tail": "治疗/用药集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "主要 护理 工作 | 术前患者准备（手术前沐浴  更衣备皮） 手术前物品准备 手术前心理护理 提醒患者术晨禁食水 肠道准备（必要时） | 术前给予麻醉前用药 观察患者情况 手术后心理与生活护理 指导功能锻炼 观察并记录引流情况 夜间巡视 | 观察患者情况 手术后心理与生活护理 指导并监督患者活动 观察并记录引流情况（必要  时） 夜间巡视",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:6275f5ffa7f8750a"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-3D74065A-S085",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-3D74065A",
+      "title": "股骨干骨折",
+      "version": "2019",
+      "section": "路径表单2",
+      "locator": "表2 行5（表头: 时间 | 住院第4～6日 | 住院第5～7日 （手术日） | 住院第6～8日 （术后第1日））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "病情 变异 记录 | □无  □有，原因： 1. 2. | □无 □有，原因： 1. 2. | □无  □有，原因： 1. 2."
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "病情 变异 记录 | □无  □有，原因： 1. 2. | □无 □有，原因： 1. 2. | □无  □有，原因： 1. 2.",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:bc67c2487e029773"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-3D74065A-S086",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-3D74065A",
+      "title": "股骨干骨折",
+      "version": "2019",
+      "section": "路径表单2",
+      "locator": "表2 行6（表头: 时间 | 住院第4～6日 | 住院第5～7日 （手术日） | 住院第6～8日 （术后第1日））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "护士 签名 |  |  | "
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "护士 签名 |  |  | ",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:71444dc46c840a87"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-3D74065A-S087",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-3D74065A",
+      "title": "股骨干骨折",
+      "version": "2019",
+      "section": "路径表单2",
+      "locator": "表2 行7（表头: 时间 | 住院第4～6日 | 住院第5～7日 （手术日） | 住院第6～8日 （术后第1日））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "医师 签名 |  |  | "
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "医师 签名 |  |  | ",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:0eb37740e19a1c96"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-3D74065A-S088",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-3D74065A",
+      "title": "股骨干骨折",
+      "version": "2019",
+      "section": "路径表单3",
+      "locator": "表3 行2（表头: 时间 | 住院第7～9日 （术后第2日） | 住院第8～12日 （术后第3～7日） | 住院第13～14日 （术后第8～9日） | 住院第15～16日 （术后第）",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "主 要 诊 疗 工 作 | 上级医师查房 切口换药，拔除引流 术后病程记录 必要的化验项目进行复查 指导患肢功能锻炼 根据病情决定停用静脉抗菌药物 | 上级医师查房 术后行X光检查 术后病程记录 指导并检查患肢功能锻炼情况 | 上级医师查房 切口换药 查看术后X线片 确定患者是否可以出院 | 向患者交代出院注意事项复  查日期和拆线日期 开出院诊断书 完成出院记录"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "主 要 诊 疗 工 作 | 上级医师查房 切口换药，拔除引流 术后病程记录 必要的化验项目进行复查 指导患肢功能锻炼 根据病情决定停用静脉抗菌药物 | 上级医师查房 术后行X光检查 术后病程记录 指导并检查患肢功能锻炼情况 | 上级医师查房 切口换药 查看术后X线片 确定患者是否可以出院 | 向患者交代出院注意事项复  查日期和拆线日期 开出院诊断书 完成出院记录",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:4065af63e0b8354c"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-3D74065A-S089",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-3D74065A",
+      "title": "股骨干骨折",
+      "version": "2019",
+      "section": "路径表单3",
+      "locator": "表3 行3（表头: 时间 | 住院第7～9日 （术后第2日） | 住院第8～12日 （术后第3～7日） | 住院第13～14日 （术后第8～9日） | 住院第15～16日 （术后第）",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "重 点 医 嘱 | 长期医嘱： 骨科常规护理 一级护理 普通饮食 抗凝治疗 | 长期医嘱： 骨科常规护理 二级护理 普通饮食 | 长期医嘱： 骨科常规护理 二级护理 普通饮食 临时医嘱： 通知出院 | 临时医嘱： 通知出院 必要的出院带药"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "重 点 医 嘱 | 长期医嘱： 骨科常规护理 一级护理 普通饮食 抗凝治疗 | 长期医嘱： 骨科常规护理 二级护理 普通饮食 | 长期医嘱： 骨科常规护理 二级护理 普通饮食 临时医嘱： 通知出院 | 临时医嘱： 通知出院 必要的出院带药",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:a91f343ca41f65ee"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-3D74065A-S090",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-3D74065A",
+      "title": "股骨干骨折",
+      "version": "2019",
+      "section": "路径表单3",
+      "locator": "表3 行4（表头: 时间 | 住院第7～9日 （术后第2日） | 住院第8～12日 （术后第3～7日） | 住院第13～14日 （术后第8～9日） | 住院第15～16日 （术后第）",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "主要 护理 工作 | 观察患者情况 手术后心理与生活护理 指导并监督患者活动 夜间巡视 | 观察患者情况 手术后心理与生活护理 指导并监督患者活动 夜间巡视 | 手术后心理与生活护理 指导并监督患者活动 夜间巡视 | 协助患者办理出院手续 出院宣教"
+    },
+    "entities": [
+      {
+        "mention": "手术",
+        "type": "Operation",
+        "std_id": null,
+        "role": "治疗操作",
+        "conf": 0.8
+      }
+    ],
+    "relations": [
+      {
+        "head": "股骨干骨折",
+        "pred": "推荐治疗",
+        "tail": "治疗/用药集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "主要 护理 工作 | 观察患者情况 手术后心理与生活护理 指导并监督患者活动 夜间巡视 | 观察患者情况 手术后心理与生活护理 指导并监督患者活动 夜间巡视 | 手术后心理与生活护理 指导并监督患者活动 夜间巡视 | 协助患者办理出院手续 出院宣教",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:cc2b73ad292eedd5"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-3D74065A-S091",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-3D74065A",
+      "title": "股骨干骨折",
+      "version": "2019",
+      "section": "路径表单3",
+      "locator": "表3 行5（表头: 时间 | 住院第7～9日 （术后第2日） | 住院第8～12日 （术后第3～7日） | 住院第13～14日 （术后第8～9日） | 住院第15～16日 （术后第）",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "病情 变异 记录 | □无  □有，原因： 1. 2. | □无 □有，原因： 1. 2. | □无  □有，原因： 1. 2. | □无  □有，原因： 1. 2."
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "病情 变异 记录 | □无  □有，原因： 1. 2. | □无 □有，原因： 1. 2. | □无  □有，原因： 1. 2. | □无  □有，原因： 1. 2.",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:08d7858e90dc6078"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-3D74065A-S092",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-3D74065A",
+      "title": "股骨干骨折",
+      "version": "2019",
+      "section": "路径表单3",
+      "locator": "表3 行6（表头: 时间 | 住院第7～9日 （术后第2日） | 住院第8～12日 （术后第3～7日） | 住院第13～14日 （术后第8～9日） | 住院第15～16日 （术后第）",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "护士 签名 |  |  |  | "
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "护士 签名 |  |  |  | ",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:72f08a0e04834b58"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-3D74065A-S093",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-3D74065A",
+      "title": "股骨干骨折",
+      "version": "2019",
+      "section": "路径表单3",
+      "locator": "表3 行7（表头: 时间 | 住院第7～9日 （术后第2日） | 住院第8～12日 （术后第3～7日） | 住院第13～14日 （术后第8～9日） | 住院第15～16日 （术后第）",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "医师 签名 |  |  |  | "
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "医师 签名 |  |  |  | ",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:f38f14a58349bc12"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  }
+]

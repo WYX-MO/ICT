@@ -1,0 +1,2066 @@
+[
+  {
+    "asset_id": "CP-46C0A629-S001",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-46C0A629",
+      "title": "医疗性引产",
+      "version": "2019",
+      "section": "文档开头",
+      "locator": "段落1",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "医疗性引产临床路径"
+    },
+    "entities": [
+      {
+        "mention": "医疗性引产",
+        "type": "Disease",
+        "std_id": null,
+        "role": "第一诊断",
+        "conf": 0.95
+      }
+    ],
+    "relations": [],
+    "provenance": {
+      "quote": "医疗性引产临床路径",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:864fe712356f1830"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:14:59+00:00"
+  },
+  {
+    "asset_id": "CP-46C0A629-S002",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-46C0A629",
+      "title": "医疗性引产",
+      "version": "2019",
+      "section": "文档开头",
+      "locator": "段落2",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "(2019年版)"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "(2019年版)",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:4b418b27bea82493"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:14:59+00:00"
+  },
+  {
+    "asset_id": "CP-46C0A629-S003",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-46C0A629",
+      "title": "医疗性引产",
+      "version": "2019",
+      "section": "一、医疗性引产临床路径标准住院流程",
+      "locator": "段落4",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "一、医疗性引产临床路径标准住院流程"
+    },
+    "entities": [
+      {
+        "mention": "医疗性引产",
+        "type": "Disease",
+        "std_id": null,
+        "role": "第一诊断",
+        "conf": 0.95
+      }
+    ],
+    "relations": [],
+    "provenance": {
+      "quote": "一、医疗性引产临床路径标准住院流程",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:e47d7bdcfdff7f13"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:14:59+00:00"
+  },
+  {
+    "asset_id": "CP-46C0A629-S004",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-46C0A629",
+      "title": "医疗性引产",
+      "version": "2019",
+      "section": "（一）适用对象",
+      "locator": "段落5",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（一）适用对象"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（一）适用对象",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:1fa4c1576625704d"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:14:59+00:00"
+  },
+  {
+    "asset_id": "CP-46C0A629-S005",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-46C0A629",
+      "title": "医疗性引产",
+      "version": "2019",
+      "section": "（一）适用对象",
+      "locator": "段落6",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "第一诊断为妊娠（ICD-10:O10-O99），行医疗性引产患者（ICD-9-CM-3:73.01/73.1/73.4）。"
+    },
+    "entities": [
+      {
+        "mention": "医疗性引产",
+        "type": "Disease",
+        "std_id": "ICD-10:O10",
+        "role": "第一诊断",
+        "conf": 0.95
+      },
+      {
+        "mention": "O10",
+        "type": "Code",
+        "std_id": "ICD-10:O10",
+        "role": "标准编码",
+        "conf": 0.99
+      },
+      {
+        "mention": "73.01/73.1/73.4",
+        "type": "Code",
+        "std_id": "ICD-9-CM-3:73.01/73.1/73.4",
+        "role": "手术操作编码",
+        "conf": 0.99
+      }
+    ],
+    "relations": [
+      {
+        "head": "医疗性引产",
+        "pred": "对应标准编码",
+        "tail": "ICD-10:O10",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "第一诊断为妊娠（ICD-10:O10-O99），行医疗性引产患者（ICD-9-CM-3:73.01/73.1/73.4）。",
+      "page": null,
+      "standard_ref": [
+        "ICD-10:O10",
+        "ICD-9-CM-3:73.01/73.1/73.4"
+      ],
+      "source_hash": "sha256:9c132e2ed2aba4c7"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.86,
+    "created_at": "2026-12-07T11:14:59+00:00"
+  },
+  {
+    "asset_id": "CP-46C0A629-S006",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-46C0A629",
+      "title": "医疗性引产",
+      "version": "2019",
+      "section": "（二）选择治疗方案的依据",
+      "locator": "段落7",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（二）选择治疗方案的依据"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（二）选择治疗方案的依据",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:a2efe860bbff9839"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:14:59+00:00"
+  },
+  {
+    "asset_id": "CP-46C0A629-S007",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-46C0A629",
+      "title": "医疗性引产",
+      "version": "2019",
+      "section": "（二）选择治疗方案的依据",
+      "locator": "段落8",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "根据《妊娠晚期促宫颈成熟与引产指南》[中华医学会妇产科学分会产科学组，中华妇产科杂志，2014， 49(12):881-885]。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "根据《妊娠晚期促宫颈成熟与引产指南》[中华医学会妇产科学分会产科学组，中华妇产科杂志，2014， 49(12):881-885]。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:eac223833bab3076"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:14:59+00:00"
+  },
+  {
+    "asset_id": "CP-46C0A629-S008",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-46C0A629",
+      "title": "医疗性引产",
+      "version": "2019",
+      "section": "（二）选择治疗方案的依据",
+      "locator": "段落9",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "妊娠晚期引产的主要指征："
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "妊娠晚期引产的主要指征：",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:a0a4c522d7a055c6"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:14:59+00:00"
+  },
+  {
+    "asset_id": "CP-46C0A629-S009",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-46C0A629",
+      "title": "医疗性引产",
+      "version": "2019",
+      "section": "1.延期妊娠（妊娠已达41周仍未临产）或过期妊娠。",
+      "locator": "段落10",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "1.延期妊娠（妊娠已达41周仍未临产）或过期妊娠。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "1.延期妊娠（妊娠已达41周仍未临产）或过期妊娠。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:1b1dc18c3c1b67e0"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:14:59+00:00"
+  },
+  {
+    "asset_id": "CP-46C0A629-S010",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-46C0A629",
+      "title": "医疗性引产",
+      "version": "2019",
+      "section": "2.妊娠期高血压疾病。",
+      "locator": "段落11",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "2.妊娠期高血压疾病。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "2.妊娠期高血压疾病。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:f98bac1f719894c8"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:14:59+00:00"
+  },
+  {
+    "asset_id": "CP-46C0A629-S011",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-46C0A629",
+      "title": "医疗性引产",
+      "version": "2019",
+      "section": "3.母体合并严重疾病，如糖尿病、慢性高血压、肾病等。",
+      "locator": "段落12",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "3.母体合并严重疾病，如糖尿病、慢性高血压、肾病等。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "3.母体合并严重疾病，如糖尿病、慢性高血压、肾病等。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:a55541a002ddcb7f"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:14:59+00:00"
+  },
+  {
+    "asset_id": "CP-46C0A629-S012",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-46C0A629",
+      "title": "医疗性引产",
+      "version": "2019",
+      "section": "4.胎膜早破：足月胎膜早破2小时以上未临产者。",
+      "locator": "段落13",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "4.胎膜早破：足月胎膜早破2小时以上未临产者。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "4.胎膜早破：足月胎膜早破2小时以上未临产者。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:3904a35dca535487"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:14:59+00:00"
+  },
+  {
+    "asset_id": "CP-46C0A629-S013",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-46C0A629",
+      "title": "医疗性引产",
+      "version": "2019",
+      "section": "4.胎膜早破：足月胎膜早破2小时以上未临产者。",
+      "locator": "段落14",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "5.胎儿及附属物因素，包括胎儿自身因素，如严重胎儿生长受限（FGR）、死胎及胎儿严重畸形；附属物因素，如羊水过少、生化或生物物理检测指标提示胎盘功能不良但胎儿尚能耐受宫缩者。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "5.胎儿及附属物因素，包括胎儿自身因素，如严重胎儿生长受限（FGR）、死胎及胎儿严重畸形；附属物因素，如羊水过少、生化或生物物理检测指标提示胎盘功能不良但胎儿尚能耐受宫缩者。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:1f65614a84c6a268"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:14:59+00:00"
+  },
+  {
+    "asset_id": "CP-46C0A629-S014",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-46C0A629",
+      "title": "医疗性引产",
+      "version": "2019",
+      "section": "4.胎膜早破：足月胎膜早破2小时以上未临产者。",
+      "locator": "段落15",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "引产的绝对禁忌证："
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "引产的绝对禁忌证：",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:8991a3773289e6b8"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:14:59+00:00"
+  },
+  {
+    "asset_id": "CP-46C0A629-S015",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-46C0A629",
+      "title": "医疗性引产",
+      "version": "2019",
+      "section": "1.孕妇有严重的合并症或并发症，不能耐受阴道分娩或不能阴道分娩者。",
+      "locator": "段落16",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "1.孕妇有严重的合并症或并发症，不能耐受阴道分娩或不能阴道分娩者。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "1.孕妇有严重的合并症或并发症，不能耐受阴道分娩或不能阴道分娩者。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:be0455c870b4194e"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:14:59+00:00"
+  },
+  {
+    "asset_id": "CP-46C0A629-S016",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-46C0A629",
+      "title": "医疗性引产",
+      "version": "2019",
+      "section": "2.子宫手术史，主要指古典式剖宫产术史、未知子宫切口的剖宫产术、穿透子宫内膜的肌瘤剔除术史、子宫破裂史者。",
+      "locator": "段落17",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "2.子宫手术史，主要指古典式剖宫产术史、未知子宫切口的剖宫产术、穿透子宫内膜的肌瘤剔除术史、子宫破裂史者。"
+    },
+    "entities": [
+      {
+        "mention": "手术",
+        "type": "Operation",
+        "std_id": null,
+        "role": "治疗操作",
+        "conf": 0.8
+      }
+    ],
+    "relations": [
+      {
+        "head": "医疗性引产",
+        "pred": "推荐治疗",
+        "tail": "治疗/用药集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "2.子宫手术史，主要指古典式剖宫产术史、未知子宫切口的剖宫产术、穿透子宫内膜的肌瘤剔除术史、子宫破裂史者。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:6886642fe3db00d0"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:14:59+00:00"
+  },
+  {
+    "asset_id": "CP-46C0A629-S017",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-46C0A629",
+      "title": "医疗性引产",
+      "version": "2019",
+      "section": "3.完全性前置胎盘或部分性前置胎盘或前置血管。",
+      "locator": "段落18",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "3.完全性前置胎盘或部分性前置胎盘或前置血管。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "3.完全性前置胎盘或部分性前置胎盘或前置血管。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:20ac4c8d924508c7"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:14:59+00:00"
+  },
+  {
+    "asset_id": "CP-46C0A629-S018",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-46C0A629",
+      "title": "医疗性引产",
+      "version": "2019",
+      "section": "4.明显头盆不称。",
+      "locator": "段落19",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "4.明显头盆不称。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "4.明显头盆不称。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:b872c594dd45c2dc"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:14:59+00:00"
+  },
+  {
+    "asset_id": "CP-46C0A629-S019",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-46C0A629",
+      "title": "医疗性引产",
+      "version": "2019",
+      "section": "5.胎位异常，如横位、初产臀位估计经阴道分娩困难者。",
+      "locator": "段落20",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "5.胎位异常，如横位、初产臀位估计经阴道分娩困难者。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "5.胎位异常，如横位、初产臀位估计经阴道分娩困难者。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:efef14bea10f6847"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:14:59+00:00"
+  },
+  {
+    "asset_id": "CP-46C0A629-S020",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-46C0A629",
+      "title": "医疗性引产",
+      "version": "2019",
+      "section": "6.子宫颈癌。",
+      "locator": "段落21",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "6.子宫颈癌。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "6.子宫颈癌。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:4f04bb398e1a4c68"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:14:59+00:00"
+  },
+  {
+    "asset_id": "CP-46C0A629-S021",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-46C0A629",
+      "title": "医疗性引产",
+      "version": "2019",
+      "section": "7.某些生殖道感染性疾病：如未经治疗的单纯疱疹病毒感染活动期等。",
+      "locator": "段落22",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "7.某些生殖道感染性疾病：如未经治疗的单纯疱疹病毒感染活动期等。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "7.某些生殖道感染性疾病：如未经治疗的单纯疱疹病毒感染活动期等。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:4ed1d4b457c932b8"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:14:59+00:00"
+  },
+  {
+    "asset_id": "CP-46C0A629-S022",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-46C0A629",
+      "title": "医疗性引产",
+      "version": "2019",
+      "section": "8.未经治疗的HIV感染者。",
+      "locator": "段落23",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "8.未经治疗的HIV感染者。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "8.未经治疗的HIV感染者。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:9b07831bcd7730d2"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:14:59+00:00"
+  },
+  {
+    "asset_id": "CP-46C0A629-S023",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-46C0A629",
+      "title": "医疗性引产",
+      "version": "2019",
+      "section": "9.对引产药物过敏者。",
+      "locator": "段落24",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "9.对引产药物过敏者。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "9.对引产药物过敏者。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:088fd0f0f2ff8ae6"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:14:59+00:00"
+  },
+  {
+    "asset_id": "CP-46C0A629-S024",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-46C0A629",
+      "title": "医疗性引产",
+      "version": "2019",
+      "section": "10.生殖道畸形或有手术史，软产道异常，产道阻塞，估计经阴道分娩困难者。",
+      "locator": "段落25",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "10.生殖道畸形或有手术史，软产道异常，产道阻塞，估计经阴道分娩困难者。"
+    },
+    "entities": [
+      {
+        "mention": "手术",
+        "type": "Operation",
+        "std_id": null,
+        "role": "治疗操作",
+        "conf": 0.8
+      }
+    ],
+    "relations": [
+      {
+        "head": "医疗性引产",
+        "pred": "推荐治疗",
+        "tail": "治疗/用药集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "10.生殖道畸形或有手术史，软产道异常，产道阻塞，估计经阴道分娩困难者。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:0560ba41e5e24e88"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:14:59+00:00"
+  },
+  {
+    "asset_id": "CP-46C0A629-S025",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-46C0A629",
+      "title": "医疗性引产",
+      "version": "2019",
+      "section": "11.严重的胎盘功能不良，胎儿不能耐受阴道分娩者。",
+      "locator": "段落26",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "11.严重的胎盘功能不良，胎儿不能耐受阴道分娩者。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "11.严重的胎盘功能不良，胎儿不能耐受阴道分娩者。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:bbb71266ea1a3a28"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:14:59+00:00"
+  },
+  {
+    "asset_id": "CP-46C0A629-S026",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-46C0A629",
+      "title": "医疗性引产",
+      "version": "2019",
+      "section": "12.脐带先露或脐带隐形脱垂。",
+      "locator": "段落27",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "12.脐带先露或脐带隐形脱垂。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "12.脐带先露或脐带隐形脱垂。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:69a39aed4aeb5ead"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:14:59+00:00"
+  },
+  {
+    "asset_id": "CP-46C0A629-S027",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-46C0A629",
+      "title": "医疗性引产",
+      "version": "2019",
+      "section": "12.脐带先露或脐带隐形脱垂。",
+      "locator": "段落28",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "引产的相对禁忌证："
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "引产的相对禁忌证：",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:c6805e91862f8076"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:14:59+00:00"
+  },
+  {
+    "asset_id": "CP-46C0A629-S028",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-46C0A629",
+      "title": "医疗性引产",
+      "version": "2019",
+      "section": "1.臀位。",
+      "locator": "段落29",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "1.臀位。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "1.臀位。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:2192654d3af4b969"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:14:59+00:00"
+  },
+  {
+    "asset_id": "CP-46C0A629-S029",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-46C0A629",
+      "title": "医疗性引产",
+      "version": "2019",
+      "section": "2.羊水过多。",
+      "locator": "段落30",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "2.羊水过多。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "2.羊水过多。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:96732796a910eac2"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:14:59+00:00"
+  },
+  {
+    "asset_id": "CP-46C0A629-S030",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-46C0A629",
+      "title": "医疗性引产",
+      "version": "2019",
+      "section": "3.双胎或多胎妊娠。",
+      "locator": "段落31",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "3.双胎或多胎妊娠。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "3.双胎或多胎妊娠。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:7b6a6f422abe2f87"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:14:59+00:00"
+  },
+  {
+    "asset_id": "CP-46C0A629-S031",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-46C0A629",
+      "title": "医疗性引产",
+      "version": "2019",
+      "section": "4.经产妇分娩次数≥5次者。",
+      "locator": "段落32",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "4.经产妇分娩次数≥5次者。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "4.经产妇分娩次数≥5次者。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:4cbde5d35a839298"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:14:59+00:00"
+  },
+  {
+    "asset_id": "CP-46C0A629-S032",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-46C0A629",
+      "title": "医疗性引产",
+      "version": "2019",
+      "section": "（三）选择治疗方案的依据",
+      "locator": "段落33",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（三）选择治疗方案的依据"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（三）选择治疗方案的依据",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:e037e4a77018a0a2"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:14:59+00:00"
+  },
+  {
+    "asset_id": "CP-46C0A629-S033",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-46C0A629",
+      "title": "医疗性引产",
+      "version": "2019",
+      "section": "（三）选择治疗方案的依据",
+      "locator": "段落34",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "根据《妊娠晚期促宫颈成熟与引产指南》[中华医学会妇产科学分会产科学组，中华妇产科杂志，2014， 49(12):881-885]。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "根据《妊娠晚期促宫颈成熟与引产指南》[中华医学会妇产科学分会产科学组，中华妇产科杂志，2014， 49(12):881-885]。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:eac223833bab3076"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:14:59+00:00"
+  },
+  {
+    "asset_id": "CP-46C0A629-S034",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-46C0A629",
+      "title": "医疗性引产",
+      "version": "2019",
+      "section": "（四）标准住院日≤4天",
+      "locator": "段落35",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（四）标准住院日≤4天"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（四）标准住院日≤4天",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:481d3684fb45d30c"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:14:59+00:00"
+  },
+  {
+    "asset_id": "CP-46C0A629-S035",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-46C0A629",
+      "title": "医疗性引产",
+      "version": "2019",
+      "section": "（五）进入路径标准",
+      "locator": "段落36",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（五）进入路径标准"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（五）进入路径标准",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:41b9c9c005d257f9"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:14:59+00:00"
+  },
+  {
+    "asset_id": "CP-46C0A629-S036",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-46C0A629",
+      "title": "医疗性引产",
+      "version": "2019",
+      "section": "1. 行医疗性引产患者（ICD-9-CM-3:73.01/73.1/73.4）。",
+      "locator": "段落37",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "1. 行医疗性引产患者（ICD-9-CM-3:73.01/73.1/73.4）。"
+    },
+    "entities": [
+      {
+        "mention": "医疗性引产",
+        "type": "Disease",
+        "std_id": null,
+        "role": "第一诊断",
+        "conf": 0.95
+      },
+      {
+        "mention": "73.01/73.1/73.4",
+        "type": "Code",
+        "std_id": "ICD-9-CM-3:73.01/73.1/73.4",
+        "role": "手术操作编码",
+        "conf": 0.99
+      }
+    ],
+    "relations": [
+      {
+        "head": "医疗性引产",
+        "pred": "对应标准编码",
+        "tail": "ICD-9-CM-3:73.01/73.1/73.4",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "1. 行医疗性引产患者（ICD-9-CM-3:73.01/73.1/73.4）。",
+      "page": null,
+      "standard_ref": [
+        "ICD-9-CM-3:73.01/73.1/73.4"
+      ],
+      "source_hash": "sha256:a4812c4378952d8d"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.79,
+    "created_at": "2026-12-07T11:14:59+00:00"
+  },
+  {
+    "asset_id": "CP-46C0A629-S037",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-46C0A629",
+      "title": "医疗性引产",
+      "version": "2019",
+      "section": "2.无引产禁忌证。",
+      "locator": "段落38",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "2.无引产禁忌证。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "2.无引产禁忌证。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:9aa05b8fdfb180f5"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:14:59+00:00"
+  },
+  {
+    "asset_id": "CP-46C0A629-S038",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-46C0A629",
+      "title": "医疗性引产",
+      "version": "2019",
+      "section": "3.当患者合并其他疾病，但住院期间不需要特殊处理也不影响第一诊断的临床路径流程实施时，可以进入路径。",
+      "locator": "段落39",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "3.当患者合并其他疾病，但住院期间不需要特殊处理也不影响第一诊断的临床路径流程实施时，可以进入路径。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "3.当患者合并其他疾病，但住院期间不需要特殊处理也不影响第一诊断的临床路径流程实施时，可以进入路径。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:eea8ab2548f51e29"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:14:59+00:00"
+  },
+  {
+    "asset_id": "CP-46C0A629-S039",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-46C0A629",
+      "title": "医疗性引产",
+      "version": "2019",
+      "section": "（六）入院后当日",
+      "locator": "段落40",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（六）入院后当日"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（六）入院后当日",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:e924c836cae8b0db"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:14:59+00:00"
+  },
+  {
+    "asset_id": "CP-46C0A629-S040",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-46C0A629",
+      "title": "医疗性引产",
+      "version": "2019",
+      "section": "1.必需的检查项目：",
+      "locator": "段落41",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "1.必需的检查项目："
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "1.必需的检查项目：",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:ee80bc2ecf9dc1fd"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:14:59+00:00"
+  },
+  {
+    "asset_id": "CP-46C0A629-S041",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-46C0A629",
+      "title": "医疗性引产",
+      "version": "2019",
+      "section": "1.必需的检查项目：",
+      "locator": "段落42",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（1）血常规、尿常规。"
+    },
+    "entities": [
+      {
+        "mention": "血常规",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "尿常规",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      }
+    ],
+    "relations": [
+      {
+        "head": "医疗性引产",
+        "pred": "需检查",
+        "tail": "检查项目集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "（1）血常规、尿常规。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:32452d607be32145"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.74,
+    "created_at": "2026-12-07T11:14:59+00:00"
+  },
+  {
+    "asset_id": "CP-46C0A629-S042",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-46C0A629",
+      "title": "医疗性引产",
+      "version": "2019",
+      "section": "1.必需的检查项目：",
+      "locator": "段落43",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（2）肝肾功能、凝血功能、血型和交叉配血。"
+    },
+    "entities": [
+      {
+        "mention": "肾功能",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "凝血功能",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      }
+    ],
+    "relations": [
+      {
+        "head": "医疗性引产",
+        "pred": "需检查",
+        "tail": "检查项目集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "（2）肝肾功能、凝血功能、血型和交叉配血。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:d0895ef3b40bb992"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.74,
+    "created_at": "2026-12-07T11:14:59+00:00"
+  },
+  {
+    "asset_id": "CP-46C0A629-S043",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-46C0A629",
+      "title": "医疗性引产",
+      "version": "2019",
+      "section": "1.必需的检查项目：",
+      "locator": "段落44",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（3）感染性疾病筛查（乙型肝炎、丙型肝炎、艾滋病、梅毒等，孕期未查者）。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（3）感染性疾病筛查（乙型肝炎、丙型肝炎、艾滋病、梅毒等，孕期未查者）。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:39b2d3a273c00d0a"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:14:59+00:00"
+  },
+  {
+    "asset_id": "CP-46C0A629-S044",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-46C0A629",
+      "title": "医疗性引产",
+      "version": "2019",
+      "section": "1.必需的检查项目：",
+      "locator": "段落45",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（4）心电图。"
+    },
+    "entities": [
+      {
+        "mention": "心电图",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      }
+    ],
+    "relations": [
+      {
+        "head": "医疗性引产",
+        "pred": "需检查",
+        "tail": "检查项目集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "（4）心电图。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:605ca835885f370a"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:14:59+00:00"
+  },
+  {
+    "asset_id": "CP-46C0A629-S045",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-46C0A629",
+      "title": "医疗性引产",
+      "version": "2019",
+      "section": "1.必需的检查项目：",
+      "locator": "段落46",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（5）超声和电子胎心监护。"
+    },
+    "entities": [
+      {
+        "mention": "超声",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      }
+    ],
+    "relations": [
+      {
+        "head": "医疗性引产",
+        "pred": "需检查",
+        "tail": "检查项目集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "（5）超声和电子胎心监护。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:cc7265b4fe52ad2c"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:14:59+00:00"
+  },
+  {
+    "asset_id": "CP-46C0A629-S046",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-46C0A629",
+      "title": "医疗性引产",
+      "version": "2019",
+      "section": "2.根据患者病情可选择项目：胎儿脐动脉S/D比值、大便常规、电解质、C反应蛋白等。",
+      "locator": "段落47",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "2.根据患者病情可选择项目：胎儿脐动脉S/D比值、大便常规、电解质、C反应蛋白等。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "2.根据患者病情可选择项目：胎儿脐动脉S/D比值、大便常规、电解质、C反应蛋白等。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:639e3a1c21a0fbf7"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:14:59+00:00"
+  },
+  {
+    "asset_id": "CP-46C0A629-S047",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-46C0A629",
+      "title": "医疗性引产",
+      "version": "2019",
+      "section": "（七）促宫颈成熟及引产方式选择",
+      "locator": "段落48",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（七）促宫颈成熟及引产方式选择"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（七）促宫颈成熟及引产方式选择",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:6189dac2df1ddf81"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:14:59+00:00"
+  },
+  {
+    "asset_id": "CP-46C0A629-S048",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-46C0A629",
+      "title": "医疗性引产",
+      "version": "2019",
+      "section": "1.促宫颈成熟：用于Bishop评分6分以下。",
+      "locator": "段落49",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "1.促宫颈成熟：用于Bishop评分6分以下。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "1.促宫颈成熟：用于Bishop评分6分以下。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:3c6e83dc9c1c15e8"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:14:59+00:00"
+  },
+  {
+    "asset_id": "CP-46C0A629-S049",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-46C0A629",
+      "title": "医疗性引产",
+      "version": "2019",
+      "section": "1.促宫颈成熟：用于Bishop评分6分以下。",
+      "locator": "段落50",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（1）缩宫素静脉点滴。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（1）缩宫素静脉点滴。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:4cd82345bc5fbadb"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:14:59+00:00"
+  },
+  {
+    "asset_id": "CP-46C0A629-S050",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-46C0A629",
+      "title": "医疗性引产",
+      "version": "2019",
+      "section": "1.促宫颈成熟：用于Bishop评分6分以下。",
+      "locator": "段落51",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（2）前列腺素制剂：无前列腺素禁忌者。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（2）前列腺素制剂：无前列腺素禁忌者。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:2b106d88dce2ce5e"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:14:59+00:00"
+  },
+  {
+    "asset_id": "CP-46C0A629-S051",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-46C0A629",
+      "title": "医疗性引产",
+      "version": "2019",
+      "section": "1.促宫颈成熟：用于Bishop评分6分以下。",
+      "locator": "段落52",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（3）其他方法：如低位水囊、Foleys管、昆布条、海藻棒等。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（3）其他方法：如低位水囊、Foleys管、昆布条、海藻棒等。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:dc4393cc78d5df7e"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:14:59+00:00"
+  },
+  {
+    "asset_id": "CP-46C0A629-S052",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-46C0A629",
+      "title": "医疗性引产",
+      "version": "2019",
+      "section": "2.引产：宫颈Bishop评分≥6分患者，行人工破膜术及/或缩宫素静脉点滴引产术。",
+      "locator": "段落53",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "2.引产：宫颈Bishop评分≥6分患者，行人工破膜术及/或缩宫素静脉点滴引产术。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "2.引产：宫颈Bishop评分≥6分患者，行人工破膜术及/或缩宫素静脉点滴引产术。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:5b3582353b48c472"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:14:59+00:00"
+  },
+  {
+    "asset_id": "CP-46C0A629-S053",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-46C0A629",
+      "title": "医疗性引产",
+      "version": "2019",
+      "section": "（八）变异及原因分析",
+      "locator": "段落54",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（八）变异及原因分析"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（八）变异及原因分析",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:695de5d32ed42707"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:14:59+00:00"
+  },
+  {
+    "asset_id": "CP-46C0A629-S054",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-46C0A629",
+      "title": "医疗性引产",
+      "version": "2019",
+      "section": "（八）变异及原因分析",
+      "locator": "段落55",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "1.引产成功后进入自然临产阴道分娩临床路径；引产失败或引产过程中若出现剖宫产指征（如胎儿窘迫、头位难产等），转入相应剖宫产临床路径；如需要助产，则转入相应助产路径。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "1.引产成功后进入自然临产阴道分娩临床路径；引产失败或引产过程中若出现剖宫产指征（如胎儿窘迫、头位难产等），转入相应剖宫产临床路径；如需要助产，则转入相应助产路径。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:510bd1de3d33d7b5"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:14:59+00:00"
+  },
+  {
+    "asset_id": "CP-46C0A629-S055",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-46C0A629",
+      "title": "医疗性引产",
+      "version": "2019",
+      "section": "2.引产至临产发动时间超过3天者，退出本路径。",
+      "locator": "段落56",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "2.引产至临产发动时间超过3天者，退出本路径。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "2.引产至临产发动时间超过3天者，退出本路径。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:ca9168fd20382f11"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:14:59+00:00"
+  },
+  {
+    "asset_id": "CP-46C0A629-S056",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-46C0A629",
+      "title": "医疗性引产",
+      "version": "2019",
+      "section": "二、医疗性引产临床路径表单",
+      "locator": "段落57",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "二、医疗性引产临床路径表单"
+    },
+    "entities": [
+      {
+        "mention": "医疗性引产",
+        "type": "Disease",
+        "std_id": null,
+        "role": "第一诊断",
+        "conf": 0.95
+      }
+    ],
+    "relations": [],
+    "provenance": {
+      "quote": "二、医疗性引产临床路径表单",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:30f4b2b0b44c42a6"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:14:59+00:00"
+  },
+  {
+    "asset_id": "CP-46C0A629-S057",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-46C0A629",
+      "title": "医疗性引产",
+      "version": "2019",
+      "section": "二、医疗性引产临床路径表单",
+      "locator": "段落58",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "适用对象：第一诊断为妊娠（ICD-10:O10-O99）"
+    },
+    "entities": [
+      {
+        "mention": "O10",
+        "type": "Code",
+        "std_id": "ICD-10:O10",
+        "role": "标准编码",
+        "conf": 0.99
+      }
+    ],
+    "relations": [
+      {
+        "head": "医疗性引产",
+        "pred": "对应标准编码",
+        "tail": "ICD-10:O10",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "适用对象：第一诊断为妊娠（ICD-10:O10-O99）",
+      "page": null,
+      "standard_ref": [
+        "ICD-10:O10"
+      ],
+      "source_hash": "sha256:e647de607445508f"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.77,
+    "created_at": "2026-12-07T11:14:59+00:00"
+  },
+  {
+    "asset_id": "CP-46C0A629-S058",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-46C0A629",
+      "title": "医疗性引产",
+      "version": "2019",
+      "section": "二、医疗性引产临床路径表单",
+      "locator": "段落59",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "行医疗性引产患者（ICD-9-CM-3:73.01/73.1/73.4）"
+    },
+    "entities": [
+      {
+        "mention": "医疗性引产",
+        "type": "Disease",
+        "std_id": null,
+        "role": "第一诊断",
+        "conf": 0.95
+      },
+      {
+        "mention": "73.01/73.1/73.4",
+        "type": "Code",
+        "std_id": "ICD-9-CM-3:73.01/73.1/73.4",
+        "role": "手术操作编码",
+        "conf": 0.99
+      }
+    ],
+    "relations": [
+      {
+        "head": "医疗性引产",
+        "pred": "对应标准编码",
+        "tail": "ICD-9-CM-3:73.01/73.1/73.4",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "行医疗性引产患者（ICD-9-CM-3:73.01/73.1/73.4）",
+      "page": null,
+      "standard_ref": [
+        "ICD-9-CM-3:73.01/73.1/73.4"
+      ],
+      "source_hash": "sha256:ae42de424873d729"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.79,
+    "created_at": "2026-12-07T11:14:59+00:00"
+  },
+  {
+    "asset_id": "CP-46C0A629-S059",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-46C0A629",
+      "title": "医疗性引产",
+      "version": "2019",
+      "section": "二、医疗性引产临床路径表单",
+      "locator": "段落60",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "患者姓名：          性别：    年龄：    门诊号：       住院号："
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "患者姓名：          性别：    年龄：    门诊号：       住院号：",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:1d7be3de5c17f68d"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:14:59+00:00"
+  },
+  {
+    "asset_id": "CP-46C0A629-S060",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-46C0A629",
+      "title": "医疗性引产",
+      "version": "2019",
+      "section": "二、医疗性引产临床路径表单",
+      "locator": "段落61",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "住院日期：    年   月   日   出院日期：    年   月   日   标准住院日：≤4天"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "住院日期：    年   月   日   出院日期：    年   月   日   标准住院日：≤4天",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:063c5403d37b7978"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:14:59+00:00"
+  },
+  {
+    "asset_id": "CP-46C0A629-S061",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-46C0A629",
+      "title": "医疗性引产",
+      "version": "2019",
+      "section": "路径表单1",
+      "locator": "表1 行2（表头: 时间 | 住院第1天 | 住院第2～4天 （引产1～3天））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "主 要 诊 疗 工 作 | □ 询问病史、查体、完成初步诊断 □ 完善检查 □ 完成病历书写 □ 上级医师查房与引产指征、引产方式评估 □ 向孕妇及家属交代引产注意事项、签署相关医疗文书 □ 胎儿监护 | □ 医师查房根据Bishop评分不同，选择引产方式 □ 观察临产征兆及产程进展 □ 当天未引出，可连续引产3天 □ 若分娩后医师查房（体温、脉搏、血压、乳房、子宫收缩、宫底高度、阴道出血量及性状、会阴等改变）确定有无感染 □ 完成日常病程记录和上级医师查房记录"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "主 要 诊 疗 工 作 | □ 询问病史、查体、完成初步诊断 □ 完善检查 □ 完成病历书写 □ 上级医师查房与引产指征、引产方式评估 □ 向孕妇及家属交代引产注意事项、签署相关医疗文书 □ 胎儿监护 | □ 医师查房根据Bishop评分不同，选择引产方式 □ 观察临产征兆及产程进展 □ 当天未引出，可连续引产3天 □ 若分娩后医师查房（体温、脉搏、血压、乳房、子宫收缩、宫底高度、阴道出血量及性状、会阴等改变）确定有无感染 □ 完成日常病程记录和上级医师查房记录",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:f6907c6638ccca70"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:14:59+00:00"
+  },
+  {
+    "asset_id": "CP-46C0A629-S062",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-46C0A629",
+      "title": "医疗性引产",
+      "version": "2019",
+      "section": "路径表单1",
+      "locator": "表1 行3（表头: 时间 | 住院第1天 | 住院第2～4天 （引产1～3天））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "重 点 医 嘱 | 长期医嘱: □ 产前常规护理 □ 二级护理 □ 普通饮食 □ 抗菌药物治疗（必要时） 临时医嘱: □ 血常规、尿常规  □ 凝血功能     □ 血型、感染性疾病筛查（孕期未查者） □ 心电图、超声、肝肾功能、电解质、C反应蛋白（必要时） □ 宫颈Bishop评分 □ 胎心监护 | 长期医嘱: □ 引产：缩宫素或前列腺素或其他 □ OCT □ 一级护理 □ 普通饮食 □ 胎心监护 □ 观察产程 □ 抗菌药物治疗（必要时）"
+    },
+    "entities": [
+      {
+        "mention": "超声",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "CT",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "血常规",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "尿常规",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "肾功能",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "凝血功能",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "心电图",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      }
+    ],
+    "relations": [
+      {
+        "head": "医疗性引产",
+        "pred": "需检查",
+        "tail": "检查项目集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "重 点 医 嘱 | 长期医嘱: □ 产前常规护理 □ 二级护理 □ 普通饮食 □ 抗菌药物治疗（必要时） 临时医嘱: □ 血常规、尿常规  □ 凝血功能     □ 血型、感染性疾病筛查（孕期未查者） □ 心电图、超声、肝肾功能、电解质、C反应蛋白（必要时） □ 宫颈Bishop评分 □ 胎心监护 | 长期医嘱: □ 引产：缩宫素或前列腺素或其他 □ OCT □ 一级护理 □ 普通饮食 □ 胎心监护 □ 观察产程 □ 抗菌药物治疗（必要时）",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:2b09cc56691a0d8e"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.84,
+    "created_at": "2026-12-07T11:14:59+00:00"
+  },
+  {
+    "asset_id": "CP-46C0A629-S063",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-46C0A629",
+      "title": "医疗性引产",
+      "version": "2019",
+      "section": "路径表单1",
+      "locator": "表1 行4（表头: 时间 | 住院第1天 | 住院第2～4天 （引产1～3天））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "主要 护理 工作 | □ 会阴部清洁，必要时备皮 □ 阴道分娩心理护理 □ 测体温、脉搏1～4次/日 | □ 测体温、脉搏1～4次/日 □ 观察产程 □ 心理、生活护理 □ 健康教育"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "主要 护理 工作 | □ 会阴部清洁，必要时备皮 □ 阴道分娩心理护理 □ 测体温、脉搏1～4次/日 | □ 测体温、脉搏1～4次/日 □ 观察产程 □ 心理、生活护理 □ 健康教育",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:153bd126b76179f1"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:14:59+00:00"
+  },
+  {
+    "asset_id": "CP-46C0A629-S064",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-46C0A629",
+      "title": "医疗性引产",
+      "version": "2019",
+      "section": "路径表单1",
+      "locator": "表1 行5（表头: 时间 | 住院第1天 | 住院第2～4天 （引产1～3天））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "病情 变异 记录 | □ 无  □ 有， 原因： 1. 2. | □ 无  □ 有， 原因： 1. 2."
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "病情 变异 记录 | □ 无  □ 有， 原因： 1. 2. | □ 无  □ 有， 原因： 1. 2.",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:a0f6bb8452381357"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:14:59+00:00"
+  },
+  {
+    "asset_id": "CP-46C0A629-S065",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-46C0A629",
+      "title": "医疗性引产",
+      "version": "2019",
+      "section": "路径表单1",
+      "locator": "表1 行6（表头: 时间 | 住院第1天 | 住院第2～4天 （引产1～3天））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "护士 签名 |  | "
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "护士 签名 |  | ",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:ba2f2c2b33aeb858"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:14:59+00:00"
+  },
+  {
+    "asset_id": "CP-46C0A629-S066",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-46C0A629",
+      "title": "医疗性引产",
+      "version": "2019",
+      "section": "路径表单1",
+      "locator": "表1 行7（表头: 时间 | 住院第1天 | 住院第2～4天 （引产1～3天））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "医师 签名 |  | "
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "医师 签名 |  | ",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:090375de01b650b7"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:14:59+00:00"
+  }
+]

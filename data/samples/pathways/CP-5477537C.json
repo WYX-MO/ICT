@@ -1,0 +1,2607 @@
+[
+  {
+    "asset_id": "CP-5477537C-S001",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-5477537C",
+      "title": "血友病A",
+      "version": "2019",
+      "section": "文档开头",
+      "locator": "段落1",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "血友病A临床路径"
+    },
+    "entities": [
+      {
+        "mention": "血友病A",
+        "type": "Disease",
+        "std_id": null,
+        "role": "第一诊断",
+        "conf": 0.95
+      }
+    ],
+    "relations": [],
+    "provenance": {
+      "quote": "血友病A临床路径",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:7140441902bb31e0"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-5477537C-S002",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-5477537C",
+      "title": "血友病A",
+      "version": "2019",
+      "section": "文档开头",
+      "locator": "段落2",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（2019年版）"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（2019年版）",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:cfef7e8e7ea5a19b"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-5477537C-S003",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-5477537C",
+      "title": "血友病A",
+      "version": "2019",
+      "section": "一、血友病A临床路径标准住院流程",
+      "locator": "段落4",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "一、血友病A临床路径标准住院流程"
+    },
+    "entities": [
+      {
+        "mention": "血友病A",
+        "type": "Disease",
+        "std_id": null,
+        "role": "第一诊断",
+        "conf": 0.95
+      }
+    ],
+    "relations": [],
+    "provenance": {
+      "quote": "一、血友病A临床路径标准住院流程",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:96e9489a04840f85"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-5477537C-S004",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-5477537C",
+      "title": "血友病A",
+      "version": "2019",
+      "section": "（一）适用对象",
+      "locator": "段落5",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（一）适用对象"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（一）适用对象",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:1fa4c1576625704d"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-5477537C-S005",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-5477537C",
+      "title": "血友病A",
+      "version": "2019",
+      "section": "（一）适用对象",
+      "locator": "段落6",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "第一诊断为血友病A（ICD-10：D66.x01）。"
+    },
+    "entities": [
+      {
+        "mention": "血友病A",
+        "type": "Disease",
+        "std_id": "ICD-10:D66",
+        "role": "第一诊断",
+        "conf": 0.95
+      },
+      {
+        "mention": "D66",
+        "type": "Code",
+        "std_id": "ICD-10:D66",
+        "role": "标准编码",
+        "conf": 0.99
+      }
+    ],
+    "relations": [
+      {
+        "head": "血友病A",
+        "pred": "对应标准编码",
+        "tail": "ICD-10:D66",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "第一诊断为血友病A（ICD-10：D66.x01）。",
+      "page": null,
+      "standard_ref": [
+        "ICD-10:D66"
+      ],
+      "source_hash": "sha256:8484e5825d2b226d"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.79,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-5477537C-S006",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-5477537C",
+      "title": "血友病A",
+      "version": "2019",
+      "section": "（二）诊断依据",
+      "locator": "段落7",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（二）诊断依据"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（二）诊断依据",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:db8c88524d1ecbff"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-5477537C-S007",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-5477537C",
+      "title": "血友病A",
+      "version": "2019",
+      "section": "（二）诊断依据",
+      "locator": "段落8",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "根据《血液病诊断及疗效标准》（沈悌、赵永强主编，科学出版社，2018年，第4版），血友病诊断与治疗中国专家共识（2017年版） [中华医学会血液学分会血栓与止血学组，中国血友病协作组编著，中华血液学杂志, 2017,38(05): 364-370]，《血友病》（杨仁池、王鸿利主编，上海科学技术出版社，2017年，第2版)。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "根据《血液病诊断及疗效标准》（沈悌、赵永强主编，科学出版社，2018年，第4版），血友病诊断与治疗中国专家共识（2017年版） [中华医学会血液学分会血栓与止血学组，中国血友病协作组编著，中华血液学杂志, 2017,38(05): 364-370]，《血友病》（杨仁池、王鸿利主编，上海科学技术出版社，2017年，第2版)。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:717ccdc13e9727fe"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-5477537C-S008",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-5477537C",
+      "title": "血友病A",
+      "version": "2019",
+      "section": "1.患者几乎均为男性（女性患者为纯合子，极罕见）,有或无家族史，有家族史者符合X性联隐性遗传规律。",
+      "locator": "段落9",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "1.患者几乎均为男性（女性患者为纯合子，极罕见）,有或无家族史，有家族史者符合X性联隐性遗传规律。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "1.患者几乎均为男性（女性患者为纯合子，极罕见）,有或无家族史，有家族史者符合X性联隐性遗传规律。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:dde2a34526b75b25"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-5477537C-S009",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-5477537C",
+      "title": "血友病A",
+      "version": "2019",
+      "section": "2.关节、深部肌肉组织出血,外伤或手术后延迟性出血为其特点，但也可自发性出血。反复出血可见关节畸形和假肿瘤。",
+      "locator": "段落10",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "2.关节、深部肌肉组织出血,外伤或手术后延迟性出血为其特点，但也可自发性出血。反复出血可见关节畸形和假肿瘤。"
+    },
+    "entities": [
+      {
+        "mention": "手术",
+        "type": "Operation",
+        "std_id": null,
+        "role": "治疗操作",
+        "conf": 0.8
+      }
+    ],
+    "relations": [
+      {
+        "head": "血友病A",
+        "pred": "推荐治疗",
+        "tail": "治疗/用药集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "2.关节、深部肌肉组织出血,外伤或手术后延迟性出血为其特点，但也可自发性出血。反复出血可见关节畸形和假肿瘤。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:a450417d48493d14"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-5477537C-S010",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-5477537C",
+      "title": "血友病A",
+      "version": "2019",
+      "section": "3.实验室检查",
+      "locator": "段落11",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "3.实验室检查"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "3.实验室检查",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:5e749a16a3506b4c"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-5477537C-S011",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-5477537C",
+      "title": "血友病A",
+      "version": "2019",
+      "section": "3.实验室检查",
+      "locator": "段落12",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（1）凝血酶原时间（PT）、凝血酶时间（TT）和纤维蛋白原定量正常，活化的部分凝血活酶时间（APTT）延长，能被正常新鲜血浆及吸附血浆纠正，不能被血清纠正。血小板计数正常。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（1）凝血酶原时间（PT）、凝血酶时间（TT）和纤维蛋白原定量正常，活化的部分凝血活酶时间（APTT）延长，能被正常新鲜血浆及吸附血浆纠正，不能被血清纠正。血小板计数正常。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:d2e3f97719b7f1ac"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-5477537C-S012",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-5477537C",
+      "title": "血友病A",
+      "version": "2019",
+      "section": "3.实验室检查",
+      "locator": "段落13",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（2）凝血因子Ⅷ活性（FⅧ∶C）减少，FⅧ∶C＞5%～40％为轻型，1%～5％为中型，＜1％为重型。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（2）凝血因子Ⅷ活性（FⅧ∶C）减少，FⅧ∶C＞5%～40％为轻型，1%～5％为中型，＜1％为重型。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:2e2fcec5917a6d70"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-5477537C-S013",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-5477537C",
+      "title": "血友病A",
+      "version": "2019",
+      "section": "3.实验室检查",
+      "locator": "段落14",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（3）血管性血友病因子（vWF）抗原正常。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（3）血管性血友病因子（vWF）抗原正常。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:2a121fb3c6ea50c5"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-5477537C-S014",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-5477537C",
+      "title": "血友病A",
+      "version": "2019",
+      "section": "（三）治疗方案的选择",
+      "locator": "段落15",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（三）治疗方案的选择"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（三）治疗方案的选择",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:9ee35b0b6b85048b"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-5477537C-S015",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-5477537C",
+      "title": "血友病A",
+      "version": "2019",
+      "section": "（三）治疗方案的选择",
+      "locator": "段落16",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "根据《血友病》（杨仁池、王鸿利主编，上海科学技术出版社，2017年，第2版)，血友病诊断与治疗中国专家共识（2017年版）[中华医学会血液学分会血栓与止血学组，中国血友病协作组编著，中华血液学杂志, 2017,38(05): 364-370]和《血液病诊疗规范》（王建祥主编，中国协和医科大学出版社，2014年）。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "根据《血友病》（杨仁池、王鸿利主编，上海科学技术出版社，2017年，第2版)，血友病诊断与治疗中国专家共识（2017年版）[中华医学会血液学分会血栓与止血学组，中国血友病协作组编著，中华血液学杂志, 2017,38(05): 364-370]和《血液病诊疗规范》（王建祥主编，中国协和医科大学出版社，2014年）。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:40134e1470306665"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-5477537C-S016",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-5477537C",
+      "title": "血友病A",
+      "version": "2019",
+      "section": "（三）治疗方案的选择",
+      "locator": "段落17",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "1.局部止血措施和注意事项：包括制动、局部压迫包扎和放置冰袋、局部用止血粉、凝血酶或明胶海绵贴敷等。口腔出血可含服氨甲环酸或6-氨基己酸。避免肌肉注射、外伤和手术，如必须手术，需行充分凝血因子替代治疗。禁服阿斯匹林或其他非甾体抗炎药及所有可能影响血小板聚集的药物。"
+    },
+    "entities": [
+      {
+        "mention": "手术",
+        "type": "Operation",
+        "std_id": null,
+        "role": "治疗操作",
+        "conf": 0.8
+      }
+    ],
+    "relations": [
+      {
+        "head": "血友病A",
+        "pred": "推荐治疗",
+        "tail": "治疗/用药集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "1.局部止血措施和注意事项：包括制动、局部压迫包扎和放置冰袋、局部用止血粉、凝血酶或明胶海绵贴敷等。口腔出血可含服氨甲环酸或6-氨基己酸。避免肌肉注射、外伤和手术，如必须手术，需行充分凝血因子替代治疗。禁服阿斯匹林或其他非甾体抗炎药及所有可能影响血小板聚集的药物。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:62ca7559a6791c32"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-5477537C-S017",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-5477537C",
+      "title": "血友病A",
+      "version": "2019",
+      "section": "2.替代疗法",
+      "locator": "段落18",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "2.替代疗法"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "2.替代疗法",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:b045e6fce2be00f9"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-5477537C-S018",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-5477537C",
+      "title": "血友病A",
+      "version": "2019",
+      "section": "2.替代疗法",
+      "locator": "段落19",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（1）FⅧ制剂：首选基因重组FⅧ制剂或病毒灭活的血源性FⅧ制剂。FⅧ半衰期8～12小时，常需每日输注2～３次（对于因子可能消耗过多的情况下，如大型手术，首次输注后2～4小时需重复，后8～12小时重复）。"
+    },
+    "entities": [
+      {
+        "mention": "手术",
+        "type": "Operation",
+        "std_id": null,
+        "role": "治疗操作",
+        "conf": 0.8
+      }
+    ],
+    "relations": [
+      {
+        "head": "血友病A",
+        "pred": "推荐治疗",
+        "tail": "治疗/用药集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "（1）FⅧ制剂：首选基因重组FⅧ制剂或病毒灭活的血源性FⅧ制剂。FⅧ半衰期8～12小时，常需每日输注2～３次（对于因子可能消耗过多的情况下，如大型手术，首次输注后2～4小时需重复，后8～12小时重复）。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:01419b0fa218abfc"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-5477537C-S019",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-5477537C",
+      "title": "血友病A",
+      "version": "2019",
+      "section": "2.替代疗法",
+      "locator": "段落20",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（2）冷沉淀物：含FⅧ、纤维蛋白原等凝血因子，FⅧ较新鲜血浆高5～10倍，用于无条件使用FⅧ制剂者。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（2）冷沉淀物：含FⅧ、纤维蛋白原等凝血因子，FⅧ较新鲜血浆高5～10倍，用于无条件使用FⅧ制剂者。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:e2f692533cca4f2f"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-5477537C-S020",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-5477537C",
+      "title": "血友病A",
+      "version": "2019",
+      "section": "2.替代疗法",
+      "locator": "段落21",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（3）新鲜冰冻血浆：含所有的凝血因子等血浆蛋白，仅用于无条件使用FⅧ制剂和冷沉淀者。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（3）新鲜冰冻血浆：含所有的凝血因子等血浆蛋白，仅用于无条件使用FⅧ制剂和冷沉淀者。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:0aed6b2b3e01b71d"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-5477537C-S021",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-5477537C",
+      "title": "血友病A",
+      "version": "2019",
+      "section": "2.替代疗法",
+      "locator": "段落22",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "3.去氨基－D－精氨酸血管加压素：用于轻型和部分中间型患者，建议使用前行DDAVP输注试验，即DDAVP1-2h之后FⅧ较基础值增加2～3倍，大于0.3IU/dl视为有效。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "3.去氨基－D－精氨酸血管加压素：用于轻型和部分中间型患者，建议使用前行DDAVP输注试验，即DDAVP1-2h之后FⅧ较基础值增加2～3倍，大于0.3IU/dl视为有效。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:efda74ad4dabdbc9"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-5477537C-S022",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-5477537C",
+      "title": "血友病A",
+      "version": "2019",
+      "section": "4.小剂量肾上腺皮质激素：可改善毛细血管通透性，对控制血尿、加速急性关节积血的吸收有一定疗效，可短期与替代治疗合用。",
+      "locator": "段落23",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "4.小剂量肾上腺皮质激素：可改善毛细血管通透性，对控制血尿、加速急性关节积血的吸收有一定疗效，可短期与替代治疗合用。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "4.小剂量肾上腺皮质激素：可改善毛细血管通透性，对控制血尿、加速急性关节积血的吸收有一定疗效，可短期与替代治疗合用。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:80216404f89d4c11"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-5477537C-S023",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-5477537C",
+      "title": "血友病A",
+      "version": "2019",
+      "section": "5.抗纤溶药物：常用6－氨基己酸或氨甲环酸，有肉眼血尿者禁用，避免与凝血酶原复合物同时使用。",
+      "locator": "段落24",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "5.抗纤溶药物：常用6－氨基己酸或氨甲环酸，有肉眼血尿者禁用，避免与凝血酶原复合物同时使用。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "5.抗纤溶药物：常用6－氨基己酸或氨甲环酸，有肉眼血尿者禁用，避免与凝血酶原复合物同时使用。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:e344bf8768f01436"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-5477537C-S024",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-5477537C",
+      "title": "血友病A",
+      "version": "2019",
+      "section": "（四）标准住院日为10天内",
+      "locator": "段落25",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（四）标准住院日为10天内"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（四）标准住院日为10天内",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:d83d59015cb2bf33"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-5477537C-S025",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-5477537C",
+      "title": "血友病A",
+      "version": "2019",
+      "section": "（五）进入路径标准",
+      "locator": "段落26",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（五）进入路径标准"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（五）进入路径标准",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:41b9c9c005d257f9"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-5477537C-S026",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-5477537C",
+      "title": "血友病A",
+      "version": "2019",
+      "section": "1.第一诊断必须符合ICD-10：D66.x01血友病A疾病编码。",
+      "locator": "段落27",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "1.第一诊断必须符合ICD-10：D66.x01血友病A疾病编码。"
+    },
+    "entities": [
+      {
+        "mention": "血友病A",
+        "type": "Disease",
+        "std_id": "ICD-10:D66",
+        "role": "第一诊断",
+        "conf": 0.95
+      },
+      {
+        "mention": "D66",
+        "type": "Code",
+        "std_id": "ICD-10:D66",
+        "role": "标准编码",
+        "conf": 0.99
+      }
+    ],
+    "relations": [
+      {
+        "head": "血友病A",
+        "pred": "对应标准编码",
+        "tail": "ICD-10:D66",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "1.第一诊断必须符合ICD-10：D66.x01血友病A疾病编码。",
+      "page": null,
+      "standard_ref": [
+        "ICD-10:D66"
+      ],
+      "source_hash": "sha256:293725141579a262"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.79,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-5477537C-S027",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-5477537C",
+      "title": "血友病A",
+      "version": "2019",
+      "section": "2.有关节、肌肉、软组织或内脏急性出血表现。",
+      "locator": "段落28",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "2.有关节、肌肉、软组织或内脏急性出血表现。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "2.有关节、肌肉、软组织或内脏急性出血表现。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:9616e00be1c0582b"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-5477537C-S028",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-5477537C",
+      "title": "血友病A",
+      "version": "2019",
+      "section": "3.当患者同时具有其他疾病诊断，但在住院期间不需要特殊处理，也不影响第一诊断的临床路径流程实施时，可以进入路径。",
+      "locator": "段落29",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "3.当患者同时具有其他疾病诊断，但在住院期间不需要特殊处理，也不影响第一诊断的临床路径流程实施时，可以进入路径。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "3.当患者同时具有其他疾病诊断，但在住院期间不需要特殊处理，也不影响第一诊断的临床路径流程实施时，可以进入路径。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:c58c8dd3e72fdabc"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-5477537C-S029",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-5477537C",
+      "title": "血友病A",
+      "version": "2019",
+      "section": "（六）住院期间检查项目",
+      "locator": "段落30",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（六）住院期间检查项目"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（六）住院期间检查项目",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:e0d36c7ab24b64c6"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-5477537C-S030",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-5477537C",
+      "title": "血友病A",
+      "version": "2019",
+      "section": "1.必需的检查项目",
+      "locator": "段落31",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "1.必需的检查项目"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "1.必需的检查项目",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:186e12928281bc36"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-5477537C-S031",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-5477537C",
+      "title": "血友病A",
+      "version": "2019",
+      "section": "1.必需的检查项目",
+      "locator": "段落32",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（1）血常规、尿常规、大便常规+隐血。"
+    },
+    "entities": [
+      {
+        "mention": "血常规",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "尿常规",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      }
+    ],
+    "relations": [
+      {
+        "head": "血友病A",
+        "pred": "需检查",
+        "tail": "检查项目集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "（1）血常规、尿常规、大便常规+隐血。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:e53ba74b2c708042"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.74,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-5477537C-S032",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-5477537C",
+      "title": "血友病A",
+      "version": "2019",
+      "section": "1.必需的检查项目",
+      "locator": "段落33",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（2）肝肾功能、电解质、输血前检查、血型、凝血功能、APTT纠正试验。"
+    },
+    "entities": [
+      {
+        "mention": "肾功能",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "凝血功能",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      }
+    ],
+    "relations": [
+      {
+        "head": "血友病A",
+        "pred": "需检查",
+        "tail": "检查项目集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "（2）肝肾功能、电解质、输血前检查、血型、凝血功能、APTT纠正试验。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:ea4b9e5342fff3ad"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.74,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-5477537C-S033",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-5477537C",
+      "title": "血友病A",
+      "version": "2019",
+      "section": "1.必需的检查项目",
+      "locator": "段落34",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（3）FⅧ∶C。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（3）FⅧ∶C。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:f719641ef6d322ac"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-5477537C-S034",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-5477537C",
+      "title": "血友病A",
+      "version": "2019",
+      "section": "1.必需的检查项目",
+      "locator": "段落35",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（4）vWF∶Ag、vWF活性、FⅨ∶C检测（既往未确诊者进行此项检查）。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（4）vWF∶Ag、vWF活性、FⅨ∶C检测（既往未确诊者进行此项检查）。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:563c6bb9896ec632"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-5477537C-S035",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-5477537C",
+      "title": "血友病A",
+      "version": "2019",
+      "section": "2.根据患者情况可选择的检查项目",
+      "locator": "段落36",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "2.根据患者情况可选择的检查项目"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "2.根据患者情况可选择的检查项目",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:5cc94c015f1648f9"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-5477537C-S036",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-5477537C",
+      "title": "血友病A",
+      "version": "2019",
+      "section": "2.根据患者情况可选择的检查项目",
+      "locator": "段落37",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（1）FⅧ抑制物滴度测定。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（1）FⅧ抑制物滴度测定。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:fd2aabb3995f497c"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-5477537C-S037",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-5477537C",
+      "title": "血友病A",
+      "version": "2019",
+      "section": "2.根据患者情况可选择的检查项目",
+      "locator": "段落38",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（2）X线胸片、心电图、血肿部位、脏器超声、关节X线平片或MRI、头颅CT等。"
+    },
+    "entities": [
+      {
+        "mention": "超声",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "CT",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "MRI",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "心电图",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "胸片",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "线胸",
+        "type": "Drug",
+        "std_id": null,
+        "role": "用药",
+        "conf": 0.75
+      },
+      {
+        "mention": "线平",
+        "type": "Drug",
+        "std_id": null,
+        "role": "用药",
+        "conf": 0.75
+      }
+    ],
+    "relations": [
+      {
+        "head": "血友病A",
+        "pred": "需检查",
+        "tail": "检查项目集合",
+        "evidence_based": true
+      },
+      {
+        "head": "血友病A",
+        "pred": "推荐治疗",
+        "tail": "治疗/用药集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "（2）X线胸片、心电图、血肿部位、脏器超声、关节X线平片或MRI、头颅CT等。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:681382ba9c4a5c11"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.84,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-5477537C-S038",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-5477537C",
+      "title": "血友病A",
+      "version": "2019",
+      "section": "（七）治疗开始时间",
+      "locator": "段落39",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（七）治疗开始时间"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（七）治疗开始时间",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:7532aa02c3772598"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-5477537C-S039",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-5477537C",
+      "title": "血友病A",
+      "version": "2019",
+      "section": "（七）治疗开始时间",
+      "locator": "段落40",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "入院前血友病A诊断明确者入院后即刻开始。"
+    },
+    "entities": [
+      {
+        "mention": "血友病A",
+        "type": "Disease",
+        "std_id": null,
+        "role": "第一诊断",
+        "conf": 0.95
+      }
+    ],
+    "relations": [],
+    "provenance": {
+      "quote": "入院前血友病A诊断明确者入院后即刻开始。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:8c28f59ea5d87ac2"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-5477537C-S040",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-5477537C",
+      "title": "血友病A",
+      "version": "2019",
+      "section": "（八）治疗方案及药物选择",
+      "locator": "段落41",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（八）治疗方案及药物选择"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（八）治疗方案及药物选择",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:ce7b6b7c5e900297"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-5477537C-S041",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-5477537C",
+      "title": "血友病A",
+      "version": "2019",
+      "section": "（八）治疗方案及药物选择",
+      "locator": "段落42",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "血友病急性出血时应立刻输注FⅧ制剂,行替代治疗，以降低关节、组织和脏器功能受损的程度。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "血友病急性出血时应立刻输注FⅧ制剂,行替代治疗，以降低关节、组织和脏器功能受损的程度。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:9148219c01d5ad72"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-5477537C-S042",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-5477537C",
+      "title": "血友病A",
+      "version": "2019",
+      "section": "（八）治疗方案及药物选择",
+      "locator": "段落43",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "FⅧ制剂使用剂量可按如下公式计算:需要FⅧ∶C总量=（希望达到的FⅧ∶C水平%－当前血浆FⅧ∶C水平%）×0.5×患者体重（kg）。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "FⅧ制剂使用剂量可按如下公式计算:需要FⅧ∶C总量=（希望达到的FⅧ∶C水平%－当前血浆FⅧ∶C水平%）×0.5×患者体重（kg）。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:03c2ddd0bf93ffb5"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-5477537C-S043",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-5477537C",
+      "title": "血友病A",
+      "version": "2019",
+      "section": "（八）治疗方案及药物选择",
+      "locator": "段落44",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "FⅧ的半衰期8～12小时，要使血中FⅧ保持在一定水平，需每8～12小时输注１次，最佳在2小时内完成输注。具体替代治疗方案见表１。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "FⅧ的半衰期8～12小时，要使血中FⅧ保持在一定水平，需每8～12小时输注１次，最佳在2小时内完成输注。具体替代治疗方案见表１。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:d76a444f375e691c"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-5477537C-S044",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-5477537C",
+      "title": "血友病A",
+      "version": "2019",
+      "section": "（八）治疗方案及药物选择",
+      "locator": "段落45",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "表１　替代治疗方案"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "表１　替代治疗方案",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:56be7cfb1aa0ae21"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-5477537C-S045",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-5477537C",
+      "title": "血友病A",
+      "version": "2019",
+      "section": "（八）治疗方案及药物选择",
+      "locator": "段落46",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "出血部位\t希望达到的因子水平（%）  FⅧ剂量（IU/ｋg体重）  疗程（天）"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "出血部位\t希望达到的因子水平（%）  FⅧ剂量（IU/ｋg体重）  疗程（天）",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:8298615abd510901"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-5477537C-S046",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-5477537C",
+      "title": "血友病A",
+      "version": "2019",
+      "section": "（八）治疗方案及药物选择",
+      "locator": "段落47",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "关节\t\t\t40～60\t\t\t\t\t\t20～30\t\t\t\t\t1～2"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "关节\t\t\t40～60\t\t\t\t\t\t20～30\t\t\t\t\t1～2",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:c9149e0d43b49fee"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-5477537C-S047",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-5477537C",
+      "title": "血友病A",
+      "version": "2019",
+      "section": "（八）治疗方案及药物选择",
+      "locator": "段落48",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "肌肉\t\t\t40～60\t\t\t\t\t\t20～30\t\t\t\t\t2～3"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "肌肉\t\t\t40～60\t\t\t\t\t\t20～30\t\t\t\t\t2～3",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:e01b3282b962fc22"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-5477537C-S048",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-5477537C",
+      "title": "血友病A",
+      "version": "2019",
+      "section": "（八）治疗方案及药物选择",
+      "locator": "段落49",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "胃肠道"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "胃肠道",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:57fad8c78ef29fdc"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-5477537C-S049",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-5477537C",
+      "title": "血友病A",
+      "version": "2019",
+      "section": "（八）治疗方案及药物选择",
+      "locator": "段落50",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "起始        80～100\t              40～50                7～14"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "起始        80～100\t              40～50                7～14",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:f636ab7207e29172"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-5477537C-S050",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-5477537C",
+      "title": "血友病A",
+      "version": "2019",
+      "section": "（八）治疗方案及药物选择",
+      "locator": "段落51",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "维持\t\t\t50\t\t\t\t\t\t    25"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "维持\t\t\t50\t\t\t\t\t\t    25",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:a1f8a63ec5faaf93"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-5477537C-S051",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-5477537C",
+      "title": "血友病A",
+      "version": "2019",
+      "section": "（八）治疗方案及药物选择",
+      "locator": "段落52",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "口腔黏膜\t\t30～50\t\t\t\t\t\t15～25\t\t\t\t直至出血消退"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "口腔黏膜\t\t30～50\t\t\t\t\t\t15～25\t\t\t\t直至出血消退",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:2a0cd60a6c4d8544"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-5477537C-S052",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-5477537C",
+      "title": "血友病A",
+      "version": "2019",
+      "section": "（八）治疗方案及药物选择",
+      "locator": "段落53",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "鼻衄\t\t\t30～50\t\t\t\t\t\t15～25\t\t\t\t直至出血消退"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "鼻衄\t\t\t30～50\t\t\t\t\t\t15～25\t\t\t\t直至出血消退",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:c86533fc4f975d5f"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-5477537C-S053",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-5477537C",
+      "title": "血友病A",
+      "version": "2019",
+      "section": "（八）治疗方案及药物选择",
+      "locator": "段落54",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "血尿\t\t\t30～100\t\t\t\t\t15～50\t\t\t\t直至出血消退"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "血尿\t\t\t30～100\t\t\t\t\t15～50\t\t\t\t直至出血消退",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:04b60e1169bb3de1"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-5477537C-S054",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-5477537C",
+      "title": "血友病A",
+      "version": "2019",
+      "section": "（八）治疗方案及药物选择",
+      "locator": "段落55",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "CNS"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "CNS",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:2192ecccbc32f5ad"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-5477537C-S055",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-5477537C",
+      "title": "血友病A",
+      "version": "2019",
+      "section": "（八）治疗方案及药物选择",
+      "locator": "段落56",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "起始        80～100\t\t\t\t   40～50\t\t\t\t\t1～7"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "起始        80～100\t\t\t\t   40～50\t\t\t\t\t1～7",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:ec1b5b807afdf67b"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-5477537C-S056",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-5477537C",
+      "title": "血友病A",
+      "version": "2019",
+      "section": "（八）治疗方案及药物选择",
+      "locator": "段落57",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "维持        50                      25                   8～21"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "维持        50                      25                   8～21",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:458a11a8f3b09428"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-5477537C-S057",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-5477537C",
+      "title": "血友病A",
+      "version": "2019",
+      "section": "（八）治疗方案及药物选择",
+      "locator": "段落58",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "腹膜后\t\t\t50～100\t\t\t\t\t25～50\t\t\t\t\t7～10"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "腹膜后\t\t\t50～100\t\t\t\t\t25～50\t\t\t\t\t7～10",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:96b82200a4fb7b63"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-5477537C-S058",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-5477537C",
+      "title": "血友病A",
+      "version": "2019",
+      "section": "（八）治疗方案及药物选择",
+      "locator": "段落59",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "损伤或手术\t\t50～100\t\t\t\t\t25～50\t\t\t\t直至出血消退"
+    },
+    "entities": [
+      {
+        "mention": "手术",
+        "type": "Operation",
+        "std_id": null,
+        "role": "治疗操作",
+        "conf": 0.8
+      }
+    ],
+    "relations": [
+      {
+        "head": "血友病A",
+        "pred": "推荐治疗",
+        "tail": "治疗/用药集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "损伤或手术\t\t50～100\t\t\t\t\t25～50\t\t\t\t直至出血消退",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:d585e8591611b505"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-5477537C-S059",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-5477537C",
+      "title": "血友病A",
+      "version": "2019",
+      "section": "（九）出院标准",
+      "locator": "段落61",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（九）出院标准"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（九）出院标准",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:df2ca5122828ce04"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-5477537C-S060",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-5477537C",
+      "title": "血友病A",
+      "version": "2019",
+      "section": "（九）出院标准",
+      "locator": "段落62",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "出血症状改善或消退。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "出血症状改善或消退。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:560ab788c368e856"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-5477537C-S061",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-5477537C",
+      "title": "血友病A",
+      "version": "2019",
+      "section": "（十）变异及原因分析",
+      "locator": "段落63",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（十）变异及原因分析"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（十）变异及原因分析",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:15a86fc63fdbe641"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-5477537C-S062",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-5477537C",
+      "title": "血友病A",
+      "version": "2019",
+      "section": "（十）变异及原因分析",
+      "locator": "段落64",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "初诊时或诊治过程中具有下列情况者退出此路径："
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "初诊时或诊治过程中具有下列情况者退出此路径：",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:065586c6c90e3801"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-5477537C-S063",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-5477537C",
+      "title": "血友病A",
+      "version": "2019",
+      "section": "1.FⅧ抑制物阳性。",
+      "locator": "段落65",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "1.FⅧ抑制物阳性。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "1.FⅧ抑制物阳性。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:00bc9947062b5134"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-5477537C-S064",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-5477537C",
+      "title": "血友病A",
+      "version": "2019",
+      "section": "2.患者合并感染。",
+      "locator": "段落66",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "2.患者合并感染。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "2.患者合并感染。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:1d8fc99c1627ae69"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-5477537C-S065",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-5477537C",
+      "title": "血友病A",
+      "version": "2019",
+      "section": "2.患者合并感染。",
+      "locator": "段落67",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "3.危及生命的重要脏器出血，如咽部出血、腹膜后出血、中枢神经系统出血等，出现神志模糊，血压、血氧下降等生命体征不稳定的情况。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "3.危及生命的重要脏器出血，如咽部出血、腹膜后出血、中枢神经系统出血等，出现神志模糊，血压、血氧下降等生命体征不稳定的情况。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:f23ff166b8d1f95d"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-5477537C-S066",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-5477537C",
+      "title": "血友病A",
+      "version": "2019",
+      "section": "4.出血需要外科手术干预。",
+      "locator": "段落68",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "4.出血需要外科手术干预。"
+    },
+    "entities": [
+      {
+        "mention": "手术",
+        "type": "Operation",
+        "std_id": null,
+        "role": "治疗操作",
+        "conf": 0.8
+      }
+    ],
+    "relations": [
+      {
+        "head": "血友病A",
+        "pred": "推荐治疗",
+        "tail": "治疗/用药集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "4.出血需要外科手术干预。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:4fdeb9394af78300"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-5477537C-S067",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-5477537C",
+      "title": "血友病A",
+      "version": "2019",
+      "section": "二、血友病A临床路径表单",
+      "locator": "段落71",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "二、血友病A临床路径表单"
+    },
+    "entities": [
+      {
+        "mention": "血友病A",
+        "type": "Disease",
+        "std_id": null,
+        "role": "第一诊断",
+        "conf": 0.95
+      }
+    ],
+    "relations": [],
+    "provenance": {
+      "quote": "二、血友病A临床路径表单",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:a1c9843e8050527c"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-5477537C-S068",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-5477537C",
+      "title": "血友病A",
+      "version": "2019",
+      "section": "二、血友病A临床路径表单",
+      "locator": "段落72",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "适用对象：第一诊断为血友病A（ICD-11：D66.x01）"
+    },
+    "entities": [
+      {
+        "mention": "血友病A",
+        "type": "Disease",
+        "std_id": null,
+        "role": "第一诊断",
+        "conf": 0.95
+      }
+    ],
+    "relations": [],
+    "provenance": {
+      "quote": "适用对象：第一诊断为血友病A（ICD-11：D66.x01）",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:800425a47647d5b0"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-5477537C-S069",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-5477537C",
+      "title": "血友病A",
+      "version": "2019",
+      "section": "二、血友病A临床路径表单",
+      "locator": "段落73",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "患者姓名：\t\t 性别：\t     年龄：         门诊号：\t\t  住院号："
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "患者姓名：\t\t 性别：\t     年龄：         门诊号：\t\t  住院号：",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:74aa966595b7ce43"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-5477537C-S070",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-5477537C",
+      "title": "血友病A",
+      "version": "2019",
+      "section": "二、血友病A临床路径表单",
+      "locator": "段落74",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "住院日期：     年    月    日   出院日期：     年    月    日 标准住院日：10天"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "住院日期：     年    月    日   出院日期：     年    月    日 标准住院日：10天",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:e0c14c9281a93301"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-5477537C-S071",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-5477537C",
+      "title": "血友病A",
+      "version": "2019",
+      "section": "路径表单1",
+      "locator": "表1 行2（表头: 时间 | 住院第1天 | 住院第2天）",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "主 要 诊 疗 工 作 | □ 询问病史及体格检查      □ 完成病历书写 □ 开实验室检查单                □ 结合化验检查初步确定诊断 □ 对症支持治疗 □ 病情告知，必要时向患者家属告病重或病危通知，并签署病重或病危通知书 □ 患者家属签署输血知情同意书 | □ 上级医师查房 □ 继续完成入院检查 □ 继续对症支持治疗 □ 完成必要的相关科室会诊 □ 完医师查房记录等病历书写 □ 向患者及家属交待病情及其注意事项"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "主 要 诊 疗 工 作 | □ 询问病史及体格检查      □ 完成病历书写 □ 开实验室检查单                □ 结合化验检查初步确定诊断 □ 对症支持治疗 □ 病情告知，必要时向患者家属告病重或病危通知，并签署病重或病危通知书 □ 患者家属签署输血知情同意书 | □ 上级医师查房 □ 继续完成入院检查 □ 继续对症支持治疗 □ 完成必要的相关科室会诊 □ 完医师查房记录等病历书写 □ 向患者及家属交待病情及其注意事项",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:6d500a9e3c296e28"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-5477537C-S072",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-5477537C",
+      "title": "血友病A",
+      "version": "2019",
+      "section": "路径表单1",
+      "locator": "表1 行3（表头: 时间 | 住院第1天 | 住院第2天）",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "重 点 医 嘱 | 长期医嘱 □ 血液病护理常规         □ 一级护理     □ 饮食          □ 视病情通知病重或病危   □ 其他医嘱 临时医嘱 □ 血常规及分类、尿常规、大便常规+隐血 □ 肝肾功能、电解质、凝血功能、APTT纠正试验、血型、输血前检查、FⅧ:C及vWF:Ag测定、FIX:C，如有条件做FⅧ抑制物滴度测定 □ X线胸片、心电图、血肿或脏器B超、关节平片、头颅CT、MRI等 □ 输注基因重组FⅧ或血源性FⅧ制剂 □ 冷沉淀              □ 新鲜冰冻血浆    □ 肾上腺皮质激素 □ 抗纤溶药物       □ 局部止血治疗 □ 去氨基－D－精氨酸血管加压素 □ 其他医嘱 | 长期医嘱 □ 患者既往基础用药 □ 其他医嘱 临时医嘱 □ 凝血分析 □ 输注基因重组FⅧ或血源性 FⅧ制剂 □ 冷沉淀 □ 新鲜冰冻血浆 □ 去氨基－D－精氨酸血管加压素 □ 肾上腺皮质激素 □ 抗纤溶药物 □ 局部止血治疗 □ 其他医嘱"
+    },
+    "entities": [
+      {
+        "mention": "CT",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "MRI",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "血常规",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "尿常规",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "肾功能",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "凝血功能",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "心电图",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "胸片",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "线胸",
+        "type": "Drug",
+        "std_id": null,
+        "role": "用药",
+        "conf": 0.75
+      },
+      {
+        "mention": "关节平",
+        "type": "Drug",
+        "std_id": null,
+        "role": "用药",
+        "conf": 0.75
+      }
+    ],
+    "relations": [
+      {
+        "head": "血友病A",
+        "pred": "需检查",
+        "tail": "检查项目集合",
+        "evidence_based": true
+      },
+      {
+        "head": "血友病A",
+        "pred": "推荐治疗",
+        "tail": "治疗/用药集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "重 点 医 嘱 | 长期医嘱 □ 血液病护理常规         □ 一级护理     □ 饮食          □ 视病情通知病重或病危   □ 其他医嘱 临时医嘱 □ 血常规及分类、尿常规、大便常规+隐血 □ 肝肾功能、电解质、凝血功能、APTT纠正试验、血型、输血前检查、FⅧ:C及vWF:Ag测定、FIX:C，如有条件做FⅧ抑制物滴度测定 □ X线胸片、心电图、血肿或脏器B超、关节平片、头颅CT、MRI等 □ 输注基因重组FⅧ或血源性FⅧ制剂 □ 冷沉淀              □ 新鲜冰冻血浆    □ 肾上腺皮质激素 □ 抗纤溶药物       □ 局部止血治疗 □ 去氨基－D－",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:d4c9712205385b1a"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.9,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-5477537C-S073",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-5477537C",
+      "title": "血友病A",
+      "version": "2019",
+      "section": "路径表单1",
+      "locator": "表1 行4（表头: 时间 | 住院第1天 | 住院第2天）",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "主要护理 工作 | □ 介绍病房环境、设施和设备 □ 入院护理评估 □ 宣教 | 观察患者病情变化"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "主要护理 工作 | □ 介绍病房环境、设施和设备 □ 入院护理评估 □ 宣教 | 观察患者病情变化",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:816d433f633e2804"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-5477537C-S074",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-5477537C",
+      "title": "血友病A",
+      "version": "2019",
+      "section": "路径表单1",
+      "locator": "表1 行5（表头: 时间 | 住院第1天 | 住院第2天）",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "病情变异 记录 | □无  □有，原因： 1. 2. | □无  □有，原因： 1. 2."
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "病情变异 记录 | □无  □有，原因： 1. 2. | □无  □有，原因： 1. 2.",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:a4b49eed065241c3"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-5477537C-S075",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-5477537C",
+      "title": "血友病A",
+      "version": "2019",
+      "section": "路径表单1",
+      "locator": "表1 行6（表头: 时间 | 住院第1天 | 住院第2天）",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "护士 签名 |  | "
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "护士 签名 |  | ",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:ba2f2c2b33aeb858"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-5477537C-S076",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-5477537C",
+      "title": "血友病A",
+      "version": "2019",
+      "section": "路径表单1",
+      "locator": "表1 行7（表头: 时间 | 住院第1天 | 住院第2天）",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "医师 签名 |  | "
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "医师 签名 |  | ",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:090375de01b650b7"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-5477537C-S077",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-5477537C",
+      "title": "血友病A",
+      "version": "2019",
+      "section": "路径表单2",
+      "locator": "表2 行2（表头: 时间 | 住院第3～9天 | 住院第10天 （出院日））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "主 要 诊 疗 工 作 | □ 上级医师查房 □ 复查凝血功能、FⅧ:C □ 观察出血变化 □ 根据体检、辅助检查结果和既往资料，进行鉴别诊断和确定诊断 □ 根据其他检查结果进行鉴别诊断，判断是否合并其他疾病 □ 开始治疗 □ 保护重要脏器功能 □ 注意观察血制品的不良反应，并对症处理 □ 完成病程记录 | □ 上级医师查房，进行评估，确定有无并发症情况，明确是否出院 □ 完成出院记录、病案首页、出院证明书等 □ 向患者交代出院后的注意事项，如返院复诊的时间、地点、发生紧急情况时的处理等"
+    },
+    "entities": [
+      {
+        "mention": "凝血功能",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      }
+    ],
+    "relations": [
+      {
+        "head": "血友病A",
+        "pred": "需检查",
+        "tail": "检查项目集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "主 要 诊 疗 工 作 | □ 上级医师查房 □ 复查凝血功能、FⅧ:C □ 观察出血变化 □ 根据体检、辅助检查结果和既往资料，进行鉴别诊断和确定诊断 □ 根据其他检查结果进行鉴别诊断，判断是否合并其他疾病 □ 开始治疗 □ 保护重要脏器功能 □ 注意观察血制品的不良反应，并对症处理 □ 完成病程记录 | □ 上级医师查房，进行评估，确定有无并发症情况，明确是否出院 □ 完成出院记录、病案首页、出院证明书等 □ 向患者交代出院后的注意事项，如返院复诊的时间、地点、发生紧急情况时的处理等",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:95466dc263d0a8eb"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-5477537C-S078",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-5477537C",
+      "title": "血友病A",
+      "version": "2019",
+      "section": "路径表单2",
+      "locator": "表2 行3（表头: 时间 | 住院第3～9天 | 住院第10天 （出院日））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "重 点 医 嘱 | 长期医嘱（诊断明确即刻开始治疗） □ 输注基因重组FⅧ或血源性 FⅧ制剂 □ 冷沉淀 □ 新鲜冰冻血浆 □ 去氨基－D－精氨酸血管加压素 □ 肾上腺皮质激素 □ 抗纤溶药物 □ 局部止血治疗及护理 □ 其他医嘱 临时医嘱 □ 复查血常规 □ 复查血生化、凝血功能、FⅧ:C水平 □ 对症支持 □ 其他医嘱 | 出院医嘱 □ 出院带药 □ 定期门诊随访 □ 监测凝血功能"
+    },
+    "entities": [
+      {
+        "mention": "血常规",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "凝血功能",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      }
+    ],
+    "relations": [
+      {
+        "head": "血友病A",
+        "pred": "需检查",
+        "tail": "检查项目集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "重 点 医 嘱 | 长期医嘱（诊断明确即刻开始治疗） □ 输注基因重组FⅧ或血源性 FⅧ制剂 □ 冷沉淀 □ 新鲜冰冻血浆 □ 去氨基－D－精氨酸血管加压素 □ 肾上腺皮质激素 □ 抗纤溶药物 □ 局部止血治疗及护理 □ 其他医嘱 临时医嘱 □ 复查血常规 □ 复查血生化、凝血功能、FⅧ:C水平 □ 对症支持 □ 其他医嘱 | 出院医嘱 □ 出院带药 □ 定期门诊随访 □ 监测凝血功能",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:0418266f38a4c343"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.74,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-5477537C-S079",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-5477537C",
+      "title": "血友病A",
+      "version": "2019",
+      "section": "路径表单2",
+      "locator": "表2 行4（表头: 时间 | 住院第3～9天 | 住院第10天 （出院日））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "主要护理 工作 | □ 观察患者病情变化 | □ 指导患者办理出院手续"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "主要护理 工作 | □ 观察患者病情变化 | □ 指导患者办理出院手续",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:4e31bbae28a2abbc"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-5477537C-S080",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-5477537C",
+      "title": "血友病A",
+      "version": "2019",
+      "section": "路径表单2",
+      "locator": "表2 行5（表头: 时间 | 住院第3～9天 | 住院第10天 （出院日））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "病情 变异 记录 | □无  □有，原因： 1. 2. | □无  □有，原因： 1. 2."
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "病情 变异 记录 | □无  □有，原因： 1. 2. | □无  □有，原因： 1. 2.",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:049e972035debc49"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-5477537C-S081",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-5477537C",
+      "title": "血友病A",
+      "version": "2019",
+      "section": "路径表单2",
+      "locator": "表2 行6（表头: 时间 | 住院第3～9天 | 住院第10天 （出院日））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "护士 签名 |  | "
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "护士 签名 |  | ",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:ba2f2c2b33aeb858"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-5477537C-S082",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-5477537C",
+      "title": "血友病A",
+      "version": "2019",
+      "section": "路径表单2",
+      "locator": "表2 行7（表头: 时间 | 住院第3～9天 | 住院第10天 （出院日））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "医师 签名 |  | "
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "医师 签名 |  | ",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:090375de01b650b7"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  }
+]

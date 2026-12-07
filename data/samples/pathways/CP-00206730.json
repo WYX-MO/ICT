@@ -1,0 +1,2777 @@
+[
+  {
+    "asset_id": "CP-00206730-S001",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-00206730",
+      "title": "十二指肠溃疡出血",
+      "version": "2019",
+      "section": "文档开头",
+      "locator": "段落1",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "十二指肠溃疡出血临床路径"
+    },
+    "entities": [
+      {
+        "mention": "十二指肠溃疡出血",
+        "type": "Disease",
+        "std_id": null,
+        "role": "第一诊断",
+        "conf": 0.95
+      }
+    ],
+    "relations": [],
+    "provenance": {
+      "quote": "十二指肠溃疡出血临床路径",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:701053036a93e617"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-00206730-S002",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-00206730",
+      "title": "十二指肠溃疡出血",
+      "version": "2019",
+      "section": "文档开头",
+      "locator": "段落2",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（2019年版）"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（2019年版）",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:cfef7e8e7ea5a19b"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-00206730-S003",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-00206730",
+      "title": "十二指肠溃疡出血",
+      "version": "2019",
+      "section": "一、十二指肠溃疡出血临床路径标准住院流程",
+      "locator": "段落4",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "一、十二指肠溃疡出血临床路径标准住院流程"
+    },
+    "entities": [
+      {
+        "mention": "十二指肠溃疡出血",
+        "type": "Disease",
+        "std_id": null,
+        "role": "第一诊断",
+        "conf": 0.95
+      }
+    ],
+    "relations": [],
+    "provenance": {
+      "quote": "一、十二指肠溃疡出血临床路径标准住院流程",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:77600f509037d64f"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-00206730-S004",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-00206730",
+      "title": "十二指肠溃疡出血",
+      "version": "2019",
+      "section": "（一）适用对象",
+      "locator": "段落5",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（一）适用对象"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（一）适用对象",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:1fa4c1576625704d"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-00206730-S005",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-00206730",
+      "title": "十二指肠溃疡出血",
+      "version": "2019",
+      "section": "（一）适用对象",
+      "locator": "段落6",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "第一诊断为急性十二指肠溃疡伴有出血（ICD-10：K26.000），急性十二指肠球部溃疡并出血（ICD-10：K26.001），慢性十二指肠溃疡伴有出血（ICD-10：K26.400），十二指肠球部溃疡伴出血（ICD-10：K26.401）"
+    },
+    "entities": [
+      {
+        "mention": "K26.000",
+        "type": "Code",
+        "std_id": "ICD-10:K26.000",
+        "role": "标准编码",
+        "conf": 0.99
+      },
+      {
+        "mention": "K26.001",
+        "type": "Code",
+        "std_id": "ICD-10:K26.001",
+        "role": "标准编码",
+        "conf": 0.99
+      },
+      {
+        "mention": "K26.400",
+        "type": "Code",
+        "std_id": "ICD-10:K26.400",
+        "role": "标准编码",
+        "conf": 0.99
+      },
+      {
+        "mention": "K26.401",
+        "type": "Code",
+        "std_id": "ICD-10:K26.401",
+        "role": "标准编码",
+        "conf": 0.99
+      }
+    ],
+    "relations": [
+      {
+        "head": "十二指肠溃疡出血",
+        "pred": "对应标准编码",
+        "tail": "ICD-10:K26.000",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "第一诊断为急性十二指肠溃疡伴有出血（ICD-10：K26.000），急性十二指肠球部溃疡并出血（ICD-10：K26.001），慢性十二指肠溃疡伴有出血（ICD-10：K26.400），十二指肠球部溃疡伴出血（ICD-10：K26.401）",
+      "page": null,
+      "standard_ref": [
+        "ICD-10:K26.000",
+        "ICD-10:K26.001",
+        "ICD-10:K26.400",
+        "ICD-10:K26.401"
+      ],
+      "source_hash": "sha256:45e3ab1a9904e494"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.98,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-00206730-S006",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-00206730",
+      "title": "十二指肠溃疡出血",
+      "version": "2019",
+      "section": "（二）诊断依据",
+      "locator": "段落7",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（二）诊断依据"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（二）诊断依据",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:db8c88524d1ecbff"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-00206730-S007",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-00206730",
+      "title": "十二指肠溃疡出血",
+      "version": "2019",
+      "section": "（二）诊断依据",
+      "locator": "段落8",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "根据《亚太地区工作组关于非静脉曲张性上消化道出血的共识意见：2018年更新》（Gut,2018,67（10）：1757-1768.）;《急性非静脉曲张性上消化道出血诊治指南（2015年，南昌）》（中华消化杂志，2015,35（12）:793-798.）。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "根据《亚太地区工作组关于非静脉曲张性上消化道出血的共识意见：2018年更新》（Gut,2018,67（10）：1757-1768.）;《急性非静脉曲张性上消化道出血诊治指南（2015年，南昌）》（中华消化杂志，2015,35（12）:793-798.）。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:d70cd8b8cef5e655"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-00206730-S008",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-00206730",
+      "title": "十二指肠溃疡出血",
+      "version": "2019",
+      "section": "1.慢性、周期性、规律性上腹疼痛。",
+      "locator": "段落9",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "1.慢性、周期性、规律性上腹疼痛。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "1.慢性、周期性、规律性上腹疼痛。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:6020ff992c842d93"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-00206730-S009",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-00206730",
+      "title": "十二指肠溃疡出血",
+      "version": "2019",
+      "section": "2.有呕血和（或）黑便。",
+      "locator": "段落10",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "2.有呕血和（或）黑便。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "2.有呕血和（或）黑便。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:d9d8ffeb38737935"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-00206730-S010",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-00206730",
+      "title": "十二指肠溃疡出血",
+      "version": "2019",
+      "section": "3.胃镜检查确诊为十二指肠溃疡出血。",
+      "locator": "段落11",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "3.胃镜检查确诊为十二指肠溃疡出血。"
+    },
+    "entities": [
+      {
+        "mention": "十二指肠溃疡出血",
+        "type": "Disease",
+        "std_id": null,
+        "role": "第一诊断",
+        "conf": 0.95
+      }
+    ],
+    "relations": [],
+    "provenance": {
+      "quote": "3.胃镜检查确诊为十二指肠溃疡出血。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:9deeb450aec7712a"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-00206730-S011",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-00206730",
+      "title": "十二指肠溃疡出血",
+      "version": "2019",
+      "section": "（三）治疗方案的选择",
+      "locator": "段落12",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（三）治疗方案的选择"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（三）治疗方案的选择",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:9ee35b0b6b85048b"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-00206730-S012",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-00206730",
+      "title": "十二指肠溃疡出血",
+      "version": "2019",
+      "section": "（三）治疗方案的选择",
+      "locator": "段落13",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "根据《亚太地区工作组关于非静脉曲张性上消化道出血的共识意见：2018年更新》（Gut,2018,67（10）：1757-1768.）;《急性非静脉曲张性上消化道出血诊治指南（2015年，南昌）》（中华消化杂志，2015,35（12）:793-798.）。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "根据《亚太地区工作组关于非静脉曲张性上消化道出血的共识意见：2018年更新》（Gut,2018,67（10）：1757-1768.）;《急性非静脉曲张性上消化道出血诊治指南（2015年，南昌）》（中华消化杂志，2015,35（12）:793-798.）。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:d70cd8b8cef5e655"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-00206730-S013",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-00206730",
+      "title": "十二指肠溃疡出血",
+      "version": "2019",
+      "section": "1.维持生命体征平稳。",
+      "locator": "段落14",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "1.维持生命体征平稳。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "1.维持生命体征平稳。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:cbfd9790d2068248"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-00206730-S014",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-00206730",
+      "title": "十二指肠溃疡出血",
+      "version": "2019",
+      "section": "2.选择各种止血及抗溃疡药物治疗。",
+      "locator": "段落15",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "2.选择各种止血及抗溃疡药物治疗。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "2.选择各种止血及抗溃疡药物治疗。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:83363f7a8e43a645"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-00206730-S015",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-00206730",
+      "title": "十二指肠溃疡出血",
+      "version": "2019",
+      "section": "3.本临床路径治疗方案不包括介入或手术止血等治疗措施。",
+      "locator": "段落16",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "3.本临床路径治疗方案不包括介入或手术止血等治疗措施。"
+    },
+    "entities": [
+      {
+        "mention": "手术",
+        "type": "Operation",
+        "std_id": null,
+        "role": "治疗操作",
+        "conf": 0.8
+      }
+    ],
+    "relations": [
+      {
+        "head": "十二指肠溃疡出血",
+        "pred": "推荐治疗",
+        "tail": "治疗/用药集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "3.本临床路径治疗方案不包括介入或手术止血等治疗措施。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:130bb835c63c164b"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-00206730-S016",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-00206730",
+      "title": "十二指肠溃疡出血",
+      "version": "2019",
+      "section": "（四）标准住院日为7～8天",
+      "locator": "段落17",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（四）标准住院日为7～8天"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（四）标准住院日为7～8天",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:025cc04b1c70b8df"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-00206730-S017",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-00206730",
+      "title": "十二指肠溃疡出血",
+      "version": "2019",
+      "section": "（五）进入路径标准",
+      "locator": "段落18",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（五）进入路径标准"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（五）进入路径标准",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:41b9c9c005d257f9"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-00206730-S018",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-00206730",
+      "title": "十二指肠溃疡出血",
+      "version": "2019",
+      "section": "1.第一诊断符合ICD-10：K26.000/K26.001/K26.400/K26.401十二指肠溃疡出血疾病编码。",
+      "locator": "段落19",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "1.第一诊断符合ICD-10：K26.000/K26.001/K26.400/K26.401十二指肠溃疡出血疾病编码。"
+    },
+    "entities": [
+      {
+        "mention": "十二指肠溃疡出血",
+        "type": "Disease",
+        "std_id": "ICD-10:K26.000",
+        "role": "第一诊断",
+        "conf": 0.95
+      },
+      {
+        "mention": "K26.000",
+        "type": "Code",
+        "std_id": "ICD-10:K26.000",
+        "role": "标准编码",
+        "conf": 0.99
+      }
+    ],
+    "relations": [
+      {
+        "head": "十二指肠溃疡出血",
+        "pred": "对应标准编码",
+        "tail": "ICD-10:K26.000",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "1.第一诊断符合ICD-10：K26.000/K26.001/K26.400/K26.401十二指肠溃疡出血疾病编码。",
+      "page": null,
+      "standard_ref": [
+        "ICD-10:K26.000"
+      ],
+      "source_hash": "sha256:407c242c141632ec"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.79,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-00206730-S019",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-00206730",
+      "title": "十二指肠溃疡出血",
+      "version": "2019",
+      "section": "2.已经通过胃镜检查确诊为十二指肠溃疡出血的患者。",
+      "locator": "段落20",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "2.已经通过胃镜检查确诊为十二指肠溃疡出血的患者。"
+    },
+    "entities": [
+      {
+        "mention": "十二指肠溃疡出血",
+        "type": "Disease",
+        "std_id": null,
+        "role": "第一诊断",
+        "conf": 0.95
+      }
+    ],
+    "relations": [],
+    "provenance": {
+      "quote": "2.已经通过胃镜检查确诊为十二指肠溃疡出血的患者。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:a8e4ca6b65c61490"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-00206730-S020",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-00206730",
+      "title": "十二指肠溃疡出血",
+      "version": "2019",
+      "section": "3.当患者同时具有其他疾病诊断，但在住院期间不需要特殊处理，也不影响第一诊断的临床路径流程实施时，可以进入路径。",
+      "locator": "段落21",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "3.当患者同时具有其他疾病诊断，但在住院期间不需要特殊处理，也不影响第一诊断的临床路径流程实施时，可以进入路径。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "3.当患者同时具有其他疾病诊断，但在住院期间不需要特殊处理，也不影响第一诊断的临床路径流程实施时，可以进入路径。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:c58c8dd3e72fdabc"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-00206730-S021",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-00206730",
+      "title": "十二指肠溃疡出血",
+      "version": "2019",
+      "section": "（六）住院期间检查项目",
+      "locator": "段落22",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（六）住院期间检查项目"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（六）住院期间检查项目",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:e0d36c7ab24b64c6"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-00206730-S022",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-00206730",
+      "title": "十二指肠溃疡出血",
+      "version": "2019",
+      "section": "1.必需的检查项目",
+      "locator": "段落23",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "1.必需的检查项目"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "1.必需的检查项目",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:186e12928281bc36"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-00206730-S023",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-00206730",
+      "title": "十二指肠溃疡出血",
+      "version": "2019",
+      "section": "1.必需的检查项目",
+      "locator": "段落24",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（1）血常规、尿常规、大便常规+隐血。"
+    },
+    "entities": [
+      {
+        "mention": "血常规",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "尿常规",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      }
+    ],
+    "relations": [
+      {
+        "head": "十二指肠溃疡出血",
+        "pred": "需检查",
+        "tail": "检查项目集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "（1）血常规、尿常规、大便常规+隐血。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:e53ba74b2c708042"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.74,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-00206730-S024",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-00206730",
+      "title": "十二指肠溃疡出血",
+      "version": "2019",
+      "section": "1.必需的检查项目",
+      "locator": "段落25",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（2）肝肾功能、电解质、血型、凝血功能、输血前检查。"
+    },
+    "entities": [
+      {
+        "mention": "肾功能",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "凝血功能",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      }
+    ],
+    "relations": [
+      {
+        "head": "十二指肠溃疡出血",
+        "pred": "需检查",
+        "tail": "检查项目集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "（2）肝肾功能、电解质、血型、凝血功能、输血前检查。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:53420e46d0fee0f1"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.74,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-00206730-S025",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-00206730",
+      "title": "十二指肠溃疡出血",
+      "version": "2019",
+      "section": "1.必需的检查项目",
+      "locator": "段落26",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（3）X线胸片、心电图、腹部超声。"
+    },
+    "entities": [
+      {
+        "mention": "超声",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "心电图",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "胸片",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "线胸",
+        "type": "Drug",
+        "std_id": null,
+        "role": "用药",
+        "conf": 0.75
+      }
+    ],
+    "relations": [
+      {
+        "head": "十二指肠溃疡出血",
+        "pred": "需检查",
+        "tail": "检查项目集合",
+        "evidence_based": true
+      },
+      {
+        "head": "十二指肠溃疡出血",
+        "pred": "推荐治疗",
+        "tail": "治疗/用药集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "（3）X线胸片、心电图、腹部超声。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:7bade43e3ae32efd"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.78,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-00206730-S026",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-00206730",
+      "title": "十二指肠溃疡出血",
+      "version": "2019",
+      "section": "1.必需的检查项目",
+      "locator": "段落27",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（4）胃镜检查。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（4）胃镜检查。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:ab56697a3be19c39"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-00206730-S027",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-00206730",
+      "title": "十二指肠溃疡出血",
+      "version": "2019",
+      "section": "1.必需的检查项目",
+      "locator": "段落28",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（5）营养筛查与评估：入院后24小时内完成。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（5）营养筛查与评估：入院后24小时内完成。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:15a9199793dd8422"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-00206730-S028",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-00206730",
+      "title": "十二指肠溃疡出血",
+      "version": "2019",
+      "section": "2.根据患者病情可选择的检查项目",
+      "locator": "段落29",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "2.根据患者病情可选择的检查项目"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "2.根据患者病情可选择的检查项目",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:644b99377a3b2477"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-00206730-S029",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-00206730",
+      "title": "十二指肠溃疡出血",
+      "version": "2019",
+      "section": "2.根据患者病情可选择的检查项目",
+      "locator": "段落30",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（1）腹部CT（增强）。"
+    },
+    "entities": [
+      {
+        "mention": "CT",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      }
+    ],
+    "relations": [
+      {
+        "head": "十二指肠溃疡出血",
+        "pred": "需检查",
+        "tail": "检查项目集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "（1）腹部CT（增强）。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:e9ab1a7fbf626e37"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-00206730-S030",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-00206730",
+      "title": "十二指肠溃疡出血",
+      "version": "2019",
+      "section": "2.根据患者病情可选择的检查项目",
+      "locator": "段落31",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（2）超声内镜"
+    },
+    "entities": [
+      {
+        "mention": "超声",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      }
+    ],
+    "relations": [
+      {
+        "head": "十二指肠溃疡出血",
+        "pred": "需检查",
+        "tail": "检查项目集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "（2）超声内镜",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:a79ff3a2c78a7b66"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-00206730-S031",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-00206730",
+      "title": "十二指肠溃疡出血",
+      "version": "2019",
+      "section": "2.根据患者病情可选择的检查项目",
+      "locator": "段落32",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（3）幽门螺杆菌检测。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（3）幽门螺杆菌检测。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:9b4c881828342f10"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-00206730-S032",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-00206730",
+      "title": "十二指肠溃疡出血",
+      "version": "2019",
+      "section": "（七）治疗方案和药物选择",
+      "locator": "段落33",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（七）治疗方案和药物选择"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（七）治疗方案和药物选择",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:bdf3bba66b4cb5a1"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-00206730-S033",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-00206730",
+      "title": "十二指肠溃疡出血",
+      "version": "2019",
+      "section": "1.建立快速静脉通道，补充晶体液（生理盐水、葡萄糖、等渗液），出血量较大的患者可适当补充胶体液（血浆、血浆代用品）。",
+      "locator": "段落34",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "1.建立快速静脉通道，补充晶体液（生理盐水、葡萄糖、等渗液），出血量较大的患者可适当补充胶体液（血浆、血浆代用品）。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "1.建立快速静脉通道，补充晶体液（生理盐水、葡萄糖、等渗液），出血量较大的患者可适当补充胶体液（血浆、血浆代用品）。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:4dd0b176369bf120"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-00206730-S034",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-00206730",
+      "title": "十二指肠溃疡出血",
+      "version": "2019",
+      "section": "2.必要时置入胃管、心电监护。",
+      "locator": "段落35",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "2.必要时置入胃管、心电监护。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "2.必要时置入胃管、心电监护。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:2797aadcdcc50a85"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-00206730-S035",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-00206730",
+      "title": "十二指肠溃疡出血",
+      "version": "2019",
+      "section": "3.下列患者应考虑输血治疗",
+      "locator": "段落36",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "3.下列患者应考虑输血治疗"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "3.下列患者应考虑输血治疗",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:fbb6ea8d4df1e2c3"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-00206730-S036",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-00206730",
+      "title": "十二指肠溃疡出血",
+      "version": "2019",
+      "section": "3.下列患者应考虑输血治疗",
+      "locator": "段落37",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（1）收缩压＜90mmHg，或较基础收缩压降低≥30mmHg。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（1）收缩压＜90mmHg，或较基础收缩压降低≥30mmHg。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:5da3ac1eb5985cc4"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-00206730-S037",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-00206730",
+      "title": "十二指肠溃疡出血",
+      "version": "2019",
+      "section": "3.下列患者应考虑输血治疗",
+      "locator": "段落38",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（2）血红蛋白＜/L，高龄、有基础心脑血管疾病者输血指征可适当放宽。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（2）血红蛋白＜/L，高龄、有基础心脑血管疾病者输血指征可适当放宽。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:a5a3072404aa760f"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-00206730-S038",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-00206730",
+      "title": "十二指肠溃疡出血",
+      "version": "2019",
+      "section": "3.下列患者应考虑输血治疗",
+      "locator": "段落39",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（3）心率＞120次/分。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（3）心率＞120次/分。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:58280882249193b1"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-00206730-S039",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-00206730",
+      "title": "十二指肠溃疡出血",
+      "version": "2019",
+      "section": "4.抑酸药物",
+      "locator": "段落40",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "4.抑酸药物"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "4.抑酸药物",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:082b56188aa0eb88"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-00206730-S040",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-00206730",
+      "title": "十二指肠溃疡出血",
+      "version": "2019",
+      "section": "4.抑酸药物",
+      "locator": "段落41",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（1）质子泵抑制剂（PPI）是最重要的治疗药物，有利于止血和预防出血。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（1）质子泵抑制剂（PPI）是最重要的治疗药物，有利于止血和预防出血。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:326ea3bc0d0eb26c"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-00206730-S041",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-00206730",
+      "title": "十二指肠溃疡出血",
+      "version": "2019",
+      "section": "4.抑酸药物",
+      "locator": "段落42",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（2）H2受体拮抗剂（H2RA）类药物仅用于出血量不大，病情稳定的患者。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（2）H2受体拮抗剂（H2RA）类药物仅用于出血量不大，病情稳定的患者。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:c721249de613fc43"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-00206730-S042",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-00206730",
+      "title": "十二指肠溃疡出血",
+      "version": "2019",
+      "section": "4.抑酸药物",
+      "locator": "段落43",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（3）必要时生长抑素及其类似物静脉输入。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（3）必要时生长抑素及其类似物静脉输入。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:94fdec609c571ecd"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-00206730-S043",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-00206730",
+      "title": "十二指肠溃疡出血",
+      "version": "2019",
+      "section": "4.抑酸药物",
+      "locator": "段落44",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "5. 营养治疗药物：有营养风险或营养不良的患者，入院24～48小时内尽早启动肠内营养。肠内营养不能达到目标量60%时，可选全合一的方式实施肠外营养。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "5. 营养治疗药物：有营养风险或营养不良的患者，入院24～48小时内尽早启动肠内营养。肠内营养不能达到目标量60%时，可选全合一的方式实施肠外营养。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:973b7213ec43bcb2"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-00206730-S044",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-00206730",
+      "title": "十二指肠溃疡出血",
+      "version": "2019",
+      "section": "6.内镜检查和治疗",
+      "locator": "段落45",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "6.内镜检查和治疗"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "6.内镜检查和治疗",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:1c3eab163f49312b"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-00206730-S045",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-00206730",
+      "title": "十二指肠溃疡出血",
+      "version": "2019",
+      "section": "6.内镜检查和治疗",
+      "locator": "段落46",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（1）内镜止血起效迅速，效果确切，是首选治疗。推荐用于Forrest 分级Ⅰa至Ⅱb的溃疡出血。常用的内镜止血方法包括药物注射、热凝止血和机械止血3种方法。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（1）内镜止血起效迅速，效果确切，是首选治疗。推荐用于Forrest 分级Ⅰa至Ⅱb的溃疡出血。常用的内镜止血方法包括药物注射、热凝止血和机械止血3种方法。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:1cf77e8a1144d9da"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-00206730-S046",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-00206730",
+      "title": "十二指肠溃疡出血",
+      "version": "2019",
+      "section": "6.内镜检查和治疗",
+      "locator": "段落47",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（2）经过积极初始治疗72小时仍有活动性出血者，根据病情复查胃镜，必要时转入其他相应路径。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（2）经过积极初始治疗72小时仍有活动性出血者，根据病情复查胃镜，必要时转入其他相应路径。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:fba2bcc7558c0fab"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-00206730-S047",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-00206730",
+      "title": "十二指肠溃疡出血",
+      "version": "2019",
+      "section": "6.内镜检查和治疗",
+      "locator": "段落48",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（3）积极纠正循环衰竭，为内镜检查创造条件，检查过程中应酌情监测心电、血压和血氧饱和度。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（3）积极纠正循环衰竭，为内镜检查创造条件，检查过程中应酌情监测心电、血压和血氧饱和度。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:5e8ce6e27ede2470"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-00206730-S048",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-00206730",
+      "title": "十二指肠溃疡出血",
+      "version": "2019",
+      "section": "7.住院期间止血后处理",
+      "locator": "段落49",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "7.住院期间止血后处理"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "7.住院期间止血后处理",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:0cc3f5db9217068f"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-00206730-S049",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-00206730",
+      "title": "十二指肠溃疡出血",
+      "version": "2019",
+      "section": "7.住院期间止血后处理",
+      "locator": "段落50",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（1）幽门螺杆菌感染者应抗幽门螺杆菌治疗。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（1）幽门螺杆菌感染者应抗幽门螺杆菌治疗。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:0f38c4f98fa2df82"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-00206730-S050",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-00206730",
+      "title": "十二指肠溃疡出血",
+      "version": "2019",
+      "section": "7.住院期间止血后处理",
+      "locator": "段落51",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（2）血止后24～48小时可逐步恢复进食。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（2）血止后24～48小时可逐步恢复进食。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:65056387b559f8a6"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-00206730-S051",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-00206730",
+      "title": "十二指肠溃疡出血",
+      "version": "2019",
+      "section": "8.出院后处理",
+      "locator": "段落52",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "8.出院后处理"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "8.出院后处理",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:15bde1dd632aff1d"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-00206730-S052",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-00206730",
+      "title": "十二指肠溃疡出血",
+      "version": "2019",
+      "section": "8.出院后处理",
+      "locator": "段落53",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（1）所有患者服用标准剂量PPI达6～8周，或H2受体拮抗剂8周。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（1）所有患者服用标准剂量PPI达6～8周，或H2受体拮抗剂8周。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:289edfc6dea62caa"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-00206730-S053",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-00206730",
+      "title": "十二指肠溃疡出血",
+      "version": "2019",
+      "section": "8.出院后处理",
+      "locator": "段落54",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（2）幽门螺杆菌感染者须完成标准方案的抗幽门螺杆菌治疗（10～14天）。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（2）幽门螺杆菌感染者须完成标准方案的抗幽门螺杆菌治疗（10～14天）。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:91309a65c65884fb"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-00206730-S054",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-00206730",
+      "title": "十二指肠溃疡出血",
+      "version": "2019",
+      "section": "8.出院后处理",
+      "locator": "段落55",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（3）黏膜保护。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（3）黏膜保护。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:7a298acc77262fc8"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-00206730-S055",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-00206730",
+      "title": "十二指肠溃疡出血",
+      "version": "2019",
+      "section": "8.出院后处理",
+      "locator": "段落56",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（4）门诊随访，鼓励改变生活方式，戒烟酒，健康饮食。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（4）门诊随访，鼓励改变生活方式，戒烟酒，健康饮食。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:347cb71155dd2235"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-00206730-S056",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-00206730",
+      "title": "十二指肠溃疡出血",
+      "version": "2019",
+      "section": "（八）出院标准",
+      "locator": "段落57",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（八）出院标准"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（八）出院标准",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:9021c47a7764f0bd"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-00206730-S057",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-00206730",
+      "title": "十二指肠溃疡出血",
+      "version": "2019",
+      "section": "1.活动性出血已止。",
+      "locator": "段落58",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "1.活动性出血已止。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "1.活动性出血已止。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:ffd7ffc91803141b"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-00206730-S058",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-00206730",
+      "title": "十二指肠溃疡出血",
+      "version": "2019",
+      "section": "2.已经开始进食，营养摄入状况改善或营养状态稳定，一般情况良好。",
+      "locator": "段落59",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "2.已经开始进食，营养摄入状况改善或营养状态稳定，一般情况良好。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "2.已经开始进食，营养摄入状况改善或营养状态稳定，一般情况良好。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:32023725b50c47a0"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-00206730-S059",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-00206730",
+      "title": "十二指肠溃疡出血",
+      "version": "2019",
+      "section": "3.没有需要住院处理的并发症和（或）合并症。",
+      "locator": "段落60",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "3.没有需要住院处理的并发症和（或）合并症。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "3.没有需要住院处理的并发症和（或）合并症。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:eb8490efa84f307e"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-00206730-S060",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-00206730",
+      "title": "十二指肠溃疡出血",
+      "version": "2019",
+      "section": "（九）变异及原因分析",
+      "locator": "段落61",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（九）变异及原因分析"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（九）变异及原因分析",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:d99159dbde2417ef"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-00206730-S061",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-00206730",
+      "title": "十二指肠溃疡出血",
+      "version": "2019",
+      "section": "（九）变异及原因分析",
+      "locator": "段落62",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "1.根据患者年龄、基础疾病、出血量、生命体征和血红蛋白变化情况估计病情严重程度。对于生命体征不稳定、休克、意识障碍、血红蛋白降至/L以下的高危患者，应转其他路径。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "1.根据患者年龄、基础疾病、出血量、生命体征和血红蛋白变化情况估计病情严重程度。对于生命体征不稳定、休克、意识障碍、血红蛋白降至/L以下的高危患者，应转其他路径。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:21fafe5747d4eac2"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-00206730-S062",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-00206730",
+      "title": "十二指肠溃疡出血",
+      "version": "2019",
+      "section": "2.需要药物以外的其他治疗方式，如介入或手术治疗者应转相应路径。",
+      "locator": "段落63",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "2.需要药物以外的其他治疗方式，如介入或手术治疗者应转相应路径。"
+    },
+    "entities": [
+      {
+        "mention": "手术",
+        "type": "Operation",
+        "std_id": null,
+        "role": "治疗操作",
+        "conf": 0.8
+      }
+    ],
+    "relations": [
+      {
+        "head": "十二指肠溃疡出血",
+        "pred": "推荐治疗",
+        "tail": "治疗/用药集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "2.需要药物以外的其他治疗方式，如介入或手术治疗者应转相应路径。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:57cfc44aa857a347"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-00206730-S063",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-00206730",
+      "title": "十二指肠溃疡出血",
+      "version": "2019",
+      "section": "3.因消化道出血而诱发其他系统病变，例如吸入性肺炎、肾功能衰竭、缺血性心脏病等，建议进入相关疾病的临床路径。",
+      "locator": "段落64",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "3.因消化道出血而诱发其他系统病变，例如吸入性肺炎、肾功能衰竭、缺血性心脏病等，建议进入相关疾病的临床路径。"
+    },
+    "entities": [
+      {
+        "mention": "肾功能",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      }
+    ],
+    "relations": [
+      {
+        "head": "十二指肠溃疡出血",
+        "pred": "需检查",
+        "tail": "检查项目集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "3.因消化道出血而诱发其他系统病变，例如吸入性肺炎、肾功能衰竭、缺血性心脏病等，建议进入相关疾病的临床路径。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:46a7cc7c75077e6f"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-00206730-S064",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-00206730",
+      "title": "十二指肠溃疡出血",
+      "version": "2019",
+      "section": "3.因消化道出血而诱发其他系统病变，例如吸入性肺炎、肾功能衰竭、缺血性心脏病等，建议进入相关疾病的临床路径。",
+      "locator": "段落65",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "4.收治十二指肠溃疡出血的医院应具备：设施完备的内镜室和有经验的内镜医师；可提供24小时服务的血库；掌握中心静脉插管和气管插管技术的急救人员。"
+    },
+    "entities": [
+      {
+        "mention": "十二指肠溃疡出血",
+        "type": "Disease",
+        "std_id": null,
+        "role": "第一诊断",
+        "conf": 0.95
+      }
+    ],
+    "relations": [],
+    "provenance": {
+      "quote": "4.收治十二指肠溃疡出血的医院应具备：设施完备的内镜室和有经验的内镜医师；可提供24小时服务的血库；掌握中心静脉插管和气管插管技术的急救人员。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:09698c42dea34e62"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-00206730-S065",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-00206730",
+      "title": "十二指肠溃疡出血",
+      "version": "2019",
+      "section": "二、十二指肠溃疡出血临床路径表单",
+      "locator": "段落67",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "二、十二指肠溃疡出血临床路径表单"
+    },
+    "entities": [
+      {
+        "mention": "十二指肠溃疡出血",
+        "type": "Disease",
+        "std_id": null,
+        "role": "第一诊断",
+        "conf": 0.95
+      }
+    ],
+    "relations": [],
+    "provenance": {
+      "quote": "二、十二指肠溃疡出血临床路径表单",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:e1c08462affd6190"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-00206730-S066",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-00206730",
+      "title": "十二指肠溃疡出血",
+      "version": "2019",
+      "section": "二、十二指肠溃疡出血临床路径表单",
+      "locator": "段落68",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "适用对象：第一诊断为十二指肠溃疡出血的患者（ICD-10：K26.000/K26.001/K26.400/"
+    },
+    "entities": [
+      {
+        "mention": "十二指肠溃疡出血",
+        "type": "Disease",
+        "std_id": "ICD-10:K26.000",
+        "role": "第一诊断",
+        "conf": 0.95
+      },
+      {
+        "mention": "K26.000",
+        "type": "Code",
+        "std_id": "ICD-10:K26.000",
+        "role": "标准编码",
+        "conf": 0.99
+      }
+    ],
+    "relations": [
+      {
+        "head": "十二指肠溃疡出血",
+        "pred": "对应标准编码",
+        "tail": "ICD-10:K26.000",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "适用对象：第一诊断为十二指肠溃疡出血的患者（ICD-10：K26.000/K26.001/K26.400/",
+      "page": null,
+      "standard_ref": [
+        "ICD-10:K26.000"
+      ],
+      "source_hash": "sha256:3a19d07508c23132"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.79,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-00206730-S067",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-00206730",
+      "title": "十二指肠溃疡出血",
+      "version": "2019",
+      "section": "二、十二指肠溃疡出血临床路径表单",
+      "locator": "段落69",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "K26.401）"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "K26.401）",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:7716df2d9d7164c0"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-00206730-S068",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-00206730",
+      "title": "十二指肠溃疡出血",
+      "version": "2019",
+      "section": "二、十二指肠溃疡出血临床路径表单",
+      "locator": "段落70",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "患者姓名：         性别：       年龄：       门诊号：           住院号："
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "患者姓名：         性别：       年龄：       门诊号：           住院号：",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:d8851ff4f48e5fc3"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-00206730-S069",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-00206730",
+      "title": "十二指肠溃疡出血",
+      "version": "2019",
+      "section": "二、十二指肠溃疡出血临床路径表单",
+      "locator": "段落71",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "住院日期：     年   月   日    出院日期：     年   月   日   标准住院日：7～8日"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "住院日期：     年   月   日    出院日期：     年   月   日   标准住院日：7～8日",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:837d9dc969ed516f"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-00206730-S070",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-00206730",
+      "title": "十二指肠溃疡出血",
+      "version": "2019",
+      "section": "路径表单1",
+      "locator": "表1 行2（表头: 日期 | 住院第1天 | 住院第2天）",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "主 要 诊 疗 工 作 | □ 询问病史及体格检查 □ 完成病历书写 □ 安排入院常规检查 □ 上级医师查房及病情评估 □ 根据病情决定是否输血 □ 签署输血同意书、抢救同意书 □ 进行营养筛查与评估 | □ 上级医师查房 □ 完成入院常规检查  □ 根据病情决定是否输血 □ 完成上级医师查房记录等病历书写"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "主 要 诊 疗 工 作 | □ 询问病史及体格检查 □ 完成病历书写 □ 安排入院常规检查 □ 上级医师查房及病情评估 □ 根据病情决定是否输血 □ 签署输血同意书、抢救同意书 □ 进行营养筛查与评估 | □ 上级医师查房 □ 完成入院常规检查  □ 根据病情决定是否输血 □ 完成上级医师查房记录等病历书写",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:1b759fe08050518c"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-00206730-S071",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-00206730",
+      "title": "十二指肠溃疡出血",
+      "version": "2019",
+      "section": "路径表单1",
+      "locator": "表1 行3（表头: 日期 | 住院第1天 | 住院第2天）",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "重 点 医 嘱 | 长期医嘱 □ 内科护理常规 □ 一级/特级护理 □ 病重/病危 □ 禁食、禁水，记出入量 □ 静脉输液（方案视患者情况而定） □ 静脉抑酸药 □ 营养治疗药物（视评估情况） 临时医嘱 □ 静脉生长抑素及其类似物（必要时） □ 静脉或口服给予止血药（必要时） □ 血常规、尿常规、粪便常规+隐血 □ 肝肾功能、电解质、血型、凝血功能、输血前检查 □ X线胸片、心电图、腹部超声 □ 胃镜检查，必要时内镜下止血 □ 输血医嘱（必要时） □ 监测中心静脉压（必要时） □ 保留胃管记量（必要时） □ 心电监护（必要时） □ 血气分析 | 长期医嘱 □ 内科护理常规 □ 一级/特级护理 □ 病重 □ 禁食、禁水，记出入量 □ 静脉输液（方案视患者情况而定） □ 静脉抑酸药 □ 营养治疗药物 临时医嘱 □ 静脉生长抑素及其类似物（必要时） □ 静脉或口服给予止血药（必要时） □ 输血医嘱（必要时） □ 心电监护（必要时） □ 监测中心静脉压（必要时） □ 保留胃管记量（必要时） □ 腹部CT（必要时） □ 血常规、肝肾功能、电解质"
+    },
+    "entities": [
+      {
+        "mention": "超声",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "CT",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "血常规",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "尿常规",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "肾功能",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "凝血功能",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "心电图",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "胸片",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "线胸",
+        "type": "Drug",
+        "std_id": null,
+        "role": "用药",
+        "conf": 0.75
+      }
+    ],
+    "relations": [
+      {
+        "head": "十二指肠溃疡出血",
+        "pred": "需检查",
+        "tail": "检查项目集合",
+        "evidence_based": true
+      },
+      {
+        "head": "十二指肠溃疡出血",
+        "pred": "推荐治疗",
+        "tail": "治疗/用药集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "重 点 医 嘱 | 长期医嘱 □ 内科护理常规 □ 一级/特级护理 □ 病重/病危 □ 禁食、禁水，记出入量 □ 静脉输液（方案视患者情况而定） □ 静脉抑酸药 □ 营养治疗药物（视评估情况） 临时医嘱 □ 静脉生长抑素及其类似物（必要时） □ 静脉或口服给予止血药（必要时） □ 血常规、尿常规、粪便常规+隐血 □ 肝肾功能、电解质、血型、凝血功能、输血前检查 □ X线胸片、心电图、腹部超声 □ 胃镜检查，必要时内镜下止血 □ 输血医嘱（必要时） □ 监测中心静脉压（必要时） □ 保留胃管记量（必要时） □ 心电监护（必要时） □ 血气分析 | 长期医嘱 □ 内科护理常规 □ 一级/特级护理 ",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:3c8c164eed301375"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.88,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-00206730-S072",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-00206730",
+      "title": "十二指肠溃疡出血",
+      "version": "2019",
+      "section": "路径表单1",
+      "locator": "表1 行4（表头: 日期 | 住院第1天 | 住院第2天）",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "主要 护理 工作 | □ 介绍病房环境、设施和设备 □ 入院护理评估 □ 填写营养评估表 □ 营养治疗护理（遵医嘱） | □ 宣教（溃疡病的知识） □ 营养治疗护理"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "主要 护理 工作 | □ 介绍病房环境、设施和设备 □ 入院护理评估 □ 填写营养评估表 □ 营养治疗护理（遵医嘱） | □ 宣教（溃疡病的知识） □ 营养治疗护理",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:b9b3d19d55778c5f"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-00206730-S073",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-00206730",
+      "title": "十二指肠溃疡出血",
+      "version": "2019",
+      "section": "路径表单1",
+      "locator": "表1 行5（表头: 日期 | 住院第1天 | 住院第2天）",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "病情 变异 记录 | □无  □有，原因： 1. 2. | □无  □有，原因： 1. 2."
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "病情 变异 记录 | □无  □有，原因： 1. 2. | □无  □有，原因： 1. 2.",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:049e972035debc49"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-00206730-S074",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-00206730",
+      "title": "十二指肠溃疡出血",
+      "version": "2019",
+      "section": "路径表单1",
+      "locator": "表1 行6（表头: 日期 | 住院第1天 | 住院第2天）",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "护士 签名 |  | "
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "护士 签名 |  | ",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:ba2f2c2b33aeb858"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-00206730-S075",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-00206730",
+      "title": "十二指肠溃疡出血",
+      "version": "2019",
+      "section": "路径表单1",
+      "locator": "表1 行7（表头: 日期 | 住院第1天 | 住院第2天）",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "医师 签名 |  | "
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "医师 签名 |  | ",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:090375de01b650b7"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-00206730-S076",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-00206730",
+      "title": "十二指肠溃疡出血",
+      "version": "2019",
+      "section": "路径表单2",
+      "locator": "表2 行2（表头: 时间 | 住院第3天）",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "主 要 诊 疗 工 作 | □ 活动性出血已停止。仍有活动性出血，无法控制者，可考虑复查胃镜，请相关科室会诊，必要时转入其他路径 □ 上级医师查房，评估病情，制订后续治疗方案 □ 了解幽门螺杆菌检查结果，活动性出血已止且需要抗菌治疗者可开始用药，选择阿莫西林者须做青霉素皮试 □ 恢复患者既往基础用药 □ 决定能否拔除胃管，允许患者进流食 □ 住院医师完成病程记录，继续监测重要脏器功能"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "主 要 诊 疗 工 作 | □ 活动性出血已停止。仍有活动性出血，无法控制者，可考虑复查胃镜，请相关科室会诊，必要时转入其他路径 □ 上级医师查房，评估病情，制订后续治疗方案 □ 了解幽门螺杆菌检查结果，活动性出血已止且需要抗菌治疗者可开始用药，选择阿莫西林者须做青霉素皮试 □ 恢复患者既往基础用药 □ 决定能否拔除胃管，允许患者进流食 □ 住院医师完成病程记录，继续监测重要脏器功能",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:490f5fd0f64398f5"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-00206730-S077",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-00206730",
+      "title": "十二指肠溃疡出血",
+      "version": "2019",
+      "section": "路径表单2",
+      "locator": "表2 行3（表头: 时间 | 住院第3天）",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "重 点 医 嘱 | 长期医嘱 □ 内科护理常规 □ 一级/特级护理 □ 静脉抑酸药 □ 既往用药 □ 开始进流食（出血已止者） □ 静脉输液（出血已止者可适当减少输液量） □ 营养治疗药物 临时医嘱 □ 抗幽门螺杆菌治疗（必要时） □ 静脉生长抑素及其类似物（必要时） □ 心电监护（必要时） □ 监测中心静脉压（必要时） □ 血常规、肝肾功能、电解质 □ 记24小时出入量 □ 其他医嘱"
+    },
+    "entities": [
+      {
+        "mention": "血常规",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "肾功能",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      }
+    ],
+    "relations": [
+      {
+        "head": "十二指肠溃疡出血",
+        "pred": "需检查",
+        "tail": "检查项目集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "重 点 医 嘱 | 长期医嘱 □ 内科护理常规 □ 一级/特级护理 □ 静脉抑酸药 □ 既往用药 □ 开始进流食（出血已止者） □ 静脉输液（出血已止者可适当减少输液量） □ 营养治疗药物 临时医嘱 □ 抗幽门螺杆菌治疗（必要时） □ 静脉生长抑素及其类似物（必要时） □ 心电监护（必要时） □ 监测中心静脉压（必要时） □ 血常规、肝肾功能、电解质 □ 记24小时出入量 □ 其他医嘱",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:23f80dc6c3f21590"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.74,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-00206730-S078",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-00206730",
+      "title": "十二指肠溃疡出血",
+      "version": "2019",
+      "section": "路径表单2",
+      "locator": "表2 行4（表头: 时间 | 住院第3天）",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "主要 护理 工作 | □ 观察患者病情变化 □ 心理与生活护理 □ 指导患者饮食 □ 营养、防护等健康宣教"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "主要 护理 工作 | □ 观察患者病情变化 □ 心理与生活护理 □ 指导患者饮食 □ 营养、防护等健康宣教",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:b6294d9385b5a868"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-00206730-S079",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-00206730",
+      "title": "十二指肠溃疡出血",
+      "version": "2019",
+      "section": "路径表单2",
+      "locator": "表2 行5（表头: 时间 | 住院第3天）",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "病情 变异 记录 | □无  □有，原因： 1. 2."
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "病情 变异 记录 | □无  □有，原因： 1. 2.",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:d9364666ea9f83d1"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-00206730-S080",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-00206730",
+      "title": "十二指肠溃疡出血",
+      "version": "2019",
+      "section": "路径表单2",
+      "locator": "表2 行6（表头: 时间 | 住院第3天）",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "护士 签名 | "
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "护士 签名 | ",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:35463db73e53b10e"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-00206730-S081",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-00206730",
+      "title": "十二指肠溃疡出血",
+      "version": "2019",
+      "section": "路径表单2",
+      "locator": "表2 行7（表头: 时间 | 住院第3天）",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "医师 签名 | "
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "医师 签名 | ",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:be1ddd01da0d7cef"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-00206730-S082",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-00206730",
+      "title": "十二指肠溃疡出血",
+      "version": "2019",
+      "section": "路径表单3",
+      "locator": "表3 行2（表头: 日期 | 住院第4～7天 | 住院第8天 （出院日））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "主 要 诊 疗 工 作 | □ 上级医师查房，评估病情变化 □ 住院医师完成病程记录 □ 观察生命体征、腹部症状/体征及粪便颜色等，确认出血已止，病情稳定 □ 病情不稳定者必要时复查胃镜（家属谈话，签署同意书），证实仍有活动性出血者须转入其他路径 再次进行营养筛选和评估 □ 根据一般状况和进食情况决定能否出院 | □ 上级医师查房，确定有无并发症以及可否出院 营养治疗药物 □ 完成出院记录、病案首页、出院证明书等 □ 向患者交代出院后的注意事项，如返院复诊的时间、地点，发生紧急情况时的处理等"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "主 要 诊 疗 工 作 | □ 上级医师查房，评估病情变化 □ 住院医师完成病程记录 □ 观察生命体征、腹部症状/体征及粪便颜色等，确认出血已止，病情稳定 □ 病情不稳定者必要时复查胃镜（家属谈话，签署同意书），证实仍有活动性出血者须转入其他路径 再次进行营养筛选和评估 □ 根据一般状况和进食情况决定能否出院 | □ 上级医师查房，确定有无并发症以及可否出院 营养治疗药物 □ 完成出院记录、病案首页、出院证明书等 □ 向患者交代出院后的注意事项，如返院复诊的时间、地点，发生紧急情况时的处理等",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:bac2ff02ecc926b3"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-00206730-S083",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-00206730",
+      "title": "十二指肠溃疡出血",
+      "version": "2019",
+      "section": "路径表单3",
+      "locator": "表3 行3（表头: 日期 | 住院第4～7天 | 住院第8天 （出院日））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "重 点 医 嘱 | 长期医嘱 □ 内科护理常规 □ 二级护理 □ 流食、半流食 □ 静脉抑酸药 营养治疗药物（视评估情况） 临时医嘱 □ 抗幽门螺杆菌治疗（必要时） □ 血常规、尿常规、粪便常规+隐血 □ 肝肾功能、电解质 □ 胃镜检查（必要时） | 出院医嘱 □ 口服PPI/H2RA（总疗程6～8周） □ 治疗幽门螺杆菌药物（必要时，疗程10～14天） □ 黏膜保护剂 □ 定期门诊随访 □ 复查血常规、肝肾功能、电解质 □ 调整生活方式"
+    },
+    "entities": [
+      {
+        "mention": "血常规",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "尿常规",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "肾功能",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      }
+    ],
+    "relations": [
+      {
+        "head": "十二指肠溃疡出血",
+        "pred": "需检查",
+        "tail": "检查项目集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "重 点 医 嘱 | 长期医嘱 □ 内科护理常规 □ 二级护理 □ 流食、半流食 □ 静脉抑酸药 营养治疗药物（视评估情况） 临时医嘱 □ 抗幽门螺杆菌治疗（必要时） □ 血常规、尿常规、粪便常规+隐血 □ 肝肾功能、电解质 □ 胃镜检查（必要时） | 出院医嘱 □ 口服PPI/H2RA（总疗程6～8周） □ 治疗幽门螺杆菌药物（必要时，疗程10～14天） □ 黏膜保护剂 □ 定期门诊随访 □ 复查血常规、肝肾功能、电解质 □ 调整生活方式",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:b382796c8d4626b2"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.76,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-00206730-S084",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-00206730",
+      "title": "十二指肠溃疡出血",
+      "version": "2019",
+      "section": "路径表单3",
+      "locator": "表3 行4（表头: 日期 | 住院第4～7天 | 住院第8天 （出院日））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "主要 护理 工作 | □ 观察患者情况 □ 心理与生活护理 对患者进行营养宣教 填写营养评估表 营养治疗护理（遵医嘱） | □ 指导患者办理出院手续 □ 营养、防护等健康宣教"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "主要 护理 工作 | □ 观察患者情况 □ 心理与生活护理 对患者进行营养宣教 填写营养评估表 营养治疗护理（遵医嘱） | □ 指导患者办理出院手续 □ 营养、防护等健康宣教",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:ca9075b3fe839823"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-00206730-S085",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-00206730",
+      "title": "十二指肠溃疡出血",
+      "version": "2019",
+      "section": "路径表单3",
+      "locator": "表3 行5（表头: 日期 | 住院第4～7天 | 住院第8天 （出院日））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "病情 变异 记录 | □无  □有，原因： 1. 2. | □无  □有，原因： 1. 2."
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "病情 变异 记录 | □无  □有，原因： 1. 2. | □无  □有，原因： 1. 2.",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:049e972035debc49"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-00206730-S086",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-00206730",
+      "title": "十二指肠溃疡出血",
+      "version": "2019",
+      "section": "路径表单3",
+      "locator": "表3 行6（表头: 日期 | 住院第4～7天 | 住院第8天 （出院日））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "护士 签名 |  | "
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "护士 签名 |  | ",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:ba2f2c2b33aeb858"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-00206730-S087",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-00206730",
+      "title": "十二指肠溃疡出血",
+      "version": "2019",
+      "section": "路径表单3",
+      "locator": "表3 行7（表头: 日期 | 住院第4～7天 | 住院第8天 （出院日））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "医师 签名 |  | "
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "医师 签名 |  | ",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:090375de01b650b7"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  }
+]

@@ -1,0 +1,3250 @@
+[
+  {
+    "asset_id": "CP-CFD7BC65-S001",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-CFD7BC65",
+      "title": "溃疡性结肠炎中度",
+      "version": "2019",
+      "section": "文档开头",
+      "locator": "段落1",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "溃疡性结肠炎（中度活动）临床路径"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "溃疡性结肠炎（中度活动）临床路径",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:76f209a1571d1516"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-CFD7BC65-S002",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-CFD7BC65",
+      "title": "溃疡性结肠炎中度",
+      "version": "2019",
+      "section": "文档开头",
+      "locator": "段落2",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（2019年版）"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（2019年版）",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:cfef7e8e7ea5a19b"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-CFD7BC65-S003",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-CFD7BC65",
+      "title": "溃疡性结肠炎中度",
+      "version": "2019",
+      "section": "一、溃疡性结肠炎（中度活动）临床路径标准住院流程",
+      "locator": "段落4",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "一、溃疡性结肠炎（中度活动）临床路径标准住院流程"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "一、溃疡性结肠炎（中度活动）临床路径标准住院流程",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:f75db8f133d08eb4"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-CFD7BC65-S004",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-CFD7BC65",
+      "title": "溃疡性结肠炎中度",
+      "version": "2019",
+      "section": "（一）适用对象",
+      "locator": "段落5",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（一）适用对象"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（一）适用对象",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:1fa4c1576625704d"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-CFD7BC65-S005",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-CFD7BC65",
+      "title": "溃疡性结肠炎中度",
+      "version": "2019",
+      "section": "（一）适用对象",
+      "locator": "段落6",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "第一诊断为溃疡性结肠炎(UC)（ICD-10：K51.002），临床严重程度为中度活动，临床病程为慢性复发型。"
+    },
+    "entities": [
+      {
+        "mention": "K51.002",
+        "type": "Code",
+        "std_id": "ICD-10:K51.002",
+        "role": "标准编码",
+        "conf": 0.99
+      }
+    ],
+    "relations": [
+      {
+        "head": "溃疡性结肠炎中度",
+        "pred": "对应标准编码",
+        "tail": "ICD-10:K51.002",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "第一诊断为溃疡性结肠炎(UC)（ICD-10：K51.002），临床严重程度为中度活动，临床病程为慢性复发型。",
+      "page": null,
+      "standard_ref": [
+        "ICD-10:K51.002"
+      ],
+      "source_hash": "sha256:61a9ef5e6bfbc898"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.77,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-CFD7BC65-S006",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-CFD7BC65",
+      "title": "溃疡性结肠炎中度",
+      "version": "2019",
+      "section": "（二）诊断依据",
+      "locator": "段落7",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（二）诊断依据"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（二）诊断依据",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:db8c88524d1ecbff"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-CFD7BC65-S007",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-CFD7BC65",
+      "title": "溃疡性结肠炎中度",
+      "version": "2019",
+      "section": "（二）诊断依据",
+      "locator": "段落8",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "根据《炎症性肠病诊断与治疗的共识意见》（中华医学会消化病学分会炎症性肠病学组编著，中华消化杂志，2018年）。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "根据《炎症性肠病诊断与治疗的共识意见》（中华医学会消化病学分会炎症性肠病学组编著，中华消化杂志，2018年）。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:a2b7a506be77ba1f"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-CFD7BC65-S008",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-CFD7BC65",
+      "title": "溃疡性结肠炎中度",
+      "version": "2019",
+      "section": "（二）诊断依据",
+      "locator": "段落9",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "1.诊断标准：UC缺乏诊断的金标准，需结合临床表现、实验室检查、影像学检查、内镜检查和组织病理学表现进行综合分析，在排除感染性和其他非感染性结肠炎的基础上进行诊断。"
+    },
+    "entities": [
+      {
+        "mention": "病理",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      }
+    ],
+    "relations": [
+      {
+        "head": "溃疡性结肠炎中度",
+        "pred": "需检查",
+        "tail": "检查项目集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "1.诊断标准：UC缺乏诊断的金标准，需结合临床表现、实验室检查、影像学检查、内镜检查和组织病理学表现进行综合分析，在排除感染性和其他非感染性结肠炎的基础上进行诊断。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:4ea3fd18aa069066"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-CFD7BC65-S009",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-CFD7BC65",
+      "title": "溃疡性结肠炎中度",
+      "version": "2019",
+      "section": "（二）诊断依据",
+      "locator": "段落10",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（1）临床表现：有持续或反复发作的腹泻、黏液脓血便伴腹痛、里急后重和不同程度的全身症状。病程多在4～6周以上。可有皮肤、黏膜、关节、眼、肝胆等肠外表现。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（1）临床表现：有持续或反复发作的腹泻、黏液脓血便伴腹痛、里急后重和不同程度的全身症状。病程多在4～6周以上。可有皮肤、黏膜、关节、眼、肝胆等肠外表现。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:501b011bd8aebdff"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-CFD7BC65-S010",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-CFD7BC65",
+      "title": "溃疡性结肠炎中度",
+      "version": "2019",
+      "section": "（二）诊断依据",
+      "locator": "段落11",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（2）结肠镜检查：病变多从直肠开始，呈连续性、弥漫性分布。中度炎症的内镜特征为血管形态消失，出血黏附在黏膜表面、糜烂，常伴有粗糙呈颗粒状的外观及黏膜脆性增加（接触性出血）。"
+    },
+    "entities": [
+      {
+        "mention": "常伴有粗糙呈",
+        "type": "Drug",
+        "std_id": null,
+        "role": "用药",
+        "conf": 0.75
+      }
+    ],
+    "relations": [
+      {
+        "head": "溃疡性结肠炎中度",
+        "pred": "推荐治疗",
+        "tail": "治疗/用药集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "（2）结肠镜检查：病变多从直肠开始，呈连续性、弥漫性分布。中度炎症的内镜特征为血管形态消失，出血黏附在黏膜表面、糜烂，常伴有粗糙呈颗粒状的外观及黏膜脆性增加（接触性出血）。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:623447b043d4bf0c"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-CFD7BC65-S011",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-CFD7BC65",
+      "title": "溃疡性结肠炎中度",
+      "version": "2019",
+      "section": "（二）诊断依据",
+      "locator": "段落12",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（3）黏膜活检：建议多段、多点取材。组织学上可见以下主要改变。活动期：①固有膜内有弥漫性、急性、慢性炎症细胞浸润，尤其是上皮细胞间有中性粒细胞浸润（即隐窝炎），乃至形成隐窝脓肿；②隐窝结构改变，隐窝大小、形态不规则；③可见黏膜表面糜烂、浅溃疡形成和肉芽组织。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（3）黏膜活检：建议多段、多点取材。组织学上可见以下主要改变。活动期：①固有膜内有弥漫性、急性、慢性炎症细胞浸润，尤其是上皮细胞间有中性粒细胞浸润（即隐窝炎），乃至形成隐窝脓肿；②隐窝结构改变，隐窝大小、形态不规则；③可见黏膜表面糜烂、浅溃疡形成和肉芽组织。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:be9de1ad28b9cf90"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-CFD7BC65-S012",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-CFD7BC65",
+      "title": "溃疡性结肠炎中度",
+      "version": "2019",
+      "section": "（二）诊断依据",
+      "locator": "段落13",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（4）其他检查：无条件行结肠镜检查的单位可行钡剂灌肠检查。肠腔狭窄时如结肠镜无法通过，可应用钡剂灌肠检查、CT结肠成像检查显示结肠镜检查未及部位。"
+    },
+    "entities": [
+      {
+        "mention": "CT",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      }
+    ],
+    "relations": [
+      {
+        "head": "溃疡性结肠炎中度",
+        "pred": "需检查",
+        "tail": "检查项目集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "（4）其他检查：无条件行结肠镜检查的单位可行钡剂灌肠检查。肠腔狭窄时如结肠镜无法通过，可应用钡剂灌肠检查、CT结肠成像检查显示结肠镜检查未及部位。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:b964bd027a61864e"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-CFD7BC65-S013",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-CFD7BC65",
+      "title": "溃疡性结肠炎中度",
+      "version": "2019",
+      "section": "（二）诊断依据",
+      "locator": "段落14",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（5）手术切除标本病理检查：大体和组织学改变可见上述UC的特点。"
+    },
+    "entities": [
+      {
+        "mention": "病理",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "手术",
+        "type": "Operation",
+        "std_id": null,
+        "role": "治疗操作",
+        "conf": 0.8
+      }
+    ],
+    "relations": [
+      {
+        "head": "溃疡性结肠炎中度",
+        "pred": "需检查",
+        "tail": "检查项目集合",
+        "evidence_based": true
+      },
+      {
+        "head": "溃疡性结肠炎中度",
+        "pred": "推荐治疗",
+        "tail": "治疗/用药集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "（5）手术切除标本病理检查：大体和组织学改变可见上述UC的特点。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:04913e063423ca60"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.74,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-CFD7BC65-S014",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-CFD7BC65",
+      "title": "溃疡性结肠炎中度",
+      "version": "2019",
+      "section": "（二）诊断依据",
+      "locator": "段落15",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "在排除其他疾病如急性感染性肠炎、阿米巴肠病、肠道血吸虫病、肠结核等感染性结肠炎及克罗恩病结肠炎、缺血性结肠炎、放射性结肠炎等疾病的基础上，可按下列要点诊断。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "在排除其他疾病如急性感染性肠炎、阿米巴肠病、肠道血吸虫病、肠结核等感染性结肠炎及克罗恩病结肠炎、缺血性结肠炎、放射性结肠炎等疾病的基础上，可按下列要点诊断。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:779ab65b0d55ee1a"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-CFD7BC65-S015",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-CFD7BC65",
+      "title": "溃疡性结肠炎中度",
+      "version": "2019",
+      "section": "（二）诊断依据",
+      "locator": "段落16",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（1）具有上述典型临床表现者为临床疑诊，安排进一步检查。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（1）具有上述典型临床表现者为临床疑诊，安排进一步检查。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:7231ff23364fe485"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-CFD7BC65-S016",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-CFD7BC65",
+      "title": "溃疡性结肠炎中度",
+      "version": "2019",
+      "section": "（二）诊断依据",
+      "locator": "段落17",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（2）同时具备上述结肠镜和（或）放射影像学特征者，可临床拟诊。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（2）同时具备上述结肠镜和（或）放射影像学特征者，可临床拟诊。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:65433af830cf54c2"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-CFD7BC65-S017",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-CFD7BC65",
+      "title": "溃疡性结肠炎中度",
+      "version": "2019",
+      "section": "（二）诊断依据",
+      "locator": "段落18",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（3）如再具备上述黏膜活检和（或）手术切除标本组织病理学特征者，可以确诊。"
+    },
+    "entities": [
+      {
+        "mention": "病理",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "手术",
+        "type": "Operation",
+        "std_id": null,
+        "role": "治疗操作",
+        "conf": 0.8
+      }
+    ],
+    "relations": [
+      {
+        "head": "溃疡性结肠炎中度",
+        "pred": "需检查",
+        "tail": "检查项目集合",
+        "evidence_based": true
+      },
+      {
+        "head": "溃疡性结肠炎中度",
+        "pred": "推荐治疗",
+        "tail": "治疗/用药集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "（3）如再具备上述黏膜活检和（或）手术切除标本组织病理学特征者，可以确诊。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:10761a68f656b791"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.74,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-CFD7BC65-S018",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-CFD7BC65",
+      "title": "溃疡性结肠炎中度",
+      "version": "2019",
+      "section": "（二）诊断依据",
+      "locator": "段落19",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（4）初发病例如临床表现、结肠镜检查和活检组织学改变不典型者，暂不确诊UC，应予密切随访。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（4）初发病例如临床表现、结肠镜检查和活检组织学改变不典型者，暂不确诊UC，应予密切随访。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:5156332702bb0a20"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-CFD7BC65-S019",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-CFD7BC65",
+      "title": "溃疡性结肠炎中度",
+      "version": "2019",
+      "section": "2.病情评估",
+      "locator": "段落20",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "2.病情评估"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "2.病情评估",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:8061363aa84ae9bf"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-CFD7BC65-S020",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-CFD7BC65",
+      "title": "溃疡性结肠炎中度",
+      "version": "2019",
+      "section": "2.病情评估",
+      "locator": "段落21",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（1）临床类型：UC临床类型分为初发型和慢性复发型。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（1）临床类型：UC临床类型分为初发型和慢性复发型。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:4ef6877e27edd87a"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-CFD7BC65-S021",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-CFD7BC65",
+      "title": "溃疡性结肠炎中度",
+      "version": "2019",
+      "section": "2.病情评估",
+      "locator": "段落22",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（2）病变范围：采用蒙特利尔分型，分为直肠型、左半结肠型、广泛结肠型。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（2）病变范围：采用蒙特利尔分型，分为直肠型、左半结肠型、广泛结肠型。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:002d7dcd41bdf0af"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-CFD7BC65-S022",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-CFD7BC65",
+      "title": "溃疡性结肠炎中度",
+      "version": "2019",
+      "section": "2.病情评估",
+      "locator": "段落23",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（3）临床活动性的严重程度：依据改良Turelove和Witts疾病严重程度分型。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（3）临床活动性的严重程度：依据改良Turelove和Witts疾病严重程度分型。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:70cbf2d2332c498e"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-CFD7BC65-S023",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-CFD7BC65",
+      "title": "溃疡性结肠炎中度",
+      "version": "2019",
+      "section": "2.病情评估",
+      "locator": "段落24",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "①轻度：排便次数＜4次/日，便血轻或无，体温和脉搏正常，血红蛋白和红细胞沉降率正常。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "①轻度：排便次数＜4次/日，便血轻或无，体温和脉搏正常，血红蛋白和红细胞沉降率正常。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:e106a0d775cf7341"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-CFD7BC65-S024",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-CFD7BC65",
+      "title": "溃疡性结肠炎中度",
+      "version": "2019",
+      "section": "2.病情评估",
+      "locator": "段落25",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "②中度：介于轻度和重度之间。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "②中度：介于轻度和重度之间。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:fe399ad1c96cb2cb"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-CFD7BC65-S025",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-CFD7BC65",
+      "title": "溃疡性结肠炎中度",
+      "version": "2019",
+      "section": "2.病情评估",
+      "locator": "段落26",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "③重度：排便次数≥6次/日，便血重，体温＞37.8℃，脉搏＞90次/min，血红蛋白＜75%的正常值，红细胞沉降率＞30mm/1h。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "③重度：排便次数≥6次/日，便血重，体温＞37.8℃，脉搏＞90次/min，血红蛋白＜75%的正常值，红细胞沉降率＞30mm/1h。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:dfd3ef04cb0abdc4"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-CFD7BC65-S026",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-CFD7BC65",
+      "title": "溃疡性结肠炎中度",
+      "version": "2019",
+      "section": "（三）治疗方案的选择",
+      "locator": "段落27",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（三）治疗方案的选择"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（三）治疗方案的选择",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:9ee35b0b6b85048b"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-CFD7BC65-S027",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-CFD7BC65",
+      "title": "溃疡性结肠炎中度",
+      "version": "2019",
+      "section": "（三）治疗方案的选择",
+      "locator": "段落28",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "根据《炎症性肠病诊断与治疗的共识意见》（中华医学会消化病学分会炎症性肠病学组，中华消化杂志2018;38(5):292-311）。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "根据《炎症性肠病诊断与治疗的共识意见》（中华医学会消化病学分会炎症性肠病学组，中华消化杂志2018;38(5):292-311）。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:1b14e0e74e90a14f"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-CFD7BC65-S028",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-CFD7BC65",
+      "title": "溃疡性结肠炎中度",
+      "version": "2019",
+      "section": "（三）治疗方案的选择",
+      "locator": "段落29",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "中度溃疡性结肠炎活动期："
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "中度溃疡性结肠炎活动期：",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:8731d46ccb70f8fe"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-CFD7BC65-S029",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-CFD7BC65",
+      "title": "溃疡性结肠炎中度",
+      "version": "2019",
+      "section": "（三）治疗方案的选择",
+      "locator": "段落30",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "1.氨基水杨酸类制剂：是主要药物。可选用柳氮磺胺吡啶（SASP）制剂，每日4g，分次口服；或用相当剂量的5-氨基水杨酸（5-ASA）制剂。对于直肠或直乙病变为主的患者，可联合局部给予上述药物栓剂纳肛或灌肠治疗。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "1.氨基水杨酸类制剂：是主要药物。可选用柳氮磺胺吡啶（SASP）制剂，每日4g，分次口服；或用相当剂量的5-氨基水杨酸（5-ASA）制剂。对于直肠或直乙病变为主的患者，可联合局部给予上述药物栓剂纳肛或灌肠治疗。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:ca4501e44fba003a"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-CFD7BC65-S030",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-CFD7BC65",
+      "title": "溃疡性结肠炎中度",
+      "version": "2019",
+      "section": "（三）治疗方案的选择",
+      "locator": "段落31",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "2.糖皮质激素：足量氨基水杨酸制剂治疗后（一般2～4周）症状控制不佳者，尤其是病变较广泛者，应予糖皮质激素。如泼尼松0.75～1mg/（kg·d）（其他类型全身作用激素的剂量按相当于上述泼尼松剂量折算）。达到症状缓解后开始逐渐缓慢减量至停药。对于直肠或直乙病变为主的患者，可局部给予糖皮质激素类药物灌肠治疗。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "2.糖皮质激素：足量氨基水杨酸制剂治疗后（一般2～4周）症状控制不佳者，尤其是病变较广泛者，应予糖皮质激素。如泼尼松0.75～1mg/（kg·d）（其他类型全身作用激素的剂量按相当于上述泼尼松剂量折算）。达到症状缓解后开始逐渐缓慢减量至停药。对于直肠或直乙病变为主的患者，可局部给予糖皮质激素类药物灌肠治疗。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:990a9815255975a0"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-CFD7BC65-S031",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-CFD7BC65",
+      "title": "溃疡性结肠炎中度",
+      "version": "2019",
+      "section": "（三）治疗方案的选择",
+      "locator": "段落32",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "3.硫嘌呤类药物：包括硫唑嘌呤和6-巯基嘌呤。适用于激素无效或依赖者。推荐剂量从低剂量开始，缓慢加量，严密监测骨髓抑制等不良反应。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "3.硫嘌呤类药物：包括硫唑嘌呤和6-巯基嘌呤。适用于激素无效或依赖者。推荐剂量从低剂量开始，缓慢加量，严密监测骨髓抑制等不良反应。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:625d39bfb2bb07a7"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-CFD7BC65-S032",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-CFD7BC65",
+      "title": "溃疡性结肠炎中度",
+      "version": "2019",
+      "section": "（三）治疗方案的选择",
+      "locator": "段落33",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "4.英夫利西单克隆抗体（infliximab，IFX）：当激素和上述免疫抑制剂治疗无效或激素依赖或不能耐受上述药物治疗时，可考虑IFX治疗。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "4.英夫利西单克隆抗体（infliximab，IFX）：当激素和上述免疫抑制剂治疗无效或激素依赖或不能耐受上述药物治疗时，可考虑IFX治疗。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:e4f4eb4c22392194"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-CFD7BC65-S033",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-CFD7BC65",
+      "title": "溃疡性结肠炎中度",
+      "version": "2019",
+      "section": "5.营养治疗药物：包括肠内营养剂及胃肠外营养液。首选肠内营养剂。",
+      "locator": "段落34",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "5.营养治疗药物：包括肠内营养剂及胃肠外营养液。首选肠内营养剂。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "5.营养治疗药物：包括肠内营养剂及胃肠外营养液。首选肠内营养剂。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:d718d1bc935af12b"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-CFD7BC65-S034",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-CFD7BC65",
+      "title": "溃疡性结肠炎中度",
+      "version": "2019",
+      "section": "6.选择性白细胞吸附疗法：有条件的单位，特别是合并机会性感染者可考虑应用。",
+      "locator": "段落35",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "6.选择性白细胞吸附疗法：有条件的单位，特别是合并机会性感染者可考虑应用。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "6.选择性白细胞吸附疗法：有条件的单位，特别是合并机会性感染者可考虑应用。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:c9128d96672d426d"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-CFD7BC65-S035",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-CFD7BC65",
+      "title": "溃疡性结肠炎中度",
+      "version": "2019",
+      "section": "（四）标准住院日为17～18天",
+      "locator": "段落36",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（四）标准住院日为17～18天"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（四）标准住院日为17～18天",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:57a5b844ffffe58d"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-CFD7BC65-S036",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-CFD7BC65",
+      "title": "溃疡性结肠炎中度",
+      "version": "2019",
+      "section": "（五）进入路径标准",
+      "locator": "段落37",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（五）进入路径标准"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（五）进入路径标准",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:41b9c9c005d257f9"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-CFD7BC65-S037",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-CFD7BC65",
+      "title": "溃疡性结肠炎中度",
+      "version": "2019",
+      "section": "1.第一诊断必须符合ICD-10：K51.002溃疡性结肠炎疾病编码。",
+      "locator": "段落38",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "1.第一诊断必须符合ICD-10：K51.002溃疡性结肠炎疾病编码。"
+    },
+    "entities": [
+      {
+        "mention": "K51.002",
+        "type": "Code",
+        "std_id": "ICD-10:K51.002",
+        "role": "标准编码",
+        "conf": 0.99
+      }
+    ],
+    "relations": [
+      {
+        "head": "溃疡性结肠炎中度",
+        "pred": "对应标准编码",
+        "tail": "ICD-10:K51.002",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "1.第一诊断必须符合ICD-10：K51.002溃疡性结肠炎疾病编码。",
+      "page": null,
+      "standard_ref": [
+        "ICD-10:K51.002"
+      ],
+      "source_hash": "sha256:0dee0adb20de3f5b"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.77,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-CFD7BC65-S038",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-CFD7BC65",
+      "title": "溃疡性结肠炎中度",
+      "version": "2019",
+      "section": "2.符合需要住院的指征：临床严重程度为中度，即介于轻度与重度之间（见上述疾病活动度的严重程度评估）。",
+      "locator": "段落39",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "2.符合需要住院的指征：临床严重程度为中度，即介于轻度与重度之间（见上述疾病活动度的严重程度评估）。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "2.符合需要住院的指征：临床严重程度为中度，即介于轻度与重度之间（见上述疾病活动度的严重程度评估）。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:454172a98cc452d9"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-CFD7BC65-S039",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-CFD7BC65",
+      "title": "溃疡性结肠炎中度",
+      "version": "2019",
+      "section": "3.临床病程符合慢性复发型。",
+      "locator": "段落40",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "3.临床病程符合慢性复发型。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "3.临床病程符合慢性复发型。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:e41ca521c17342ed"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-CFD7BC65-S040",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-CFD7BC65",
+      "title": "溃疡性结肠炎中度",
+      "version": "2019",
+      "section": "4.当患者同时具有其他疾病诊断，但在住院期间不需要特殊处理，也不影响第一诊断的临床路径流程实施时，可以进入路径。",
+      "locator": "段落41",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "4.当患者同时具有其他疾病诊断，但在住院期间不需要特殊处理，也不影响第一诊断的临床路径流程实施时，可以进入路径。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "4.当患者同时具有其他疾病诊断，但在住院期间不需要特殊处理，也不影响第一诊断的临床路径流程实施时，可以进入路径。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:44d411b2ea7d967b"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-CFD7BC65-S041",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-CFD7BC65",
+      "title": "溃疡性结肠炎中度",
+      "version": "2019",
+      "section": "（六）住院期间检查项目",
+      "locator": "段落42",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（六）住院期间检查项目"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（六）住院期间检查项目",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:e0d36c7ab24b64c6"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-CFD7BC65-S042",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-CFD7BC65",
+      "title": "溃疡性结肠炎中度",
+      "version": "2019",
+      "section": "1.必需的检查项目",
+      "locator": "段落43",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "1.必需的检查项目"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "1.必需的检查项目",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:186e12928281bc36"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-CFD7BC65-S043",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-CFD7BC65",
+      "title": "溃疡性结肠炎中度",
+      "version": "2019",
+      "section": "1.必需的检查项目",
+      "locator": "段落44",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（1）血常规、尿常规、大便常规+隐血。"
+    },
+    "entities": [
+      {
+        "mention": "血常规",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "尿常规",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      }
+    ],
+    "relations": [
+      {
+        "head": "溃疡性结肠炎中度",
+        "pred": "需检查",
+        "tail": "检查项目集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "（1）血常规、尿常规、大便常规+隐血。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:e53ba74b2c708042"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.74,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-CFD7BC65-S044",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-CFD7BC65",
+      "title": "溃疡性结肠炎中度",
+      "version": "2019",
+      "section": "1.必需的检查项目",
+      "locator": "段落45",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（2）大便培养、大便找寄生虫。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（2）大便培养、大便找寄生虫。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:3180e68c5c276ee0"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-CFD7BC65-S045",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-CFD7BC65",
+      "title": "溃疡性结肠炎中度",
+      "version": "2019",
+      "section": "1.必需的检查项目",
+      "locator": "段落46",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（3）肝肾功能、电解质、凝血功能、输血前检查（乙肝五项、HCV抗体、HIV抗体、血型）、红细胞沉降率、C反应蛋白。"
+    },
+    "entities": [
+      {
+        "mention": "肾功能",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "凝血功能",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      }
+    ],
+    "relations": [
+      {
+        "head": "溃疡性结肠炎中度",
+        "pred": "需检查",
+        "tail": "检查项目集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "（3）肝肾功能、电解质、凝血功能、输血前检查（乙肝五项、HCV抗体、HIV抗体、血型）、红细胞沉降率、C反应蛋白。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:bfdf2772f117f5e2"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.74,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-CFD7BC65-S046",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-CFD7BC65",
+      "title": "溃疡性结肠炎中度",
+      "version": "2019",
+      "section": "1.必需的检查项目",
+      "locator": "段落47",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（4）X线胸片、心电图、立位腹部X线平片、腹部超声。"
+    },
+    "entities": [
+      {
+        "mention": "超声",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "心电图",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "胸片",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "线胸",
+        "type": "Drug",
+        "std_id": null,
+        "role": "用药",
+        "conf": 0.75
+      },
+      {
+        "mention": "线平",
+        "type": "Drug",
+        "std_id": null,
+        "role": "用药",
+        "conf": 0.75
+      }
+    ],
+    "relations": [
+      {
+        "head": "溃疡性结肠炎中度",
+        "pred": "需检查",
+        "tail": "检查项目集合",
+        "evidence_based": true
+      },
+      {
+        "head": "溃疡性结肠炎中度",
+        "pred": "推荐治疗",
+        "tail": "治疗/用药集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "（4）X线胸片、心电图、立位腹部X线平片、腹部超声。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:0dd1c0199f44f1b9"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.8,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-CFD7BC65-S047",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-CFD7BC65",
+      "title": "溃疡性结肠炎中度",
+      "version": "2019",
+      "section": "1.必需的检查项目",
+      "locator": "段落48",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（5）结肠镜检查并活检。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（5）结肠镜检查并活检。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:8c73e2582b413b06"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-CFD7BC65-S048",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-CFD7BC65",
+      "title": "溃疡性结肠炎中度",
+      "version": "2019",
+      "section": "1.必需的检查项目",
+      "locator": "段落49",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（6）营养筛查与评估：入院后24小时内完成。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（6）营养筛查与评估：入院后24小时内完成。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:c5b70bcbf1baca04"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-CFD7BC65-S049",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-CFD7BC65",
+      "title": "溃疡性结肠炎中度",
+      "version": "2019",
+      "section": "1.必需的检查项目",
+      "locator": "段落50",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "2.不愿接受结肠镜检查或存在结肠镜检查禁忌证，或存在结肠狭窄内镜无法观察全结肠的患者，可根据各单位条件和患者情况选择钡剂灌肠、结肠CT成像等检查。"
+    },
+    "entities": [
+      {
+        "mention": "CT",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      }
+    ],
+    "relations": [
+      {
+        "head": "溃疡性结肠炎中度",
+        "pred": "需检查",
+        "tail": "检查项目集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "2.不愿接受结肠镜检查或存在结肠镜检查禁忌证，或存在结肠狭窄内镜无法观察全结肠的患者，可根据各单位条件和患者情况选择钡剂灌肠、结肠CT成像等检查。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:66faeff7753bf015"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-CFD7BC65-S050",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-CFD7BC65",
+      "title": "溃疡性结肠炎中度",
+      "version": "2019",
+      "section": "3.根据患者具体情况可选择的检查项目",
+      "locator": "段落51",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "3.根据患者具体情况可选择的检查项目"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "3.根据患者具体情况可选择的检查项目",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:326a4ee9806d3ac7"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-CFD7BC65-S051",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-CFD7BC65",
+      "title": "溃疡性结肠炎中度",
+      "version": "2019",
+      "section": "3.根据患者具体情况可选择的检查项目",
+      "locator": "段落52",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（1）大便找阿米巴、大便艰难梭菌毒素、大便找真菌检测。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（1）大便找阿米巴、大便艰难梭菌毒素、大便找真菌检测。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:cb4dce131f9f6d2d"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-CFD7BC65-S052",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-CFD7BC65",
+      "title": "溃疡性结肠炎中度",
+      "version": "2019",
+      "section": "3.根据患者具体情况可选择的检查项目",
+      "locator": "段落53",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（2）结核筛查。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（2）结核筛查。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:d304ca8f67bd7dc8"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-CFD7BC65-S053",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-CFD7BC65",
+      "title": "溃疡性结肠炎中度",
+      "version": "2019",
+      "section": "3.根据患者具体情况可选择的检查项目",
+      "locator": "段落54",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（3）自身免疫系统疾病筛查（ANA、ANCA、ASCA）。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（3）自身免疫系统疾病筛查（ANA、ANCA、ASCA）。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:d635554e33f92355"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-CFD7BC65-S054",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-CFD7BC65",
+      "title": "溃疡性结肠炎中度",
+      "version": "2019",
+      "section": "3.根据患者具体情况可选择的检查项目",
+      "locator": "段落55",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（4）合并贫血的患者查血清铁、铁蛋白、总铁结合力、转铁蛋白饱和度。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（4）合并贫血的患者查血清铁、铁蛋白、总铁结合力、转铁蛋白饱和度。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:ff154fd8b54562e6"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-CFD7BC65-S055",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-CFD7BC65",
+      "title": "溃疡性结肠炎中度",
+      "version": "2019",
+      "section": "3.根据患者具体情况可选择的检查项目",
+      "locator": "段落56",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（5）病毒相关检测（如CMV、EBV等）。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（5）病毒相关检测（如CMV、EBV等）。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:fe724debcf1e5ae9"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-CFD7BC65-S056",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-CFD7BC65",
+      "title": "溃疡性结肠炎中度",
+      "version": "2019",
+      "section": "3.根据患者具体情况可选择的检查项目",
+      "locator": "段落57",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（6）肿瘤标志物，如CEA等。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（6）肿瘤标志物，如CEA等。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:48e9f7121b0ec1d9"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-CFD7BC65-S057",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-CFD7BC65",
+      "title": "溃疡性结肠炎中度",
+      "version": "2019",
+      "section": "3.根据患者具体情况可选择的检查项目",
+      "locator": "段落58",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（7）其他：如胃镜、CT小肠成像（CTE）、磁共振小肠成像（MRE）、全消化道钡餐造影、肠道超声、胶囊内镜、小肠镜等。"
+    },
+    "entities": [
+      {
+        "mention": "超声",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "CT",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      }
+    ],
+    "relations": [
+      {
+        "head": "溃疡性结肠炎中度",
+        "pred": "需检查",
+        "tail": "检查项目集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "（7）其他：如胃镜、CT小肠成像（CTE）、磁共振小肠成像（MRE）、全消化道钡餐造影、肠道超声、胶囊内镜、小肠镜等。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:b958e08f737c0301"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.74,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-CFD7BC65-S058",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-CFD7BC65",
+      "title": "溃疡性结肠炎中度",
+      "version": "2019",
+      "section": "（七）治疗方案与药物选择",
+      "locator": "段落59",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（七）治疗方案与药物选择"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（七）治疗方案与药物选择",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:cd901927c4c2b639"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-CFD7BC65-S059",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-CFD7BC65",
+      "title": "溃疡性结肠炎中度",
+      "version": "2019",
+      "section": "1.氨基水杨酸制剂",
+      "locator": "段落60",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "1.氨基水杨酸制剂"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "1.氨基水杨酸制剂",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:3dd08189ae3fabf5"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-CFD7BC65-S060",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-CFD7BC65",
+      "title": "溃疡性结肠炎中度",
+      "version": "2019",
+      "section": "1.氨基水杨酸制剂",
+      "locator": "段落61",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（1）柳氮磺胺吡啶（SASP）：4g/d，分4次服用。对磺胺类药物过敏者禁用，可选择5–ASA类药物。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（1）柳氮磺胺吡啶（SASP）：4g/d，分4次服用。对磺胺类药物过敏者禁用，可选择5–ASA类药物。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:1589c111c86ac68c"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-CFD7BC65-S061",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-CFD7BC65",
+      "title": "溃疡性结肠炎中度",
+      "version": "2019",
+      "section": "1.氨基水杨酸制剂",
+      "locator": "段落62",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（2）5–氨基水杨酸（5–ASA）：美沙拉秦3～4g/d，分3～4次服用。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（2）5–氨基水杨酸（5–ASA）：美沙拉秦3～4g/d，分3～4次服用。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:a889039daf774049"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-CFD7BC65-S062",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-CFD7BC65",
+      "title": "溃疡性结肠炎中度",
+      "version": "2019",
+      "section": "2.糖皮质激素：根据结肠检查病变范围不同，可采用不同的剂型。",
+      "locator": "段落63",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "2.糖皮质激素：根据结肠检查病变范围不同，可采用不同的剂型。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "2.糖皮质激素：根据结肠检查病变范围不同，可采用不同的剂型。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:0bc3d82d7157273f"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-CFD7BC65-S063",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-CFD7BC65",
+      "title": "溃疡性结肠炎中度",
+      "version": "2019",
+      "section": "2.糖皮质激素：根据结肠检查病变范围不同，可采用不同的剂型。",
+      "locator": "段落64",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（1）直肠型：可给予糖皮质激素保留灌肠，1～2次/日。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（1）直肠型：可给予糖皮质激素保留灌肠，1～2次/日。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:8fe0fb88d5d50dd9"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-CFD7BC65-S064",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-CFD7BC65",
+      "title": "溃疡性结肠炎中度",
+      "version": "2019",
+      "section": "2.糖皮质激素：根据结肠检查病变范围不同，可采用不同的剂型。",
+      "locator": "段落65",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（2）左半结肠型、广泛型：足量氨基水杨酸制剂治疗后（一般2～4周）症状控制不佳者，予全身作用糖皮质激素，通常给予泼尼松0.75～1mg/（kg·d），口服。注意监测药物相关不良反应并进行相应处理；宜同时补充钙剂和维生素D。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（2）左半结肠型、广泛型：足量氨基水杨酸制剂治疗后（一般2～4周）症状控制不佳者，予全身作用糖皮质激素，通常给予泼尼松0.75～1mg/（kg·d），口服。注意监测药物相关不良反应并进行相应处理；宜同时补充钙剂和维生素D。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:3fcd8bc82b98bfc2"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-CFD7BC65-S065",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-CFD7BC65",
+      "title": "溃疡性结肠炎中度",
+      "version": "2019",
+      "section": "3.抗菌药物（根据病情，不能除外感染时使用）。",
+      "locator": "段落66",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "3.抗菌药物（根据病情，不能除外感染时使用）。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "3.抗菌药物（根据病情，不能除外感染时使用）。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:c035936fe1c8e3c6"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-CFD7BC65-S066",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-CFD7BC65",
+      "title": "溃疡性结肠炎中度",
+      "version": "2019",
+      "section": "4.肠道益生菌制剂。",
+      "locator": "段落67",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "4.肠道益生菌制剂。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "4.肠道益生菌制剂。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:e6a880f70d015af7"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-CFD7BC65-S067",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-CFD7BC65",
+      "title": "溃疡性结肠炎中度",
+      "version": "2019",
+      "section": "5.促肠黏膜修复药物。",
+      "locator": "段落68",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "5.促肠黏膜修复药物。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "5.促肠黏膜修复药物。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:17b1eeb8a8c34faf"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-CFD7BC65-S068",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-CFD7BC65",
+      "title": "溃疡性结肠炎中度",
+      "version": "2019",
+      "section": "6.合并缺铁性贫血患者补充铁剂。",
+      "locator": "段落69",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "6.合并缺铁性贫血患者补充铁剂。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "6.合并缺铁性贫血患者补充铁剂。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:1f214f5655157845"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-CFD7BC65-S069",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-CFD7BC65",
+      "title": "溃疡性结肠炎中度",
+      "version": "2019",
+      "section": "6.合并缺铁性贫血患者补充铁剂。",
+      "locator": "段落70",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "7.营养治疗药物：有营养风险或营养不良的患者，入院24～48小时内尽早启动肠内营养。肠内营养不能达到目标量60%时，可选全合一的方式实施肠外营养。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "7.营养治疗药物：有营养风险或营养不良的患者，入院24～48小时内尽早启动肠内营养。肠内营养不能达到目标量60%时，可选全合一的方式实施肠外营养。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:9324754c49452887"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-CFD7BC65-S070",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-CFD7BC65",
+      "title": "溃疡性结肠炎中度",
+      "version": "2019",
+      "section": "（八）出院标准",
+      "locator": "段落71",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（八）出院标准"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（八）出院标准",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:9021c47a7764f0bd"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-CFD7BC65-S071",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-CFD7BC65",
+      "title": "溃疡性结肠炎中度",
+      "version": "2019",
+      "section": "（八）出院标准",
+      "locator": "段落72",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（1）少渣饮食情况下，便次、便血情况较入院有较好改善，体温基本正常。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（1）少渣饮食情况下，便次、便血情况较入院有较好改善，体温基本正常。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:e826b106b68f7512"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-CFD7BC65-S072",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-CFD7BC65",
+      "title": "溃疡性结肠炎中度",
+      "version": "2019",
+      "section": "（八）出院标准",
+      "locator": "段落73",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（2）营养摄入状况改善或营养状态稳定。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（2）营养摄入状况改善或营养状态稳定。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:89783e4f93d1f646"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-CFD7BC65-S073",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-CFD7BC65",
+      "title": "溃疡性结肠炎中度",
+      "version": "2019",
+      "section": "（九）变异及原因分析",
+      "locator": "段落74",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（九）变异及原因分析"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（九）变异及原因分析",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:d99159dbde2417ef"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-CFD7BC65-S074",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-CFD7BC65",
+      "title": "溃疡性结肠炎中度",
+      "version": "2019",
+      "section": "1.合并机会性感染的患者；如艰难梭菌、巨细胞病毒感染的患者需退出该路径。",
+      "locator": "段落75",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "1.合并机会性感染的患者；如艰难梭菌、巨细胞病毒感染的患者需退出该路径。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "1.合并机会性感染的患者；如艰难梭菌、巨细胞病毒感染的患者需退出该路径。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:b00dd28960cda3b1"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-CFD7BC65-S075",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-CFD7BC65",
+      "title": "溃疡性结肠炎中度",
+      "version": "2019",
+      "section": "2.病情活动程度由中度活动发展至重度活动者，需退出该路径。",
+      "locator": "段落76",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "2.病情活动程度由中度活动发展至重度活动者，需退出该路径。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "2.病情活动程度由中度活动发展至重度活动者，需退出该路径。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:1330358be9f17303"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-CFD7BC65-S076",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-CFD7BC65",
+      "title": "溃疡性结肠炎中度",
+      "version": "2019",
+      "section": "3.结肠镜活检病理提示存在不典型增生或癌变的患者，需退出该路径。",
+      "locator": "段落77",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "3.结肠镜活检病理提示存在不典型增生或癌变的患者，需退出该路径。"
+    },
+    "entities": [
+      {
+        "mention": "病理",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      }
+    ],
+    "relations": [
+      {
+        "head": "溃疡性结肠炎中度",
+        "pred": "需检查",
+        "tail": "检查项目集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "3.结肠镜活检病理提示存在不典型增生或癌变的患者，需退出该路径。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:e06ff549dc7a5d5b"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-CFD7BC65-S077",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-CFD7BC65",
+      "title": "溃疡性结肠炎中度",
+      "version": "2019",
+      "section": "二、溃疡性结肠炎（中度活动）临床路径表单",
+      "locator": "段落78",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "二、溃疡性结肠炎（中度活动）临床路径表单"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "二、溃疡性结肠炎（中度活动）临床路径表单",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:805ee53fb583473d"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-CFD7BC65-S078",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-CFD7BC65",
+      "title": "溃疡性结肠炎中度",
+      "version": "2019",
+      "section": "二、溃疡性结肠炎（中度活动）临床路径表单",
+      "locator": "段落79",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "适用对象：第一诊断为溃疡性结肠炎（ICD-10：K51. 002）中度活动慢性复发型"
+    },
+    "entities": [
+      {
+        "mention": "K51",
+        "type": "Code",
+        "std_id": "ICD-10:K51",
+        "role": "标准编码",
+        "conf": 0.99
+      }
+    ],
+    "relations": [
+      {
+        "head": "溃疡性结肠炎中度",
+        "pred": "对应标准编码",
+        "tail": "ICD-10:K51",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "适用对象：第一诊断为溃疡性结肠炎（ICD-10：K51. 002）中度活动慢性复发型",
+      "page": null,
+      "standard_ref": [
+        "ICD-10:K51"
+      ],
+      "source_hash": "sha256:a8a4298f59832f60"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.77,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-CFD7BC65-S079",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-CFD7BC65",
+      "title": "溃疡性结肠炎中度",
+      "version": "2019",
+      "section": "二、溃疡性结肠炎（中度活动）临床路径表单",
+      "locator": "段落80",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "患者姓名：           性别：       年龄：      门诊号：         住院号："
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "患者姓名：           性别：       年龄：      门诊号：         住院号：",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:d8aabea3152e0b1e"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-CFD7BC65-S080",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-CFD7BC65",
+      "title": "溃疡性结肠炎中度",
+      "version": "2019",
+      "section": "二、溃疡性结肠炎（中度活动）临床路径表单",
+      "locator": "段落81",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "住院日期：     年    月   日 出院日期：     年    月    日 标准住院日：17～18日"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "住院日期：     年    月   日 出院日期：     年    月    日 标准住院日：17～18日",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:6758572c3937c842"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-CFD7BC65-S081",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-CFD7BC65",
+      "title": "溃疡性结肠炎中度",
+      "version": "2019",
+      "section": "路径表单1",
+      "locator": "表1 行2（表头: 日期 | 住院第1天 | 住院第2天）",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "主 要 诊 疗 工 作 | □ 询问病史及体格检查 □ 完成病历书写 □ 开实验室检查单 □ 初步拟定诊断 □ 对症支持治疗 □ 营养筛查与评估 | □ 上级医师查房 □ 完成入院常规检查 □ 观察体温、粪便次数、量、性状、饮食情况 □ 继续对症支持治疗 □ 申请必要的相关科室会诊 □ 完成上级医师查房记录等病历书写 □ 向患者及家属交待病情及其注意事项"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "主 要 诊 疗 工 作 | □ 询问病史及体格检查 □ 完成病历书写 □ 开实验室检查单 □ 初步拟定诊断 □ 对症支持治疗 □ 营养筛查与评估 | □ 上级医师查房 □ 完成入院常规检查 □ 观察体温、粪便次数、量、性状、饮食情况 □ 继续对症支持治疗 □ 申请必要的相关科室会诊 □ 完成上级医师查房记录等病历书写 □ 向患者及家属交待病情及其注意事项",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:4b020fd4e6b003b9"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-CFD7BC65-S082",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-CFD7BC65",
+      "title": "溃疡性结肠炎中度",
+      "version": "2019",
+      "section": "路径表单1",
+      "locator": "表1 行3（表头: 日期 | 住院第1天 | 住院第2天）",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "重 点 医 嘱 | 长期医嘱 □ 内科护理常规 □ 一级/二级护理 □ 少渣饮食 □ 记粪便次数及便量 □ 维持原治疗方案/酌情调整 □ 其他医嘱 □ 营养治疗药物（视评估情况） 临时医嘱 □ 血常规、尿常规、粪便常规＋隐血 □ 粪便培养、粪便找寄生虫、粪便找阿米巴、粪找真菌 □ 肝肾功能、电解质、血沉、C反应蛋白、凝血功能、血型、乙肝五项、HCV抗体、HIV抗体 □ ANCA、ASCA（有条件） □ 粪便难辨梭菌毒素（有条件） □ PPD皮试，IGRA（有条件） □ 血清铁、铁蛋白、总铁结合力、转铁蛋白饱和度（合并贫血的患者） □ X线胸片、心电图、立位腹平片、腹部B超 □ 其他医嘱 | 长期医嘱 □ 患者既往基础用药 □ 发热患者不能除外感染时给予口服或静脉抗菌药物治疗 □ 氨基水杨酸制剂 □ 糖皮质激素（必要时）□ 肠道益生菌制剂 □ 合并缺铁性贫血患者补充铁剂 □ 营养治疗药物支持 □ 其他医嘱 临时医嘱 □ 粪便常规＋隐血 □ 粪便培养、粪便找寄生虫 □ 其他医嘱"
+    },
+    "entities": [
+      {
+        "mention": "血常规",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "尿常规",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "肾功能",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "凝血功能",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "心电图",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "胸片",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "线胸",
+        "type": "Drug",
+        "std_id": null,
+        "role": "用药",
+        "conf": 0.75
+      },
+      {
+        "mention": "立位腹平",
+        "type": "Drug",
+        "std_id": null,
+        "role": "用药",
+        "conf": 0.75
+      }
+    ],
+    "relations": [
+      {
+        "head": "溃疡性结肠炎中度",
+        "pred": "需检查",
+        "tail": "检查项目集合",
+        "evidence_based": true
+      },
+      {
+        "head": "溃疡性结肠炎中度",
+        "pred": "推荐治疗",
+        "tail": "治疗/用药集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "重 点 医 嘱 | 长期医嘱 □ 内科护理常规 □ 一级/二级护理 □ 少渣饮食 □ 记粪便次数及便量 □ 维持原治疗方案/酌情调整 □ 其他医嘱 □ 营养治疗药物（视评估情况） 临时医嘱 □ 血常规、尿常规、粪便常规＋隐血 □ 粪便培养、粪便找寄生虫、粪便找阿米巴、粪找真菌 □ 肝肾功能、电解质、血沉、C反应蛋白、凝血功能、血型、乙肝五项、HCV抗体、HIV抗体 □ ANCA、ASCA（有条件） □ 粪便难辨梭菌毒素（有条件） □ PPD皮试，IGRA（有条件） □ 血清铁、铁蛋白、总铁结合力、转铁蛋白饱和度（合并贫血的患者） □ X线胸片、心电图、立位腹平片、腹部B超 □ 其他医嘱 | 长",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:035286ed72a3b473"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.86,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-CFD7BC65-S083",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-CFD7BC65",
+      "title": "溃疡性结肠炎中度",
+      "version": "2019",
+      "section": "路径表单1",
+      "locator": "表1 行4（表头: 日期 | 住院第1天 | 住院第2天）",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "主要护理 工作 | □ 介绍病房环境、设施和设备 □ 入院护理评估 □ 宣教 □ 填写营养评估表 □ 营养治疗护理（遵医嘱） | □ 观察患者病情变化 □ 监测患者生命体征 □ 教会患者准确记录出入量 □ 营养治疗护理"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "主要护理 工作 | □ 介绍病房环境、设施和设备 □ 入院护理评估 □ 宣教 □ 填写营养评估表 □ 营养治疗护理（遵医嘱） | □ 观察患者病情变化 □ 监测患者生命体征 □ 教会患者准确记录出入量 □ 营养治疗护理",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:a1c8f88041808681"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-CFD7BC65-S084",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-CFD7BC65",
+      "title": "溃疡性结肠炎中度",
+      "version": "2019",
+      "section": "路径表单1",
+      "locator": "表1 行5（表头: 日期 | 住院第1天 | 住院第2天）",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "病情变异 记录 | □无  □有，原因： 1. 2. | □无  □有，原因： 1. 2."
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "病情变异 记录 | □无  □有，原因： 1. 2. | □无  □有，原因： 1. 2.",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:a4b49eed065241c3"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-CFD7BC65-S085",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-CFD7BC65",
+      "title": "溃疡性结肠炎中度",
+      "version": "2019",
+      "section": "路径表单1",
+      "locator": "表1 行6（表头: 日期 | 住院第1天 | 住院第2天）",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "护士 签名 |  | "
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "护士 签名 |  | ",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:ba2f2c2b33aeb858"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-CFD7BC65-S086",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-CFD7BC65",
+      "title": "溃疡性结肠炎中度",
+      "version": "2019",
+      "section": "路径表单1",
+      "locator": "表1 行7（表头: 日期 | 住院第1天 | 住院第2天）",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "医师 签名 |  | "
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "医师 签名 |  | ",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:090375de01b650b7"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-CFD7BC65-S087",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-CFD7BC65",
+      "title": "溃疡性结肠炎中度",
+      "version": "2019",
+      "section": "路径表单2",
+      "locator": "表2 行2（表头: 日期 | 住院第3～4天 | 住院第5～7天）",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "主 要 诊 疗 工 作 | □ 上级医师查房 □ 观察体温、粪便次数、量、性状、饮食情况 □ 继续对症支持治疗 □ 完成必要的相关科室会诊 □ 完成病程记录 □ 向患者及家属签署结肠镜检查同意书 | □ 上级医师查房 □ 观察肠道清洁情况 □ 继续对症支持治疗 □ 完成结肠镜检查 □ 完成结肠镜检查当日病程纪录 □ 观察患者结肠镜检查后体温、症状、粪便次数、性状和腹部体征"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "主 要 诊 疗 工 作 | □ 上级医师查房 □ 观察体温、粪便次数、量、性状、饮食情况 □ 继续对症支持治疗 □ 完成必要的相关科室会诊 □ 完成病程记录 □ 向患者及家属签署结肠镜检查同意书 | □ 上级医师查房 □ 观察肠道清洁情况 □ 继续对症支持治疗 □ 完成结肠镜检查 □ 完成结肠镜检查当日病程纪录 □ 观察患者结肠镜检查后体温、症状、粪便次数、性状和腹部体征",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:c5cac60e1645538e"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-CFD7BC65-S088",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-CFD7BC65",
+      "title": "溃疡性结肠炎中度",
+      "version": "2019",
+      "section": "路径表单2",
+      "locator": "表2 行3（表头: 日期 | 住院第3～4天 | 住院第5～7天）",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "重 点 医 嘱 | 长期医嘱 □ 患者既往基础用药 □ 抗菌药物治疗 □ 氨基水杨酸制剂 □ 糖皮质激素（必要时）□ 肠道益生菌制剂 □ 合并缺铁性贫血患者补充铁剂 □ 营养治疗药物 □ 其他医嘱 临时医嘱 □ 粪便常规＋隐血 □ 粪便培养、粪便找寄生虫 □ 对症支持 □ 便次无增多者，拟次日结肠镜检查 □ 肠道准备 □ 其他医嘱 | 长期医嘱 □ 患者既往基础用药 □ 抗菌药物治疗 □ 氨基水杨酸制剂 □ 糖皮质激素（必要时）□ 肠道益生菌制剂 □ 合并缺铁性贫血患者补充铁剂 □ 营养治疗药物 □ 其他医嘱 临时医嘱 □ 对症支持 □ 结肠镜检查 □ 钡剂灌肠或结肠CT成像（必要时） □ 其他医嘱"
+    },
+    "entities": [
+      {
+        "mention": "CT",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      }
+    ],
+    "relations": [
+      {
+        "head": "溃疡性结肠炎中度",
+        "pred": "需检查",
+        "tail": "检查项目集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "重 点 医 嘱 | 长期医嘱 □ 患者既往基础用药 □ 抗菌药物治疗 □ 氨基水杨酸制剂 □ 糖皮质激素（必要时）□ 肠道益生菌制剂 □ 合并缺铁性贫血患者补充铁剂 □ 营养治疗药物 □ 其他医嘱 临时医嘱 □ 粪便常规＋隐血 □ 粪便培养、粪便找寄生虫 □ 对症支持 □ 便次无增多者，拟次日结肠镜检查 □ 肠道准备 □ 其他医嘱 | 长期医嘱 □ 患者既往基础用药 □ 抗菌药物治疗 □ 氨基水杨酸制剂 □ 糖皮质激素（必要时）□ 肠道益生菌制剂 □ 合并缺铁性贫血患者补充铁剂 □ 营养治疗药物 □ 其他医嘱 临时医嘱 □ 对症支持 □ 结肠镜检查 □ 钡剂灌肠或结肠CT成像（必要时） □ 其",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:bd1ae9c367dc91c9"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-CFD7BC65-S089",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-CFD7BC65",
+      "title": "溃疡性结肠炎中度",
+      "version": "2019",
+      "section": "路径表单2",
+      "locator": "表2 行4（表头: 日期 | 住院第3～4天 | 住院第5～7天）",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "主要 护理 工作 | □ 观察患者病情变化 □ 观察患者肠道准备情况 □ 做好结肠镜检查前的宣教 □ 告知患者清洁肠道的重要性 □ 营养治疗护理 | □ 观察患者病情变化 □ 观察患者结肠镜检查后症状、粪便次数、便量和性状 □ 注意监测结肠镜检查后的生命体征 □ 营养治疗护理"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "主要 护理 工作 | □ 观察患者病情变化 □ 观察患者肠道准备情况 □ 做好结肠镜检查前的宣教 □ 告知患者清洁肠道的重要性 □ 营养治疗护理 | □ 观察患者病情变化 □ 观察患者结肠镜检查后症状、粪便次数、便量和性状 □ 注意监测结肠镜检查后的生命体征 □ 营养治疗护理",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:6680214a44ce8f5f"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-CFD7BC65-S090",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-CFD7BC65",
+      "title": "溃疡性结肠炎中度",
+      "version": "2019",
+      "section": "路径表单2",
+      "locator": "表2 行5（表头: 日期 | 住院第3～4天 | 住院第5～7天）",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "病情 变异 记录 | □无  □有，原因： 1. 2. | □无  □有，原因： 1. 2."
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "病情 变异 记录 | □无  □有，原因： 1. 2. | □无  □有，原因： 1. 2.",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:049e972035debc49"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-CFD7BC65-S091",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-CFD7BC65",
+      "title": "溃疡性结肠炎中度",
+      "version": "2019",
+      "section": "路径表单2",
+      "locator": "表2 行6（表头: 日期 | 住院第3～4天 | 住院第5～7天）",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "护士 签名 |  | "
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "护士 签名 |  | ",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:ba2f2c2b33aeb858"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-CFD7BC65-S092",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-CFD7BC65",
+      "title": "溃疡性结肠炎中度",
+      "version": "2019",
+      "section": "路径表单2",
+      "locator": "表2 行7（表头: 日期 | 住院第3～4天 | 住院第5～7天）",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "医师 签名 |  | "
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "医师 签名 |  | ",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:090375de01b650b7"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-CFD7BC65-S093",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-CFD7BC65",
+      "title": "溃疡性结肠炎中度",
+      "version": "2019",
+      "section": "路径表单3",
+      "locator": "表3 行2（表头: 日期 | 住院第8～9天 | 住院第10～16天）",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "主 要 诊 疗 工 作 | □ 上级医师查房 □ 观察体温、粪便次数、量、性状、饮食情况 □ 根据临床、实验室检查结果、结肠镜结果和既往资料，进行鉴别诊断和确定诊断 □ 根据其他检查结果判断是否合并其他疾病 □ 注意观察药物治疗的不良反应，并对症处理  完成病程记录  完成营养筛查复查与评估 | □ 上级医师查房 □ 观察体温、粪便次数、量、性状、饮食情况 □ 根据临床、实验室检查结果判断治疗效果 □ 注意观察药物治疗的不良反应，并对症处理 □ 完成病程记录"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "主 要 诊 疗 工 作 | □ 上级医师查房 □ 观察体温、粪便次数、量、性状、饮食情况 □ 根据临床、实验室检查结果、结肠镜结果和既往资料，进行鉴别诊断和确定诊断 □ 根据其他检查结果判断是否合并其他疾病 □ 注意观察药物治疗的不良反应，并对症处理  完成病程记录  完成营养筛查复查与评估 | □ 上级医师查房 □ 观察体温、粪便次数、量、性状、饮食情况 □ 根据临床、实验室检查结果判断治疗效果 □ 注意观察药物治疗的不良反应，并对症处理 □ 完成病程记录",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:84b387960c4294ff"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-CFD7BC65-S094",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-CFD7BC65",
+      "title": "溃疡性结肠炎中度",
+      "version": "2019",
+      "section": "路径表单3",
+      "locator": "表3 行3（表头: 日期 | 住院第8～9天 | 住院第10～16天）",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "重 点 医 嘱 | 长期医嘱（结肠镜检查后酌情调整治疗） □直肠型 1.氨基水杨酸栓剂或灌肠剂，或糖皮质激素灌肠剂 2.氨基水杨酸口服制剂 □左半结肠型、广泛型 1.氨基水杨酸口服制剂 2.糖皮质激素口服制剂 3.直肠、乙状结肠病变突出者予氨基水杨酸栓剂或灌肠剂局部治疗，用法同上□ 抗菌药物治疗 □ 肠道益生菌制剂 □ 合并缺铁性贫血患者补充铁剂 □ 营养治疗药物 □ 其他医嘱 临时医嘱 □ 复查血常规、尿常规 □ 复查粪便常规＋隐血 □ 对症支持 □ 其他医嘱 | 长期医嘱 □直肠型 1.氨基水杨酸栓剂或灌肠剂，或糖皮质激素灌肠剂 2.氨基水杨酸口服制剂 □左半结肠型、广泛型 1.氨基水杨酸口服制剂 2.糖皮质激素口服制剂 3.直肠、乙状结肠病变突出者予氨基水杨酸栓剂或灌肠剂局部治疗，用法同上□ 停用抗菌药物治疗 □ 肠道益生菌制剂 □ 合并缺铁性贫血患者补充铁剂 □ 其他医嘱：泼尼松治疗患者予补充钙剂、维生素D等 □ 营养治疗药物 临时医嘱 □ 复查血常规、肝肾功能、ESR、CRP □ 复查粪便常规＋隐血 □ 对症支持 □ 其他医嘱 英夫利西单克隆抗体 5mg/kg，IV，激素或上述免疫抑制剂治疗无效或激素依赖或不能耐受上述药物治疗"
+    },
+    "entities": [
+      {
+        "mention": "血常规",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "尿常规",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "肾功能",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      }
+    ],
+    "relations": [
+      {
+        "head": "溃疡性结肠炎中度",
+        "pred": "需检查",
+        "tail": "检查项目集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "重 点 医 嘱 | 长期医嘱（结肠镜检查后酌情调整治疗） □直肠型 1.氨基水杨酸栓剂或灌肠剂，或糖皮质激素灌肠剂 2.氨基水杨酸口服制剂 □左半结肠型、广泛型 1.氨基水杨酸口服制剂 2.糖皮质激素口服制剂 3.直肠、乙状结肠病变突出者予氨基水杨酸栓剂或灌肠剂局部治疗，用法同上□ 抗菌药物治疗 □ 肠道益生菌制剂 □ 合并缺铁性贫血患者补充铁剂 □ 营养治疗药物 □ 其他医嘱 临时医嘱 □ 复查血常规、尿常规 □ 复查粪便常规＋隐血 □ 对症支持 □ 其他医嘱 | 长期医嘱 □直肠型 1.氨基水杨酸栓剂或灌肠剂，或糖皮质激素灌肠剂 2.氨基水杨酸口服制剂 □左半结肠型、广泛型 1.氨基水杨酸",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:b4dda7414e280c84"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.76,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-CFD7BC65-S095",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-CFD7BC65",
+      "title": "溃疡性结肠炎中度",
+      "version": "2019",
+      "section": "路径表单3",
+      "locator": "表3 行4（表头: 日期 | 住院第8～9天 | 住院第10～16天）",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "主要 护理 工作 | □ 观察患者病情变化 □ 向患者讲解有关口服用药的注意事项 □ 营养治疗护理 | □ 观察患者病情变化 □ 向患者讲解有关口服用药的注意事项 □ 营养治疗护理"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "主要 护理 工作 | □ 观察患者病情变化 □ 向患者讲解有关口服用药的注意事项 □ 营养治疗护理 | □ 观察患者病情变化 □ 向患者讲解有关口服用药的注意事项 □ 营养治疗护理",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:3f86318bb4ecaeb4"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-CFD7BC65-S096",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-CFD7BC65",
+      "title": "溃疡性结肠炎中度",
+      "version": "2019",
+      "section": "路径表单3",
+      "locator": "表3 行5（表头: 日期 | 住院第8～9天 | 住院第10～16天）",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "病情 变异 记录 | □无  □有，原因： 1. 2. | □无  □有，原因： 1. 2."
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "病情 变异 记录 | □无  □有，原因： 1. 2. | □无  □有，原因： 1. 2.",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:049e972035debc49"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-CFD7BC65-S097",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-CFD7BC65",
+      "title": "溃疡性结肠炎中度",
+      "version": "2019",
+      "section": "路径表单3",
+      "locator": "表3 行6（表头: 日期 | 住院第8～9天 | 住院第10～16天）",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "护士 签名 |  | "
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "护士 签名 |  | ",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:ba2f2c2b33aeb858"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-CFD7BC65-S098",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-CFD7BC65",
+      "title": "溃疡性结肠炎中度",
+      "version": "2019",
+      "section": "路径表单3",
+      "locator": "表3 行7（表头: 日期 | 住院第8～9天 | 住院第10～16天）",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "医师 签名 |  | "
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "医师 签名 |  | ",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:090375de01b650b7"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-CFD7BC65-S099",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-CFD7BC65",
+      "title": "溃疡性结肠炎中度",
+      "version": "2019",
+      "section": "路径表单4",
+      "locator": "表4 行2（表头: 日期 | 住院第17～18天 （出院日））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "主 要 诊 疗 工 作 | □ 上级医师查房，进行评估，确定有无并发症情况，明确是否出院  完成出院记录、病案首页、出院证明书等  完成营养筛查与评估 □ 向患者交代出院后的注意事项，如饮食、药物用量与用法、返院复诊的时间、地点，发生紧急情况时的处理等"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "主 要 诊 疗 工 作 | □ 上级医师查房，进行评估，确定有无并发症情况，明确是否出院  完成出院记录、病案首页、出院证明书等  完成营养筛查与评估 □ 向患者交代出院后的注意事项，如饮食、药物用量与用法、返院复诊的时间、地点，发生紧急情况时的处理等",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:f6f2d6286b080093"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-CFD7BC65-S100",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-CFD7BC65",
+      "title": "溃疡性结肠炎中度",
+      "version": "2019",
+      "section": "路径表单4",
+      "locator": "表4 行3（表头: 日期 | 住院第17～18天 （出院日））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "重 点 医 嘱 | 出院医嘱 □ 出院带药 □ 定期门诊随访 □ 监测血常规、粪便常规＋隐血、肝肾功能、尿常规"
+    },
+    "entities": [
+      {
+        "mention": "血常规",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "尿常规",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "肾功能",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      }
+    ],
+    "relations": [
+      {
+        "head": "溃疡性结肠炎中度",
+        "pred": "需检查",
+        "tail": "检查项目集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "重 点 医 嘱 | 出院医嘱 □ 出院带药 □ 定期门诊随访 □ 监测血常规、粪便常规＋隐血、肝肾功能、尿常规",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:b44f41ec881724bf"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.76,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-CFD7BC65-S101",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-CFD7BC65",
+      "title": "溃疡性结肠炎中度",
+      "version": "2019",
+      "section": "路径表单4",
+      "locator": "表4 行4（表头: 日期 | 住院第17～18天 （出院日））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "主要护理 工作 | □ 指导患者办理出院手续 □ 做好出院后的用药及生活指导 □ 营养、防护等健康宣教"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "主要护理 工作 | □ 指导患者办理出院手续 □ 做好出院后的用药及生活指导 □ 营养、防护等健康宣教",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:2c41e589f633cb4e"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-CFD7BC65-S102",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-CFD7BC65",
+      "title": "溃疡性结肠炎中度",
+      "version": "2019",
+      "section": "路径表单4",
+      "locator": "表4 行5（表头: 日期 | 住院第17～18天 （出院日））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "病情 变异 记录 | □无  □有，原因： 1. 2."
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "病情 变异 记录 | □无  □有，原因： 1. 2.",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:d9364666ea9f83d1"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-CFD7BC65-S103",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-CFD7BC65",
+      "title": "溃疡性结肠炎中度",
+      "version": "2019",
+      "section": "路径表单4",
+      "locator": "表4 行6（表头: 日期 | 住院第17～18天 （出院日））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "护士 签名 | "
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "护士 签名 | ",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:35463db73e53b10e"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-CFD7BC65-S104",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-CFD7BC65",
+      "title": "溃疡性结肠炎中度",
+      "version": "2019",
+      "section": "路径表单4",
+      "locator": "表4 行7（表头: 日期 | 住院第17～18天 （出院日））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "医师 签名 | "
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "医师 签名 | ",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:be1ddd01da0d7cef"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  }
+]

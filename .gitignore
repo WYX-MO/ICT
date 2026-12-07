@@ -10,3 +10,6 @@ agent.md
 .env
 .env.*
 *.local.md
+
+# 本地数据库备份（重建 v0.4 前的 v0.3 基线快照，不入库）
+*.db.bak

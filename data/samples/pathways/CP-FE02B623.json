@@ -1,0 +1,2174 @@
+[
+  {
+    "asset_id": "CP-FE02B623-S001",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-FE02B623",
+      "title": "良性前列腺增生经尿道前列腺等离子电切术",
+      "version": "2019",
+      "section": "文档开头",
+      "locator": "段落1",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "良性前列腺增生经尿道前列腺等离子"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "良性前列腺增生经尿道前列腺等离子",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:32d22795a3ef0452"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-FE02B623-S002",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-FE02B623",
+      "title": "良性前列腺增生经尿道前列腺等离子电切术",
+      "version": "2019",
+      "section": "文档开头",
+      "locator": "段落2",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "电切术临床路径"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "电切术临床路径",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:ae4dcc9a444cf371"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-FE02B623-S003",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-FE02B623",
+      "title": "良性前列腺增生经尿道前列腺等离子电切术",
+      "version": "2019",
+      "section": "文档开头",
+      "locator": "段落3",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（2019年版）"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（2019年版）",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:cfef7e8e7ea5a19b"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-FE02B623-S004",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-FE02B623",
+      "title": "良性前列腺增生经尿道前列腺等离子电切术",
+      "version": "2019",
+      "section": "一、良性前列腺增生经尿道前列腺等离子电切术临床路径标准住院流程",
+      "locator": "段落5",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "一、良性前列腺增生经尿道前列腺等离子电切术临床路径标准住院流程"
+    },
+    "entities": [
+      {
+        "mention": "良性前列腺增生经尿道前列腺等离子电切术",
+        "type": "Disease",
+        "std_id": null,
+        "role": "第一诊断",
+        "conf": 0.95
+      }
+    ],
+    "relations": [],
+    "provenance": {
+      "quote": "一、良性前列腺增生经尿道前列腺等离子电切术临床路径标准住院流程",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:6d8a646805e47232"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-FE02B623-S005",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-FE02B623",
+      "title": "良性前列腺增生经尿道前列腺等离子电切术",
+      "version": "2019",
+      "section": "（一）适用对象",
+      "locator": "段落6",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（一）适用对象"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（一）适用对象",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:1fa4c1576625704d"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-FE02B623-S006",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-FE02B623",
+      "title": "良性前列腺增生经尿道前列腺等离子电切术",
+      "version": "2019",
+      "section": "（一）适用对象",
+      "locator": "段落7",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "第一诊断为良性前列腺增生（ICD-10：N40）。"
+    },
+    "entities": [
+      {
+        "mention": "N40",
+        "type": "Code",
+        "std_id": "ICD-10:N40",
+        "role": "标准编码",
+        "conf": 0.99
+      }
+    ],
+    "relations": [
+      {
+        "head": "良性前列腺增生经尿道前列腺等离子电切术",
+        "pred": "对应标准编码",
+        "tail": "ICD-10:N40",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "第一诊断为良性前列腺增生（ICD-10：N40）。",
+      "page": null,
+      "standard_ref": [
+        "ICD-10:N40"
+      ],
+      "source_hash": "sha256:e8b5a18e02a42014"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.77,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-FE02B623-S007",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-FE02B623",
+      "title": "良性前列腺增生经尿道前列腺等离子电切术",
+      "version": "2019",
+      "section": "（一）适用对象",
+      "locator": "段落8",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "行经尿道前列腺等离子电切术（TUPKP）（ICD-10：60.201）。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "行经尿道前列腺等离子电切术（TUPKP）（ICD-10：60.201）。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:fa1ff49d49d059d9"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-FE02B623-S008",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-FE02B623",
+      "title": "良性前列腺增生经尿道前列腺等离子电切术",
+      "version": "2019",
+      "section": "（二）诊断依据",
+      "locator": "段落9",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（二）诊断依据"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（二）诊断依据",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:db8c88524d1ecbff"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-FE02B623-S009",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-FE02B623",
+      "title": "良性前列腺增生经尿道前列腺等离子电切术",
+      "version": "2019",
+      "section": "（二）诊断依据",
+      "locator": "段落10",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "根据《中国泌尿外科疾病诊断治疗指南》（中华医学会泌尿外科学分会编著，人民卫生出版社，2014年）。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "根据《中国泌尿外科疾病诊断治疗指南》（中华医学会泌尿外科学分会编著，人民卫生出版社，2014年）。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:e504c9271f47d4d0"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-FE02B623-S010",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-FE02B623",
+      "title": "良性前列腺增生经尿道前列腺等离子电切术",
+      "version": "2019",
+      "section": "1.病史：IPSS、QOL评分。",
+      "locator": "段落11",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "1.病史：IPSS、QOL评分。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "1.病史：IPSS、QOL评分。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:54112a2b04213a4d"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-FE02B623-S011",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-FE02B623",
+      "title": "良性前列腺增生经尿道前列腺等离子电切术",
+      "version": "2019",
+      "section": "2.体格检查。",
+      "locator": "段落12",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "2.体格检查。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "2.体格检查。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:94565e6dad0d9124"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-FE02B623-S012",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-FE02B623",
+      "title": "良性前列腺增生经尿道前列腺等离子电切术",
+      "version": "2019",
+      "section": "3.实验室检查及影像学检查。",
+      "locator": "段落13",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "3.实验室检查及影像学检查。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "3.实验室检查及影像学检查。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:ffc96a851bdda0b0"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-FE02B623-S013",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-FE02B623",
+      "title": "良性前列腺增生经尿道前列腺等离子电切术",
+      "version": "2019",
+      "section": "（三）选择治疗方案的依据",
+      "locator": "段落14",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（三）选择治疗方案的依据"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（三）选择治疗方案的依据",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:e037e4a77018a0a2"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-FE02B623-S014",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-FE02B623",
+      "title": "良性前列腺增生经尿道前列腺等离子电切术",
+      "version": "2019",
+      "section": "（三）选择治疗方案的依据",
+      "locator": "段落15",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "根据《中国泌尿外科疾病诊断治疗指南》（中华医学会泌尿外科学分会编著，人民卫生出版社，2014年）。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "根据《中国泌尿外科疾病诊断治疗指南》（中华医学会泌尿外科学分会编著，人民卫生出版社，2014年）。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:e504c9271f47d4d0"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-FE02B623-S015",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-FE02B623",
+      "title": "良性前列腺增生经尿道前列腺等离子电切术",
+      "version": "2019",
+      "section": "1.适合经尿道前列腺等离子电切术（TUPKP）。",
+      "locator": "段落16",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "1.适合经尿道前列腺等离子电切术（TUPKP）。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "1.适合经尿道前列腺等离子电切术（TUPKP）。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:0bbff36f75d264bc"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-FE02B623-S016",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-FE02B623",
+      "title": "良性前列腺增生经尿道前列腺等离子电切术",
+      "version": "2019",
+      "section": "1.适合经尿道前列腺等离子电切术（TUPKP）。",
+      "locator": "段落17",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（1）具有中-重度下尿路症状（LUTS）并已明显影响生活质量的BPH患者可选择TUPKP，尤其是药物治疗效果不佳或拒绝接受药物治疗的患者。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（1）具有中-重度下尿路症状（LUTS）并已明显影响生活质量的BPH患者可选择TUPKP，尤其是药物治疗效果不佳或拒绝接受药物治疗的患者。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:1f7819ba72a9a15c"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-FE02B623-S017",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-FE02B623",
+      "title": "良性前列腺增生经尿道前列腺等离子电切术",
+      "version": "2019",
+      "section": "1.适合经尿道前列腺等离子电切术（TUPKP）。",
+      "locator": "段落18",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（2）出现下列并发症的BPH患者：①反复尿潴留（至少在一次拔尿管后不能排尿或两次尿潴留）；②反复血尿，药物治疗无效；③反复泌尿系感染；④膀胱结石；⑤继发性上尿路积水（伴或不伴肾功能损害）。"
+    },
+    "entities": [
+      {
+        "mention": "肾功能",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      }
+    ],
+    "relations": [
+      {
+        "head": "良性前列腺增生经尿道前列腺等离子电切术",
+        "pred": "需检查",
+        "tail": "检查项目集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "（2）出现下列并发症的BPH患者：①反复尿潴留（至少在一次拔尿管后不能排尿或两次尿潴留）；②反复血尿，药物治疗无效；③反复泌尿系感染；④膀胱结石；⑤继发性上尿路积水（伴或不伴肾功能损害）。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:5bff755fa0773c93"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-FE02B623-S018",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-FE02B623",
+      "title": "良性前列腺增生经尿道前列腺等离子电切术",
+      "version": "2019",
+      "section": "1.适合经尿道前列腺等离子电切术（TUPKP）。",
+      "locator": "段落19",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（3）BPH患者合并腹股沟疝、严重的痔疮或脱肛，临床判断不解除下尿路梗阻难以达到治疗效果者。伴有反复性尿路感染或渐进的膀胱功能障碍的膀胱憩室患者。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（3）BPH患者合并腹股沟疝、严重的痔疮或脱肛，临床判断不解除下尿路梗阻难以达到治疗效果者。伴有反复性尿路感染或渐进的膀胱功能障碍的膀胱憩室患者。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:64f3fc5db37dc85e"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-FE02B623-S019",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-FE02B623",
+      "title": "良性前列腺增生经尿道前列腺等离子电切术",
+      "version": "2019",
+      "section": "1.适合经尿道前列腺等离子电切术（TUPKP）。",
+      "locator": "段落20",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（4）残余尿明显增多以致充溢性尿失禁的BPH患者应当考虑手术或微创治疗。"
+    },
+    "entities": [
+      {
+        "mention": "手术",
+        "type": "Operation",
+        "std_id": null,
+        "role": "治疗操作",
+        "conf": 0.8
+      }
+    ],
+    "relations": [
+      {
+        "head": "良性前列腺增生经尿道前列腺等离子电切术",
+        "pred": "推荐治疗",
+        "tail": "治疗/用药集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "（4）残余尿明显增多以致充溢性尿失禁的BPH患者应当考虑手术或微创治疗。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:04e2549888a1b939"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-FE02B623-S020",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-FE02B623",
+      "title": "良性前列腺增生经尿道前列腺等离子电切术",
+      "version": "2019",
+      "section": "2.能够耐受手术。",
+      "locator": "段落21",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "2.能够耐受手术。"
+    },
+    "entities": [
+      {
+        "mention": "手术",
+        "type": "Operation",
+        "std_id": null,
+        "role": "治疗操作",
+        "conf": 0.8
+      }
+    ],
+    "relations": [
+      {
+        "head": "良性前列腺增生经尿道前列腺等离子电切术",
+        "pred": "推荐治疗",
+        "tail": "治疗/用药集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "2.能够耐受手术。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:65344617544c9ae5"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-FE02B623-S021",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-FE02B623",
+      "title": "良性前列腺增生经尿道前列腺等离子电切术",
+      "version": "2019",
+      "section": "（四）标准住院日为≤8天",
+      "locator": "段落22",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（四）标准住院日为≤8天"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（四）标准住院日为≤8天",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:57d35e15aa0a70ca"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-FE02B623-S022",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-FE02B623",
+      "title": "良性前列腺增生经尿道前列腺等离子电切术",
+      "version": "2019",
+      "section": "（五）进入路径标准",
+      "locator": "段落23",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（五）进入路径标准"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（五）进入路径标准",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:41b9c9c005d257f9"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-FE02B623-S023",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-FE02B623",
+      "title": "良性前列腺增生经尿道前列腺等离子电切术",
+      "version": "2019",
+      "section": "（五）进入路径标准",
+      "locator": "段落24",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "1.门诊完成前列腺超声，膀胱残余尿，尿流率，尿流动力学检查（如适用），IPSS分，QOL评分及前列腺特异性抗原（PSA）检查。完成术前适应证和禁忌证评估。"
+    },
+    "entities": [
+      {
+        "mention": "超声",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      }
+    ],
+    "relations": [
+      {
+        "head": "良性前列腺增生经尿道前列腺等离子电切术",
+        "pred": "需检查",
+        "tail": "检查项目集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "1.门诊完成前列腺超声，膀胱残余尿，尿流率，尿流动力学检查（如适用），IPSS分，QOL评分及前列腺特异性抗原（PSA）检查。完成术前适应证和禁忌证评估。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:251a46613a08dc4f"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-FE02B623-S024",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-FE02B623",
+      "title": "良性前列腺增生经尿道前列腺等离子电切术",
+      "version": "2019",
+      "section": "2.第一诊断必须符合ICD-10：N40良性前列腺增生疾病编码。",
+      "locator": "段落25",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "2.第一诊断必须符合ICD-10：N40良性前列腺增生疾病编码。"
+    },
+    "entities": [
+      {
+        "mention": "N40",
+        "type": "Code",
+        "std_id": "ICD-10:N40",
+        "role": "标准编码",
+        "conf": 0.99
+      }
+    ],
+    "relations": [
+      {
+        "head": "良性前列腺增生经尿道前列腺等离子电切术",
+        "pred": "对应标准编码",
+        "tail": "ICD-10:N40",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "2.第一诊断必须符合ICD-10：N40良性前列腺增生疾病编码。",
+      "page": null,
+      "standard_ref": [
+        "ICD-10:N40"
+      ],
+      "source_hash": "sha256:f1e919712be8098b"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.77,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-FE02B623-S025",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-FE02B623",
+      "title": "良性前列腺增生经尿道前列腺等离子电切术",
+      "version": "2019",
+      "section": "3.当患者同时具有其他疾病诊断，但在住院期间不需要特殊处理也不影响第一诊断的临床路径流程实施时，可以进入路径。",
+      "locator": "段落26",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "3.当患者同时具有其他疾病诊断，但在住院期间不需要特殊处理也不影响第一诊断的临床路径流程实施时，可以进入路径。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "3.当患者同时具有其他疾病诊断，但在住院期间不需要特殊处理也不影响第一诊断的临床路径流程实施时，可以进入路径。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:16ba02f8a16ace18"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-FE02B623-S026",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-FE02B623",
+      "title": "良性前列腺增生经尿道前列腺等离子电切术",
+      "version": "2019",
+      "section": "（六）术前准备（术前评估）≤2天",
+      "locator": "段落27",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（六）术前准备（术前评估）≤2天"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（六）术前准备（术前评估）≤2天",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:e6320cb777c3f3b5"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-FE02B623-S027",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-FE02B623",
+      "title": "良性前列腺增生经尿道前列腺等离子电切术",
+      "version": "2019",
+      "section": "（六）术前准备（术前评估）≤2天",
+      "locator": "段落28",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "必需的检查项目："
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "必需的检查项目：",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:274662e630a94151"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-FE02B623-S028",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-FE02B623",
+      "title": "良性前列腺增生经尿道前列腺等离子电切术",
+      "version": "2019",
+      "section": "1.血常规、尿常规；",
+      "locator": "段落29",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "1.血常规、尿常规；"
+    },
+    "entities": [
+      {
+        "mention": "血常规",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "尿常规",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      }
+    ],
+    "relations": [
+      {
+        "head": "良性前列腺增生经尿道前列腺等离子电切术",
+        "pred": "需检查",
+        "tail": "检查项目集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "1.血常规、尿常规；",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:f00dffcac70ed241"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.74,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-FE02B623-S029",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-FE02B623",
+      "title": "良性前列腺增生经尿道前列腺等离子电切术",
+      "version": "2019",
+      "section": "2.电解质、肝肾功能、血型、凝血功能；",
+      "locator": "段落30",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "2.电解质、肝肾功能、血型、凝血功能；"
+    },
+    "entities": [
+      {
+        "mention": "肾功能",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "凝血功能",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      }
+    ],
+    "relations": [
+      {
+        "head": "良性前列腺增生经尿道前列腺等离子电切术",
+        "pred": "需检查",
+        "tail": "检查项目集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "2.电解质、肝肾功能、血型、凝血功能；",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:b990ec6888da683f"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.74,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-FE02B623-S030",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-FE02B623",
+      "title": "良性前列腺增生经尿道前列腺等离子电切术",
+      "version": "2019",
+      "section": "3.感染性疾病筛查（乙型肝炎、丙型肝炎、艾滋病、梅毒等）；",
+      "locator": "段落31",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "3.感染性疾病筛查（乙型肝炎、丙型肝炎、艾滋病、梅毒等）；"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "3.感染性疾病筛查（乙型肝炎、丙型肝炎、艾滋病、梅毒等）；",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:6e08386b5876a610"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-FE02B623-S031",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-FE02B623",
+      "title": "良性前列腺增生经尿道前列腺等离子电切术",
+      "version": "2019",
+      "section": "4.X线胸片、心电图。",
+      "locator": "段落32",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "4.X线胸片、心电图。"
+    },
+    "entities": [
+      {
+        "mention": "心电图",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "胸片",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "线胸",
+        "type": "Drug",
+        "std_id": null,
+        "role": "用药",
+        "conf": 0.75
+      }
+    ],
+    "relations": [
+      {
+        "head": "良性前列腺增生经尿道前列腺等离子电切术",
+        "pred": "需检查",
+        "tail": "检查项目集合",
+        "evidence_based": true
+      },
+      {
+        "head": "良性前列腺增生经尿道前列腺等离子电切术",
+        "pred": "推荐治疗",
+        "tail": "治疗/用药集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "4.X线胸片、心电图。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:58aaf1e217a4fabf"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.76,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-FE02B623-S032",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-FE02B623",
+      "title": "良性前列腺增生经尿道前列腺等离子电切术",
+      "version": "2019",
+      "section": "（七）预防性抗菌药物选择与使用时机",
+      "locator": "段落33",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（七）预防性抗菌药物选择与使用时机"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（七）预防性抗菌药物选择与使用时机",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:c7d260db347bd3c3"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-FE02B623-S033",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-FE02B623",
+      "title": "良性前列腺增生经尿道前列腺等离子电切术",
+      "version": "2019",
+      "section": "（七）预防性抗菌药物选择与使用时机",
+      "locator": "段落34",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "按照《抗菌药物临床应用指导原则》（国卫办医发〔2015〕43号）执行，并结合患者的病情决定抗菌药物的选择与使用时间。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "按照《抗菌药物临床应用指导原则》（国卫办医发〔2015〕43号）执行，并结合患者的病情决定抗菌药物的选择与使用时间。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:8fd05b6d53beb418"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-FE02B623-S034",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-FE02B623",
+      "title": "良性前列腺增生经尿道前列腺等离子电切术",
+      "version": "2019",
+      "section": "（八）手术日为入院第≤3天",
+      "locator": "段落35",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（八）手术日为入院第≤3天"
+    },
+    "entities": [
+      {
+        "mention": "手术",
+        "type": "Operation",
+        "std_id": null,
+        "role": "治疗操作",
+        "conf": 0.8
+      }
+    ],
+    "relations": [
+      {
+        "head": "良性前列腺增生经尿道前列腺等离子电切术",
+        "pred": "推荐治疗",
+        "tail": "治疗/用药集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "（八）手术日为入院第≤3天",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:a9bbb219891be420"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-FE02B623-S035",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-FE02B623",
+      "title": "良性前列腺增生经尿道前列腺等离子电切术",
+      "version": "2019",
+      "section": "1.麻醉方式：脊椎麻醉、硬膜外麻醉或全身麻醉。",
+      "locator": "段落36",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "1.麻醉方式：脊椎麻醉、硬膜外麻醉或全身麻醉。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "1.麻醉方式：脊椎麻醉、硬膜外麻醉或全身麻醉。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:c0d7721e03d1a85b"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-FE02B623-S036",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-FE02B623",
+      "title": "良性前列腺增生经尿道前列腺等离子电切术",
+      "version": "2019",
+      "section": "2.手术方式：经尿道前列腺等离子电切术（TUPKP）。",
+      "locator": "段落37",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "2.手术方式：经尿道前列腺等离子电切术（TUPKP）。"
+    },
+    "entities": [
+      {
+        "mention": "手术",
+        "type": "Operation",
+        "std_id": null,
+        "role": "治疗操作",
+        "conf": 0.8
+      }
+    ],
+    "relations": [
+      {
+        "head": "良性前列腺增生经尿道前列腺等离子电切术",
+        "pred": "推荐治疗",
+        "tail": "治疗/用药集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "2.手术方式：经尿道前列腺等离子电切术（TUPKP）。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:3ca763e17052d85a"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-FE02B623-S037",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-FE02B623",
+      "title": "良性前列腺增生经尿道前列腺等离子电切术",
+      "version": "2019",
+      "section": "3.术中用药：麻醉用药，必要时用抗菌药物。",
+      "locator": "段落38",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "3.术中用药：麻醉用药，必要时用抗菌药物。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "3.术中用药：麻醉用药，必要时用抗菌药物。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:b0f3f55d085a057d"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-FE02B623-S038",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-FE02B623",
+      "title": "良性前列腺增生经尿道前列腺等离子电切术",
+      "version": "2019",
+      "section": "4.输血：必要时。",
+      "locator": "段落39",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "4.输血：必要时。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "4.输血：必要时。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:203813bcb048fa0c"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-FE02B623-S039",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-FE02B623",
+      "title": "良性前列腺增生经尿道前列腺等离子电切术",
+      "version": "2019",
+      "section": "（九）术后住院恢复≤5天",
+      "locator": "段落40",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（九）术后住院恢复≤5天"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（九）术后住院恢复≤5天",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:3215c7d5226740f4"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-FE02B623-S040",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-FE02B623",
+      "title": "良性前列腺增生经尿道前列腺等离子电切术",
+      "version": "2019",
+      "section": "1.必须复查的检查项目：血常规、尿常规；根据患者病情变化可选择相应的检查项目。",
+      "locator": "段落41",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "1.必须复查的检查项目：血常规、尿常规；根据患者病情变化可选择相应的检查项目。"
+    },
+    "entities": [
+      {
+        "mention": "血常规",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "尿常规",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      }
+    ],
+    "relations": [
+      {
+        "head": "良性前列腺增生经尿道前列腺等离子电切术",
+        "pred": "需检查",
+        "tail": "检查项目集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "1.必须复查的检查项目：血常规、尿常规；根据患者病情变化可选择相应的检查项目。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:1ea5368533486170"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.74,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-FE02B623-S041",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-FE02B623",
+      "title": "良性前列腺增生经尿道前列腺等离子电切术",
+      "version": "2019",
+      "section": "2.术后抗菌药物应用：按照《抗菌药物临床应用指导原则》（国卫办医发〔2015〕43号）执行。",
+      "locator": "段落42",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "2.术后抗菌药物应用：按照《抗菌药物临床应用指导原则》（国卫办医发〔2015〕43号）执行。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "2.术后抗菌药物应用：按照《抗菌药物临床应用指导原则》（国卫办医发〔2015〕43号）执行。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:58dbcdc2db5457fd"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-FE02B623-S042",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-FE02B623",
+      "title": "良性前列腺增生经尿道前列腺等离子电切术",
+      "version": "2019",
+      "section": "（十）出院标准",
+      "locator": "段落43",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（十）出院标准"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（十）出院标准",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:9b379c2a4e6cd8c8"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-FE02B623-S043",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-FE02B623",
+      "title": "良性前列腺增生经尿道前列腺等离子电切术",
+      "version": "2019",
+      "section": "1.一般情况良好。",
+      "locator": "段落44",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "1.一般情况良好。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "1.一般情况良好。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:0ed3492f6f53102d"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-FE02B623-S044",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-FE02B623",
+      "title": "良性前列腺增生经尿道前列腺等离子电切术",
+      "version": "2019",
+      "section": "2.拔除尿管后，排尿通畅。",
+      "locator": "段落45",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "2.拔除尿管后，排尿通畅。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "2.拔除尿管后，排尿通畅。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:271697c92878c374"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-FE02B623-S045",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-FE02B623",
+      "title": "良性前列腺增生经尿道前列腺等离子电切术",
+      "version": "2019",
+      "section": "3.耻骨上造瘘口无漏尿（如适用）。",
+      "locator": "段落46",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "3.耻骨上造瘘口无漏尿（如适用）。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "3.耻骨上造瘘口无漏尿（如适用）。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:ae4c026ab6a9ee18"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-FE02B623-S046",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-FE02B623",
+      "title": "良性前列腺增生经尿道前列腺等离子电切术",
+      "version": "2019",
+      "section": "（十一）变异及原因分析",
+      "locator": "段落47",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（十一）变异及原因分析"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（十一）变异及原因分析",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:1bb680a537f58388"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-FE02B623-S047",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-FE02B623",
+      "title": "良性前列腺增生经尿道前列腺等离子电切术",
+      "version": "2019",
+      "section": "1.术中、术后出现并发症，需要进一步诊治，导致住院时间延长、费用增加。",
+      "locator": "段落48",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "1.术中、术后出现并发症，需要进一步诊治，导致住院时间延长、费用增加。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "1.术中、术后出现并发症，需要进一步诊治，导致住院时间延长、费用增加。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:100b833523c1fc58"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-FE02B623-S048",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-FE02B623",
+      "title": "良性前列腺增生经尿道前列腺等离子电切术",
+      "version": "2019",
+      "section": "2.术后出现排尿功能异常，需要进一步诊治，导致住院时间延长、费用增加。",
+      "locator": "段落49",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "2.术后出现排尿功能异常，需要进一步诊治，导致住院时间延长、费用增加。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "2.术后出现排尿功能异常，需要进一步诊治，导致住院时间延长、费用增加。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:08196a4c772163a3"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-FE02B623-S049",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-FE02B623",
+      "title": "良性前列腺增生经尿道前列腺等离子电切术",
+      "version": "2019",
+      "section": "3.术后原伴随疾病控制不佳，需请相关科室会诊，进一步诊治。",
+      "locator": "段落50",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "3.术后原伴随疾病控制不佳，需请相关科室会诊，进一步诊治。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "3.术后原伴随疾病控制不佳，需请相关科室会诊，进一步诊治。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:571a6a45def8d77c"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-FE02B623-S050",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-FE02B623",
+      "title": "良性前列腺增生经尿道前列腺等离子电切术",
+      "version": "2019",
+      "section": "4.住院后出现其他内、外科疾病需进一步明确诊断，可进入其他路径。",
+      "locator": "段落51",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "4.住院后出现其他内、外科疾病需进一步明确诊断，可进入其他路径。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "4.住院后出现其他内、外科疾病需进一步明确诊断，可进入其他路径。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:5320b5e2b4188827"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-FE02B623-S051",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-FE02B623",
+      "title": "良性前列腺增生经尿道前列腺等离子电切术",
+      "version": "2019",
+      "section": "二、良性前列腺增生经尿道前列腺电切术临床路径表单",
+      "locator": "段落53",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "二、良性前列腺增生经尿道前列腺电切术临床路径表单"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "二、良性前列腺增生经尿道前列腺电切术临床路径表单",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:403da4436d8dd027"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-FE02B623-S052",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-FE02B623",
+      "title": "良性前列腺增生经尿道前列腺等离子电切术",
+      "version": "2019",
+      "section": "二、良性前列腺增生经尿道前列腺电切术临床路径表单",
+      "locator": "段落54",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "适用对象：第一诊断为良性前列腺增生（ICD-10：N40）"
+    },
+    "entities": [
+      {
+        "mention": "N40",
+        "type": "Code",
+        "std_id": "ICD-10:N40",
+        "role": "标准编码",
+        "conf": 0.99
+      }
+    ],
+    "relations": [
+      {
+        "head": "良性前列腺增生经尿道前列腺等离子电切术",
+        "pred": "对应标准编码",
+        "tail": "ICD-10:N40",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "适用对象：第一诊断为良性前列腺增生（ICD-10：N40）",
+      "page": null,
+      "standard_ref": [
+        "ICD-10:N40"
+      ],
+      "source_hash": "sha256:edb3ddab6099b646"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.77,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-FE02B623-S053",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-FE02B623",
+      "title": "良性前列腺增生经尿道前列腺等离子电切术",
+      "version": "2019",
+      "section": "二、良性前列腺增生经尿道前列腺电切术临床路径表单",
+      "locator": "段落55",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "行经尿道前列腺等离子电切术（TUPKP）（ICD-10：60.201）"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "行经尿道前列腺等离子电切术（TUPKP）（ICD-10：60.201）",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:ee945f0cfc854cc9"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-FE02B623-S054",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-FE02B623",
+      "title": "良性前列腺增生经尿道前列腺等离子电切术",
+      "version": "2019",
+      "section": "二、良性前列腺增生经尿道前列腺电切术临床路径表单",
+      "locator": "段落56",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "患者姓名：         性别：        年龄：      门诊号：         住院号："
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "患者姓名：         性别：        年龄：      门诊号：         住院号：",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:0c07bd7ac807d5a4"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-FE02B623-S055",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-FE02B623",
+      "title": "良性前列腺增生经尿道前列腺等离子电切术",
+      "version": "2019",
+      "section": "二、良性前列腺增生经尿道前列腺电切术临床路径表单",
+      "locator": "段落57",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "住院日期：     年   月   日   出院日期：     年   月   日   标准住院日：≤8天"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "住院日期：     年   月   日   出院日期：     年   月   日   标准住院日：≤8天",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:230c5e315ed7922d"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-FE02B623-S056",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-FE02B623",
+      "title": "良性前列腺增生经尿道前列腺等离子电切术",
+      "version": "2019",
+      "section": "路径表单1",
+      "locator": "表1 行2（表头: 时间 | 住院第1～2天 | 住院第3天 （手术日） | 住院第4～5天 （术后第1～2天））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "主 要 诊 疗 工 作 | 询问病史，体格检查 完成病历及上级医师查房 完成医嘱 向患者及家属交代围术期注意事项 签署手术知情同意书、输血同意书 | 术前预防用抗菌药物 手术 术后标本送病理 术后向患者及家属交代病情及注意事项 完成术后病程记录及手术记录 | 观察病情 上级医师查房 完成病程记录 瞩患者下地活动，预防下肢   静脉血栓 瞩患者多饮水 嘱患者保持排便通畅"
+    },
+    "entities": [
+      {
+        "mention": "病理",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "手术",
+        "type": "Operation",
+        "std_id": null,
+        "role": "治疗操作",
+        "conf": 0.8
+      }
+    ],
+    "relations": [
+      {
+        "head": "良性前列腺增生经尿道前列腺等离子电切术",
+        "pred": "需检查",
+        "tail": "检查项目集合",
+        "evidence_based": true
+      },
+      {
+        "head": "良性前列腺增生经尿道前列腺等离子电切术",
+        "pred": "推荐治疗",
+        "tail": "治疗/用药集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "主 要 诊 疗 工 作 | 询问病史，体格检查 完成病历及上级医师查房 完成医嘱 向患者及家属交代围术期注意事项 签署手术知情同意书、输血同意书 | 术前预防用抗菌药物 手术 术后标本送病理 术后向患者及家属交代病情及注意事项 完成术后病程记录及手术记录 | 观察病情 上级医师查房 完成病程记录 瞩患者下地活动，预防下肢   静脉血栓 瞩患者多饮水 嘱患者保持排便通畅",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:bc7e73a520a1b87f"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.74,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-FE02B623-S057",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-FE02B623",
+      "title": "良性前列腺增生经尿道前列腺等离子电切术",
+      "version": "2019",
+      "section": "路径表单1",
+      "locator": "表1 行3（表头: 时间 | 住院第1～2天 | 住院第3天 （手术日） | 住院第4～5天 （术后第1～2天））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "重 点 医 嘱 | 长期医嘱： 泌尿外科疾病护理常规 三级护理 饮食基础用药（糖尿病、心脑血管疾病等） 临时医嘱： 血常规、尿常规 肝肾功能、电解质、血型 感染性疾病筛查、凝血功能 X线胸片，心电图 手术医嘱 常规备血400ml 准备术中预防用抗菌药物 备术中使用三腔尿管 | 长期医嘱： TUPKP术后护理常规 一级护理 6小时后恢复术前饮食 6小时后恢复基础用药 尿管或及造瘘管接无菌盐水冲洗 临时医嘱： 输液 血常规 抗菌药物 必要时使用抑制膀胱痉挛药 酌情使用止血药 必要时使用抑酸剂 | 长期医嘱： 二级护理 停冲洗 如有耻骨上造瘘，酌情术后第1天下午拔出 临时医嘱： 输液 抗菌药物 必要时使用抑制膀胱痉挛药 酌情使用止血药 必要时使用抑酸剂"
+    },
+    "entities": [
+      {
+        "mention": "血常规",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "尿常规",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "肾功能",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "凝血功能",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "心电图",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "胸片",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "线胸",
+        "type": "Drug",
+        "std_id": null,
+        "role": "用药",
+        "conf": 0.75
+      },
+      {
+        "mention": "手术",
+        "type": "Operation",
+        "std_id": null,
+        "role": "治疗操作",
+        "conf": 0.8
+      }
+    ],
+    "relations": [
+      {
+        "head": "良性前列腺增生经尿道前列腺等离子电切术",
+        "pred": "需检查",
+        "tail": "检查项目集合",
+        "evidence_based": true
+      },
+      {
+        "head": "良性前列腺增生经尿道前列腺等离子电切术",
+        "pred": "推荐治疗",
+        "tail": "治疗/用药集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "重 点 医 嘱 | 长期医嘱： 泌尿外科疾病护理常规 三级护理 饮食基础用药（糖尿病、心脑血管疾病等） 临时医嘱： 血常规、尿常规 肝肾功能、电解质、血型 感染性疾病筛查、凝血功能 X线胸片，心电图 手术医嘱 常规备血400ml 准备术中预防用抗菌药物 备术中使用三腔尿管 | 长期医嘱： TUPKP术后护理常规 一级护理 6小时后恢复术前饮食 6小时后恢复基础用药 尿管或及造瘘管接无菌盐水冲洗 临时医嘱： 输液 血常规 抗菌药物 必要时使用抑制膀胱痉挛药 酌情使用止血药 必要时使用抑酸剂 | 长期医嘱： 二级护理 停冲洗 如有耻骨上造瘘，酌情术后第1天下午拔出 临时医嘱： 输液 抗菌药物 必要",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:4a353b0efa809a0e"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.86,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-FE02B623-S058",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-FE02B623",
+      "title": "良性前列腺增生经尿道前列腺等离子电切术",
+      "version": "2019",
+      "section": "路径表单1",
+      "locator": "表1 行4（表头: 时间 | 住院第1～2天 | 住院第3天 （手术日） | 住院第4～5天 （术后第1～2天））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "主要护理 工作 | 入院介绍 术前相关检查指导 术前常规准备注意事项 术后所带尿管及膀胱冲洗指导 | 麻醉术后及膀胱冲洗注意事项 术后引流管注意事项 术后饮食饮水指导 术后活动指导 | 术后引流管注意事项 术后饮食饮水指导 术后活动指导 术后排尿问题（膀胱痉挛）指导"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "主要护理 工作 | 入院介绍 术前相关检查指导 术前常规准备注意事项 术后所带尿管及膀胱冲洗指导 | 麻醉术后及膀胱冲洗注意事项 术后引流管注意事项 术后饮食饮水指导 术后活动指导 | 术后引流管注意事项 术后饮食饮水指导 术后活动指导 术后排尿问题（膀胱痉挛）指导",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:23b59b1c79072c8b"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-FE02B623-S059",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-FE02B623",
+      "title": "良性前列腺增生经尿道前列腺等离子电切术",
+      "version": "2019",
+      "section": "路径表单1",
+      "locator": "表1 行5（表头: 时间 | 住院第1～2天 | 住院第3天 （手术日） | 住院第4～5天 （术后第1～2天））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "病情变异 记录 | □无  □有，原因： 1． 2． | □无  □有，原因： 1． 2． | □无  □有，原因： 1． 2．"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "病情变异 记录 | □无  □有，原因： 1． 2． | □无  □有，原因： 1． 2． | □无  □有，原因： 1． 2．",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:eaa3cb2ad134042e"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-FE02B623-S060",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-FE02B623",
+      "title": "良性前列腺增生经尿道前列腺等离子电切术",
+      "version": "2019",
+      "section": "路径表单1",
+      "locator": "表1 行6（表头: 时间 | 住院第1～2天 | 住院第3天 （手术日） | 住院第4～5天 （术后第1～2天））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "护士 签名 |  |  | "
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "护士 签名 |  |  | ",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:71444dc46c840a87"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-FE02B623-S061",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-FE02B623",
+      "title": "良性前列腺增生经尿道前列腺等离子电切术",
+      "version": "2019",
+      "section": "路径表单1",
+      "locator": "表1 行7（表头: 时间 | 住院第1～2天 | 住院第3天 （手术日） | 住院第4～5天 （术后第1～2天））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "医师 签名 |  |  | "
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "医师 签名 |  |  | ",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:0eb37740e19a1c96"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-FE02B623-S062",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-FE02B623",
+      "title": "良性前列腺增生经尿道前列腺等离子电切术",
+      "version": "2019",
+      "section": "路径表单2",
+      "locator": "表2 行2（表头: 时间 | 住院第6～7天 （术后第3～4天） | 住院第8天 （出院日））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "主 要 诊 疗 工 作 | 观察病情 观察排尿情况 完成病程记录 | 观察病情 观察排尿情况 上级医师查房 出院 向患者及家属交代出院后注意事项 完成出院病程记录 病理结果告知患者（结果未出时联系病理科）"
+    },
+    "entities": [
+      {
+        "mention": "病理",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      }
+    ],
+    "relations": [
+      {
+        "head": "良性前列腺增生经尿道前列腺等离子电切术",
+        "pred": "需检查",
+        "tail": "检查项目集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "主 要 诊 疗 工 作 | 观察病情 观察排尿情况 完成病程记录 | 观察病情 观察排尿情况 上级医师查房 出院 向患者及家属交代出院后注意事项 完成出院病程记录 病理结果告知患者（结果未出时联系病理科）",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:5b5e185c6d1db85c"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-FE02B623-S063",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-FE02B623",
+      "title": "良性前列腺增生经尿道前列腺等离子电切术",
+      "version": "2019",
+      "section": "路径表单2",
+      "locator": "表2 行3（表头: 时间 | 住院第6～7天 （术后第3～4天） | 住院第8天 （出院日））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "重 点 医 嘱 | 长期医嘱： 口服抗菌药物 必要时使用抑制膀胱痉挛药 酌情拔尿管 临时医嘱： | 出院医嘱： 今日出院 耻骨上造瘘伤口换药 出院带药：抗菌药物、抑制膀胱痉挛药（必要时）、基础药 定期复查"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "重 点 医 嘱 | 长期医嘱： 口服抗菌药物 必要时使用抑制膀胱痉挛药 酌情拔尿管 临时医嘱： | 出院医嘱： 今日出院 耻骨上造瘘伤口换药 出院带药：抗菌药物、抑制膀胱痉挛药（必要时）、基础药 定期复查",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:43152c38a1231ee0"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-FE02B623-S064",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-FE02B623",
+      "title": "良性前列腺增生经尿道前列腺等离子电切术",
+      "version": "2019",
+      "section": "路径表单2",
+      "locator": "表2 行4（表头: 时间 | 住院第6～7天 （术后第3～4天） | 住院第8天 （出院日））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "主要 护理 工作 | 拔管后排尿问题护理指导 饮食饮水指导 活动指导 | 指导患者办理出院 出院后活动饮食指导 用药指导 嘱出现发热、血尿急诊就诊 遵医嘱定期复查"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "主要 护理 工作 | 拔管后排尿问题护理指导 饮食饮水指导 活动指导 | 指导患者办理出院 出院后活动饮食指导 用药指导 嘱出现发热、血尿急诊就诊 遵医嘱定期复查",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:5a17c827f9ba5d61"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-FE02B623-S065",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-FE02B623",
+      "title": "良性前列腺增生经尿道前列腺等离子电切术",
+      "version": "2019",
+      "section": "路径表单2",
+      "locator": "表2 行5（表头: 时间 | 住院第6～7天 （术后第3～4天） | 住院第8天 （出院日））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "病情 变异 记录 | □无  □有，原因： 1． 2． | □无  □有，原因： 1． 2．"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "病情 变异 记录 | □无  □有，原因： 1． 2． | □无  □有，原因： 1． 2．",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:f75da94534fd9cf1"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-FE02B623-S066",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-FE02B623",
+      "title": "良性前列腺增生经尿道前列腺等离子电切术",
+      "version": "2019",
+      "section": "路径表单2",
+      "locator": "表2 行6（表头: 时间 | 住院第6～7天 （术后第3～4天） | 住院第8天 （出院日））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "护士 签名 |  | "
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "护士 签名 |  | ",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:ba2f2c2b33aeb858"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-FE02B623-S067",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-FE02B623",
+      "title": "良性前列腺增生经尿道前列腺等离子电切术",
+      "version": "2019",
+      "section": "路径表单2",
+      "locator": "表2 行7（表头: 时间 | 住院第6～7天 （术后第3～4天） | 住院第8天 （出院日））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "医师 签名 |  | "
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "医师 签名 |  | ",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:090375de01b650b7"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  }
+]

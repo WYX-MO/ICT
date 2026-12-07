@@ -23,20 +23,15 @@ from ontology import DEFAULT_DB, upsert_triples, get_stats, version_diff
 ROOT = Path(__file__).parent.parent
 ASSET_FILE = ROOT / "data/samples/hcc_assets.json"
 ASSET_FILES = sorted((ROOT / "data/samples").glob("assets_*.json"))
+# v0.4 扩充：224 个病种临床路径中 55 份 docx 批量解析后的资产（子目录，避免被上面 glob 匹配）
+PATHWAY_DIR = ROOT / "data/samples/pathways"
+PATHWAY_FILES = sorted(p for p in PATHWAY_DIR.glob("*.json") if p.name != "_manifest.json")
 
 
-def build_triples(asset_id_filter: str = "") -> list[dict]:
-    assets: list[dict] = []
-    for f in (ASSET_FILES or [ASSET_FILE]):
-        try:
-            assets.extend(json.loads(f.read_text(encoding="utf-8")))
-        except Exception:
-            continue
+def _triples_from_assets(assets: list[dict]) -> list[dict]:
     triples: list[dict] = []
     for a in assets:
         aid = a["asset_id"]
-        if asset_id_filter and aid != asset_id_filter:
-            continue
         entities = a.get("entities", [])
         disease = next((e["mention"] for e in entities if e["type"] == "Disease"), "")
         quote = a.get("provenance", {}).get("quote", "")[:200]
@@ -66,6 +61,30 @@ def build_triples(asset_id_filter: str = "") -> list[dict]:
                                 "head_type": "Disease", "tail_type": "Operation",
                                 "asset_id": aid, "quote": quote, "std_ref": std_refs, "conf": e.get("conf", 0.8)})
     return triples
+
+
+def _load_assets(files: list[Path]) -> list[dict]:
+    out: list[dict] = []
+    for f in files:
+        try:
+            out.extend(json.loads(f.read_text(encoding="utf-8")))
+        except Exception:
+            continue
+    return out
+
+
+def build_triples(asset_id_filter: str = "") -> list[dict]:
+    assets = _load_assets(ASSET_FILES or [ASSET_FILE])
+    triples = _triples_from_assets(assets)
+    if asset_id_filter:
+        triples = [t for t in triples if t["asset_id"] == asset_id_filter]
+    return triples
+
+
+def build_pathway_triples() -> list[dict]:
+    """v0.4 扩充：基于 55 份 docx 批量解析后的资产，构建三元组（同规则）。"""
+    assets = _load_assets(PATHWAY_FILES)
+    return _triples_from_assets(assets)
 
 
 def main() -> None:
@@ -111,6 +130,12 @@ def main() -> None:
     })
     r3 = upsert_triples(v03_snapshot, "v0.3", reviewer="auto")
     diff = version_diff("v0.1", "v0.2")
+
+    # v0.4：纳入 55 份临床路径 docx 批量扩充
+    pathway_triples = build_pathway_triples()
+    v04_snapshot = list(v03_snapshot) + pathway_triples
+    r4 = upsert_triples(v04_snapshot, "v0.4", reviewer="auto")
+    diff_v03_v04 = version_diff("v0.3", "v0.4")
     stats = get_stats()
 
     all_assets = []
@@ -119,12 +144,23 @@ def main() -> None:
             all_assets.extend(json.loads(f.read_text(encoding="utf-8")))
         except Exception:
             continue
+    pathway_assets = _load_assets(PATHWAY_FILES)
     report = {
         "source_files": [f.name for f in (ASSET_FILES or [ASSET_FILE])],
         "source_assets": len(all_assets),
         "triples_extracted": len(triples),
         "v0_1_auto": r1, "v0_2_reviewed": r2, "v0_3_cross_document": r3,
+        "v0_4_pathway_expansion": r4,
+        "pathway_corpus": {
+            "files": len(PATHWAY_FILES),
+            "assets": len(pathway_assets),
+            "triples_added_in_v04": len(pathway_triples),
+            "diff_v03_to_v04": {"added": len(diff_v03_v04["added"]),
+                                 "removed": len(diff_v03_v04["removed"])},
+        },
         "evolution_diff": {"v0.1_to_v0.2": {"added": len(diff["added"]), "removed": len(diff["removed"])},
+                           "v0.3_to_v0.4": {"added": len(diff_v03_v04["added"]),
+                                             "removed": len(diff_v03_v04["removed"])},
                            "by_predicate": stats["by_predicate"]},
         "cross_document_enabled": True,
         "graph_stats": stats,

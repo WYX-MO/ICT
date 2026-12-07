@@ -1,0 +1,2639 @@
+[
+  {
+    "asset_id": "CP-D2CD71FC-S001",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-D2CD71FC",
+      "title": "胃溃疡合并出血（药物治疗）",
+      "version": "2019",
+      "section": "文档开头",
+      "locator": "段落1",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "胃溃疡合并出血（药物治疗）临床路径"
+    },
+    "entities": [
+      {
+        "mention": "胃溃疡合并出血（药物治疗）",
+        "type": "Disease",
+        "std_id": null,
+        "role": "第一诊断",
+        "conf": 0.95
+      }
+    ],
+    "relations": [],
+    "provenance": {
+      "quote": "胃溃疡合并出血（药物治疗）临床路径",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:65f257effecd02c2"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-D2CD71FC-S002",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-D2CD71FC",
+      "title": "胃溃疡合并出血（药物治疗）",
+      "version": "2019",
+      "section": "文档开头",
+      "locator": "段落2",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（2019年版）"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（2019年版）",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:cfef7e8e7ea5a19b"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-D2CD71FC-S003",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-D2CD71FC",
+      "title": "胃溃疡合并出血（药物治疗）",
+      "version": "2019",
+      "section": "一、胃溃疡合并出血（药物治疗）临床路径标准住院流程",
+      "locator": "段落4",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "一、胃溃疡合并出血（药物治疗）临床路径标准住院流程"
+    },
+    "entities": [
+      {
+        "mention": "胃溃疡合并出血（药物治疗）",
+        "type": "Disease",
+        "std_id": null,
+        "role": "第一诊断",
+        "conf": 0.95
+      }
+    ],
+    "relations": [],
+    "provenance": {
+      "quote": "一、胃溃疡合并出血（药物治疗）临床路径标准住院流程",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:46a4abf4c55f3836"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-D2CD71FC-S004",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-D2CD71FC",
+      "title": "胃溃疡合并出血（药物治疗）",
+      "version": "2019",
+      "section": "（一）适用对象",
+      "locator": "段落5",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（一）适用对象"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（一）适用对象",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:1fa4c1576625704d"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-D2CD71FC-S005",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-D2CD71FC",
+      "title": "胃溃疡合并出血（药物治疗）",
+      "version": "2019",
+      "section": "（一）适用对象",
+      "locator": "段落6",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "第一诊断为急性胃溃疡伴出血（ICD-10：K25.000），迪厄拉富瓦溃疡（ICD-10：K25.001），慢性胃溃疡伴有出血（ICD-10：K25.400），幽门溃疡伴出血（ICD-10：K25.401）"
+    },
+    "entities": [
+      {
+        "mention": "K25.000",
+        "type": "Code",
+        "std_id": "ICD-10:K25.000",
+        "role": "标准编码",
+        "conf": 0.99
+      },
+      {
+        "mention": "K25.001",
+        "type": "Code",
+        "std_id": "ICD-10:K25.001",
+        "role": "标准编码",
+        "conf": 0.99
+      },
+      {
+        "mention": "K25.400",
+        "type": "Code",
+        "std_id": "ICD-10:K25.400",
+        "role": "标准编码",
+        "conf": 0.99
+      },
+      {
+        "mention": "K25.401",
+        "type": "Code",
+        "std_id": "ICD-10:K25.401",
+        "role": "标准编码",
+        "conf": 0.99
+      }
+    ],
+    "relations": [
+      {
+        "head": "胃溃疡合并出血（药物治疗）",
+        "pred": "对应标准编码",
+        "tail": "ICD-10:K25.000",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "第一诊断为急性胃溃疡伴出血（ICD-10：K25.000），迪厄拉富瓦溃疡（ICD-10：K25.001），慢性胃溃疡伴有出血（ICD-10：K25.400），幽门溃疡伴出血（ICD-10：K25.401）",
+      "page": null,
+      "standard_ref": [
+        "ICD-10:K25.000",
+        "ICD-10:K25.001",
+        "ICD-10:K25.400",
+        "ICD-10:K25.401"
+      ],
+      "source_hash": "sha256:fd13ac138fce3ddc"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.98,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-D2CD71FC-S006",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-D2CD71FC",
+      "title": "胃溃疡合并出血（药物治疗）",
+      "version": "2019",
+      "section": "（二）诊断依据",
+      "locator": "段落7",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（二）诊断依据"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（二）诊断依据",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:db8c88524d1ecbff"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-D2CD71FC-S007",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-D2CD71FC",
+      "title": "胃溃疡合并出血（药物治疗）",
+      "version": "2019",
+      "section": "（二）诊断依据",
+      "locator": "段落8",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "根据《亚太地区工作组关于非静脉曲张性上消化道出血的共识意见：2018年更新》（Gut,2018,67（10）：1757-1768.）;《急性非静脉曲张性上消化道出血诊治指南（2015年，南昌）》（中华消化杂志，2015,35（12）:793-798.），《消化性溃疡循证临床实践指南》（日本胃肠病学会，2015年）。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "根据《亚太地区工作组关于非静脉曲张性上消化道出血的共识意见：2018年更新》（Gut,2018,67（10）：1757-1768.）;《急性非静脉曲张性上消化道出血诊治指南（2015年，南昌）》（中华消化杂志，2015,35（12）:793-798.），《消化性溃疡循证临床实践指南》（日本胃肠病学会，2015年）。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:083af2873d526e41"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-D2CD71FC-S008",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-D2CD71FC",
+      "title": "胃溃疡合并出血（药物治疗）",
+      "version": "2019",
+      "section": "1.慢性、周期性、规律性上腹疼痛。",
+      "locator": "段落9",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "1.慢性、周期性、规律性上腹疼痛。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "1.慢性、周期性、规律性上腹疼痛。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:6020ff992c842d93"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-D2CD71FC-S009",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-D2CD71FC",
+      "title": "胃溃疡合并出血（药物治疗）",
+      "version": "2019",
+      "section": "2.有呕血和（或）黑便。",
+      "locator": "段落10",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "2.有呕血和（或）黑便。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "2.有呕血和（或）黑便。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:d9d8ffeb38737935"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-D2CD71FC-S010",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-D2CD71FC",
+      "title": "胃溃疡合并出血（药物治疗）",
+      "version": "2019",
+      "section": "3.胃镜检查确诊为胃溃疡合并出血，且仅需药物治疗者。",
+      "locator": "段落11",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "3.胃镜检查确诊为胃溃疡合并出血，且仅需药物治疗者。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "3.胃镜检查确诊为胃溃疡合并出血，且仅需药物治疗者。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:cd37af9c1950685d"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-D2CD71FC-S011",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-D2CD71FC",
+      "title": "胃溃疡合并出血（药物治疗）",
+      "version": "2019",
+      "section": "（三）治疗方案的选择",
+      "locator": "段落12",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（三）治疗方案的选择"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（三）治疗方案的选择",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:9ee35b0b6b85048b"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-D2CD71FC-S012",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-D2CD71FC",
+      "title": "胃溃疡合并出血（药物治疗）",
+      "version": "2019",
+      "section": "（三）治疗方案的选择",
+      "locator": "段落13",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "根据《实用内科学》（复旦大学上海医学院编著，人民卫生出版社，2017年，第15版），《消化性溃疡循证临床实践指南》（日本胃肠病学会编著，2015年），《第五次全国幽门螺杆菌感染处理共识报告》（中华内科杂志，2017年）。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "根据《实用内科学》（复旦大学上海医学院编著，人民卫生出版社，2017年，第15版），《消化性溃疡循证临床实践指南》（日本胃肠病学会编著，2015年），《第五次全国幽门螺杆菌感染处理共识报告》（中华内科杂志，2017年）。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:d495cd4fd991df70"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-D2CD71FC-S013",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-D2CD71FC",
+      "title": "胃溃疡合并出血（药物治疗）",
+      "version": "2019",
+      "section": "1.内科基本治疗（包括生活方式和饮食调整、避免应用诱发溃疡的药物等）。",
+      "locator": "段落14",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "1.内科基本治疗（包括生活方式和饮食调整、避免应用诱发溃疡的药物等）。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "1.内科基本治疗（包括生活方式和饮食调整、避免应用诱发溃疡的药物等）。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:bc979974a43ef0bb"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-D2CD71FC-S014",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-D2CD71FC",
+      "title": "胃溃疡合并出血（药物治疗）",
+      "version": "2019",
+      "section": "2.药物治疗：",
+      "locator": "段落15",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "2.药物治疗："
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "2.药物治疗：",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:fd8aa39157a10804"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-D2CD71FC-S015",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-D2CD71FC",
+      "title": "胃溃疡合并出血（药物治疗）",
+      "version": "2019",
+      "section": "2.药物治疗：",
+      "locator": "段落16",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（1）抑酸治疗。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（1）抑酸治疗。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:5ee7b36147994e0e"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-D2CD71FC-S016",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-D2CD71FC",
+      "title": "胃溃疡合并出血（药物治疗）",
+      "version": "2019",
+      "section": "2.药物治疗：",
+      "locator": "段落17",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "1）质子泵抑制剂(PPI)是最重要的治疗药物，有利于止血和预防出血。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "1）质子泵抑制剂(PPI)是最重要的治疗药物，有利于止血和预防出血。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:b51102149558b907"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-D2CD71FC-S017",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-D2CD71FC",
+      "title": "胃溃疡合并出血（药物治疗）",
+      "version": "2019",
+      "section": "2.药物治疗：",
+      "locator": "段落18",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "2）对于出血量不大、病情相对平稳者，在无PPI的情况下可使用H2受体拮抗剂。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "2）对于出血量不大、病情相对平稳者，在无PPI的情况下可使用H2受体拮抗剂。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:e657ce93f37f2ed5"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-D2CD71FC-S018",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-D2CD71FC",
+      "title": "胃溃疡合并出血（药物治疗）",
+      "version": "2019",
+      "section": "2.药物治疗：",
+      "locator": "段落19",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（2）营养药物治疗：包括肠内营养剂和肠外营养液。首选肠内营养剂。3.对症支持治疗：液体补充（晶体、胶体），必要时输血支持，输血指征："
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（2）营养药物治疗：包括肠内营养剂和肠外营养液。首选肠内营养剂。3.对症支持治疗：液体补充（晶体、胶体），必要时输血支持，输血指征：",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:fb8875c68c9e3c74"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-D2CD71FC-S019",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-D2CD71FC",
+      "title": "胃溃疡合并出血（药物治疗）",
+      "version": "2019",
+      "section": "2.药物治疗：",
+      "locator": "段落20",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（1）收缩压＜90mmHg，或较基础收缩压降低≥30mmHg，或心率＞120次/分。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（1）收缩压＜90mmHg，或较基础收缩压降低≥30mmHg，或心率＞120次/分。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:f755b7c51d5cd779"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-D2CD71FC-S020",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-D2CD71FC",
+      "title": "胃溃疡合并出血（药物治疗）",
+      "version": "2019",
+      "section": "2.药物治疗：",
+      "locator": "段落21",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（2）血红蛋白＜70g/L；高龄、有基础缺血性心脏病、脑血管病等严重疾病者输血指征可适当放宽。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（2）血红蛋白＜70g/L；高龄、有基础缺血性心脏病、脑血管病等严重疾病者输血指征可适当放宽。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:bd148eaec0eadde3"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-D2CD71FC-S021",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-D2CD71FC",
+      "title": "胃溃疡合并出血（药物治疗）",
+      "version": "2019",
+      "section": "2.药物治疗：",
+      "locator": "段落22",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "4.内科保守治疗24～72小时后评估病情，若仍有活动性出血，根据情况必要时复查胃镜，如需内镜下止血、外科手术或介入治疗者，进入其他路径。"
+    },
+    "entities": [
+      {
+        "mention": "手术",
+        "type": "Operation",
+        "std_id": null,
+        "role": "治疗操作",
+        "conf": 0.8
+      }
+    ],
+    "relations": [
+      {
+        "head": "胃溃疡合并出血（药物治疗）",
+        "pred": "推荐治疗",
+        "tail": "治疗/用药集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "4.内科保守治疗24～72小时后评估病情，若仍有活动性出血，根据情况必要时复查胃镜，如需内镜下止血、外科手术或介入治疗者，进入其他路径。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:c7a6491e209e26dd"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-D2CD71FC-S022",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-D2CD71FC",
+      "title": "胃溃疡合并出血（药物治疗）",
+      "version": "2019",
+      "section": "5.出血停止恢复饮食后，合并幽门螺杆菌感染者，应予以根治，参见标准药物治疗。",
+      "locator": "段落23",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "5.出血停止恢复饮食后，合并幽门螺杆菌感染者，应予以根治，参见标准药物治疗。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "5.出血停止恢复饮食后，合并幽门螺杆菌感染者，应予以根治，参见标准药物治疗。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:f4925a508d6aee1b"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-D2CD71FC-S023",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-D2CD71FC",
+      "title": "胃溃疡合并出血（药物治疗）",
+      "version": "2019",
+      "section": "（四）标准住院日为10～12天",
+      "locator": "段落24",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（四）标准住院日为10～12天"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（四）标准住院日为10～12天",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:7e0b9d347a824aca"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-D2CD71FC-S024",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-D2CD71FC",
+      "title": "胃溃疡合并出血（药物治疗）",
+      "version": "2019",
+      "section": "（五）进入路径标准",
+      "locator": "段落25",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（五）进入路径标准"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（五）进入路径标准",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:41b9c9c005d257f9"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-D2CD71FC-S025",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-D2CD71FC",
+      "title": "胃溃疡合并出血（药物治疗）",
+      "version": "2019",
+      "section": "1.第一诊断必须符合ICD-10：K25.000/K25.001/",
+      "locator": "段落26",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "1.第一诊断必须符合ICD-10：K25.000/K25.001/"
+    },
+    "entities": [
+      {
+        "mention": "K25.000",
+        "type": "Code",
+        "std_id": "ICD-10:K25.000",
+        "role": "标准编码",
+        "conf": 0.99
+      }
+    ],
+    "relations": [
+      {
+        "head": "胃溃疡合并出血（药物治疗）",
+        "pred": "对应标准编码",
+        "tail": "ICD-10:K25.000",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "1.第一诊断必须符合ICD-10：K25.000/K25.001/",
+      "page": null,
+      "standard_ref": [
+        "ICD-10:K25.000"
+      ],
+      "source_hash": "sha256:f74ec6f89a30604f"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.77,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-D2CD71FC-S026",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-D2CD71FC",
+      "title": "胃溃疡合并出血（药物治疗）",
+      "version": "2019",
+      "section": "1.第一诊断必须符合ICD-10：K25.000/K25.001/",
+      "locator": "段落27",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "K25.400/K25.401胃溃疡合并出血疾病编码。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "K25.400/K25.401胃溃疡合并出血疾病编码。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:369b0e626a77e9ad"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-D2CD71FC-S027",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-D2CD71FC",
+      "title": "胃溃疡合并出血（药物治疗）",
+      "version": "2019",
+      "section": "2.当患者同时具有其他疾病诊断，但在住院期间不需要特殊处理，也不影响第一诊断的临床路径流程实施时，可以进入路径。",
+      "locator": "段落28",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "2.当患者同时具有其他疾病诊断，但在住院期间不需要特殊处理，也不影响第一诊断的临床路径流程实施时，可以进入路径。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "2.当患者同时具有其他疾病诊断，但在住院期间不需要特殊处理，也不影响第一诊断的临床路径流程实施时，可以进入路径。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:155158e9439f9c32"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-D2CD71FC-S028",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-D2CD71FC",
+      "title": "胃溃疡合并出血（药物治疗）",
+      "version": "2019",
+      "section": "（六）住院期间检查项目",
+      "locator": "段落29",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（六）住院期间检查项目"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（六）住院期间检查项目",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:e0d36c7ab24b64c6"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-D2CD71FC-S029",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-D2CD71FC",
+      "title": "胃溃疡合并出血（药物治疗）",
+      "version": "2019",
+      "section": "1.必需的检查项目",
+      "locator": "段落30",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "1.必需的检查项目"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "1.必需的检查项目",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:186e12928281bc36"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-D2CD71FC-S030",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-D2CD71FC",
+      "title": "胃溃疡合并出血（药物治疗）",
+      "version": "2019",
+      "section": "1.必需的检查项目",
+      "locator": "段落31",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（1）血常规、血型及Rh因子。"
+    },
+    "entities": [
+      {
+        "mention": "血常规",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      }
+    ],
+    "relations": [
+      {
+        "head": "胃溃疡合并出血（药物治疗）",
+        "pred": "需检查",
+        "tail": "检查项目集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "（1）血常规、血型及Rh因子。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:cb67cfc0979c37cf"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-D2CD71FC-S031",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-D2CD71FC",
+      "title": "胃溃疡合并出血（药物治疗）",
+      "version": "2019",
+      "section": "1.必需的检查项目",
+      "locator": "段落32",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（2）尿常规。"
+    },
+    "entities": [
+      {
+        "mention": "尿常规",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      }
+    ],
+    "relations": [
+      {
+        "head": "胃溃疡合并出血（药物治疗）",
+        "pred": "需检查",
+        "tail": "检查项目集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "（2）尿常规。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:673430485cc5dc5b"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-D2CD71FC-S032",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-D2CD71FC",
+      "title": "胃溃疡合并出血（药物治疗）",
+      "version": "2019",
+      "section": "1.必需的检查项目",
+      "locator": "段落33",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（3）便常规+潜血。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（3）便常规+潜血。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:4c0d90f96b28ac28"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-D2CD71FC-S033",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-D2CD71FC",
+      "title": "胃溃疡合并出血（药物治疗）",
+      "version": "2019",
+      "section": "1.必需的检查项目",
+      "locator": "段落34",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（4）肝肾功能、电解质、血糖。"
+    },
+    "entities": [
+      {
+        "mention": "肾功能",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      }
+    ],
+    "relations": [
+      {
+        "head": "胃溃疡合并出血（药物治疗）",
+        "pred": "需检查",
+        "tail": "检查项目集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "（4）肝肾功能、电解质、血糖。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:5429ceba4f5081be"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-D2CD71FC-S034",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-D2CD71FC",
+      "title": "胃溃疡合并出血（药物治疗）",
+      "version": "2019",
+      "section": "1.必需的检查项目",
+      "locator": "段落35",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（5）感染性疾病筛查（乙型肝炎、丙型肝炎、艾滋病、梅毒等）。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（5）感染性疾病筛查（乙型肝炎、丙型肝炎、艾滋病、梅毒等）。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:e608cfecc93b1e07"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-D2CD71FC-S035",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-D2CD71FC",
+      "title": "胃溃疡合并出血（药物治疗）",
+      "version": "2019",
+      "section": "1.必需的检查项目",
+      "locator": "段落36",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（6）凝血功能。"
+    },
+    "entities": [
+      {
+        "mention": "凝血功能",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      }
+    ],
+    "relations": [
+      {
+        "head": "胃溃疡合并出血（药物治疗）",
+        "pred": "需检查",
+        "tail": "检查项目集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "（6）凝血功能。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:053b99b3d0d69a60"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-D2CD71FC-S036",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-D2CD71FC",
+      "title": "胃溃疡合并出血（药物治疗）",
+      "version": "2019",
+      "section": "1.必需的检查项目",
+      "locator": "段落37",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（7）胃镜检查、黏膜活检病理学检查、幽门螺杆菌检测。"
+    },
+    "entities": [
+      {
+        "mention": "病理",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      }
+    ],
+    "relations": [
+      {
+        "head": "胃溃疡合并出血（药物治疗）",
+        "pred": "需检查",
+        "tail": "检查项目集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "（7）胃镜检查、黏膜活检病理学检查、幽门螺杆菌检测。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:a59dd8cff9a5ba6e"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-D2CD71FC-S037",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-D2CD71FC",
+      "title": "胃溃疡合并出血（药物治疗）",
+      "version": "2019",
+      "section": "1.必需的检查项目",
+      "locator": "段落38",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（8）营养筛查与评估：入院后24小时内完成。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（8）营养筛查与评估：入院后24小时内完成。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:fb95579c40999a1c"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-D2CD71FC-S038",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-D2CD71FC",
+      "title": "胃溃疡合并出血（药物治疗）",
+      "version": "2019",
+      "section": "2.根据患者情况可选择的检查项目",
+      "locator": "段落39",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "2.根据患者情况可选择的检查项目"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "2.根据患者情况可选择的检查项目",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:5cc94c015f1648f9"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-D2CD71FC-S039",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-D2CD71FC",
+      "title": "胃溃疡合并出血（药物治疗）",
+      "version": "2019",
+      "section": "2.根据患者情况可选择的检查项目",
+      "locator": "段落40",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（1）心电图。"
+    },
+    "entities": [
+      {
+        "mention": "心电图",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      }
+    ],
+    "relations": [
+      {
+        "head": "胃溃疡合并出血（药物治疗）",
+        "pred": "需检查",
+        "tail": "检查项目集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "（1）心电图。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:57bee56f953e83db"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-D2CD71FC-S040",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-D2CD71FC",
+      "title": "胃溃疡合并出血（药物治疗）",
+      "version": "2019",
+      "section": "2.根据患者情况可选择的检查项目",
+      "locator": "段落41",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（2）X线胸片及立位腹部X线平片。"
+    },
+    "entities": [
+      {
+        "mention": "胸片",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "线胸",
+        "type": "Drug",
+        "std_id": null,
+        "role": "用药",
+        "conf": 0.75
+      },
+      {
+        "mention": "线平",
+        "type": "Drug",
+        "std_id": null,
+        "role": "用药",
+        "conf": 0.75
+      }
+    ],
+    "relations": [
+      {
+        "head": "胃溃疡合并出血（药物治疗）",
+        "pred": "需检查",
+        "tail": "检查项目集合",
+        "evidence_based": true
+      },
+      {
+        "head": "胃溃疡合并出血（药物治疗）",
+        "pred": "推荐治疗",
+        "tail": "治疗/用药集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "（2）X线胸片及立位腹部X线平片。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:e31787b414119f7a"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.76,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-D2CD71FC-S041",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-D2CD71FC",
+      "title": "胃溃疡合并出血（药物治疗）",
+      "version": "2019",
+      "section": "2.根据患者情况可选择的检查项目",
+      "locator": "段落42",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（3）腹部超声或CT。"
+    },
+    "entities": [
+      {
+        "mention": "超声",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "CT",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      }
+    ],
+    "relations": [
+      {
+        "head": "胃溃疡合并出血（药物治疗）",
+        "pred": "需检查",
+        "tail": "检查项目集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "（3）腹部超声或CT。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:f9efc3eee558a7b5"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.74,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-D2CD71FC-S042",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-D2CD71FC",
+      "title": "胃溃疡合并出血（药物治疗）",
+      "version": "2019",
+      "section": "2.根据患者情况可选择的检查项目",
+      "locator": "段落43",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（4）血淀粉酶、脂肪酶。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（4）血淀粉酶、脂肪酶。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:dacf933b271242d4"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-D2CD71FC-S043",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-D2CD71FC",
+      "title": "胃溃疡合并出血（药物治疗）",
+      "version": "2019",
+      "section": "2.根据患者情况可选择的检查项目",
+      "locator": "段落44",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（5）必要时复查胃镜检查及黏膜活检。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（5）必要时复查胃镜检查及黏膜活检。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:87dfbcb0bfadfa56"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-D2CD71FC-S044",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-D2CD71FC",
+      "title": "胃溃疡合并出血（药物治疗）",
+      "version": "2019",
+      "section": "2.根据患者情况可选择的检查项目",
+      "locator": "段落45",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（6）肿瘤标志物筛查 CEA、CA199等。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（6）肿瘤标志物筛查 CEA、CA199等。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:1d136a8653a474d5"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-D2CD71FC-S045",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-D2CD71FC",
+      "title": "胃溃疡合并出血（药物治疗）",
+      "version": "2019",
+      "section": "（七）选择用药",
+      "locator": "段落46",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（七）选择用药"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（七）选择用药",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:27a7e12dd8a64a38"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-D2CD71FC-S046",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-D2CD71FC",
+      "title": "胃溃疡合并出血（药物治疗）",
+      "version": "2019",
+      "section": "（七）选择用药",
+      "locator": "段落47",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "1.抑酸药物：总疗程6～8周。活动性出血期：PPI类药物，静脉滴注bid或静脉泵入。出血停止后：PPI类药物，口服bid。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "1.抑酸药物：总疗程6～8周。活动性出血期：PPI类药物，静脉滴注bid或静脉泵入。出血停止后：PPI类药物，口服bid。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:79b97e770d146454"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-D2CD71FC-S047",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-D2CD71FC",
+      "title": "胃溃疡合并出血（药物治疗）",
+      "version": "2019",
+      "section": "2.其他治疗：止血药、生长抑素、肾上腺素等。",
+      "locator": "段落48",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "2.其他治疗：止血药、生长抑素、肾上腺素等。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "2.其他治疗：止血药、生长抑素、肾上腺素等。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:a7e08e74da7338d3"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-D2CD71FC-S048",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-D2CD71FC",
+      "title": "胃溃疡合并出血（药物治疗）",
+      "version": "2019",
+      "section": "3.合并幽门螺杆菌感染者，根除幽门螺杆菌，推荐铋剂四联方案（PPI+铋剂+2种抗菌药物），疗程10～14天。",
+      "locator": "段落49",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "3.合并幽门螺杆菌感染者，根除幽门螺杆菌，推荐铋剂四联方案（PPI+铋剂+2种抗菌药物），疗程10～14天。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "3.合并幽门螺杆菌感染者，根除幽门螺杆菌，推荐铋剂四联方案（PPI+铋剂+2种抗菌药物），疗程10～14天。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:a995bdadffbf8810"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-D2CD71FC-S049",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-D2CD71FC",
+      "title": "胃溃疡合并出血（药物治疗）",
+      "version": "2019",
+      "section": "4.黏膜保护剂。",
+      "locator": "段落50",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "4.黏膜保护剂。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "4.黏膜保护剂。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:5a783f8b03e0c17d"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-D2CD71FC-S050",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-D2CD71FC",
+      "title": "胃溃疡合并出血（药物治疗）",
+      "version": "2019",
+      "section": "4.黏膜保护剂。",
+      "locator": "段落51",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "5.营养治疗药物：有营养风险或营养不良的患者，入院24～48小时内尽早启动肠内营养。肠内营养不能达到目标量60%时，可选全合一的方式实施肠外营养。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "5.营养治疗药物：有营养风险或营养不良的患者，入院24～48小时内尽早启动肠内营养。肠内营养不能达到目标量60%时，可选全合一的方式实施肠外营养。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:57f3f3349fc07a56"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-D2CD71FC-S051",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-D2CD71FC",
+      "title": "胃溃疡合并出血（药物治疗）",
+      "version": "2019",
+      "section": "（八）出院标准",
+      "locator": "段落52",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（八）出院标准"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（八）出院标准",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:9021c47a7764f0bd"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-D2CD71FC-S052",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-D2CD71FC",
+      "title": "胃溃疡合并出血（药物治疗）",
+      "version": "2019",
+      "section": "1.腹痛减轻或消失。",
+      "locator": "段落53",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "1.腹痛减轻或消失。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "1.腹痛减轻或消失。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:6920749a778552f7"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-D2CD71FC-S053",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-D2CD71FC",
+      "title": "胃溃疡合并出血（药物治疗）",
+      "version": "2019",
+      "section": "2.血红蛋白浓度稳定，大便隐血阴性。",
+      "locator": "段落54",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "2.血红蛋白浓度稳定，大便隐血阴性。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "2.血红蛋白浓度稳定，大便隐血阴性。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:4517610ae24699cf"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-D2CD71FC-S054",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-D2CD71FC",
+      "title": "胃溃疡合并出血（药物治疗）",
+      "version": "2019",
+      "section": "3.营养摄入状况改善或营养状态稳定，基本恢复正常饮食。",
+      "locator": "段落55",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "3.营养摄入状况改善或营养状态稳定，基本恢复正常饮食。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "3.营养摄入状况改善或营养状态稳定，基本恢复正常饮食。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:be20ffbda292a40a"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-D2CD71FC-S055",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-D2CD71FC",
+      "title": "胃溃疡合并出血（药物治疗）",
+      "version": "2019",
+      "section": "（九）变异及原因分析",
+      "locator": "段落56",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（九）变异及原因分析"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（九）变异及原因分析",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:d99159dbde2417ef"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-D2CD71FC-S056",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-D2CD71FC",
+      "title": "胃溃疡合并出血（药物治疗）",
+      "version": "2019",
+      "section": "1.消化道出血内科保守治疗无效，需内镜、介入或外科治疗。",
+      "locator": "段落57",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "1.消化道出血内科保守治疗无效，需内镜、介入或外科治疗。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "1.消化道出血内科保守治疗无效，需内镜、介入或外科治疗。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:44791edbd2e00a21"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-D2CD71FC-S057",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-D2CD71FC",
+      "title": "胃溃疡合并出血（药物治疗）",
+      "version": "2019",
+      "section": "2.活检病理证实恶变，转外科手术。",
+      "locator": "段落58",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "2.活检病理证实恶变，转外科手术。"
+    },
+    "entities": [
+      {
+        "mention": "病理",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "手术",
+        "type": "Operation",
+        "std_id": null,
+        "role": "治疗操作",
+        "conf": 0.8
+      }
+    ],
+    "relations": [
+      {
+        "head": "胃溃疡合并出血（药物治疗）",
+        "pred": "需检查",
+        "tail": "检查项目集合",
+        "evidence_based": true
+      },
+      {
+        "head": "胃溃疡合并出血（药物治疗）",
+        "pred": "推荐治疗",
+        "tail": "治疗/用药集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "2.活检病理证实恶变，转外科手术。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:23bfca704dd7a5a0"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.74,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-D2CD71FC-S058",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-D2CD71FC",
+      "title": "胃溃疡合并出血（药物治疗）",
+      "version": "2019",
+      "section": "3.患者拒绝出院。",
+      "locator": "段落59",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "3.患者拒绝出院。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "3.患者拒绝出院。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:e49599c22d8c9c67"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-D2CD71FC-S059",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-D2CD71FC",
+      "title": "胃溃疡合并出血（药物治疗）",
+      "version": "2019",
+      "section": "3.患者拒绝出院。",
+      "locator": "段落60",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "4.根据年龄、基础疾病、出血量、生命体征和血红蛋白变化情况估计病情严重程度。对于生命体征不稳定、休克、意识障碍、血红蛋白降至80g/L以下的高危患者，转入其他路径。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "4.根据年龄、基础疾病、出血量、生命体征和血红蛋白变化情况估计病情严重程度。对于生命体征不稳定、休克、意识障碍、血红蛋白降至80g/L以下的高危患者，转入其他路径。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:d7f3e088223b3b99"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-D2CD71FC-S060",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-D2CD71FC",
+      "title": "胃溃疡合并出血（药物治疗）",
+      "version": "2019",
+      "section": "5.因消化道出血而诱发其他系统病变，例如吸入性肺炎、肾功能衰竭、缺血性心脏病等，建议进入相关疾病的临床路径。",
+      "locator": "段落61",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "5.因消化道出血而诱发其他系统病变，例如吸入性肺炎、肾功能衰竭、缺血性心脏病等，建议进入相关疾病的临床路径。"
+    },
+    "entities": [
+      {
+        "mention": "肾功能",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      }
+    ],
+    "relations": [
+      {
+        "head": "胃溃疡合并出血（药物治疗）",
+        "pred": "需检查",
+        "tail": "检查项目集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "5.因消化道出血而诱发其他系统病变，例如吸入性肺炎、肾功能衰竭、缺血性心脏病等，建议进入相关疾病的临床路径。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:1ee414cdbdd26e32"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-D2CD71FC-S061",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-D2CD71FC",
+      "title": "胃溃疡合并出血（药物治疗）",
+      "version": "2019",
+      "section": "5.因消化道出血而诱发其他系统病变，例如吸入性肺炎、肾功能衰竭、缺血性心脏病等，建议进入相关疾病的临床路径。",
+      "locator": "段落62",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "6.收治胃溃疡出血的医院应具备：设施完备的内镜室和有经验的内镜医师；可提供24小时服务的血库；掌握中心静脉插管和气管插管技术的急救人员。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "6.收治胃溃疡出血的医院应具备：设施完备的内镜室和有经验的内镜医师；可提供24小时服务的血库；掌握中心静脉插管和气管插管技术的急救人员。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:dd9de17a9c4d3f78"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-D2CD71FC-S062",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-D2CD71FC",
+      "title": "胃溃疡合并出血（药物治疗）",
+      "version": "2019",
+      "section": "二、胃溃疡合并出血（药物治疗）临床路径表单",
+      "locator": "段落63",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "二、胃溃疡合并出血（药物治疗）临床路径表单"
+    },
+    "entities": [
+      {
+        "mention": "胃溃疡合并出血（药物治疗）",
+        "type": "Disease",
+        "std_id": null,
+        "role": "第一诊断",
+        "conf": 0.95
+      }
+    ],
+    "relations": [],
+    "provenance": {
+      "quote": "二、胃溃疡合并出血（药物治疗）临床路径表单",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:f05ed5b2eb09549f"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-D2CD71FC-S063",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-D2CD71FC",
+      "title": "胃溃疡合并出血（药物治疗）",
+      "version": "2019",
+      "section": "二、胃溃疡合并出血（药物治疗）临床路径表单",
+      "locator": "段落64",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "适用对象：第一诊断为胃溃疡合并出血（ICD-10：K25.000/K25.001/K25.400/K25.401）"
+    },
+    "entities": [
+      {
+        "mention": "K25.000",
+        "type": "Code",
+        "std_id": "ICD-10:K25.000",
+        "role": "标准编码",
+        "conf": 0.99
+      }
+    ],
+    "relations": [
+      {
+        "head": "胃溃疡合并出血（药物治疗）",
+        "pred": "对应标准编码",
+        "tail": "ICD-10:K25.000",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "适用对象：第一诊断为胃溃疡合并出血（ICD-10：K25.000/K25.001/K25.400/K25.401）",
+      "page": null,
+      "standard_ref": [
+        "ICD-10:K25.000"
+      ],
+      "source_hash": "sha256:ce4c55602eed6cce"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.77,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-D2CD71FC-S064",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-D2CD71FC",
+      "title": "胃溃疡合并出血（药物治疗）",
+      "version": "2019",
+      "section": "二、胃溃疡合并出血（药物治疗）临床路径表单",
+      "locator": "段落65",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "患者姓名：           性别：       年龄：       门诊号：        住院号："
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "患者姓名：           性别：       年龄：       门诊号：        住院号：",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:9fbeb53543ef9a94"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-D2CD71FC-S065",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-D2CD71FC",
+      "title": "胃溃疡合并出血（药物治疗）",
+      "version": "2019",
+      "section": "二、胃溃疡合并出血（药物治疗）临床路径表单",
+      "locator": "段落66",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "住院日期：    年    月    日  出院日期：    年    月   日  标准住院日：10～12日"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "住院日期：    年    月    日  出院日期：    年    月   日  标准住院日：10～12日",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:f2e1e0a80c901936"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-D2CD71FC-S066",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-D2CD71FC",
+      "title": "胃溃疡合并出血（药物治疗）",
+      "version": "2019",
+      "section": "路径表单1",
+      "locator": "表1 行2（表头: 日期 | 住院第1天）",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "主要 诊疗 工作 | □ 完成询问病史及系统体格检查 □ 完成住院病历和首次病程记录 □ 完善入院检查 □ 评估病情轻重，注意消化道出血量及速度，有休克者监测生命体征 □ 禁食、抑酸、补液治疗，必要时可使用生长抑素，出血量大时可输血支持 □ 进行营养筛查与评估"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "主要 诊疗 工作 | □ 完成询问病史及系统体格检查 □ 完成住院病历和首次病程记录 □ 完善入院检查 □ 评估病情轻重，注意消化道出血量及速度，有休克者监测生命体征 □ 禁食、抑酸、补液治疗，必要时可使用生长抑素，出血量大时可输血支持 □ 进行营养筛查与评估",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:b112513bb7952581"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-D2CD71FC-S067",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-D2CD71FC",
+      "title": "胃溃疡合并出血（药物治疗）",
+      "version": "2019",
+      "section": "路径表单1",
+      "locator": "表1 行3（表头: 日期 | 住院第1天）",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "重 点 医 嘱 | 长期医嘱 □ 内科护理常规 □ 一级/特级护理 □ 病重/病危 □ 禁食 □ 记24小时出入量 □ 保留胃管记量（必要时） □ PPI类药物（静脉）  □ 静脉补液（视患者情况定） □ 对症治疗 □ 营养治疗药物（视评估情况） 临时医嘱 □ 心电、血氧、血压监护（必要时） □ 监测中心静脉压(必要时) □ 输血医嘱（必要时） □ 生长抑素静脉泵入（必要时） □ 止血药（必要时） □ 冰盐水+去甲肾上腺素或凝血酶灌胃（必要时） □ 血常规、血型、Rh因子 □ 尿常规 □ 粪便常规+隐血 □ 肝肾功能、电解质、血糖 □ 肿瘤指标筛查 □ 感染指标筛查 □ 凝血功能 □ 心电图、X线胸片及立位腹平片、腹部超声"
+    },
+    "entities": [
+      {
+        "mention": "超声",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "血常规",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "尿常规",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "肾功能",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "凝血功能",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "心电图",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "胸片",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "线胸片及立位腹平",
+        "type": "Drug",
+        "std_id": null,
+        "role": "用药",
+        "conf": 0.75
+      }
+    ],
+    "relations": [
+      {
+        "head": "胃溃疡合并出血（药物治疗）",
+        "pred": "需检查",
+        "tail": "检查项目集合",
+        "evidence_based": true
+      },
+      {
+        "head": "胃溃疡合并出血（药物治疗）",
+        "pred": "推荐治疗",
+        "tail": "治疗/用药集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "重 点 医 嘱 | 长期医嘱 □ 内科护理常规 □ 一级/特级护理 □ 病重/病危 □ 禁食 □ 记24小时出入量 □ 保留胃管记量（必要时） □ PPI类药物（静脉）  □ 静脉补液（视患者情况定） □ 对症治疗 □ 营养治疗药物（视评估情况） 临时医嘱 □ 心电、血氧、血压监护（必要时） □ 监测中心静脉压(必要时) □ 输血医嘱（必要时） □ 生长抑素静脉泵入（必要时） □ 止血药（必要时） □ 冰盐水+去甲肾上腺素或凝血酶灌胃（必要时） □ 血常规、血型、Rh因子 □ 尿常规 □ 粪便常规+隐血 □ 肝肾功能、电解质、血糖 □ 肿瘤指标筛查 □ 感染指标筛查 □ 凝血功能 □ 心电图、",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:df1b6ef75aa5c03b"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.86,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-D2CD71FC-S068",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-D2CD71FC",
+      "title": "胃溃疡合并出血（药物治疗）",
+      "version": "2019",
+      "section": "路径表单1",
+      "locator": "表1 行4（表头: 日期 | 住院第1天）",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "主要 护理 工作 | □ 协助患者及家属办理入院手续，进行入院宣教（环境、设施、人员等） □ 入院护理评估：一级护理 □ 静脉抽血 □ 填写营养评估表 □ 营养治疗护理（遵医嘱）"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "主要 护理 工作 | □ 协助患者及家属办理入院手续，进行入院宣教（环境、设施、人员等） □ 入院护理评估：一级护理 □ 静脉抽血 □ 填写营养评估表 □ 营养治疗护理（遵医嘱）",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:d67bad4f8f0c530a"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-D2CD71FC-S069",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-D2CD71FC",
+      "title": "胃溃疡合并出血（药物治疗）",
+      "version": "2019",
+      "section": "路径表单1",
+      "locator": "表1 行5（表头: 日期 | 住院第1天）",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "病情 变异 记录 | □无  □有，原因： 1. 2."
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "病情 变异 记录 | □无  □有，原因： 1. 2.",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:d9364666ea9f83d1"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-D2CD71FC-S070",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-D2CD71FC",
+      "title": "胃溃疡合并出血（药物治疗）",
+      "version": "2019",
+      "section": "路径表单1",
+      "locator": "表1 行6（表头: 日期 | 住院第1天）",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "护士 签名 | "
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "护士 签名 | ",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:35463db73e53b10e"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-D2CD71FC-S071",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-D2CD71FC",
+      "title": "胃溃疡合并出血（药物治疗）",
+      "version": "2019",
+      "section": "路径表单1",
+      "locator": "表1 行7（表头: 日期 | 住院第1天）",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "医师 签名 | "
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "医师 签名 | ",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:be1ddd01da0d7cef"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-D2CD71FC-S072",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-D2CD71FC",
+      "title": "胃溃疡合并出血（药物治疗）",
+      "version": "2019",
+      "section": "路径表单2",
+      "locator": "表2 行2（表头: 日期 | 住院第2天 | 住院第3～4天 | 住院第 5～7 天）",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "主 要 诊 疗 工 作 | □ 上级医师查房 □ 明确下一步诊疗计划 □ 完成上级医师查房记录 □ 监测粪便颜色及便隐血、血色素、血清尿素氮，注意生命体征及腹部体征，警惕活动性出血 □ 如有活动性大出血，考虑请相应科室会诊，或转出路径 | □ 上级医师查房 □ 完成上级医师查房记录 □ 观察腹部症状及体征，监测血红蛋白及粪便隐血变化 □ 进行治疗评估，仍有活动性出血，保守治疗无法控制，可考虑复查胃镜，请相关科室（外科、介入科、ICU）会诊，必要时转入其他路径 □ 若出血停止，可逐步恢复饮食，了解幽门螺杆菌检测情况，若合并幽门螺杆菌感染可予以根治 | □ 观察腹部体征、监测血色素和粪便隐血  □ 观察药物疗效和不良反应 □ 上级医师查房及诊疗评估 □ 完成查房记录 再次进行营养筛查与评估 □ 对患者饮食、坚持治疗和预防复发等方面进行宣教"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "主 要 诊 疗 工 作 | □ 上级医师查房 □ 明确下一步诊疗计划 □ 完成上级医师查房记录 □ 监测粪便颜色及便隐血、血色素、血清尿素氮，注意生命体征及腹部体征，警惕活动性出血 □ 如有活动性大出血，考虑请相应科室会诊，或转出路径 | □ 上级医师查房 □ 完成上级医师查房记录 □ 观察腹部症状及体征，监测血红蛋白及粪便隐血变化 □ 进行治疗评估，仍有活动性出血，保守治疗无法控制，可考虑复查胃镜，请相关科室（外科、介入科、ICU）会诊，必要时转入其他路径 □ 若出血停止，可逐步恢复饮食，了解幽门螺杆菌检测情况，若合并幽门螺杆菌感染可予以根治 | □ 观察腹部体征、监测血色素和粪便隐血  □",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:b20ef84b6315038c"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-D2CD71FC-S073",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-D2CD71FC",
+      "title": "胃溃疡合并出血（药物治疗）",
+      "version": "2019",
+      "section": "路径表单2",
+      "locator": "表2 行3（表头: 日期 | 住院第2天 | 住院第3～4天 | 住院第 5～7 天）",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "重 点 医 嘱 | 长期医嘱 □ 内科护理常规 □ 一级/特级护理 □ 病重/病危 □ 禁食 □ 记24小时出入量 □ 保留胃管记量（必要时） □ PPI类药物（静脉）  □ 静脉补液（视患者情况定） □ 对症治疗 □ 营养治疗药物 临时医嘱 □ 心电、血氧、血压（必要时） □ 监测中心静脉压（必要时） □ 生长抑素静脉泵入（必要时） □ 血常规 □ 肝肾功能、电解质 | 长期医嘱 □ 内科护理常规 □ 二级护理 □ 流食 □ 伴幽门螺杆菌感染者口服药物根治幽门螺杆菌 □ 不伴幽门螺杆菌感染者应用 PPI类药物（静脉或口服）  □ 胃黏膜保护剂  临时医嘱 □ 血常规 □ 粪便常规+隐血 □ 肝肾功能、电解质 □ 胃镜检查（必要时） □ 营养治疗药物 | 长期医嘱 □ 内科护理常规 □ 二级护理 □ 半流食 □ 药物治疗同前（PPI口服） 营养治疗药物（视评估情况） 临时医嘱 □ 血常规 □ 粪便常规+隐血"
+    },
+    "entities": [
+      {
+        "mention": "血常规",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "肾功能",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      }
+    ],
+    "relations": [
+      {
+        "head": "胃溃疡合并出血（药物治疗）",
+        "pred": "需检查",
+        "tail": "检查项目集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "重 点 医 嘱 | 长期医嘱 □ 内科护理常规 □ 一级/特级护理 □ 病重/病危 □ 禁食 □ 记24小时出入量 □ 保留胃管记量（必要时） □ PPI类药物（静脉）  □ 静脉补液（视患者情况定） □ 对症治疗 □ 营养治疗药物 临时医嘱 □ 心电、血氧、血压（必要时） □ 监测中心静脉压（必要时） □ 生长抑素静脉泵入（必要时） □ 血常规 □ 肝肾功能、电解质 | 长期医嘱 □ 内科护理常规 □ 二级护理 □ 流食 □ 伴幽门螺杆菌感染者口服药物根治幽门螺杆菌 □ 不伴幽门螺杆菌感染者应用 PPI类药物（静脉或口服）  □ 胃黏膜保护剂  临时医嘱 □ 血常规 □ 粪便常规+隐血 □ ",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:2a9417ef0a2e8586"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.74,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-D2CD71FC-S074",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-D2CD71FC",
+      "title": "胃溃疡合并出血（药物治疗）",
+      "version": "2019",
+      "section": "路径表单2",
+      "locator": "表2 行4（表头: 日期 | 住院第2天 | 住院第3～4天 | 住院第 5～7 天）",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "主要 护理 工作 | □ 基本生活和心理护理 □ 观察生命体征和临床症状 □ 营养治疗护理 | □ 基本生活和心理护理 □ 监督患者用药 □ 对患者进行疾病宣教、饮食指导 | □ 基本生活和心理护理 □ 监督患者用药 对患者进行营养宣教 填写营养评估表 营养治疗护理（遵医嘱）"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "主要 护理 工作 | □ 基本生活和心理护理 □ 观察生命体征和临床症状 □ 营养治疗护理 | □ 基本生活和心理护理 □ 监督患者用药 □ 对患者进行疾病宣教、饮食指导 | □ 基本生活和心理护理 □ 监督患者用药 对患者进行营养宣教 填写营养评估表 营养治疗护理（遵医嘱）",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:72f5ee4bce49c442"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-D2CD71FC-S075",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-D2CD71FC",
+      "title": "胃溃疡合并出血（药物治疗）",
+      "version": "2019",
+      "section": "路径表单2",
+      "locator": "表2 行5（表头: 日期 | 住院第2天 | 住院第3～4天 | 住院第 5～7 天）",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "病情 变异 记录 | □无  □有，原因： 1. 2. | □无  □有，原因： 1. 2. | □无  □有，原因： 1. 2."
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "病情 变异 记录 | □无  □有，原因： 1. 2. | □无  □有，原因： 1. 2. | □无  □有，原因： 1. 2.",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:5cb0d6e1faec3b2f"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-D2CD71FC-S076",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-D2CD71FC",
+      "title": "胃溃疡合并出血（药物治疗）",
+      "version": "2019",
+      "section": "路径表单2",
+      "locator": "表2 行6（表头: 日期 | 住院第2天 | 住院第3～4天 | 住院第 5～7 天）",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "护士 签名 |  |  | "
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "护士 签名 |  |  | ",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:71444dc46c840a87"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-D2CD71FC-S077",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-D2CD71FC",
+      "title": "胃溃疡合并出血（药物治疗）",
+      "version": "2019",
+      "section": "路径表单2",
+      "locator": "表2 行7（表头: 日期 | 住院第2天 | 住院第3～4天 | 住院第 5～7 天）",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "医师 签名 |  |  | "
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "医师 签名 |  |  | ",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:0eb37740e19a1c96"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-D2CD71FC-S078",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-D2CD71FC",
+      "title": "胃溃疡合并出血（药物治疗）",
+      "version": "2019",
+      "section": "路径表单3",
+      "locator": "表3 行2（表头: 日期 | 住院第8～9天 | 住院第10～12天 （出院日））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "主 要 诊 疗 工 作 | □ 逐步恢复饮食，继续用药，观察腹部症状体征及粪便情况 □ 等待胃镜黏膜活检结果 □ 上级医师查房及诊疗评估 营养治疗药物 □ 完成查房记录 | 如果患者可以出院 □ 通知出院处 □ 通知患者及家属明日出院 □ 向患者及家属交代出院后注意事项，如坚持服药、复诊时间、发生紧急情况处理等 □ 交待药物治疗疗程及观察事宜 □ 合并幽门螺杆菌感染者停药1个月复查14C呼气试验,明确是否幽门螺杆菌是否已根除,必要时复查胃镜 营养治疗药物 □ 完成出院记录、出院证明书、病案首页等，并将出院记录的副本交给患者 □ 准备出院带药 □ 如果患者不能出院，请在病程记录中说明原因和继续治疗的方案，必要时转入其他路径"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "主 要 诊 疗 工 作 | □ 逐步恢复饮食，继续用药，观察腹部症状体征及粪便情况 □ 等待胃镜黏膜活检结果 □ 上级医师查房及诊疗评估 营养治疗药物 □ 完成查房记录 | 如果患者可以出院 □ 通知出院处 □ 通知患者及家属明日出院 □ 向患者及家属交代出院后注意事项，如坚持服药、复诊时间、发生紧急情况处理等 □ 交待药物治疗疗程及观察事宜 □ 合并幽门螺杆菌感染者停药1个月复查14C呼气试验,明确是否幽门螺杆菌是否已根除,必要时复查胃镜 营养治疗药物 □ 完成出院记录、出院证明书、病案首页等，并将出院记录的副本交给患者 □ 准备出院带药 □ 如果患者不能出院，请在病程记录中说明原因和继续治",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:5c7aba227fa9f189"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-D2CD71FC-S079",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-D2CD71FC",
+      "title": "胃溃疡合并出血（药物治疗）",
+      "version": "2019",
+      "section": "路径表单3",
+      "locator": "表3 行3（表头: 日期 | 住院第8～9天 | 住院第10～12天 （出院日））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "重 点 医 嘱 | 长期医嘱 □ 内科护理常规 □ 二级护理 □ 软食 □ 药物治疗同前 | 出院医嘱 □ 今日出院 □ 出院带药：参见标准药物治疗方案 抑酸治疗6～8周，合并幽门螺杆菌感染者抗幽门螺杆菌治疗10～14天"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "重 点 医 嘱 | 长期医嘱 □ 内科护理常规 □ 二级护理 □ 软食 □ 药物治疗同前 | 出院医嘱 □ 今日出院 □ 出院带药：参见标准药物治疗方案 抑酸治疗6～8周，合并幽门螺杆菌感染者抗幽门螺杆菌治疗10～14天",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:6a67121a01d7304b"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-D2CD71FC-S080",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-D2CD71FC",
+      "title": "胃溃疡合并出血（药物治疗）",
+      "version": "2019",
+      "section": "路径表单3",
+      "locator": "表3 行4（表头: 日期 | 住院第8～9天 | 住院第10～12天 （出院日））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "主要 护理 工作 | □ 基本生活和心理护理 □ 监督患者用药 | □ 帮助患者办理出院手续、交费等事宜 □ 出院指导 □ 营养、防护等健康宣教"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "主要 护理 工作 | □ 基本生活和心理护理 □ 监督患者用药 | □ 帮助患者办理出院手续、交费等事宜 □ 出院指导 □ 营养、防护等健康宣教",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:7d484e71185b72e5"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-D2CD71FC-S081",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-D2CD71FC",
+      "title": "胃溃疡合并出血（药物治疗）",
+      "version": "2019",
+      "section": "路径表单3",
+      "locator": "表3 行5（表头: 日期 | 住院第8～9天 | 住院第10～12天 （出院日））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "病情 变异 记录 | □无  □有，原因： 1. 2. | □无  □有，原因： 1. 2."
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "病情 变异 记录 | □无  □有，原因： 1. 2. | □无  □有，原因： 1. 2.",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:049e972035debc49"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-D2CD71FC-S082",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-D2CD71FC",
+      "title": "胃溃疡合并出血（药物治疗）",
+      "version": "2019",
+      "section": "路径表单3",
+      "locator": "表3 行6（表头: 日期 | 住院第8～9天 | 住院第10～12天 （出院日））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "护士 签名 |  | "
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "护士 签名 |  | ",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:ba2f2c2b33aeb858"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-D2CD71FC-S083",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-D2CD71FC",
+      "title": "胃溃疡合并出血（药物治疗）",
+      "version": "2019",
+      "section": "路径表单3",
+      "locator": "表3 行7（表头: 日期 | 住院第8～9天 | 住院第10～12天 （出院日））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "医师 签名 |  | "
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "医师 签名 |  | ",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:090375de01b650b7"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  }
+]

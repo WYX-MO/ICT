@@ -1,0 +1,3058 @@
+[
+  {
+    "asset_id": "CP-F69E68FD-S001",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-F69E68FD",
+      "title": "病态窦房结综合征",
+      "version": "2019",
+      "section": "文档开头",
+      "locator": "段落1",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "病态窦房结综合征临床路径"
+    },
+    "entities": [
+      {
+        "mention": "病态窦房结综合征",
+        "type": "Disease",
+        "std_id": null,
+        "role": "第一诊断",
+        "conf": 0.95
+      }
+    ],
+    "relations": [],
+    "provenance": {
+      "quote": "病态窦房结综合征临床路径",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:9affea38bada943a"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-F69E68FD-S002",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-F69E68FD",
+      "title": "病态窦房结综合征",
+      "version": "2019",
+      "section": "文档开头",
+      "locator": "段落2",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "(2019年版)"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "(2019年版)",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:4b418b27bea82493"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-F69E68FD-S003",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-F69E68FD",
+      "title": "病态窦房结综合征",
+      "version": "2019",
+      "section": "一、病态窦房结综合征临床路径标准住院流程",
+      "locator": "段落4",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "一、病态窦房结综合征临床路径标准住院流程"
+    },
+    "entities": [
+      {
+        "mention": "病态窦房结综合征",
+        "type": "Disease",
+        "std_id": null,
+        "role": "第一诊断",
+        "conf": 0.95
+      }
+    ],
+    "relations": [],
+    "provenance": {
+      "quote": "一、病态窦房结综合征临床路径标准住院流程",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:4cae256445f08868"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-F69E68FD-S004",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-F69E68FD",
+      "title": "病态窦房结综合征",
+      "version": "2019",
+      "section": "（一）适用对象",
+      "locator": "段落5",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（一）适用对象"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（一）适用对象",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:1fa4c1576625704d"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-F69E68FD-S005",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-F69E68FD",
+      "title": "病态窦房结综合征",
+      "version": "2019",
+      "section": "（一）适用对象",
+      "locator": "段落6",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "第一诊断为病态窦房结综合征（ICD-10：I49.5）。"
+    },
+    "entities": [
+      {
+        "mention": "病态窦房结综合征",
+        "type": "Disease",
+        "std_id": "ICD-10:I49.5",
+        "role": "第一诊断",
+        "conf": 0.95
+      },
+      {
+        "mention": "I49.5",
+        "type": "Code",
+        "std_id": "ICD-10:I49.5",
+        "role": "标准编码",
+        "conf": 0.99
+      }
+    ],
+    "relations": [
+      {
+        "head": "病态窦房结综合征",
+        "pred": "对应标准编码",
+        "tail": "ICD-10:I49.5",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "第一诊断为病态窦房结综合征（ICD-10：I49.5）。",
+      "page": null,
+      "standard_ref": [
+        "ICD-10:I49.5"
+      ],
+      "source_hash": "sha256:be1bc9d88b41576b"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.79,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-F69E68FD-S006",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-F69E68FD",
+      "title": "病态窦房结综合征",
+      "version": "2019",
+      "section": "（一）适用对象",
+      "locator": "段落7",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "行永久心脏起搏器置入术（ICD-9-CM-3: 37.81/37.82/37.83）。"
+    },
+    "entities": [
+      {
+        "mention": "37.81/37.82/37.83",
+        "type": "Code",
+        "std_id": "ICD-9-CM-3:37.81/37.82/37.83",
+        "role": "手术操作编码",
+        "conf": 0.99
+      }
+    ],
+    "relations": [
+      {
+        "head": "病态窦房结综合征",
+        "pred": "对应标准编码",
+        "tail": "ICD-9-CM-3:37.81/37.82/37.83",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "行永久心脏起搏器置入术（ICD-9-CM-3: 37.81/37.82/37.83）。",
+      "page": null,
+      "standard_ref": [
+        "ICD-9-CM-3:37.81/37.82/37.83"
+      ],
+      "source_hash": "sha256:949f5e95180006a0"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.77,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-F69E68FD-S007",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-F69E68FD",
+      "title": "病态窦房结综合征",
+      "version": "2019",
+      "section": "（二）诊断依据",
+      "locator": "段落8",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（二）诊断依据"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（二）诊断依据",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:db8c88524d1ecbff"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-F69E68FD-S008",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-F69E68FD",
+      "title": "病态窦房结综合征",
+      "version": "2019",
+      "section": "（二）诊断依据",
+      "locator": "段落9",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "根据《2013 ESC心脏起搏和再同步化治疗指南》[EHJ,2013,34（29）]，《ACC/AHA/HRS 2008年心脏节律异常器械治疗指南》[JAAC,2008,51（ 21）] 和《临床技术操作规范·心电生理和起搏分册》（中华医学会编著，人民军医出版社，2009年）等国内外治疗指南"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "根据《2013 ESC心脏起搏和再同步化治疗指南》[EHJ,2013,34（29）]，《ACC/AHA/HRS 2008年心脏节律异常器械治疗指南》[JAAC,2008,51（ 21）] 和《临床技术操作规范·心电生理和起搏分册》（中华医学会编著，人民军医出版社，2009年）等国内外治疗指南",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:641dc9e870032322"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-F69E68FD-S009",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-F69E68FD",
+      "title": "病态窦房结综合征",
+      "version": "2019",
+      "section": "1.包括一系列心律失常：窦性心动过缓、窦性停搏、窦房传导阻滞、慢快综合征、窦性心律变时功能不全。",
+      "locator": "段落10",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "1.包括一系列心律失常：窦性心动过缓、窦性停搏、窦房传导阻滞、慢快综合征、窦性心律变时功能不全。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "1.包括一系列心律失常：窦性心动过缓、窦性停搏、窦房传导阻滞、慢快综合征、窦性心律变时功能不全。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:49548f991aa31b98"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-F69E68FD-S010",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-F69E68FD",
+      "title": "病态窦房结综合征",
+      "version": "2019",
+      "section": "2.临床表现：心悸、胸闷、气短、乏力、黑矇、晕厥等。",
+      "locator": "段落11",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "2.临床表现：心悸、胸闷、气短、乏力、黑矇、晕厥等。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "2.临床表现：心悸、胸闷、气短、乏力、黑矇、晕厥等。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:a167c361a48c98ad"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-F69E68FD-S011",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-F69E68FD",
+      "title": "病态窦房结综合征",
+      "version": "2019",
+      "section": "3.心电图和动态心电图表现为：",
+      "locator": "段落12",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "3.心电图和动态心电图表现为："
+    },
+    "entities": [
+      {
+        "mention": "心电图",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      }
+    ],
+    "relations": [
+      {
+        "head": "病态窦房结综合征",
+        "pred": "需检查",
+        "tail": "检查项目集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "3.心电图和动态心电图表现为：",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:b19aaf440e9f3ba4"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-F69E68FD-S012",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-F69E68FD",
+      "title": "病态窦房结综合征",
+      "version": "2019",
+      "section": "3.心电图和动态心电图表现为：",
+      "locator": "段落13",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（1）严重的窦性心动过缓（心率＜50次/分）。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（1）严重的窦性心动过缓（心率＜50次/分）。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:de6cfc03de7a472d"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-F69E68FD-S013",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-F69E68FD",
+      "title": "病态窦房结综合征",
+      "version": "2019",
+      "section": "3.心电图和动态心电图表现为：",
+      "locator": "段落14",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（2）窦性停搏和（或）窦房传导阻滞。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（2）窦性停搏和（或）窦房传导阻滞。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:666105249496c647"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-F69E68FD-S014",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-F69E68FD",
+      "title": "病态窦房结综合征",
+      "version": "2019",
+      "section": "3.心电图和动态心电图表现为：",
+      "locator": "段落15",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（3）慢快综合征：阵发性心动过速（心房颤动、心房扑动、室上性心动过速）和心动过缓交替出现。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（3）慢快综合征：阵发性心动过速（心房颤动、心房扑动、室上性心动过速）和心动过缓交替出现。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:2b86b1229c0553e4"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-F69E68FD-S015",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-F69E68FD",
+      "title": "病态窦房结综合征",
+      "version": "2019",
+      "section": "3.心电图和动态心电图表现为：",
+      "locator": "段落16",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（4）持续心房颤动在电复律后无可维持的窦性心律。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（4）持续心房颤动在电复律后无可维持的窦性心律。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:cb1a54472de141f3"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-F69E68FD-S016",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-F69E68FD",
+      "title": "病态窦房结综合征",
+      "version": "2019",
+      "section": "3.心电图和动态心电图表现为：",
+      "locator": "段落17",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（5）持久、缓慢的房室交界性逸搏节律，部分患者可合并房室阻滞和室内阻滞。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（5）持久、缓慢的房室交界性逸搏节律，部分患者可合并房室阻滞和室内阻滞。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:4a44517b3e70fec0"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-F69E68FD-S017",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-F69E68FD",
+      "title": "病态窦房结综合征",
+      "version": "2019",
+      "section": "3.心电图和动态心电图表现为：",
+      "locator": "段落18",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（6）活动后心率不提高或提高不足。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（6）活动后心率不提高或提高不足。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:852701fc6af7cd93"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-F69E68FD-S018",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-F69E68FD",
+      "title": "病态窦房结综合征",
+      "version": "2019",
+      "section": "（三）治疗方案的选择",
+      "locator": "段落19",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（三）治疗方案的选择"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（三）治疗方案的选择",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:9ee35b0b6b85048b"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-F69E68FD-S019",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-F69E68FD",
+      "title": "病态窦房结综合征",
+      "version": "2019",
+      "section": "（三）治疗方案的选择",
+      "locator": "段落20",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "根据《2013 ESC心脏起搏和再同步化治疗指南》[EHJ,2013,34（29）]，《ACC/AHA/HRS 2008年心脏节律异常器械治疗指南》[JAAC,2008,51（21）] 和《临床技术操作规范·心电生理和起搏分册》（中华医学会编著，人民军医出版社，2009年）等国内外治疗指南。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "根据《2013 ESC心脏起搏和再同步化治疗指南》[EHJ,2013,34（29）]，《ACC/AHA/HRS 2008年心脏节律异常器械治疗指南》[JAAC,2008,51（21）] 和《临床技术操作规范·心电生理和起搏分册》（中华医学会编著，人民军医出版社，2009年）等国内外治疗指南。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:017791f20f1b97ed"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-F69E68FD-S020",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-F69E68FD",
+      "title": "病态窦房结综合征",
+      "version": "2019",
+      "section": "1.临时心脏起搏器置入术（必要时紧急使用）。",
+      "locator": "段落21",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "1.临时心脏起搏器置入术（必要时紧急使用）。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "1.临时心脏起搏器置入术（必要时紧急使用）。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:e408d0f0afc3dd65"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-F69E68FD-S021",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-F69E68FD",
+      "title": "病态窦房结综合征",
+      "version": "2019",
+      "section": "2.永久心脏起搏器置入术",
+      "locator": "段落22",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "2.永久心脏起搏器置入术"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "2.永久心脏起搏器置入术",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:1d2bd87087aa5685"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-F69E68FD-S022",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-F69E68FD",
+      "title": "病态窦房结综合征",
+      "version": "2019",
+      "section": "2.永久心脏起搏器置入术",
+      "locator": "段落23",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "Ⅰ类适应证："
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "Ⅰ类适应证：",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:aa01da95cb3d6190"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-F69E68FD-S023",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-F69E68FD",
+      "title": "病态窦房结综合征",
+      "version": "2019",
+      "section": "2.永久心脏起搏器置入术",
+      "locator": "段落24",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（1）病态窦房结综合征表现为有相关症状的心动过缓、窦性停搏或窦房传导阻滞。"
+    },
+    "entities": [
+      {
+        "mention": "病态窦房结综合征",
+        "type": "Disease",
+        "std_id": null,
+        "role": "第一诊断",
+        "conf": 0.95
+      }
+    ],
+    "relations": [],
+    "provenance": {
+      "quote": "（1）病态窦房结综合征表现为有相关症状的心动过缓、窦性停搏或窦房传导阻滞。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:351edbbe4011ec3c"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-F69E68FD-S024",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-F69E68FD",
+      "title": "病态窦房结综合征",
+      "version": "2019",
+      "section": "2.永久心脏起搏器置入术",
+      "locator": "段落25",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（2）由于某些疾病必须使用特定药物，而此药物可能引起或加重窦性心动过缓并产生相关症状者。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（2）由于某些疾病必须使用特定药物，而此药物可能引起或加重窦性心动过缓并产生相关症状者。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:c80d7df692743432"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-F69E68FD-S025",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-F69E68FD",
+      "title": "病态窦房结综合征",
+      "version": "2019",
+      "section": "2.永久心脏起搏器置入术",
+      "locator": "段落26",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（3）因窦房结变时性不佳,运动时心率不能相应增快而引起症状者。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（3）因窦房结变时性不佳,运动时心率不能相应增快而引起症状者。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:8068ebb7d5a918f0"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-F69E68FD-S026",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-F69E68FD",
+      "title": "病态窦房结综合征",
+      "version": "2019",
+      "section": "2.永久心脏起搏器置入术",
+      "locator": "段落27",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "Ⅱa类适应证："
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "Ⅱa类适应证：",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:497b6b454be4d414"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-F69E68FD-S027",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-F69E68FD",
+      "title": "病态窦房结综合征",
+      "version": "2019",
+      "section": "2.永久心脏起搏器置入术",
+      "locator": "段落28",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（1）自发或药物诱发的窦房结功能低下，心率＜40次/分。有疑似心动过缓的症状，但未证实与所发生的心动过缓有关。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（1）自发或药物诱发的窦房结功能低下，心率＜40次/分。有疑似心动过缓的症状，但未证实与所发生的心动过缓有关。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:dae2e09bc03e9d9d"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-F69E68FD-S028",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-F69E68FD",
+      "title": "病态窦房结综合征",
+      "version": "2019",
+      "section": "2.永久心脏起搏器置入术",
+      "locator": "段落29",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（2）不明原因的晕厥，临床上发现或电生理检查诱发窦房结功能障碍者。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（2）不明原因的晕厥，临床上发现或电生理检查诱发窦房结功能障碍者。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:53e8012a554634d2"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-F69E68FD-S029",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-F69E68FD",
+      "title": "病态窦房结综合征",
+      "version": "2019",
+      "section": "2.永久心脏起搏器置入术",
+      "locator": "段落30",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "Ⅱb类适应证：清醒状态下心率长期＜40次/分，而无症状或症状轻微。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "Ⅱb类适应证：清醒状态下心率长期＜40次/分，而无症状或症状轻微。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:83ad9d0f2e8e37e8"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-F69E68FD-S030",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-F69E68FD",
+      "title": "病态窦房结综合征",
+      "version": "2019",
+      "section": "3.一般治疗：提高心率（起搏器置入前），急救治疗，对症治疗。",
+      "locator": "段落31",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "3.一般治疗：提高心率（起搏器置入前），急救治疗，对症治疗。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "3.一般治疗：提高心率（起搏器置入前），急救治疗，对症治疗。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:e55f8e7f01ea8300"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-F69E68FD-S031",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-F69E68FD",
+      "title": "病态窦房结综合征",
+      "version": "2019",
+      "section": "（四）标准住院日为3～10天",
+      "locator": "段落32",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（四）标准住院日为3～10天"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（四）标准住院日为3～10天",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:cbf52433eddf7404"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-F69E68FD-S032",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-F69E68FD",
+      "title": "病态窦房结综合征",
+      "version": "2019",
+      "section": "（五）进入路径标准",
+      "locator": "段落33",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（五）进入路径标准"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（五）进入路径标准",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:41b9c9c005d257f9"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-F69E68FD-S033",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-F69E68FD",
+      "title": "病态窦房结综合征",
+      "version": "2019",
+      "section": "1.第一诊断必须符合ICD-10：I49.5病态窦房结综合征疾病编码。",
+      "locator": "段落34",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "1.第一诊断必须符合ICD-10：I49.5病态窦房结综合征疾病编码。"
+    },
+    "entities": [
+      {
+        "mention": "病态窦房结综合征",
+        "type": "Disease",
+        "std_id": "ICD-10:I49.5",
+        "role": "第一诊断",
+        "conf": 0.95
+      },
+      {
+        "mention": "I49.5",
+        "type": "Code",
+        "std_id": "ICD-10:I49.5",
+        "role": "标准编码",
+        "conf": 0.99
+      }
+    ],
+    "relations": [
+      {
+        "head": "病态窦房结综合征",
+        "pred": "对应标准编码",
+        "tail": "ICD-10:I49.5",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "1.第一诊断必须符合ICD-10：I49.5病态窦房结综合征疾病编码。",
+      "page": null,
+      "standard_ref": [
+        "ICD-10:I49.5"
+      ],
+      "source_hash": "sha256:1fc8c23492ce8f6b"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.79,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-F69E68FD-S034",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-F69E68FD",
+      "title": "病态窦房结综合征",
+      "version": "2019",
+      "section": "2.除外药物、电解质紊乱等可逆因素影响。",
+      "locator": "段落35",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "2.除外药物、电解质紊乱等可逆因素影响。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "2.除外药物、电解质紊乱等可逆因素影响。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:de20f3d9688d35e9"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-F69E68FD-S035",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-F69E68FD",
+      "title": "病态窦房结综合征",
+      "version": "2019",
+      "section": "3.除外全身其他疾病，如甲状腺功能低下引起的心动过缓、合并全身急性感染性疾病等。",
+      "locator": "段落36",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "3.除外全身其他疾病，如甲状腺功能低下引起的心动过缓、合并全身急性感染性疾病等。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "3.除外全身其他疾病，如甲状腺功能低下引起的心动过缓、合并全身急性感染性疾病等。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:321ee48c604c3382"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-F69E68FD-S036",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-F69E68FD",
+      "title": "病态窦房结综合征",
+      "version": "2019",
+      "section": "4.除外心脏急性活动性病变，如急性心肌炎、心肌缺血或心肌梗死。",
+      "locator": "段落37",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "4.除外心脏急性活动性病变，如急性心肌炎、心肌缺血或心肌梗死。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "4.除外心脏急性活动性病变，如急性心肌炎、心肌缺血或心肌梗死。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:5c643602e63909b4"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-F69E68FD-S037",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-F69E68FD",
+      "title": "病态窦房结综合征",
+      "version": "2019",
+      "section": "5.当患者同时具有其他疾病诊断，但在住院期间不需特殊处理也不影响第一诊断的临床路径流程实施时，可以进入路径。",
+      "locator": "段落38",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "5.当患者同时具有其他疾病诊断，但在住院期间不需特殊处理也不影响第一诊断的临床路径流程实施时，可以进入路径。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "5.当患者同时具有其他疾病诊断，但在住院期间不需特殊处理也不影响第一诊断的临床路径流程实施时，可以进入路径。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:35ba86055176fe7f"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-F69E68FD-S038",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-F69E68FD",
+      "title": "病态窦房结综合征",
+      "version": "2019",
+      "section": "（六）术前准备（术前评估）1～3天",
+      "locator": "段落39",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（六）术前准备（术前评估）1～3天"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（六）术前准备（术前评估）1～3天",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:f3f7f0217a78aa6b"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-F69E68FD-S039",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-F69E68FD",
+      "title": "病态窦房结综合征",
+      "version": "2019",
+      "section": "（六）术前准备（术前评估）1～3天",
+      "locator": "段落40",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "必需的检查项目："
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "必需的检查项目：",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:274662e630a94151"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-F69E68FD-S040",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-F69E68FD",
+      "title": "病态窦房结综合征",
+      "version": "2019",
+      "section": "1.血常规+血型、尿常规、大便常规+隐血。",
+      "locator": "段落41",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "1.血常规+血型、尿常规、大便常规+隐血。"
+    },
+    "entities": [
+      {
+        "mention": "血常规",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "尿常规",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      }
+    ],
+    "relations": [
+      {
+        "head": "病态窦房结综合征",
+        "pred": "需检查",
+        "tail": "检查项目集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "1.血常规+血型、尿常规、大便常规+隐血。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:f903eb7c8ae27e0c"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.74,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-F69E68FD-S041",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-F69E68FD",
+      "title": "病态窦房结综合征",
+      "version": "2019",
+      "section": "2.肝肾功能、电解质、心肌酶、血糖、凝血功能、感染性疾病筛查（乙型肝炎、丙型肝炎、艾滋病、梅毒等）。",
+      "locator": "段落42",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "2.肝肾功能、电解质、心肌酶、血糖、凝血功能、感染性疾病筛查（乙型肝炎、丙型肝炎、艾滋病、梅毒等）。"
+    },
+    "entities": [
+      {
+        "mention": "肾功能",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "凝血功能",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      }
+    ],
+    "relations": [
+      {
+        "head": "病态窦房结综合征",
+        "pred": "需检查",
+        "tail": "检查项目集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "2.肝肾功能、电解质、心肌酶、血糖、凝血功能、感染性疾病筛查（乙型肝炎、丙型肝炎、艾滋病、梅毒等）。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:eb38fe1230eeab9d"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.74,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-F69E68FD-S042",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-F69E68FD",
+      "title": "病态窦房结综合征",
+      "version": "2019",
+      "section": "3.心电图、X线胸片、超声心动图检查。",
+      "locator": "段落43",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "3.心电图、X线胸片、超声心动图检查。"
+    },
+    "entities": [
+      {
+        "mention": "超声",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "心电图",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "胸片",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "线胸",
+        "type": "Drug",
+        "std_id": null,
+        "role": "用药",
+        "conf": 0.75
+      }
+    ],
+    "relations": [
+      {
+        "head": "病态窦房结综合征",
+        "pred": "需检查",
+        "tail": "检查项目集合",
+        "evidence_based": true
+      },
+      {
+        "head": "病态窦房结综合征",
+        "pred": "推荐治疗",
+        "tail": "治疗/用药集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "3.心电图、X线胸片、超声心动图检查。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:53cf5c435ffc43fb"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.78,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-F69E68FD-S043",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-F69E68FD",
+      "title": "病态窦房结综合征",
+      "version": "2019",
+      "section": "4.24小时动态心电图(如近期已查,可不再重复检查)。",
+      "locator": "段落44",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "4.24小时动态心电图(如近期已查,可不再重复检查)。"
+    },
+    "entities": [
+      {
+        "mention": "心电图",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      }
+    ],
+    "relations": [
+      {
+        "head": "病态窦房结综合征",
+        "pred": "需检查",
+        "tail": "检查项目集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "4.24小时动态心电图(如近期已查,可不再重复检查)。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:170b9601c3099f8f"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-F69E68FD-S044",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-F69E68FD",
+      "title": "病态窦房结综合征",
+      "version": "2019",
+      "section": "（七）选择用药",
+      "locator": "段落45",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（七）选择用药"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（七）选择用药",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:27a7e12dd8a64a38"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-F69E68FD-S045",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-F69E68FD",
+      "title": "病态窦房结综合征",
+      "version": "2019",
+      "section": "1.根据基础疾病情况对症治疗。",
+      "locator": "段落46",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "1.根据基础疾病情况对症治疗。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "1.根据基础疾病情况对症治疗。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:d4ea95eff1ac51cc"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-F69E68FD-S046",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-F69E68FD",
+      "title": "病态窦房结综合征",
+      "version": "2019",
+      "section": "2.使用抗凝药物者，需评估患者出血相关危险因素，决定围术期药物治疗方案。",
+      "locator": "段落47",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "2.使用抗凝药物者，需评估患者出血相关危险因素，决定围术期药物治疗方案。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "2.使用抗凝药物者，需评估患者出血相关危险因素，决定围术期药物治疗方案。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:15f2b8a1c67bce1c"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-F69E68FD-S047",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-F69E68FD",
+      "title": "病态窦房结综合征",
+      "version": "2019",
+      "section": "2.使用抗凝药物者，需评估患者出血相关危险因素，决定围术期药物治疗方案。",
+      "locator": "段落48",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（1）服用华法林者，如无出血高危因素，一般不停用，建议INR控制在2.5以下。如患者有高出血风险，则需评估患者血栓栓塞风险，决定是否使用低分子肝素桥接；桥接者术前1周根据INR水平确定停用时间，多为3～4天，改为低分子肝素皮下注射，术前12小时停用低分子肝素，控制INR在1.5以下。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（1）服用华法林者，如无出血高危因素，一般不停用，建议INR控制在2.5以下。如患者有高出血风险，则需评估患者血栓栓塞风险，决定是否使用低分子肝素桥接；桥接者术前1周根据INR水平确定停用时间，多为3～4天，改为低分子肝素皮下注射，术前12小时停用低分子肝素，控制INR在1.5以下。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:76231ea17f40d794"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-F69E68FD-S048",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-F69E68FD",
+      "title": "病态窦房结综合征",
+      "version": "2019",
+      "section": "2.使用抗凝药物者，需评估患者出血相关危险因素，决定围术期药物治疗方案。",
+      "locator": "段落49",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（2）服用直接凝血酶抑制剂或Ⅹa因子抑制剂者，如无出血高危因素，可以停用一剂（每日两次的药物）或不停用（每日一次的药物），并在末次服药18-24小时后手术；如患者有出血高危因素，停药1～2天后手术，无需桥接。"
+    },
+    "entities": [
+      {
+        "mention": "手术",
+        "type": "Operation",
+        "std_id": null,
+        "role": "治疗操作",
+        "conf": 0.8
+      }
+    ],
+    "relations": [
+      {
+        "head": "病态窦房结综合征",
+        "pred": "推荐治疗",
+        "tail": "治疗/用药集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "（2）服用直接凝血酶抑制剂或Ⅹa因子抑制剂者，如无出血高危因素，可以停用一剂（每日两次的药物）或不停用（每日一次的药物），并在末次服药18-24小时后手术；如患者有出血高危因素，停药1～2天后手术，无需桥接。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:83535ac4397098bc"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-F69E68FD-S049",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-F69E68FD",
+      "title": "病态窦房结综合征",
+      "version": "2019",
+      "section": "2.使用抗凝药物者，需评估患者出血相关危险因素，决定围术期药物治疗方案。",
+      "locator": "段落50",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "3.服用抗血小板药物（如阿司匹林、ADP受体拮抗剂等）者，需评估患者的血栓事件风险决定是否可停用。如患者存在高血栓事件风险（如冠脉支架植入术后6个月内），应继续使用（包括单独或联用两种抗血小板药）；如患者血栓事件风险较低，可考虑停用，根据药物种类决定停用时间（如阿司匹林7天，氯吡格雷5天）。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "3.服用抗血小板药物（如阿司匹林、ADP受体拮抗剂等）者，需评估患者的血栓事件风险决定是否可停用。如患者存在高血栓事件风险（如冠脉支架植入术后6个月内），应继续使用（包括单独或联用两种抗血小板药）；如患者血栓事件风险较低，可考虑停用，根据药物种类决定停用时间（如阿司匹林7天，氯吡格雷5天）。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:202748d54fb01703"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-F69E68FD-S050",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-F69E68FD",
+      "title": "病态窦房结综合征",
+      "version": "2019",
+      "section": "4.术前常规预防性使用抗菌药物[参照《抗菌药物临床应用指导原则》（卫医发〔2015〕43号）]。",
+      "locator": "段落51",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "4.术前常规预防性使用抗菌药物[参照《抗菌药物临床应用指导原则》（卫医发〔2015〕43号）]。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "4.术前常规预防性使用抗菌药物[参照《抗菌药物临床应用指导原则》（卫医发〔2015〕43号）]。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:77cfc8d3aef89bca"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-F69E68FD-S051",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-F69E68FD",
+      "title": "病态窦房结综合征",
+      "version": "2019",
+      "section": "（八）手术日为入院第2～4天",
+      "locator": "段落52",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（八）手术日为入院第2～4天"
+    },
+    "entities": [
+      {
+        "mention": "手术",
+        "type": "Operation",
+        "std_id": null,
+        "role": "治疗操作",
+        "conf": 0.8
+      }
+    ],
+    "relations": [
+      {
+        "head": "病态窦房结综合征",
+        "pred": "推荐治疗",
+        "tail": "治疗/用药集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "（八）手术日为入院第2～4天",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:059882f931ae3c9b"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-F69E68FD-S052",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-F69E68FD",
+      "title": "病态窦房结综合征",
+      "version": "2019",
+      "section": "1.手术方式：永久心脏起搏器置入术。",
+      "locator": "段落53",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "1.手术方式：永久心脏起搏器置入术。"
+    },
+    "entities": [
+      {
+        "mention": "手术",
+        "type": "Operation",
+        "std_id": null,
+        "role": "治疗操作",
+        "conf": 0.8
+      }
+    ],
+    "relations": [
+      {
+        "head": "病态窦房结综合征",
+        "pred": "推荐治疗",
+        "tail": "治疗/用药集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "1.手术方式：永久心脏起搏器置入术。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:80f5f3034cd54578"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-F69E68FD-S053",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-F69E68FD",
+      "title": "病态窦房结综合征",
+      "version": "2019",
+      "section": "2.麻醉方式：局部麻醉。",
+      "locator": "段落54",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "2.麻醉方式：局部麻醉。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "2.麻醉方式：局部麻醉。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:d31296dc9b9304b3"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-F69E68FD-S054",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-F69E68FD",
+      "title": "病态窦房结综合征",
+      "version": "2019",
+      "section": "3.手术内置物：脉冲发生器、电极导线。",
+      "locator": "段落55",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "3.手术内置物：脉冲发生器、电极导线。"
+    },
+    "entities": [
+      {
+        "mention": "手术",
+        "type": "Operation",
+        "std_id": null,
+        "role": "治疗操作",
+        "conf": 0.8
+      }
+    ],
+    "relations": [
+      {
+        "head": "病态窦房结综合征",
+        "pred": "推荐治疗",
+        "tail": "治疗/用药集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "3.手术内置物：脉冲发生器、电极导线。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:a42dc477735dc1ff"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-F69E68FD-S055",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-F69E68FD",
+      "title": "病态窦房结综合征",
+      "version": "2019",
+      "section": "4.术中用药：局部麻醉、镇静药物等。",
+      "locator": "段落56",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "4.术中用药：局部麻醉、镇静药物等。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "4.术中用药：局部麻醉、镇静药物等。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:416d5b130e11a8d2"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-F69E68FD-S056",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-F69E68FD",
+      "title": "病态窦房结综合征",
+      "version": "2019",
+      "section": "5.其他药物：急救及治疗心血管疾病的相关药物。",
+      "locator": "段落57",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "5.其他药物：急救及治疗心血管疾病的相关药物。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "5.其他药物：急救及治疗心血管疾病的相关药物。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:f439eeb91a3b5f5b"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-F69E68FD-S057",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-F69E68FD",
+      "title": "病态窦房结综合征",
+      "version": "2019",
+      "section": "（九）术后住院恢复4～7天",
+      "locator": "段落58",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（九）术后住院恢复4～7天"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（九）术后住院恢复4～7天",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:bddfa0b15e7854a0"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-F69E68FD-S058",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-F69E68FD",
+      "title": "病态窦房结综合征",
+      "version": "2019",
+      "section": "1.术后复查项目：心电图、X线胸片、起搏器测试+程控；必要时复查24小时动态心电图、超声心动图。",
+      "locator": "段落59",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "1.术后复查项目：心电图、X线胸片、起搏器测试+程控；必要时复查24小时动态心电图、超声心动图。"
+    },
+    "entities": [
+      {
+        "mention": "超声",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "心电图",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "胸片",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "线胸",
+        "type": "Drug",
+        "std_id": null,
+        "role": "用药",
+        "conf": 0.75
+      }
+    ],
+    "relations": [
+      {
+        "head": "病态窦房结综合征",
+        "pred": "需检查",
+        "tail": "检查项目集合",
+        "evidence_based": true
+      },
+      {
+        "head": "病态窦房结综合征",
+        "pred": "推荐治疗",
+        "tail": "治疗/用药集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "1.术后复查项目：心电图、X线胸片、起搏器测试+程控；必要时复查24小时动态心电图、超声心动图。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:d4f3ea0d5eec31d1"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.78,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-F69E68FD-S059",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-F69E68FD",
+      "title": "病态窦房结综合征",
+      "version": "2019",
+      "section": "2.术后用药：",
+      "locator": "段落60",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "2.术后用药："
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "2.术后用药：",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:1fc32419d65e4b8e"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-F69E68FD-S060",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-F69E68FD",
+      "title": "病态窦房结综合征",
+      "version": "2019",
+      "section": "2.术后用药：",
+      "locator": "段落61",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（1）抗菌药物必要时使用1～2天[参照《抗菌药物临床应用指导原则》（卫医发〔2015〕43号）]。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（1）抗菌药物必要时使用1～2天[参照《抗菌药物临床应用指导原则》（卫医发〔2015〕43号）]。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:913a5946f95c143f"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-F69E68FD-S061",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-F69E68FD",
+      "title": "病态窦房结综合征",
+      "version": "2019",
+      "section": "2.术后用药：",
+      "locator": "段落62",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（2）长期服用华法林且术前中断的患者，术后确认止血良好可在24小时内重新开始华法林抗凝，在INR达标前，应联合应用低分子肝素皮下注射。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（2）长期服用华法林且术前中断的患者，术后确认止血良好可在24小时内重新开始华法林抗凝，在INR达标前，应联合应用低分子肝素皮下注射。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:94db15ff0df8ce68"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-F69E68FD-S062",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-F69E68FD",
+      "title": "病态窦房结综合征",
+      "version": "2019",
+      "section": "2.术后用药：",
+      "locator": "段落63",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（3）长期服用直接凝血酶抑制剂、Ⅹa因子拮抗剂的患者，出血风险低者可在术后6～8小时重新开始用药；出血风险高者可推迟至术后2～3天。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（3）长期服用直接凝血酶抑制剂、Ⅹa因子拮抗剂的患者，出血风险低者可在术后6～8小时重新开始用药；出血风险高者可推迟至术后2～3天。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:f2438c8569a61375"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-F69E68FD-S063",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-F69E68FD",
+      "title": "病态窦房结综合征",
+      "version": "2019",
+      "section": "2.术后用药：",
+      "locator": "段落64",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（4）长期服用抗血小板药物的患者，术后确认止血良好即可重新开始用药。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（4）长期服用抗血小板药物的患者，术后确认止血良好即可重新开始用药。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:b376e70bf9f3fc7e"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-F69E68FD-S064",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-F69E68FD",
+      "title": "病态窦房结综合征",
+      "version": "2019",
+      "section": "3.术后注意事项：",
+      "locator": "段落65",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "3.术后注意事项："
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "3.术后注意事项：",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:d53713498a95fa5e"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-F69E68FD-S065",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-F69E68FD",
+      "title": "病态窦房结综合征",
+      "version": "2019",
+      "section": "3.术后注意事项：",
+      "locator": "段落66",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（1）术后平卧12小时，沙袋局部压迫止血6～8小时。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（1）术后平卧12小时，沙袋局部压迫止血6～8小时。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:d7c072e0ce692b5c"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-F69E68FD-S066",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-F69E68FD",
+      "title": "病态窦房结综合征",
+      "version": "2019",
+      "section": "3.术后注意事项：",
+      "locator": "段落67",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（2）密切观察切口，1～3天换药1次，（如果需要）术后第7天拆线。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（2）密切观察切口，1～3天换药1次，（如果需要）术后第7天拆线。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:05087e295e671688"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-F69E68FD-S067",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-F69E68FD",
+      "title": "病态窦房结综合征",
+      "version": "2019",
+      "section": "3.术后注意事项：",
+      "locator": "段落68",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（3）持续心电监测1～2天，评估起搏器工作是否正常。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（3）持续心电监测1～2天，评估起搏器工作是否正常。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:1d8789a8c68c3738"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-F69E68FD-S068",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-F69E68FD",
+      "title": "病态窦房结综合征",
+      "version": "2019",
+      "section": "3.术后注意事项：",
+      "locator": "段落69",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（4）已有临时起搏器置入者，置入永久起搏器术后，应及时撤除临时起搏导线，伤口消毒，如为股静脉入路患肢制动6小时。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（4）已有临时起搏器置入者，置入永久起搏器术后，应及时撤除临时起搏导线，伤口消毒，如为股静脉入路患肢制动6小时。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:f9b6d7479c839f58"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-F69E68FD-S069",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-F69E68FD",
+      "title": "病态窦房结综合征",
+      "version": "2019",
+      "section": "3.术后注意事项：",
+      "locator": "段落70",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（5）术后酌情加用适量低分子肝素，预防长期卧床导致的深静脉血栓形成。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（5）术后酌情加用适量低分子肝素，预防长期卧床导致的深静脉血栓形成。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:6a26349b77257769"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-F69E68FD-S070",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-F69E68FD",
+      "title": "病态窦房结综合征",
+      "version": "2019",
+      "section": "（十）出院标准",
+      "locator": "段落71",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（十）出院标准"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（十）出院标准",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:9b379c2a4e6cd8c8"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-F69E68FD-S071",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-F69E68FD",
+      "title": "病态窦房结综合征",
+      "version": "2019",
+      "section": "1.起搏器工作正常。",
+      "locator": "段落72",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "1.起搏器工作正常。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "1.起搏器工作正常。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:2d3f7b52a663b6d3"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-F69E68FD-S072",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-F69E68FD",
+      "title": "病态窦房结综合征",
+      "version": "2019",
+      "section": "2.生命体征稳定。",
+      "locator": "段落73",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "2.生命体征稳定。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "2.生命体征稳定。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:4cb740ef30ded366"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-F69E68FD-S073",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-F69E68FD",
+      "title": "病态窦房结综合征",
+      "version": "2019",
+      "section": "3.手术切口愈合良好。",
+      "locator": "段落74",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "3.手术切口愈合良好。"
+    },
+    "entities": [
+      {
+        "mention": "手术",
+        "type": "Operation",
+        "std_id": null,
+        "role": "治疗操作",
+        "conf": 0.8
+      }
+    ],
+    "relations": [
+      {
+        "head": "病态窦房结综合征",
+        "pred": "推荐治疗",
+        "tail": "治疗/用药集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "3.手术切口愈合良好。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:91f0ebb7ad50b448"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-F69E68FD-S074",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-F69E68FD",
+      "title": "病态窦房结综合征",
+      "version": "2019",
+      "section": "（十一）变异及原因分析",
+      "locator": "段落75",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（十一）变异及原因分析"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（十一）变异及原因分析",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:1bb680a537f58388"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-F69E68FD-S075",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-F69E68FD",
+      "title": "病态窦房结综合征",
+      "version": "2019",
+      "section": "1.出现操作相关并发症，如血气胸、局部血肿、心脏压塞、导线脱位等。",
+      "locator": "段落76",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "1.出现操作相关并发症，如血气胸、局部血肿、心脏压塞、导线脱位等。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "1.出现操作相关并发症，如血气胸、局部血肿、心脏压塞、导线脱位等。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:0634e803487b67d0"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-F69E68FD-S076",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-F69E68FD",
+      "title": "病态窦房结综合征",
+      "version": "2019",
+      "section": "2.出现切口不愈合、感染等并发症。",
+      "locator": "段落77",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "2.出现切口不愈合、感染等并发症。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "2.出现切口不愈合、感染等并发症。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:b9483500f2a717a2"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-F69E68FD-S077",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-F69E68FD",
+      "title": "病态窦房结综合征",
+      "version": "2019",
+      "section": "3.并发症（如高血压病、快速性心律失常）控制不佳。",
+      "locator": "段落78",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "3.并发症（如高血压病、快速性心律失常）控制不佳。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "3.并发症（如高血压病、快速性心律失常）控制不佳。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:1cd3714052df4f06"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-F69E68FD-S078",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-F69E68FD",
+      "title": "病态窦房结综合征",
+      "version": "2019",
+      "section": "4.心外因素，如糖尿病患者需要调整血糖，尿毒症患者需要透析治疗等",
+      "locator": "段落79",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "4.心外因素，如糖尿病患者需要调整血糖，尿毒症患者需要透析治疗等"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "4.心外因素，如糖尿病患者需要调整血糖，尿毒症患者需要透析治疗等",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:be5176adf267a3b9"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-F69E68FD-S079",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-F69E68FD",
+      "title": "病态窦房结综合征",
+      "version": "2019",
+      "section": "二、病态窦房结综合征临床路径表单",
+      "locator": "段落80",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "二、病态窦房结综合征临床路径表单"
+    },
+    "entities": [
+      {
+        "mention": "病态窦房结综合征",
+        "type": "Disease",
+        "std_id": null,
+        "role": "第一诊断",
+        "conf": 0.95
+      }
+    ],
+    "relations": [],
+    "provenance": {
+      "quote": "二、病态窦房结综合征临床路径表单",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:622643fbf8592a9b"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-F69E68FD-S080",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-F69E68FD",
+      "title": "病态窦房结综合征",
+      "version": "2019",
+      "section": "二、病态窦房结综合征临床路径表单",
+      "locator": "段落81",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "适用对象：第一诊断为病态窦房结综合征（ICD-10：I49.5）"
+    },
+    "entities": [
+      {
+        "mention": "病态窦房结综合征",
+        "type": "Disease",
+        "std_id": "ICD-10:I49.5",
+        "role": "第一诊断",
+        "conf": 0.95
+      },
+      {
+        "mention": "I49.5",
+        "type": "Code",
+        "std_id": "ICD-10:I49.5",
+        "role": "标准编码",
+        "conf": 0.99
+      }
+    ],
+    "relations": [
+      {
+        "head": "病态窦房结综合征",
+        "pred": "对应标准编码",
+        "tail": "ICD-10:I49.5",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "适用对象：第一诊断为病态窦房结综合征（ICD-10：I49.5）",
+      "page": null,
+      "standard_ref": [
+        "ICD-10:I49.5"
+      ],
+      "source_hash": "sha256:5a3e4977029e072e"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.79,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-F69E68FD-S081",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-F69E68FD",
+      "title": "病态窦房结综合征",
+      "version": "2019",
+      "section": "二、病态窦房结综合征临床路径表单",
+      "locator": "段落82",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "行永久心脏起搏器置入术（ICD-9-CM-3: 37.81/37.82/37.83）"
+    },
+    "entities": [
+      {
+        "mention": "37.81/37.82/37.83",
+        "type": "Code",
+        "std_id": "ICD-9-CM-3:37.81/37.82/37.83",
+        "role": "手术操作编码",
+        "conf": 0.99
+      }
+    ],
+    "relations": [
+      {
+        "head": "病态窦房结综合征",
+        "pred": "对应标准编码",
+        "tail": "ICD-9-CM-3:37.81/37.82/37.83",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "行永久心脏起搏器置入术（ICD-9-CM-3: 37.81/37.82/37.83）",
+      "page": null,
+      "standard_ref": [
+        "ICD-9-CM-3:37.81/37.82/37.83"
+      ],
+      "source_hash": "sha256:a21f19eee52cf3d2"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.77,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-F69E68FD-S082",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-F69E68FD",
+      "title": "病态窦房结综合征",
+      "version": "2019",
+      "section": "二、病态窦房结综合征临床路径表单",
+      "locator": "段落83",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "患者姓名：        性别：    年龄：     门诊号：        住院号："
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "患者姓名：        性别：    年龄：     门诊号：        住院号：",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:a2aefa9c27e29625"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-F69E68FD-S083",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-F69E68FD",
+      "title": "病态窦房结综合征",
+      "version": "2019",
+      "section": "二、病态窦房结综合征临床路径表单",
+      "locator": "段落84",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "住院日期：   年  月  日 出院日期：   年  月   日  标准住院日：3～10天"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "住院日期：   年  月  日 出院日期：   年  月   日  标准住院日：3～10天",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:64564727413aeab3"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-F69E68FD-S084",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-F69E68FD",
+      "title": "病态窦房结综合征",
+      "version": "2019",
+      "section": "路径表单1",
+      "locator": "表1 行2（表头: 时间 | 到达急诊 （适用于急诊临时起搏） | 住院第1～2天 | 住院第1～3天 （术前日））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "主 要 诊 疗 工 作 | 描记心电图 持续心电监测 病史询问、体格检查 血流动力学评估 请心血管专科医师会诊 制订治疗方案 向患者家属交待病情和治疗措施，签署临时起搏器置入术知情同意书 | 上级医师查房 确定诊疗方案 明确适应证 血流动力学评估及对症处理(必要时临时起搏) 评价全身及心脏情况 调整水电酸碱平衡 改善心功能 | 上级医师查房 确定治疗方案 心律失常常规治疗 起搏器置入术前准备 向患者及家属交待病情和治疗措施、签署知情同意书、自费协议书 选择适当的起搏装置"
+    },
+    "entities": [
+      {
+        "mention": "心电图",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      }
+    ],
+    "relations": [
+      {
+        "head": "病态窦房结综合征",
+        "pred": "需检查",
+        "tail": "检查项目集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "主 要 诊 疗 工 作 | 描记心电图 持续心电监测 病史询问、体格检查 血流动力学评估 请心血管专科医师会诊 制订治疗方案 向患者家属交待病情和治疗措施，签署临时起搏器置入术知情同意书 | 上级医师查房 确定诊疗方案 明确适应证 血流动力学评估及对症处理(必要时临时起搏) 评价全身及心脏情况 调整水电酸碱平衡 改善心功能 | 上级医师查房 确定治疗方案 心律失常常规治疗 起搏器置入术前准备 向患者及家属交待病情和治疗措施、签署知情同意书、自费协议书 选择适当的起搏装置",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:9120d9a0c9007a5e"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-F69E68FD-S085",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-F69E68FD",
+      "title": "病态窦房结综合征",
+      "version": "2019",
+      "section": "路径表单1",
+      "locator": "表1 行3（表头: 时间 | 到达急诊 （适用于急诊临时起搏） | 住院第1～2天 | 住院第1～3天 （术前日））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "重  点  医  嘱 | 长期医嘱： 持续心电监测 临时医嘱： 心电图 血常规 凝血功能 感染性疾病筛查 必要时局部麻醉下临时起搏器置入术 备皮 建立静脉通路 | 长期医嘱： 心律失常护理常规 二级护理（酌情一级护理） 普通饮食 持续心电监测 临时医嘱： 心电图，动态心电图 血常规+血型、尿常规、大便常规+隐血 凝血功能、肝肾功能、电解质、心肌酶、血糖 感染性疾病筛查 X线胸片、超声心动图 必要时局部麻醉下临时起搏器置入术 | 长期医嘱： 心律失常护理常规 二级护理（酌情一级护理） 普通饮食 持续心电监测 临时医嘱： 心电图 拟明日局部麻醉下行人工永久起搏器置入术 备皮 明日术前预防应用抗菌药物"
+    },
+    "entities": [
+      {
+        "mention": "超声",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "血常规",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "尿常规",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "肾功能",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "凝血功能",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "心电图",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "胸片",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "线胸",
+        "type": "Drug",
+        "std_id": null,
+        "role": "用药",
+        "conf": 0.75
+      }
+    ],
+    "relations": [
+      {
+        "head": "病态窦房结综合征",
+        "pred": "需检查",
+        "tail": "检查项目集合",
+        "evidence_based": true
+      },
+      {
+        "head": "病态窦房结综合征",
+        "pred": "推荐治疗",
+        "tail": "治疗/用药集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "重  点  医  嘱 | 长期医嘱： 持续心电监测 临时医嘱： 心电图 血常规 凝血功能 感染性疾病筛查 必要时局部麻醉下临时起搏器置入术 备皮 建立静脉通路 | 长期医嘱： 心律失常护理常规 二级护理（酌情一级护理） 普通饮食 持续心电监测 临时医嘱： 心电图，动态心电图 血常规+血型、尿常规、大便常规+隐血 凝血功能、肝肾功能、电解质、心肌酶、血糖 感染性疾病筛查 X线胸片、超声心动图 必要时局部麻醉下临时起搏器置入术 | 长期医嘱： 心律失常护理常规 二级护理（酌情一级护理） 普通饮食 持续心电监测 临时医嘱： 心电图 拟明日局部麻醉下行人工永久起搏器置入术 备皮 明日术前预防应用抗菌药",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:03a045dd9c85c1a0"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.86,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-F69E68FD-S086",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-F69E68FD",
+      "title": "病态窦房结综合征",
+      "version": "2019",
+      "section": "路径表单1",
+      "locator": "表1 行4（表头: 时间 | 到达急诊 （适用于急诊临时起搏） | 住院第1～2天 | 住院第1～3天 （术前日））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "主要护理工作 | 协助患者或家属完成挂号、交费手续 静脉取血 建立静脉通路 备皮 | 协助患者或家属完成入院手续 静脉取血 | 宣教 心理和生活护理 协助医师评估实验室检查 备皮"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "主要护理工作 | 协助患者或家属完成挂号、交费手续 静脉取血 建立静脉通路 备皮 | 协助患者或家属完成入院手续 静脉取血 | 宣教 心理和生活护理 协助医师评估实验室检查 备皮",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:6ea652cbae427c19"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-F69E68FD-S087",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-F69E68FD",
+      "title": "病态窦房结综合征",
+      "version": "2019",
+      "section": "路径表单1",
+      "locator": "表1 行5（表头: 时间 | 到达急诊 （适用于急诊临时起搏） | 住院第1～2天 | 住院第1～3天 （术前日））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "病情变异记录 | □无  □有，原因： 1． 2． | □无  □有，原因：  1． 2． | □无  □有，原因： 1． 2．"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "病情变异记录 | □无  □有，原因： 1． 2． | □无  □有，原因：  1． 2． | □无  □有，原因： 1． 2．",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:e49d1f16c89c783e"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-F69E68FD-S088",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-F69E68FD",
+      "title": "病态窦房结综合征",
+      "version": "2019",
+      "section": "路径表单1",
+      "locator": "表1 行6（表头: 时间 | 到达急诊 （适用于急诊临时起搏） | 住院第1～2天 | 住院第1～3天 （术前日））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "护士签名 |  |  | "
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "护士签名 |  |  | ",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:a015e53e0beacbb4"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-F69E68FD-S089",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-F69E68FD",
+      "title": "病态窦房结综合征",
+      "version": "2019",
+      "section": "路径表单1",
+      "locator": "表1 行7（表头: 时间 | 到达急诊 （适用于急诊临时起搏） | 住院第1～2天 | 住院第1～3天 （术前日））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "医师签名 |  |  | "
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "医师签名 |  |  | ",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:58409fa7e64df130"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-F69E68FD-S090",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-F69E68FD",
+      "title": "病态窦房结综合征",
+      "version": "2019",
+      "section": "路径表单2",
+      "locator": "表2 行2（表头: 时间 | 住院第2～4天 （手术日） | 住院第5～6天 （术后1～2天） | 住院第7～10天 （术后3～6天，出院日））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "主 要 诊 疗 工 作 | 置入永久起搏器 监测生命体征 预防感染 监测起搏器工作情况 观察切口情况 预防并发症 | 上级医师查房 诊疗评估 完成上级医师查房记录 起搏器术后治疗 预防并发症 | 拆线或预约拆线时间 观察切口情况，换药 通知出院处 通知患者及家属出院 向患者交待出院后注意事项 预约复诊日期 将出院记录副本交予患者 如患者不能如期出院，在病程记录中说明原因和继续治疗的方案"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "主 要 诊 疗 工 作 | 置入永久起搏器 监测生命体征 预防感染 监测起搏器工作情况 观察切口情况 预防并发症 | 上级医师查房 诊疗评估 完成上级医师查房记录 起搏器术后治疗 预防并发症 | 拆线或预约拆线时间 观察切口情况，换药 通知出院处 通知患者及家属出院 向患者交待出院后注意事项 预约复诊日期 将出院记录副本交予患者 如患者不能如期出院，在病程记录中说明原因和继续治疗的方案",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:149520b7cbc6ddd3"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-F69E68FD-S091",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-F69E68FD",
+      "title": "病态窦房结综合征",
+      "version": "2019",
+      "section": "路径表单2",
+      "locator": "表2 行3（表头: 时间 | 住院第2～4天 （手术日） | 住院第5～6天 （术后1～2天） | 住院第7～10天 （术后3～6天，出院日））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "重  点  医  嘱 | 长期医嘱： 心律失常护理常规 二级护理（酌情一级护理） 普通饮食 持续心电监测 临时医嘱： 预防性应用抗菌药物 心电图 | 长期医嘱： 心律失常护理常规 二级护理 普通饮食 持续心电监测 临时医嘱： 心电图 24小时动态心电图 换药 X线胸片 起搏器测试+程控 | 出院医嘱： 出院带药 拆线或预约拆线时间 预约门诊随访时间 出院前心电图"
+    },
+    "entities": [
+      {
+        "mention": "心电图",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "胸片",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "线胸",
+        "type": "Drug",
+        "std_id": null,
+        "role": "用药",
+        "conf": 0.75
+      }
+    ],
+    "relations": [
+      {
+        "head": "病态窦房结综合征",
+        "pred": "需检查",
+        "tail": "检查项目集合",
+        "evidence_based": true
+      },
+      {
+        "head": "病态窦房结综合征",
+        "pred": "推荐治疗",
+        "tail": "治疗/用药集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "重  点  医  嘱 | 长期医嘱： 心律失常护理常规 二级护理（酌情一级护理） 普通饮食 持续心电监测 临时医嘱： 预防性应用抗菌药物 心电图 | 长期医嘱： 心律失常护理常规 二级护理 普通饮食 持续心电监测 临时医嘱： 心电图 24小时动态心电图 换药 X线胸片 起搏器测试+程控 | 出院医嘱： 出院带药 拆线或预约拆线时间 预约门诊随访时间 出院前心电图",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:7772576093e3eaa2"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.76,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-F69E68FD-S092",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-F69E68FD",
+      "title": "病态窦房结综合征",
+      "version": "2019",
+      "section": "路径表单2",
+      "locator": "表2 行4（表头: 时间 | 住院第2～4天 （手术日） | 住院第5～6天 （术后1～2天） | 住院第7～10天 （术后3～6天，出院日））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "主要护理工作 | 宣教 沙袋局部加压3～4小时 术后平卧12～24小时 心理和生活护理 切口护理 | 宣教 心理和生活护理 切口护理 指导术后活动 预防教育 出院准备指导 | 帮助患者或家属办理离院手续 出院指导"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "主要护理工作 | 宣教 沙袋局部加压3～4小时 术后平卧12～24小时 心理和生活护理 切口护理 | 宣教 心理和生活护理 切口护理 指导术后活动 预防教育 出院准备指导 | 帮助患者或家属办理离院手续 出院指导",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:e72b9f84d0c7c36c"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-F69E68FD-S093",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-F69E68FD",
+      "title": "病态窦房结综合征",
+      "version": "2019",
+      "section": "路径表单2",
+      "locator": "表2 行5（表头: 时间 | 住院第2～4天 （手术日） | 住院第5～6天 （术后1～2天） | 住院第7～10天 （术后3～6天，出院日））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "病情变异记录 | □无 □有，原因： 1． 2． | □无 □有，原因： 1． 2． | □无 □有，原因： 1． 2．"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "病情变异记录 | □无 □有，原因： 1． 2． | □无 □有，原因： 1． 2． | □无 □有，原因： 1． 2．",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:1d47c7918cd1376a"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-F69E68FD-S094",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-F69E68FD",
+      "title": "病态窦房结综合征",
+      "version": "2019",
+      "section": "路径表单2",
+      "locator": "表2 行6（表头: 时间 | 住院第2～4天 （手术日） | 住院第5～6天 （术后1～2天） | 住院第7～10天 （术后3～6天，出院日））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "护士签名 |  |  | "
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "护士签名 |  |  | ",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:a015e53e0beacbb4"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-F69E68FD-S095",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-F69E68FD",
+      "title": "病态窦房结综合征",
+      "version": "2019",
+      "section": "路径表单2",
+      "locator": "表2 行7（表头: 时间 | 住院第2～4天 （手术日） | 住院第5～6天 （术后1～2天） | 住院第7～10天 （术后3～6天，出院日））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "医师签名 |  |  | "
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "医师签名 |  |  | ",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:58409fa7e64df130"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  }
+]

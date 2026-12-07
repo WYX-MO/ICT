@@ -1,0 +1,3086 @@
+[
+  {
+    "asset_id": "CP-4A99D43A-S001",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-4A99D43A",
+      "title": "主动脉瓣置换术+冠状动脉旁路移植术",
+      "version": "2019",
+      "section": "文档开头",
+      "locator": "段落1",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "主动脉瓣置换术+冠状动脉旁路移植术"
+    },
+    "entities": [
+      {
+        "mention": "主动脉瓣置换术+冠状动脉旁路移植术",
+        "type": "Disease",
+        "std_id": null,
+        "role": "第一诊断",
+        "conf": 0.95
+      },
+      {
+        "mention": "移植术",
+        "type": "Operation",
+        "std_id": null,
+        "role": "治疗操作",
+        "conf": 0.8
+      },
+      {
+        "mention": "旁路移植术",
+        "type": "Operation",
+        "std_id": null,
+        "role": "治疗操作",
+        "conf": 0.8
+      }
+    ],
+    "relations": [
+      {
+        "head": "主动脉瓣置换术+冠状动脉旁路移植术",
+        "pred": "推荐治疗",
+        "tail": "治疗/用药集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "主动脉瓣置换术+冠状动脉旁路移植术",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:f8e92c1c222d24b6"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.76,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-4A99D43A-S002",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-4A99D43A",
+      "title": "主动脉瓣置换术+冠状动脉旁路移植术",
+      "version": "2019",
+      "section": "文档开头",
+      "locator": "段落2",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "临床路径"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "临床路径",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:d71df7ae24d19353"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-4A99D43A-S003",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-4A99D43A",
+      "title": "主动脉瓣置换术+冠状动脉旁路移植术",
+      "version": "2019",
+      "section": "文档开头",
+      "locator": "段落3",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（2019年版）"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（2019年版）",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:cfef7e8e7ea5a19b"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-4A99D43A-S004",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-4A99D43A",
+      "title": "主动脉瓣置换术+冠状动脉旁路移植术",
+      "version": "2019",
+      "section": "一、主动脉瓣置换术+冠状动脉旁路移植术临床路径标准住院流程",
+      "locator": "段落5",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "一、主动脉瓣置换术+冠状动脉旁路移植术临床路径标准住院流程"
+    },
+    "entities": [
+      {
+        "mention": "主动脉瓣置换术+冠状动脉旁路移植术",
+        "type": "Disease",
+        "std_id": null,
+        "role": "第一诊断",
+        "conf": 0.95
+      },
+      {
+        "mention": "移植术",
+        "type": "Operation",
+        "std_id": null,
+        "role": "治疗操作",
+        "conf": 0.8
+      },
+      {
+        "mention": "旁路移植术",
+        "type": "Operation",
+        "std_id": null,
+        "role": "治疗操作",
+        "conf": 0.8
+      }
+    ],
+    "relations": [
+      {
+        "head": "主动脉瓣置换术+冠状动脉旁路移植术",
+        "pred": "推荐治疗",
+        "tail": "治疗/用药集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "一、主动脉瓣置换术+冠状动脉旁路移植术临床路径标准住院流程",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:4482e133a7251925"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.76,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-4A99D43A-S005",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-4A99D43A",
+      "title": "主动脉瓣置换术+冠状动脉旁路移植术",
+      "version": "2019",
+      "section": "（一）适用对象",
+      "locator": "段落6",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（一）适用对象"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（一）适用对象",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:1fa4c1576625704d"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-4A99D43A-S006",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-4A99D43A",
+      "title": "主动脉瓣置换术+冠状动脉旁路移植术",
+      "version": "2019",
+      "section": "（一）适用对象",
+      "locator": "段落7",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "因心脏主动脉瓣病变合并冠状动脉粥样硬化性心脏病行冠状动脉旁路移植术（ICD-9-CM-3：36.1）+主动脉瓣位人工机械瓣置换术（ICD-9-CM-3:35.22）或主动脉瓣位人工生物瓣置换术（ICD-9-CM-3:35.21）"
+    },
+    "entities": [
+      {
+        "mention": "36.1",
+        "type": "Code",
+        "std_id": "ICD-9-CM-3:36.1",
+        "role": "手术操作编码",
+        "conf": 0.99
+      },
+      {
+        "mention": "35.22",
+        "type": "Code",
+        "std_id": "ICD-9-CM-3:35.22",
+        "role": "手术操作编码",
+        "conf": 0.99
+      },
+      {
+        "mention": "35.21",
+        "type": "Code",
+        "std_id": "ICD-9-CM-3:35.21",
+        "role": "手术操作编码",
+        "conf": 0.99
+      },
+      {
+        "mention": "移植术",
+        "type": "Operation",
+        "std_id": null,
+        "role": "治疗操作",
+        "conf": 0.8
+      },
+      {
+        "mention": "旁路移植术",
+        "type": "Operation",
+        "std_id": null,
+        "role": "治疗操作",
+        "conf": 0.8
+      }
+    ],
+    "relations": [
+      {
+        "head": "主动脉瓣置换术+冠状动脉旁路移植术",
+        "pred": "推荐治疗",
+        "tail": "治疗/用药集合",
+        "evidence_based": true
+      },
+      {
+        "head": "主动脉瓣置换术+冠状动脉旁路移植术",
+        "pred": "对应标准编码",
+        "tail": "ICD-9-CM-3:36.1",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "因心脏主动脉瓣病变合并冠状动脉粥样硬化性心脏病行冠状动脉旁路移植术（ICD-9-CM-3：36.1）+主动脉瓣位人工机械瓣置换术（ICD-9-CM-3:35.22）或主动脉瓣位人工生物瓣置换术（ICD-9-CM-3:35.21）",
+      "page": null,
+      "standard_ref": [
+        "ICD-9-CM-3:36.1",
+        "ICD-9-CM-3:35.22",
+        "ICD-9-CM-3:35.21"
+      ],
+      "source_hash": "sha256:fc45aea600175af0"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.95,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-4A99D43A-S007",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-4A99D43A",
+      "title": "主动脉瓣置换术+冠状动脉旁路移植术",
+      "version": "2019",
+      "section": "（二）手术指征",
+      "locator": "段落8",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（二）手术指征"
+    },
+    "entities": [
+      {
+        "mention": "手术",
+        "type": "Operation",
+        "std_id": null,
+        "role": "治疗操作",
+        "conf": 0.8
+      }
+    ],
+    "relations": [
+      {
+        "head": "主动脉瓣置换术+冠状动脉旁路移植术",
+        "pred": "推荐治疗",
+        "tail": "治疗/用药集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "（二）手术指征",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:6314e4fc77b27d29"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-4A99D43A-S008",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-4A99D43A",
+      "title": "主动脉瓣置换术+冠状动脉旁路移植术",
+      "version": "2019",
+      "section": "（二）手术指征",
+      "locator": "段落9",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "根据《临床技术操作规范·心血管外科学分册》（中华医学会编著，人民军医出版社，2009年），《2017年AHA/ACC 心脏瓣膜病管理指南》（美国心脏病学会和美国心脏协会，Circulation，2017年）, 《2017年ESC/EACTS心脏瓣膜病管理指南》（欧洲心脏病学会，European Heart Journal，2017年），《2018年ESC/EACTS心肌血运重建指南》（欧洲心脏病学会，欧洲心胸外科协会编著，European Heart Journal，2018年），《2011年ACCF/AHA冠状动脉旁路移植术（CABG）指南》（美国心脏学会基金会，美国心脏学会编著，Journal of the American Heart Association，2011年）。"
+    },
+    "entities": [
+      {
+        "mention": "CT",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "移植术",
+        "type": "Operation",
+        "std_id": null,
+        "role": "治疗操作",
+        "conf": 0.8
+      },
+      {
+        "mention": "旁路移植术",
+        "type": "Operation",
+        "std_id": null,
+        "role": "治疗操作",
+        "conf": 0.8
+      }
+    ],
+    "relations": [
+      {
+        "head": "主动脉瓣置换术+冠状动脉旁路移植术",
+        "pred": "需检查",
+        "tail": "检查项目集合",
+        "evidence_based": true
+      },
+      {
+        "head": "主动脉瓣置换术+冠状动脉旁路移植术",
+        "pred": "推荐治疗",
+        "tail": "治疗/用药集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "根据《临床技术操作规范·心血管外科学分册》（中华医学会编著，人民军医出版社，2009年），《2017年AHA/ACC 心脏瓣膜病管理指南》（美国心脏病学会和美国心脏协会，Circulation，2017年）, 《2017年ESC/EACTS心脏瓣膜病管理指南》（欧洲心脏病学会，European Heart Journal，2017年），《2018年ESC/EACTS心肌血运重建指南》（欧洲心脏病学会，欧洲心胸外科协会编著，European Heart Journal，2018年），《2011年ACCF/AHA冠状动脉旁路移植术（CABG）指南》（美国心脏学会基金会，美国心脏学会编著，Journ",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:66db708d571e270a"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.76,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-4A99D43A-S009",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-4A99D43A",
+      "title": "主动脉瓣置换术+冠状动脉旁路移植术",
+      "version": "2019",
+      "section": "（二）手术指征",
+      "locator": "段落10",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "主动脉瓣病变为主：左主干或主要冠脉分支狭窄超过50%需同期行CABG术。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "主动脉瓣病变为主：左主干或主要冠脉分支狭窄超过50%需同期行CABG术。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:180fd55e1c692f16"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-4A99D43A-S010",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-4A99D43A",
+      "title": "主动脉瓣置换术+冠状动脉旁路移植术",
+      "version": "2019",
+      "section": "（二）手术指征",
+      "locator": "段落11",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "主动脉瓣狭窄病变为主"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "主动脉瓣狭窄病变为主",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:03ae54712a910070"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-4A99D43A-S011",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-4A99D43A",
+      "title": "主动脉瓣置换术+冠状动脉旁路移植术",
+      "version": "2019",
+      "section": "（二）手术指征",
+      "locator": "段落12",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（1）重度狭窄：有相应症状或左室收缩功能受损（EF＜50%）或运动实验阳性。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（1）重度狭窄：有相应症状或左室收缩功能受损（EF＜50%）或运动实验阳性。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:ce2d03ad00235530"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-4A99D43A-S012",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-4A99D43A",
+      "title": "主动脉瓣置换术+冠状动脉旁路移植术",
+      "version": "2019",
+      "section": "（二）手术指征",
+      "locator": "段落13",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（2）极重度狭窄（峰值流速＞5m/s，平均压差＞60mmHg）。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（2）极重度狭窄（峰值流速＞5m/s，平均压差＞60mmHg）。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:a2b5a7e91e0fdb20"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-4A99D43A-S013",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-4A99D43A",
+      "title": "主动脉瓣置换术+冠状动脉旁路移植术",
+      "version": "2019",
+      "section": "（二）手术指征",
+      "locator": "段落14",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（3）中重度狭窄合并CABG或升主动脉手术。"
+    },
+    "entities": [
+      {
+        "mention": "手术",
+        "type": "Operation",
+        "std_id": null,
+        "role": "治疗操作",
+        "conf": 0.8
+      }
+    ],
+    "relations": [
+      {
+        "head": "主动脉瓣置换术+冠状动脉旁路移植术",
+        "pred": "推荐治疗",
+        "tail": "治疗/用药集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "（3）中重度狭窄合并CABG或升主动脉手术。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:e9dbef3ca01db2fd"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-4A99D43A-S014",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-4A99D43A",
+      "title": "主动脉瓣置换术+冠状动脉旁路移植术",
+      "version": "2019",
+      "section": "（二）手术指征",
+      "locator": "段落15",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "主动脉瓣反流病变为主"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "主动脉瓣反流病变为主",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:376f05a0da5a31cf"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-4A99D43A-S015",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-4A99D43A",
+      "title": "主动脉瓣置换术+冠状动脉旁路移植术",
+      "version": "2019",
+      "section": "（二）手术指征",
+      "locator": "段落16",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（1）有相应症状。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（1）有相应症状。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:dbcf1a06dbc9c63e"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-4A99D43A-S016",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-4A99D43A",
+      "title": "主动脉瓣置换术+冠状动脉旁路移植术",
+      "version": "2019",
+      "section": "（二）手术指征",
+      "locator": "段落17",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（2）无症状的中量以上反流：左室收缩功能受损（EF＜50%）,左室扩张明显（舒张末内径＞70mm,收缩末径＞50mm）,或同期行其他心脏手术。"
+    },
+    "entities": [
+      {
+        "mention": "手术",
+        "type": "Operation",
+        "std_id": null,
+        "role": "治疗操作",
+        "conf": 0.8
+      }
+    ],
+    "relations": [
+      {
+        "head": "主动脉瓣置换术+冠状动脉旁路移植术",
+        "pred": "推荐治疗",
+        "tail": "治疗/用药集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "（2）无症状的中量以上反流：左室收缩功能受损（EF＜50%）,左室扩张明显（舒张末内径＞70mm,收缩末径＞50mm）,或同期行其他心脏手术。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:08f8223f5f72328a"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-4A99D43A-S017",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-4A99D43A",
+      "title": "主动脉瓣置换术+冠状动脉旁路移植术",
+      "version": "2019",
+      "section": "（二）手术指征",
+      "locator": "段落18",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "冠心病病变为主：合并主动脉瓣中度以上狭窄或中量以上反流。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "冠心病病变为主：合并主动脉瓣中度以上狭窄或中量以上反流。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:fe2928b8a88db8c1"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-4A99D43A-S018",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-4A99D43A",
+      "title": "主动脉瓣置换术+冠状动脉旁路移植术",
+      "version": "2019",
+      "section": "（二）手术指征",
+      "locator": "段落19",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "冠脉造影提示"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "冠脉造影提示",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:bdaa598aebcc491c"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-4A99D43A-S019",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-4A99D43A",
+      "title": "主动脉瓣置换术+冠状动脉旁路移植术",
+      "version": "2019",
+      "section": "（二）手术指征",
+      "locator": "段落20",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（1）左主干狭窄超过50%。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（1）左主干狭窄超过50%。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:095a503057c6e34c"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-4A99D43A-S020",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-4A99D43A",
+      "title": "主动脉瓣置换术+冠状动脉旁路移植术",
+      "version": "2019",
+      "section": "（二）手术指征",
+      "locator": "段落21",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（2）前降支病变狭窄超过50%。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（2）前降支病变狭窄超过50%。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:b4aa736348e10d28"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-4A99D43A-S021",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-4A99D43A",
+      "title": "主动脉瓣置换术+冠状动脉旁路移植术",
+      "version": "2019",
+      "section": "（二）手术指征",
+      "locator": "段落22",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（3）两支或三支病变均超过50%。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（3）两支或三支病变均超过50%。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:6881931e9724dbdf"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-4A99D43A-S022",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-4A99D43A",
+      "title": "主动脉瓣置换术+冠状动脉旁路移植术",
+      "version": "2019",
+      "section": "（二）手术指征",
+      "locator": "段落23",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（4）冠脉显著狭窄，且药物治疗后无缓解。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（4）冠脉显著狭窄，且药物治疗后无缓解。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:36f75a22c3dbcd5d"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-4A99D43A-S023",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-4A99D43A",
+      "title": "主动脉瓣置换术+冠状动脉旁路移植术",
+      "version": "2019",
+      "section": "（三）标准住院日≤18天",
+      "locator": "段落24",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（三）标准住院日≤18天"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（三）标准住院日≤18天",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:0627524441f47b76"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-4A99D43A-S024",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-4A99D43A",
+      "title": "主动脉瓣置换术+冠状动脉旁路移植术",
+      "version": "2019",
+      "section": "（四）进入路径标准",
+      "locator": "段落25",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（四）进入路径标准"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（四）进入路径标准",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:39e8b3f04fc00683"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-4A99D43A-S025",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-4A99D43A",
+      "title": "主动脉瓣置换术+冠状动脉旁路移植术",
+      "version": "2019",
+      "section": "（四）进入路径标准",
+      "locator": "段落26",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "接受冠状动脉旁路移植术（ICD-9-CM-3：36.1）+主动脉瓣位人工机械瓣置换术（ICD-9-CM-3:35.22）或主动脉瓣位人工生物瓣置换术（ICD-9-CM-3:35.21）。"
+    },
+    "entities": [
+      {
+        "mention": "36.1",
+        "type": "Code",
+        "std_id": "ICD-9-CM-3:36.1",
+        "role": "手术操作编码",
+        "conf": 0.99
+      },
+      {
+        "mention": "35.22",
+        "type": "Code",
+        "std_id": "ICD-9-CM-3:35.22",
+        "role": "手术操作编码",
+        "conf": 0.99
+      },
+      {
+        "mention": "35.21",
+        "type": "Code",
+        "std_id": "ICD-9-CM-3:35.21",
+        "role": "手术操作编码",
+        "conf": 0.99
+      },
+      {
+        "mention": "移植术",
+        "type": "Operation",
+        "std_id": null,
+        "role": "治疗操作",
+        "conf": 0.8
+      },
+      {
+        "mention": "旁路移植术",
+        "type": "Operation",
+        "std_id": null,
+        "role": "治疗操作",
+        "conf": 0.8
+      }
+    ],
+    "relations": [
+      {
+        "head": "主动脉瓣置换术+冠状动脉旁路移植术",
+        "pred": "推荐治疗",
+        "tail": "治疗/用药集合",
+        "evidence_based": true
+      },
+      {
+        "head": "主动脉瓣置换术+冠状动脉旁路移植术",
+        "pred": "对应标准编码",
+        "tail": "ICD-9-CM-3:36.1",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "接受冠状动脉旁路移植术（ICD-9-CM-3：36.1）+主动脉瓣位人工机械瓣置换术（ICD-9-CM-3:35.22）或主动脉瓣位人工生物瓣置换术（ICD-9-CM-3:35.21）。",
+      "page": null,
+      "standard_ref": [
+        "ICD-9-CM-3:36.1",
+        "ICD-9-CM-3:35.22",
+        "ICD-9-CM-3:35.21"
+      ],
+      "source_hash": "sha256:99bcf365d6af01a6"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.95,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-4A99D43A-S026",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-4A99D43A",
+      "title": "主动脉瓣置换术+冠状动脉旁路移植术",
+      "version": "2019",
+      "section": "（五）术前准备2～4天",
+      "locator": "段落27",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（五）术前准备2～4天"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（五）术前准备2～4天",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:b5a7e8898050a16a"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-4A99D43A-S027",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-4A99D43A",
+      "title": "主动脉瓣置换术+冠状动脉旁路移植术",
+      "version": "2019",
+      "section": "1.必需的检查项目",
+      "locator": "段落28",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "1.必需的检查项目"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "1.必需的检查项目",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:186e12928281bc36"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-4A99D43A-S028",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-4A99D43A",
+      "title": "主动脉瓣置换术+冠状动脉旁路移植术",
+      "version": "2019",
+      "section": "1.必需的检查项目",
+      "locator": "段落29",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（1）实验室检查：血常规＋血型，尿常规，粪便常规+隐血试验和胸部CT、颈动脉血管超声，血生化全项（电解质＋肝肾功能＋血糖血脂），凝血功能，感染性疾病筛查（乙型肝炎、丙型肝炎、梅毒、艾滋病等），风湿活动筛查，红细胞沉降率（ESR），心肌酶学，肌钙蛋白，血气分析。"
+    },
+    "entities": [
+      {
+        "mention": "超声",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "CT",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "血常规",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "尿常规",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "肾功能",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "凝血功能",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      }
+    ],
+    "relations": [
+      {
+        "head": "主动脉瓣置换术+冠状动脉旁路移植术",
+        "pred": "需检查",
+        "tail": "检查项目集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "（1）实验室检查：血常规＋血型，尿常规，粪便常规+隐血试验和胸部CT、颈动脉血管超声，血生化全项（电解质＋肝肾功能＋血糖血脂），凝血功能，感染性疾病筛查（乙型肝炎、丙型肝炎、梅毒、艾滋病等），风湿活动筛查，红细胞沉降率（ESR），心肌酶学，肌钙蛋白，血气分析。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:2110872023e321b7"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.82,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-4A99D43A-S029",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-4A99D43A",
+      "title": "主动脉瓣置换术+冠状动脉旁路移植术",
+      "version": "2019",
+      "section": "1.必需的检查项目",
+      "locator": "段落30",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（2）X线胸片、心电图、超声心动图。"
+    },
+    "entities": [
+      {
+        "mention": "超声",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "心电图",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "胸片",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "线胸",
+        "type": "Drug",
+        "std_id": null,
+        "role": "用药",
+        "conf": 0.75
+      }
+    ],
+    "relations": [
+      {
+        "head": "主动脉瓣置换术+冠状动脉旁路移植术",
+        "pred": "需检查",
+        "tail": "检查项目集合",
+        "evidence_based": true
+      },
+      {
+        "head": "主动脉瓣置换术+冠状动脉旁路移植术",
+        "pred": "推荐治疗",
+        "tail": "治疗/用药集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "（2）X线胸片、心电图、超声心动图。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:c4117340d5202a69"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.78,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-4A99D43A-S030",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-4A99D43A",
+      "title": "主动脉瓣置换术+冠状动脉旁路移植术",
+      "version": "2019",
+      "section": "1.必需的检查项目",
+      "locator": "段落31",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（3）冠状动脉造影检查。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（3）冠状动脉造影检查。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:47cb1af0e567433b"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-4A99D43A-S031",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-4A99D43A",
+      "title": "主动脉瓣置换术+冠状动脉旁路移植术",
+      "version": "2019",
+      "section": "1.必需的检查项目",
+      "locator": "段落32",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "2.根据患者具体情况可选择的检查项目：如大便常规+隐血试验、心功能测定[如B型钠尿肽(BNP)测定、B型钠尿肽前体(PRO-BNP)测定等]、24小时动态心电图、胸部CT、主动脉CT，头颅CT/MRI，肺功能检查、颈动脉血管超声、取材血管超声、腹部超声检查、心脏MR等。"
+    },
+    "entities": [
+      {
+        "mention": "超声",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "CT",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "MRI",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "心电图",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      }
+    ],
+    "relations": [
+      {
+        "head": "主动脉瓣置换术+冠状动脉旁路移植术",
+        "pred": "需检查",
+        "tail": "检查项目集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "2.根据患者具体情况可选择的检查项目：如大便常规+隐血试验、心功能测定[如B型钠尿肽(BNP)测定、B型钠尿肽前体(PRO-BNP)测定等]、24小时动态心电图、胸部CT、主动脉CT，头颅CT/MRI，肺功能检查、颈动脉血管超声、取材血管超声、腹部超声检查、心脏MR等。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:af9d4018ff8b73ae"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.78,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-4A99D43A-S032",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-4A99D43A",
+      "title": "主动脉瓣置换术+冠状动脉旁路移植术",
+      "version": "2019",
+      "section": "（六）预防性抗菌药物选择与使用时机",
+      "locator": "段落33",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（六）预防性抗菌药物选择与使用时机"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（六）预防性抗菌药物选择与使用时机",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:be50eb0061213399"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-4A99D43A-S033",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-4A99D43A",
+      "title": "主动脉瓣置换术+冠状动脉旁路移植术",
+      "version": "2019",
+      "section": "1.抗菌药物：按照《抗菌药物临床应用指导原则》（卫医发〔2015〕43号）选择用药。",
+      "locator": "段落34",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "1.抗菌药物：按照《抗菌药物临床应用指导原则》（卫医发〔2015〕43号）选择用药。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "1.抗菌药物：按照《抗菌药物临床应用指导原则》（卫医发〔2015〕43号）选择用药。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:1d454c0fdd0b134a"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-4A99D43A-S034",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-4A99D43A",
+      "title": "主动脉瓣置换术+冠状动脉旁路移植术",
+      "version": "2019",
+      "section": "1.抗菌药物：按照《抗菌药物临床应用指导原则》（卫医发〔2015〕43号）选择用药。",
+      "locator": "段落35",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "2.预防性用抗菌药物：时间为术前0.5小时，手术超过3小时加用1次抗菌药物；总预防性用药时间一般不超过24小时，个别情况可延长至48小时。"
+    },
+    "entities": [
+      {
+        "mention": "手术",
+        "type": "Operation",
+        "std_id": null,
+        "role": "治疗操作",
+        "conf": 0.8
+      }
+    ],
+    "relations": [
+      {
+        "head": "主动脉瓣置换术+冠状动脉旁路移植术",
+        "pred": "推荐治疗",
+        "tail": "治疗/用药集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "2.预防性用抗菌药物：时间为术前0.5小时，手术超过3小时加用1次抗菌药物；总预防性用药时间一般不超过24小时，个别情况可延长至48小时。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:042e18b684c00517"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-4A99D43A-S035",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-4A99D43A",
+      "title": "主动脉瓣置换术+冠状动脉旁路移植术",
+      "version": "2019",
+      "section": "（七）手术日为入院5天以内",
+      "locator": "段落36",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（七）手术日为入院5天以内"
+    },
+    "entities": [
+      {
+        "mention": "手术",
+        "type": "Operation",
+        "std_id": null,
+        "role": "治疗操作",
+        "conf": 0.8
+      }
+    ],
+    "relations": [
+      {
+        "head": "主动脉瓣置换术+冠状动脉旁路移植术",
+        "pred": "推荐治疗",
+        "tail": "治疗/用药集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "（七）手术日为入院5天以内",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:37d56cc9a1ae686c"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-4A99D43A-S036",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-4A99D43A",
+      "title": "主动脉瓣置换术+冠状动脉旁路移植术",
+      "version": "2019",
+      "section": "1.麻醉方式：全身麻醉。",
+      "locator": "段落37",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "1.麻醉方式：全身麻醉。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "1.麻醉方式：全身麻醉。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:303857b847286c2a"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-4A99D43A-S037",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-4A99D43A",
+      "title": "主动脉瓣置换术+冠状动脉旁路移植术",
+      "version": "2019",
+      "section": "2.体外循环辅助。",
+      "locator": "段落38",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "2.体外循环辅助。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "2.体外循环辅助。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:764ae8aae83c3a14"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-4A99D43A-S038",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-4A99D43A",
+      "title": "主动脉瓣置换术+冠状动脉旁路移植术",
+      "version": "2019",
+      "section": "3.手术植入物：人工生物瓣或人工机械瓣膜、胸骨固定钢丝。",
+      "locator": "段落39",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "3.手术植入物：人工生物瓣或人工机械瓣膜、胸骨固定钢丝。"
+    },
+    "entities": [
+      {
+        "mention": "手术",
+        "type": "Operation",
+        "std_id": null,
+        "role": "治疗操作",
+        "conf": 0.8
+      }
+    ],
+    "relations": [
+      {
+        "head": "主动脉瓣置换术+冠状动脉旁路移植术",
+        "pred": "推荐治疗",
+        "tail": "治疗/用药集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "3.手术植入物：人工生物瓣或人工机械瓣膜、胸骨固定钢丝。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:593fc878ff5d0ab2"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-4A99D43A-S039",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-4A99D43A",
+      "title": "主动脉瓣置换术+冠状动脉旁路移植术",
+      "version": "2019",
+      "section": "4.术中操作",
+      "locator": "段落40",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "4.术中操作"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "4.术中操作",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:808793540cc855f8"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-4A99D43A-S040",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-4A99D43A",
+      "title": "主动脉瓣置换术+冠状动脉旁路移植术",
+      "version": "2019",
+      "section": "4.术中操作",
+      "locator": "段落41",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（1）胸骨切开后，通过超声或术者探查评估升主动脉钙化、斑块情况。"
+    },
+    "entities": [
+      {
+        "mention": "超声",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      }
+    ],
+    "relations": [
+      {
+        "head": "主动脉瓣置换术+冠状动脉旁路移植术",
+        "pred": "需检查",
+        "tail": "检查项目集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "（1）胸骨切开后，通过超声或术者探查评估升主动脉钙化、斑块情况。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:388cd55f77cfaa9a"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-4A99D43A-S041",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-4A99D43A",
+      "title": "主动脉瓣置换术+冠状动脉旁路移植术",
+      "version": "2019",
+      "section": "4.术中操作",
+      "locator": "段落42",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（2）桥血管吻合完成后，评价桥流量。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（2）桥血管吻合完成后，评价桥流量。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:f8ac8a81518e4560"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-4A99D43A-S042",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-4A99D43A",
+      "title": "主动脉瓣置换术+冠状动脉旁路移植术",
+      "version": "2019",
+      "section": "4.术中操作",
+      "locator": "段落43",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（3）术中食管超声评估人工瓣膜功能。"
+    },
+    "entities": [
+      {
+        "mention": "超声",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      }
+    ],
+    "relations": [
+      {
+        "head": "主动脉瓣置换术+冠状动脉旁路移植术",
+        "pred": "需检查",
+        "tail": "检查项目集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "（3）术中食管超声评估人工瓣膜功能。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:487215d39892290d"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-4A99D43A-S043",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-4A99D43A",
+      "title": "主动脉瓣置换术+冠状动脉旁路移植术",
+      "version": "2019",
+      "section": "5.术中用药：麻醉和体外循环常规用药。",
+      "locator": "段落44",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "5.术中用药：麻醉和体外循环常规用药。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "5.术中用药：麻醉和体外循环常规用药。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:3be469670316a5a2"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-4A99D43A-S044",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-4A99D43A",
+      "title": "主动脉瓣置换术+冠状动脉旁路移植术",
+      "version": "2019",
+      "section": "6.输血及血液制品：视术中情况而定。",
+      "locator": "段落45",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "6.输血及血液制品：视术中情况而定。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "6.输血及血液制品：视术中情况而定。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:a0352d64f0ef4895"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-4A99D43A-S045",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-4A99D43A",
+      "title": "主动脉瓣置换术+冠状动脉旁路移植术",
+      "version": "2019",
+      "section": "（八）术后住院恢复≤13天",
+      "locator": "段落46",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（八）术后住院恢复≤13天"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（八）术后住院恢复≤13天",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:a5783b95332fc997"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-4A99D43A-S046",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-4A99D43A",
+      "title": "主动脉瓣置换术+冠状动脉旁路移植术",
+      "version": "2019",
+      "section": "1.术后转监护病房，持续监测治疗。",
+      "locator": "段落47",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "1.术后转监护病房，持续监测治疗。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "1.术后转监护病房，持续监测治疗。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:f909cdadf98172b0"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-4A99D43A-S047",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-4A99D43A",
+      "title": "主动脉瓣置换术+冠状动脉旁路移植术",
+      "version": "2019",
+      "section": "2.病情平稳后转回普通病房。",
+      "locator": "段落48",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "2.病情平稳后转回普通病房。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "2.病情平稳后转回普通病房。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:8e8523cb6ec7fdff"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-4A99D43A-S048",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-4A99D43A",
+      "title": "主动脉瓣置换术+冠状动脉旁路移植术",
+      "version": "2019",
+      "section": "3.必须复查的检查项目：血常规、血电解质＋肝肾功能＋血糖、抗凝监测、X线胸片、心电图、超声心动图。",
+      "locator": "段落49",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "3.必须复查的检查项目：血常规、血电解质＋肝肾功能＋血糖、抗凝监测、X线胸片、心电图、超声心动图。"
+    },
+    "entities": [
+      {
+        "mention": "超声",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "血常规",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "肾功能",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "心电图",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "胸片",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "线胸",
+        "type": "Drug",
+        "std_id": null,
+        "role": "用药",
+        "conf": 0.75
+      }
+    ],
+    "relations": [
+      {
+        "head": "主动脉瓣置换术+冠状动脉旁路移植术",
+        "pred": "需检查",
+        "tail": "检查项目集合",
+        "evidence_based": true
+      },
+      {
+        "head": "主动脉瓣置换术+冠状动脉旁路移植术",
+        "pred": "推荐治疗",
+        "tail": "治疗/用药集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "3.必须复查的检查项目：血常规、血电解质＋肝肾功能＋血糖、抗凝监测、X线胸片、心电图、超声心动图。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:d2c4c53234219308"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.82,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-4A99D43A-S049",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-4A99D43A",
+      "title": "主动脉瓣置换术+冠状动脉旁路移植术",
+      "version": "2019",
+      "section": "3.必须复查的检查项目：血常规、血电解质＋肝肾功能＋血糖、抗凝监测、X线胸片、心电图、超声心动图。",
+      "locator": "段落50",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "4.抗菌药物使用：按照《抗菌药物临床应用指导原则》（卫医发〔2015〕43号）执行，并根据患者的病情决定抗菌药物的选择与使用时间。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "4.抗菌药物使用：按照《抗菌药物临床应用指导原则》（卫医发〔2015〕43号）执行，并根据患者的病情决定抗菌药物的选择与使用时间。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:e737b648e35e8305"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-4A99D43A-S050",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-4A99D43A",
+      "title": "主动脉瓣置换术+冠状动脉旁路移植术",
+      "version": "2019",
+      "section": "5.根据病情需要进行强心、利尿心肌营养等治疗。",
+      "locator": "段落51",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "5.根据病情需要进行强心、利尿心肌营养等治疗。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "5.根据病情需要进行强心、利尿心肌营养等治疗。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:dfccf572393b1f91"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-4A99D43A-S051",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-4A99D43A",
+      "title": "主动脉瓣置换术+冠状动脉旁路移植术",
+      "version": "2019",
+      "section": "6.抗血小板治疗：根据患者病情决定用药时机。",
+      "locator": "段落52",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "6.抗血小板治疗：根据患者病情决定用药时机。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "6.抗血小板治疗：根据患者病情决定用药时机。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:2824b5d19a004b48"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-4A99D43A-S052",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-4A99D43A",
+      "title": "主动脉瓣置换术+冠状动脉旁路移植术",
+      "version": "2019",
+      "section": "7.抗凝：根据所测INR值调整抗凝药用量，抗凝治疗至少3个月（生物瓣）或终身（机械瓣）。",
+      "locator": "段落53",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "7.抗凝：根据所测INR值调整抗凝药用量，抗凝治疗至少3个月（生物瓣）或终身（机械瓣）。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "7.抗凝：根据所测INR值调整抗凝药用量，抗凝治疗至少3个月（生物瓣）或终身（机械瓣）。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:faac7652af73718e"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-4A99D43A-S053",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-4A99D43A",
+      "title": "主动脉瓣置换术+冠状动脉旁路移植术",
+      "version": "2019",
+      "section": "（九）出院标准",
+      "locator": "段落54",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（九）出院标准"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（九）出院标准",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:df2ca5122828ce04"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-4A99D43A-S054",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-4A99D43A",
+      "title": "主动脉瓣置换术+冠状动脉旁路移植术",
+      "version": "2019",
+      "section": "1.体温正常，血常规、电解质无明显异常。",
+      "locator": "段落55",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "1.体温正常，血常规、电解质无明显异常。"
+    },
+    "entities": [
+      {
+        "mention": "血常规",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      }
+    ],
+    "relations": [
+      {
+        "head": "主动脉瓣置换术+冠状动脉旁路移植术",
+        "pred": "需检查",
+        "tail": "检查项目集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "1.体温正常，血常规、电解质无明显异常。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:ce2b217e691d4788"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-4A99D43A-S055",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-4A99D43A",
+      "title": "主动脉瓣置换术+冠状动脉旁路移植术",
+      "version": "2019",
+      "section": "2.伤口愈合好：引流管拔除、伤口无感染。",
+      "locator": "段落56",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "2.伤口愈合好：引流管拔除、伤口无感染。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "2.伤口愈合好：引流管拔除、伤口无感染。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:95ab0e853f976e5b"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-4A99D43A-S056",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-4A99D43A",
+      "title": "主动脉瓣置换术+冠状动脉旁路移植术",
+      "version": "2019",
+      "section": "3.无需要住院处理的并发症和（或）其他合并症。",
+      "locator": "段落57",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "3.无需要住院处理的并发症和（或）其他合并症。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "3.无需要住院处理的并发症和（或）其他合并症。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:df65a8c3d3d451c0"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-4A99D43A-S057",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-4A99D43A",
+      "title": "主动脉瓣置换术+冠状动脉旁路移植术",
+      "version": "2019",
+      "section": "4.抗凝基本稳定。",
+      "locator": "段落58",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "4.抗凝基本稳定。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "4.抗凝基本稳定。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:b9a36bcc0f7be640"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-4A99D43A-S058",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-4A99D43A",
+      "title": "主动脉瓣置换术+冠状动脉旁路移植术",
+      "version": "2019",
+      "section": "5.X线、超声心动图证实人工机械瓣或生物瓣功能良好，无相关并发症。",
+      "locator": "段落59",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "5.X线、超声心动图证实人工机械瓣或生物瓣功能良好，无相关并发症。"
+    },
+    "entities": [
+      {
+        "mention": "超声",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      }
+    ],
+    "relations": [
+      {
+        "head": "主动脉瓣置换术+冠状动脉旁路移植术",
+        "pred": "需检查",
+        "tail": "检查项目集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "5.X线、超声心动图证实人工机械瓣或生物瓣功能良好，无相关并发症。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:a347f654cf9ebfa1"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-4A99D43A-S059",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-4A99D43A",
+      "title": "主动脉瓣置换术+冠状动脉旁路移植术",
+      "version": "2019",
+      "section": "（十）出院医嘱",
+      "locator": "段落60",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（十）出院医嘱"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（十）出院医嘱",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:16bc7f0731d5a142"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-4A99D43A-S060",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-4A99D43A",
+      "title": "主动脉瓣置换术+冠状动脉旁路移植术",
+      "version": "2019",
+      "section": "1.出院带药：华法林，抗血小板药物，β受体阻滞剂，强心利尿药物、降脂药。",
+      "locator": "段落61",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "1.出院带药：华法林，抗血小板药物，β受体阻滞剂，强心利尿药物、降脂药。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "1.出院带药：华法林，抗血小板药物，β受体阻滞剂，强心利尿药物、降脂药。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:015794432bd5820f"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-4A99D43A-S061",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-4A99D43A",
+      "title": "主动脉瓣置换术+冠状动脉旁路移植术",
+      "version": "2019",
+      "section": "2.患者教育。",
+      "locator": "段落62",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "2.患者教育。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "2.患者教育。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:4d8a49760f948c31"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-4A99D43A-S062",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-4A99D43A",
+      "title": "主动脉瓣置换术+冠状动脉旁路移植术",
+      "version": "2019",
+      "section": "（十一）变异及原因分析",
+      "locator": "段落63",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（十一）变异及原因分析"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（十一）变异及原因分析",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:1bb680a537f58388"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-4A99D43A-S063",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-4A99D43A",
+      "title": "主动脉瓣置换术+冠状动脉旁路移植术",
+      "version": "2019",
+      "section": "1.术前需停用阿司匹林、氯吡格雷等抗血小板药物或抗凝药物华法林，手术时间相应顺延，导致住院时间延长。",
+      "locator": "段落64",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "1.术前需停用阿司匹林、氯吡格雷等抗血小板药物或抗凝药物华法林，手术时间相应顺延，导致住院时间延长。"
+    },
+    "entities": [
+      {
+        "mention": "手术",
+        "type": "Operation",
+        "std_id": null,
+        "role": "治疗操作",
+        "conf": 0.8
+      }
+    ],
+    "relations": [
+      {
+        "head": "主动脉瓣置换术+冠状动脉旁路移植术",
+        "pred": "推荐治疗",
+        "tail": "治疗/用药集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "1.术前需停用阿司匹林、氯吡格雷等抗血小板药物或抗凝药物华法林，手术时间相应顺延，导致住院时间延长。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:790711ab1b75e481"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-4A99D43A-S064",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-4A99D43A",
+      "title": "主动脉瓣置换术+冠状动脉旁路移植术",
+      "version": "2019",
+      "section": "1.术前需停用阿司匹林、氯吡格雷等抗血小板药物或抗凝药物华法林，手术时间相应顺延，导致住院时间延长。",
+      "locator": "段落65",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "2.围术期并发症：主动脉根部出血、人工瓣功能障碍、心功能不全、瓣周漏、与抗凝相关的血栓栓塞和出血、溶血、感染性心内膜炎、术后伤口感染、重要脏器功能不全等造成住院日延长和费用增加。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "2.围术期并发症：主动脉根部出血、人工瓣功能障碍、心功能不全、瓣周漏、与抗凝相关的血栓栓塞和出血、溶血、感染性心内膜炎、术后伤口感染、重要脏器功能不全等造成住院日延长和费用增加。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:e8b0fab72953daf0"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-4A99D43A-S065",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-4A99D43A",
+      "title": "主动脉瓣置换术+冠状动脉旁路移植术",
+      "version": "2019",
+      "section": "3.合并心房颤动、高度房室传导阻滞等严重心律失常者，住院日延长和费用增加。",
+      "locator": "段落66",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "3.合并心房颤动、高度房室传导阻滞等严重心律失常者，住院日延长和费用增加。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "3.合并心房颤动、高度房室传导阻滞等严重心律失常者，住院日延长和费用增加。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:5f809cb5333bffcd"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-4A99D43A-S066",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-4A99D43A",
+      "title": "主动脉瓣置换术+冠状动脉旁路移植术",
+      "version": "2019",
+      "section": "4.合并有其他系统疾病加重而需要治疗，从而延长治疗时间和增加住院费用。",
+      "locator": "段落67",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "4.合并有其他系统疾病加重而需要治疗，从而延长治疗时间和增加住院费用。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "4.合并有其他系统疾病加重而需要治疗，从而延长治疗时间和增加住院费用。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:8c7ebc9118813efb"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-4A99D43A-S067",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-4A99D43A",
+      "title": "主动脉瓣置换术+冠状动脉旁路移植术",
+      "version": "2019",
+      "section": "5.手术耗材的选择：由于病情不同，使用不同的内植物和耗材，使用不同的机械瓣或生物瓣（国产和进口）导致住院费用存在差异。",
+      "locator": "段落68",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "5.手术耗材的选择：由于病情不同，使用不同的内植物和耗材，使用不同的机械瓣或生物瓣（国产和进口）导致住院费用存在差异。"
+    },
+    "entities": [
+      {
+        "mention": "手术",
+        "type": "Operation",
+        "std_id": null,
+        "role": "治疗操作",
+        "conf": 0.8
+      }
+    ],
+    "relations": [
+      {
+        "head": "主动脉瓣置换术+冠状动脉旁路移植术",
+        "pred": "推荐治疗",
+        "tail": "治疗/用药集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "5.手术耗材的选择：由于病情不同，使用不同的内植物和耗材，使用不同的机械瓣或生物瓣（国产和进口）导致住院费用存在差异。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:f4738fdf02a8250b"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-4A99D43A-S068",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-4A99D43A",
+      "title": "主动脉瓣置换术+冠状动脉旁路移植术",
+      "version": "2019",
+      "section": "6.其他因素：术前心功能及其他重要脏器功能不全需调整；特殊原因（如稀有血型短缺等）造成的住院时间延长费用增加。",
+      "locator": "段落69",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "6.其他因素：术前心功能及其他重要脏器功能不全需调整；特殊原因（如稀有血型短缺等）造成的住院时间延长费用增加。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "6.其他因素：术前心功能及其他重要脏器功能不全需调整；特殊原因（如稀有血型短缺等）造成的住院时间延长费用增加。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:45ea44a298f3ea42"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-4A99D43A-S069",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-4A99D43A",
+      "title": "主动脉瓣置换术+冠状动脉旁路移植术",
+      "version": "2019",
+      "section": "二、冠状动脉旁路移植术合并主动脉瓣置换术临床路径表单",
+      "locator": "段落70",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "二、冠状动脉旁路移植术合并主动脉瓣置换术临床路径表单"
+    },
+    "entities": [
+      {
+        "mention": "移植术",
+        "type": "Operation",
+        "std_id": null,
+        "role": "治疗操作",
+        "conf": 0.8
+      },
+      {
+        "mention": "旁路移植术",
+        "type": "Operation",
+        "std_id": null,
+        "role": "治疗操作",
+        "conf": 0.8
+      }
+    ],
+    "relations": [
+      {
+        "head": "主动脉瓣置换术+冠状动脉旁路移植术",
+        "pred": "推荐治疗",
+        "tail": "治疗/用药集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "二、冠状动脉旁路移植术合并主动脉瓣置换术临床路径表单",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:5bd8c7d7d8da661f"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.74,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-4A99D43A-S070",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-4A99D43A",
+      "title": "主动脉瓣置换术+冠状动脉旁路移植术",
+      "version": "2019",
+      "section": "二、冠状动脉旁路移植术合并主动脉瓣置换术临床路径表单",
+      "locator": "段落71",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "适用对象：因冠状动脉粥样硬化性心脏病（ICD-10:I25.1）或心脏主动脉瓣病变(ICD-10:I05.0-I05.2/I34.0-I34.2/Q23.2-Q23.3)行冠状动脉旁路移植术（ICD-9-CM-3：36.1）+主动脉瓣位人工机械瓣置换术（ICD-9-CM-3:35.22）或主动脉瓣位人工生物瓣置换术（ICD-9-CM-3:35.21）"
+    },
+    "entities": [
+      {
+        "mention": "I25.1",
+        "type": "Code",
+        "std_id": "ICD-10:I25.1",
+        "role": "标准编码",
+        "conf": 0.99
+      },
+      {
+        "mention": "I05.0",
+        "type": "Code",
+        "std_id": "ICD-10:I05.0",
+        "role": "标准编码",
+        "conf": 0.99
+      },
+      {
+        "mention": "36.1",
+        "type": "Code",
+        "std_id": "ICD-9-CM-3:36.1",
+        "role": "手术操作编码",
+        "conf": 0.99
+      },
+      {
+        "mention": "35.22",
+        "type": "Code",
+        "std_id": "ICD-9-CM-3:35.22",
+        "role": "手术操作编码",
+        "conf": 0.99
+      },
+      {
+        "mention": "35.21",
+        "type": "Code",
+        "std_id": "ICD-9-CM-3:35.21",
+        "role": "手术操作编码",
+        "conf": 0.99
+      },
+      {
+        "mention": "移植术",
+        "type": "Operation",
+        "std_id": null,
+        "role": "治疗操作",
+        "conf": 0.8
+      },
+      {
+        "mention": "旁路移植术",
+        "type": "Operation",
+        "std_id": null,
+        "role": "治疗操作",
+        "conf": 0.8
+      }
+    ],
+    "relations": [
+      {
+        "head": "主动脉瓣置换术+冠状动脉旁路移植术",
+        "pred": "推荐治疗",
+        "tail": "治疗/用药集合",
+        "evidence_based": true
+      },
+      {
+        "head": "主动脉瓣置换术+冠状动脉旁路移植术",
+        "pred": "对应标准编码",
+        "tail": "ICD-10:I25.1",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "适用对象：因冠状动脉粥样硬化性心脏病（ICD-10:I25.1）或心脏主动脉瓣病变(ICD-10:I05.0-I05.2/I34.0-I34.2/Q23.2-Q23.3)行冠状动脉旁路移植术（ICD-9-CM-3：36.1）+主动脉瓣位人工机械瓣置换术（ICD-9-CM-3:35.22）或主动脉瓣位人工生物瓣置换术（ICD-9-CM-3:35.21）",
+      "page": null,
+      "standard_ref": [
+        "ICD-10:I25.1",
+        "ICD-10:I05.0",
+        "ICD-9-CM-3:36.1",
+        "ICD-9-CM-3:35.22",
+        "ICD-9-CM-3:35.21"
+      ],
+      "source_hash": "sha256:0de5a2a5dba819d5"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.99,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-4A99D43A-S071",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-4A99D43A",
+      "title": "主动脉瓣置换术+冠状动脉旁路移植术",
+      "version": "2019",
+      "section": "二、冠状动脉旁路移植术合并主动脉瓣置换术临床路径表单",
+      "locator": "段落72",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "患者姓名：       性别：   年龄：    门诊号：       住院号："
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "患者姓名：       性别：   年龄：    门诊号：       住院号：",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:d82bbae7c6e8dc00"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-4A99D43A-S072",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-4A99D43A",
+      "title": "主动脉瓣置换术+冠状动脉旁路移植术",
+      "version": "2019",
+      "section": "二、冠状动脉旁路移植术合并主动脉瓣置换术临床路径表单",
+      "locator": "段落73",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "住院日期：    年    月   日 出院日期：    年    月   日 标准住院日：≤18天"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "住院日期：    年    月   日 出院日期：    年    月   日 标准住院日：≤18天",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:5da10b22b1d28f9c"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-4A99D43A-S073",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-4A99D43A",
+      "title": "主动脉瓣置换术+冠状动脉旁路移植术",
+      "version": "2019",
+      "section": "路径表单1",
+      "locator": "表1 行2（表头: 日期 | 住院第1～2天 | 住院第2～4天 | 住院第3～5天 （手术日））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "主 要 诊 疗 工 作 | 询问病史及体格检查 上级医师查房 初步的诊断和治疗方案 住院医师完成住院志、首次病程、上级医师查房等病历 开检查单 | 汇总检查结果 完成术前准备与术前评估 术前讨论，确定手术方案 完成术前小结、上级医师查房记录等病历书写 向患者及家属交代病情及围手术期注意事项 签署手术知情同意书、自费用品协议书、输血同意书 | 气管插管，建立深静脉通路 手术 术后转入重症监护病房 术者完成手术记录 完成术后病程记录 向患者家属交代手术情况及术后注意事项"
+    },
+    "entities": [
+      {
+        "mention": "手术",
+        "type": "Operation",
+        "std_id": null,
+        "role": "治疗操作",
+        "conf": 0.8
+      }
+    ],
+    "relations": [
+      {
+        "head": "主动脉瓣置换术+冠状动脉旁路移植术",
+        "pred": "推荐治疗",
+        "tail": "治疗/用药集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "主 要 诊 疗 工 作 | 询问病史及体格检查 上级医师查房 初步的诊断和治疗方案 住院医师完成住院志、首次病程、上级医师查房等病历 开检查单 | 汇总检查结果 完成术前准备与术前评估 术前讨论，确定手术方案 完成术前小结、上级医师查房记录等病历书写 向患者及家属交代病情及围手术期注意事项 签署手术知情同意书、自费用品协议书、输血同意书 | 气管插管，建立深静脉通路 手术 术后转入重症监护病房 术者完成手术记录 完成术后病程记录 向患者家属交代手术情况及术后注意事项",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:f54840e7f6ae12f7"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-4A99D43A-S074",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-4A99D43A",
+      "title": "主动脉瓣置换术+冠状动脉旁路移植术",
+      "version": "2019",
+      "section": "路径表单1",
+      "locator": "表1 行3（表头: 日期 | 住院第1～2天 | 住院第2～4天 | 住院第3～5天 （手术日））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "重 点 医 嘱 | 长期医嘱 按冠状动脉粥样硬化性心脏病护理常规 二级护理 饮食：低盐低脂饮食/糖尿病饮食/其他 患者既往基础用药 临时医嘱 血常规、尿常规 血型，凝血功能，血电解质，肝肾功能，感染性疾病筛查，风湿活动筛查 心电图、胸部X线平片、超声心动图 肺功能及颈动脉超声检查（视患者情况而定） | 长期医嘱 术前基础用药 临时医嘱 拟于明日在全身麻醉下行冠状动脉旁路移植术+主动脉瓣置换术 备皮 备血 血型 术前晚灌肠 术前禁食、禁水 术前镇静药（酌情） 其他特殊医嘱 | 长期医嘱 按心脏体外循环直视术后护理 禁食 持续血压、心电及经皮血氧饱和度监测 呼吸机辅助呼吸 预防用抗菌药物 临时医嘱 床旁心电图、X线胸片 其他特殊医嘱"
+    },
+    "entities": [
+      {
+        "mention": "超声",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "血常规",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "尿常规",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "肾功能",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "凝血功能",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "心电图",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "胸片",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "线平",
+        "type": "Drug",
+        "std_id": null,
+        "role": "用药",
+        "conf": 0.75
+      },
+      {
+        "mention": "线胸",
+        "type": "Drug",
+        "std_id": null,
+        "role": "用药",
+        "conf": 0.75
+      },
+      {
+        "mention": "移植术",
+        "type": "Operation",
+        "std_id": null,
+        "role": "治疗操作",
+        "conf": 0.8
+      },
+      {
+        "mention": "旁路移植术",
+        "type": "Operation",
+        "std_id": null,
+        "role": "治疗操作",
+        "conf": 0.8
+      }
+    ],
+    "relations": [
+      {
+        "head": "主动脉瓣置换术+冠状动脉旁路移植术",
+        "pred": "需检查",
+        "tail": "检查项目集合",
+        "evidence_based": true
+      },
+      {
+        "head": "主动脉瓣置换术+冠状动脉旁路移植术",
+        "pred": "推荐治疗",
+        "tail": "治疗/用药集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "重 点 医 嘱 | 长期医嘱 按冠状动脉粥样硬化性心脏病护理常规 二级护理 饮食：低盐低脂饮食/糖尿病饮食/其他 患者既往基础用药 临时医嘱 血常规、尿常规 血型，凝血功能，血电解质，肝肾功能，感染性疾病筛查，风湿活动筛查 心电图、胸部X线平片、超声心动图 肺功能及颈动脉超声检查（视患者情况而定） | 长期医嘱 术前基础用药 临时医嘱 拟于明日在全身麻醉下行冠状动脉旁路移植术+主动脉瓣置换术 备皮 备血 血型 术前晚灌肠 术前禁食、禁水 术前镇静药（酌情） 其他特殊医嘱 | 长期医嘱 按心脏体外循环直视术后护理 禁食 持续血压、心电及经皮血氧饱和度监测 呼吸机辅助呼吸 预防用抗菌药物 临时医嘱",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:4b96eb17eea4631a"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.92,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-4A99D43A-S075",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-4A99D43A",
+      "title": "主动脉瓣置换术+冠状动脉旁路移植术",
+      "version": "2019",
+      "section": "路径表单1",
+      "locator": "表1 行4（表头: 日期 | 住院第1～2天 | 住院第2～4天 | 住院第3～5天 （手术日））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "主要 护理 工作 | 入院宣教（环境、设施、人员等） 入院护理评估（营养状况、性格变化等） | 术前准备（备皮等） 术前宣教（提醒患者按时禁水等） | 观察患者病情变化 记录生命体征 记录24小时出入量 定期记录重要监测指标"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "主要 护理 工作 | 入院宣教（环境、设施、人员等） 入院护理评估（营养状况、性格变化等） | 术前准备（备皮等） 术前宣教（提醒患者按时禁水等） | 观察患者病情变化 记录生命体征 记录24小时出入量 定期记录重要监测指标",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:45e048c68e68c465"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-4A99D43A-S076",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-4A99D43A",
+      "title": "主动脉瓣置换术+冠状动脉旁路移植术",
+      "version": "2019",
+      "section": "路径表单1",
+      "locator": "表1 行5（表头: 日期 | 住院第1～2天 | 住院第2～4天 | 住院第3～5天 （手术日））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "病情 变异 记录 | □无  □有，原因： 1. 2. | □无 □有，原因： 1. 2. | □无  □有，原因： 1. 2."
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "病情 变异 记录 | □无  □有，原因： 1. 2. | □无 □有，原因： 1. 2. | □无  □有，原因： 1. 2.",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:bc67c2487e029773"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-4A99D43A-S077",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-4A99D43A",
+      "title": "主动脉瓣置换术+冠状动脉旁路移植术",
+      "version": "2019",
+      "section": "路径表单1",
+      "locator": "表1 行6（表头: 日期 | 住院第1～2天 | 住院第2～4天 | 住院第3～5天 （手术日））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "护士 签名 |  |  | "
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "护士 签名 |  |  | ",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:71444dc46c840a87"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-4A99D43A-S078",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-4A99D43A",
+      "title": "主动脉瓣置换术+冠状动脉旁路移植术",
+      "version": "2019",
+      "section": "路径表单1",
+      "locator": "表1 行7（表头: 日期 | 住院第1～2天 | 住院第2～4天 | 住院第3～5天 （手术日））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "医师 签名 |  |  | "
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "医师 签名 |  |  | ",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:0eb37740e19a1c96"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-4A99D43A-S079",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-4A99D43A",
+      "title": "主动脉瓣置换术+冠状动脉旁路移植术",
+      "version": "2019",
+      "section": "路径表单2",
+      "locator": "表2 行2（表头: 日期 | 住院第4～6天 （术后第1天） | 住院第5～13天 （术后第2～8天） | 至出院日 （术后第9～13天））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "主 要 诊 疗 工 作 | 医师查房 清醒后拔除气管插管 转回普通病房 观察切口有无血肿，渗血 拔除尿管（根据患者情况） | 医师查房 拔除胸管（根据引流量） 安排相关复查并分析检查结果 观察切口情况 | 上级医师查房，评估患者是否达到出院标准，明确是否出院 完成出院志、病案首页、出院诊断证明书等所有病历 向患者交代出院后的后续治疗及相关注意事项，如抗凝治疗、心功能调整、复查日期等 检查切口愈合情况并拆线"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "主 要 诊 疗 工 作 | 医师查房 清醒后拔除气管插管 转回普通病房 观察切口有无血肿，渗血 拔除尿管（根据患者情况） | 医师查房 拔除胸管（根据引流量） 安排相关复查并分析检查结果 观察切口情况 | 上级医师查房，评估患者是否达到出院标准，明确是否出院 完成出院志、病案首页、出院诊断证明书等所有病历 向患者交代出院后的后续治疗及相关注意事项，如抗凝治疗、心功能调整、复查日期等 检查切口愈合情况并拆线",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:8322311b4dc88042"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-4A99D43A-S080",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-4A99D43A",
+      "title": "主动脉瓣置换术+冠状动脉旁路移植术",
+      "version": "2019",
+      "section": "路径表单2",
+      "locator": "表2 行3（表头: 日期 | 住院第4～6天 （术后第1天） | 住院第5～13天 （术后第2～8天） | 至出院日 （术后第9～13天））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "重 点 医 嘱 | 长期医嘱 一级护理 半流质饮食 氧气吸入 心电、无创血压及经皮血氧饱和度监测 预防用抗菌药物 抗血小板治疗 扩冠、控制心率药物治疗 强心、利尿药 临时医嘱 床旁心电图 大换药 复查血常规及相关指标 拔除气管插管后开始常规抗凝治疗、抗凝监测 其他特殊医嘱 | 长期医嘱 饮食：低盐低脂饮食/糖尿病饮食/其他 停一级护理，改二级护理（时间视病情恢复定） 停监测（时间视病情恢复定） 停抗菌药物（时间视病情恢复定） 临时医嘱 拔除深静脉置管并行留置针穿刺（时间视病情恢复定） 复查X线胸片、心电图、超声心动图以及血常规，血生化全套、电解质 大换药、拔除引流管 常规抗凝治疗、根据情况进行抗凝监测 | 临时医嘱 通知出院 出院带药 抗凝治疗 拆线换药"
+    },
+    "entities": [
+      {
+        "mention": "超声",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "穿刺",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "血常规",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "心电图",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "胸片",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "线胸",
+        "type": "Drug",
+        "std_id": null,
+        "role": "用药",
+        "conf": 0.75
+      }
+    ],
+    "relations": [
+      {
+        "head": "主动脉瓣置换术+冠状动脉旁路移植术",
+        "pred": "需检查",
+        "tail": "检查项目集合",
+        "evidence_based": true
+      },
+      {
+        "head": "主动脉瓣置换术+冠状动脉旁路移植术",
+        "pred": "推荐治疗",
+        "tail": "治疗/用药集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "重 点 医 嘱 | 长期医嘱 一级护理 半流质饮食 氧气吸入 心电、无创血压及经皮血氧饱和度监测 预防用抗菌药物 抗血小板治疗 扩冠、控制心率药物治疗 强心、利尿药 临时医嘱 床旁心电图 大换药 复查血常规及相关指标 拔除气管插管后开始常规抗凝治疗、抗凝监测 其他特殊医嘱 | 长期医嘱 饮食：低盐低脂饮食/糖尿病饮食/其他 停一级护理，改二级护理（时间视病情恢复定） 停监测（时间视病情恢复定） 停抗菌药物（时间视病情恢复定） 临时医嘱 拔除深静脉置管并行留置针穿刺（时间视病情恢复定） 复查X线胸片、心电图、超声心动图以及血常规，血生化全套、电解质 大换药、拔除引流管 常规抗凝治疗、根据情况进行",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:37574fa2159e03c2"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.82,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-4A99D43A-S081",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-4A99D43A",
+      "title": "主动脉瓣置换术+冠状动脉旁路移植术",
+      "version": "2019",
+      "section": "路径表单2",
+      "locator": "表2 行4（表头: 日期 | 住院第4～6天 （术后第1天） | 住院第5～13天 （术后第2～8天） | 至出院日 （术后第9～13天））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "主要 护理 工作 | 观察患者情况 记录生命体征 记录24小时出入量 术后康复指导 | 观察患者一般状况及切口情况 记录24小时出入量 鼓励患者下床活动，利于恢复 术后康复指导 | 帮助患者办理出院手续 康复宣教"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "主要 护理 工作 | 观察患者情况 记录生命体征 记录24小时出入量 术后康复指导 | 观察患者一般状况及切口情况 记录24小时出入量 鼓励患者下床活动，利于恢复 术后康复指导 | 帮助患者办理出院手续 康复宣教",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:a9b1d01a2f73f3ec"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-4A99D43A-S082",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-4A99D43A",
+      "title": "主动脉瓣置换术+冠状动脉旁路移植术",
+      "version": "2019",
+      "section": "路径表单2",
+      "locator": "表2 行5（表头: 日期 | 住院第4～6天 （术后第1天） | 住院第5～13天 （术后第2～8天） | 至出院日 （术后第9～13天））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "病情 变异 记录 | □无  □有，原因： 1. 2. | □无 □有，原因： 1. 2. | □无  □有，原因： 1. 2."
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "病情 变异 记录 | □无  □有，原因： 1. 2. | □无 □有，原因： 1. 2. | □无  □有，原因： 1. 2.",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:bc67c2487e029773"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-4A99D43A-S083",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-4A99D43A",
+      "title": "主动脉瓣置换术+冠状动脉旁路移植术",
+      "version": "2019",
+      "section": "路径表单2",
+      "locator": "表2 行6（表头: 日期 | 住院第4～6天 （术后第1天） | 住院第5～13天 （术后第2～8天） | 至出院日 （术后第9～13天））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "护士 签名 |  |  | "
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "护士 签名 |  |  | ",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:71444dc46c840a87"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-4A99D43A-S084",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-4A99D43A",
+      "title": "主动脉瓣置换术+冠状动脉旁路移植术",
+      "version": "2019",
+      "section": "路径表单2",
+      "locator": "表2 行7（表头: 日期 | 住院第4～6天 （术后第1天） | 住院第5～13天 （术后第2～8天） | 至出院日 （术后第9～13天））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "医师 签名 |  |  | "
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "医师 签名 |  |  | ",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:0eb37740e19a1c96"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  }
+]

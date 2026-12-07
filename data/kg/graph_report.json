@@ -30,37 +30,58 @@
     "ontology_version": "v0.3",
     "reviewer": "auto"
   },
+  "v0_4_pathway_expansion": {
+    "added": 297,
+    "skipped": 517,
+    "total": 348,
+    "ontology_version": "v0.4",
+    "reviewer": "auto"
+  },
+  "pathway_corpus": {
+    "files": 55,
+    "assets": 4446,
+    "triples_added_in_v04": 751,
+    "diff_v03_to_v04": {
+      "added": 274,
+      "removed": 0
+    }
+  },
   "evolution_diff": {
     "v0.1_to_v0.2": {
       "added": 8,
       "removed": 0
     },
+    "v0.3_to_v0.4": {
+      "added": 274,
+      "removed": 0
+    },
     "by_predicate": {
-      "对应标准编码": 30,
-      "推荐手术": 4,
-      "推荐用药": 1,
-      "是实体": 10,
-      "禁忌人群": 3,
-      "药物类别": 1,
-      "需检查": 2
+      "对应标准编码": 183,
+      "推荐手术": 28,
+      "推荐用药": 7,
+      "是实体": 60,
+      "禁忌人群": 6,
+      "药物类别": 2,
+      "需检查": 62
     }
   },
   "cross_document_enabled": true,
   "graph_stats": {
-    "total_triples": 51,
+    "total_triples": 348,
     "versions": [
       "v0.1",
       "v0.2",
-      "v0.3"
+      "v0.3",
+      "v0.4"
     ],
     "by_predicate": {
-      "对应标准编码": 30,
-      "推荐手术": 4,
-      "推荐用药": 1,
-      "是实体": 10,
-      "禁忌人群": 3,
-      "药物类别": 1,
-      "需检查": 2
+      "对应标准编码": 183,
+      "推荐手术": 28,
+      "推荐用药": 7,
+      "是实体": 60,
+      "禁忌人群": 6,
+      "药物类别": 2,
+      "需检查": 62
     }
   }
 }

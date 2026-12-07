@@ -1,0 +1,2574 @@
+[
+  {
+    "asset_id": "CP-EBE13D80-S001",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-EBE13D80",
+      "title": "内镜下胃息肉切除术",
+      "version": "2019",
+      "section": "文档开头",
+      "locator": "段落1",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "内镜下胃息肉切除术临床路径"
+    },
+    "entities": [
+      {
+        "mention": "内镜下胃息肉切除术",
+        "type": "Disease",
+        "std_id": null,
+        "role": "第一诊断",
+        "conf": 0.95
+      },
+      {
+        "mention": "切除术",
+        "type": "Operation",
+        "std_id": null,
+        "role": "治疗操作",
+        "conf": 0.8
+      }
+    ],
+    "relations": [
+      {
+        "head": "内镜下胃息肉切除术",
+        "pred": "推荐治疗",
+        "tail": "治疗/用药集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "内镜下胃息肉切除术临床路径",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:611c47cc5be25911"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.74,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-EBE13D80-S002",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-EBE13D80",
+      "title": "内镜下胃息肉切除术",
+      "version": "2019",
+      "section": "文档开头",
+      "locator": "段落2",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（2019年版）"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（2019年版）",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:cfef7e8e7ea5a19b"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-EBE13D80-S003",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-EBE13D80",
+      "title": "内镜下胃息肉切除术",
+      "version": "2019",
+      "section": "一、内镜下胃息肉切除术临床路径标准住院流程",
+      "locator": "段落4",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "一、内镜下胃息肉切除术临床路径标准住院流程"
+    },
+    "entities": [
+      {
+        "mention": "内镜下胃息肉切除术",
+        "type": "Disease",
+        "std_id": null,
+        "role": "第一诊断",
+        "conf": 0.95
+      },
+      {
+        "mention": "切除术",
+        "type": "Operation",
+        "std_id": null,
+        "role": "治疗操作",
+        "conf": 0.8
+      }
+    ],
+    "relations": [
+      {
+        "head": "内镜下胃息肉切除术",
+        "pred": "推荐治疗",
+        "tail": "治疗/用药集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "一、内镜下胃息肉切除术临床路径标准住院流程",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:d8246125d62aeb93"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.74,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-EBE13D80-S004",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-EBE13D80",
+      "title": "内镜下胃息肉切除术",
+      "version": "2019",
+      "section": "（一）适用对象",
+      "locator": "段落5",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（一）适用对象"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（一）适用对象",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:1fa4c1576625704d"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-EBE13D80-S005",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-EBE13D80",
+      "title": "内镜下胃息肉切除术",
+      "version": "2019",
+      "section": "（一）适用对象",
+      "locator": "段落6",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "第一诊断为胃息肉（ICD-10：K31.7），胃腺瘤样息肉（ICD-10：D13.1），行内镜下胃息肉切除术（ICD-9-CM-3：43.41）。"
+    },
+    "entities": [
+      {
+        "mention": "内镜下胃息肉切除术",
+        "type": "Disease",
+        "std_id": "ICD-10:K31.7",
+        "role": "第一诊断",
+        "conf": 0.95
+      },
+      {
+        "mention": "K31.7",
+        "type": "Code",
+        "std_id": "ICD-10:K31.7",
+        "role": "标准编码",
+        "conf": 0.99
+      },
+      {
+        "mention": "D13.1",
+        "type": "Code",
+        "std_id": "ICD-10:D13.1",
+        "role": "标准编码",
+        "conf": 0.99
+      },
+      {
+        "mention": "43.41",
+        "type": "Code",
+        "std_id": "ICD-9-CM-3:43.41",
+        "role": "手术操作编码",
+        "conf": 0.99
+      },
+      {
+        "mention": "切除术",
+        "type": "Operation",
+        "std_id": null,
+        "role": "治疗操作",
+        "conf": 0.8
+      }
+    ],
+    "relations": [
+      {
+        "head": "内镜下胃息肉切除术",
+        "pred": "推荐治疗",
+        "tail": "治疗/用药集合",
+        "evidence_based": true
+      },
+      {
+        "head": "内镜下胃息肉切除术",
+        "pred": "对应标准编码",
+        "tail": "ICD-10:K31.7",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "第一诊断为胃息肉（ICD-10：K31.7），胃腺瘤样息肉（ICD-10：D13.1），行内镜下胃息肉切除术（ICD-9-CM-3：43.41）。",
+      "page": null,
+      "standard_ref": [
+        "ICD-10:K31.7",
+        "ICD-10:D13.1",
+        "ICD-9-CM-3:43.41"
+      ],
+      "source_hash": "sha256:b14acb951e8d8ad3"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.95,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-EBE13D80-S006",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-EBE13D80",
+      "title": "内镜下胃息肉切除术",
+      "version": "2019",
+      "section": "（二）诊断依据",
+      "locator": "段落7",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（二）诊断依据"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（二）诊断依据",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:db8c88524d1ecbff"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-EBE13D80-S007",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-EBE13D80",
+      "title": "内镜下胃息肉切除术",
+      "version": "2019",
+      "section": "（二）诊断依据",
+      "locator": "段落8",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "根据《实用内科学》（复旦大学上海医学院《实用内科学》编委会编著，人民卫生出版社，2017年，第15版）;《消化内镜学》（李益农、陆星华主编，科学出版社，2004年，第2版）;Management of gastric polyps: an endoscopy-based approach（Clin Gastroenterol Hepatol，2013，11(11): 1374-1384.）;The management of gastric polyps（Gut，2010，59(9): 1270-1276.）等国内外临床、内镜诊断及治疗指南。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "根据《实用内科学》（复旦大学上海医学院《实用内科学》编委会编著，人民卫生出版社，2017年，第15版）;《消化内镜学》（李益农、陆星华主编，科学出版社，2004年，第2版）;Management of gastric polyps: an endoscopy-based approach（Clin Gastroenterol Hepatol，2013，11(11): 1374-1384.）;The management of gastric polyps（Gut，2010，59(9): 1270-1276.）等国内外临床、内镜诊断及治疗指南。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:ed17c1715249c83c"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-EBE13D80-S008",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-EBE13D80",
+      "title": "内镜下胃息肉切除术",
+      "version": "2019",
+      "section": "1.胃镜发现胃息肉。",
+      "locator": "段落9",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "1.胃镜发现胃息肉。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "1.胃镜发现胃息肉。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:99f8ca63611700f4"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-EBE13D80-S009",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-EBE13D80",
+      "title": "内镜下胃息肉切除术",
+      "version": "2019",
+      "section": "2.钡餐造影检查发现充盈缺损，提示胃息肉。",
+      "locator": "段落10",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "2.钡餐造影检查发现充盈缺损，提示胃息肉。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "2.钡餐造影检查发现充盈缺损，提示胃息肉。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:31107782371286d4"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-EBE13D80-S010",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-EBE13D80",
+      "title": "内镜下胃息肉切除术",
+      "version": "2019",
+      "section": "（三）治疗方案的选择",
+      "locator": "段落11",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（三）治疗方案的选择"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（三）治疗方案的选择",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:9ee35b0b6b85048b"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-EBE13D80-S011",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-EBE13D80",
+      "title": "内镜下胃息肉切除术",
+      "version": "2019",
+      "section": "（三）治疗方案的选择",
+      "locator": "段落12",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "根据《实用内科学》（复旦大学上海医学院《实用内科学》编委会编著，人民卫生出版社，2017年，第15版）;《消化内镜学》（李益农、陆星华主编，科学出版社，2004年，第2版）; Management of gastric polyps: an endoscopy-based approach（Clin Gastroenterol Hepatol，2013，11(11): 1374-1384.）;The management of gastric polyps（Gut，2010，59(9): 1270-1276.）等国内外临床、内镜诊断及治疗指南。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "根据《实用内科学》（复旦大学上海医学院《实用内科学》编委会编著，人民卫生出版社，2017年，第15版）;《消化内镜学》（李益农、陆星华主编，科学出版社，2004年，第2版）; Management of gastric polyps: an endoscopy-based approach（Clin Gastroenterol Hepatol，2013，11(11): 1374-1384.）;The management of gastric polyps（Gut，2010，59(9): 1270-1276.）等国内外临床、内镜诊断及治疗指南。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:c14b55bc844c62dc"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-EBE13D80-S012",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-EBE13D80",
+      "title": "内镜下胃息肉切除术",
+      "version": "2019",
+      "section": "1.内科基本治疗（包括生活方式、饮食等）。",
+      "locator": "段落13",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "1.内科基本治疗（包括生活方式、饮食等）。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "1.内科基本治疗（包括生活方式、饮食等）。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:4c5307f139fa5b8c"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-EBE13D80-S013",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-EBE13D80",
+      "title": "内镜下胃息肉切除术",
+      "version": "2019",
+      "section": "2.内镜下治疗。",
+      "locator": "段落14",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "2.内镜下治疗。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "2.内镜下治疗。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:021725e74166aeb0"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-EBE13D80-S014",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-EBE13D80",
+      "title": "内镜下胃息肉切除术",
+      "version": "2019",
+      "section": "（四）标准住院日为5～7天",
+      "locator": "段落15",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（四）标准住院日为5～7天"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（四）标准住院日为5～7天",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:52a03f3e97ce0895"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-EBE13D80-S015",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-EBE13D80",
+      "title": "内镜下胃息肉切除术",
+      "version": "2019",
+      "section": "（五）进入临床路径标准",
+      "locator": "段落16",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（五）进入临床路径标准"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（五）进入临床路径标准",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:3024077eff383614"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-EBE13D80-S016",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-EBE13D80",
+      "title": "内镜下胃息肉切除术",
+      "version": "2019",
+      "section": "1.第一诊断必须符合胃息肉（ICD-10：K31.7），胃腺瘤样息肉（ICD-10：D13.1）疾病编码。",
+      "locator": "段落17",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "1.第一诊断必须符合胃息肉（ICD-10：K31.7），胃腺瘤样息肉（ICD-10：D13.1）疾病编码。"
+    },
+    "entities": [
+      {
+        "mention": "K31.7",
+        "type": "Code",
+        "std_id": "ICD-10:K31.7",
+        "role": "标准编码",
+        "conf": 0.99
+      },
+      {
+        "mention": "D13.1",
+        "type": "Code",
+        "std_id": "ICD-10:D13.1",
+        "role": "标准编码",
+        "conf": 0.99
+      }
+    ],
+    "relations": [
+      {
+        "head": "内镜下胃息肉切除术",
+        "pred": "对应标准编码",
+        "tail": "ICD-10:K31.7",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "1.第一诊断必须符合胃息肉（ICD-10：K31.7），胃腺瘤样息肉（ICD-10：D13.1）疾病编码。",
+      "page": null,
+      "standard_ref": [
+        "ICD-10:K31.7",
+        "ICD-10:D13.1"
+      ],
+      "source_hash": "sha256:53685b080066b0a4"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.84,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-EBE13D80-S017",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-EBE13D80",
+      "title": "内镜下胃息肉切除术",
+      "version": "2019",
+      "section": "2.符合胃息肉内镜下切除适应证。",
+      "locator": "段落18",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "2.符合胃息肉内镜下切除适应证。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "2.符合胃息肉内镜下切除适应证。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:e513c1f468cee123"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-EBE13D80-S018",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-EBE13D80",
+      "title": "内镜下胃息肉切除术",
+      "version": "2019",
+      "section": "3.当患者同时具有其他疾病诊断时，但住院期间不需要特殊处理，也不影响第一诊断的临床路径流程实施时，可以进入路径。",
+      "locator": "段落19",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "3.当患者同时具有其他疾病诊断时，但住院期间不需要特殊处理，也不影响第一诊断的临床路径流程实施时，可以进入路径。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "3.当患者同时具有其他疾病诊断时，但住院期间不需要特殊处理，也不影响第一诊断的临床路径流程实施时，可以进入路径。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:9a5bd1cc9a912b1e"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-EBE13D80-S019",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-EBE13D80",
+      "title": "内镜下胃息肉切除术",
+      "version": "2019",
+      "section": "（六）住院期间检查项目",
+      "locator": "段落20",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（六）住院期间检查项目"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（六）住院期间检查项目",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:e0d36c7ab24b64c6"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-EBE13D80-S020",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-EBE13D80",
+      "title": "内镜下胃息肉切除术",
+      "version": "2019",
+      "section": "1.必需的检查项目",
+      "locator": "段落21",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "1.必需的检查项目"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "1.必需的检查项目",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:186e12928281bc36"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-EBE13D80-S021",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-EBE13D80",
+      "title": "内镜下胃息肉切除术",
+      "version": "2019",
+      "section": "1.必需的检查项目",
+      "locator": "段落22",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（1）血常规、血型及Rh因子。"
+    },
+    "entities": [
+      {
+        "mention": "血常规",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      }
+    ],
+    "relations": [
+      {
+        "head": "内镜下胃息肉切除术",
+        "pred": "需检查",
+        "tail": "检查项目集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "（1）血常规、血型及Rh因子。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:cb67cfc0979c37cf"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-EBE13D80-S022",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-EBE13D80",
+      "title": "内镜下胃息肉切除术",
+      "version": "2019",
+      "section": "1.必需的检查项目",
+      "locator": "段落23",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（2）尿常规。"
+    },
+    "entities": [
+      {
+        "mention": "尿常规",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      }
+    ],
+    "relations": [
+      {
+        "head": "内镜下胃息肉切除术",
+        "pred": "需检查",
+        "tail": "检查项目集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "（2）尿常规。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:673430485cc5dc5b"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-EBE13D80-S023",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-EBE13D80",
+      "title": "内镜下胃息肉切除术",
+      "version": "2019",
+      "section": "1.必需的检查项目",
+      "locator": "段落24",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（3）大便常规+隐血。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（3）大便常规+隐血。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:a0421850276cb232"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-EBE13D80-S024",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-EBE13D80",
+      "title": "内镜下胃息肉切除术",
+      "version": "2019",
+      "section": "1.必需的检查项目",
+      "locator": "段落25",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（4）肝肾功能、电解质、血糖。"
+    },
+    "entities": [
+      {
+        "mention": "肾功能",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      }
+    ],
+    "relations": [
+      {
+        "head": "内镜下胃息肉切除术",
+        "pred": "需检查",
+        "tail": "检查项目集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "（4）肝肾功能、电解质、血糖。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:5429ceba4f5081be"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-EBE13D80-S025",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-EBE13D80",
+      "title": "内镜下胃息肉切除术",
+      "version": "2019",
+      "section": "1.必需的检查项目",
+      "locator": "段落26",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（5）感染指标筛查（乙型、丙型肝炎病毒、HIV、梅毒）。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（5）感染指标筛查（乙型、丙型肝炎病毒、HIV、梅毒）。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:586c4708b32ff9f2"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-EBE13D80-S026",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-EBE13D80",
+      "title": "内镜下胃息肉切除术",
+      "version": "2019",
+      "section": "1.必需的检查项目",
+      "locator": "段落27",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（6）凝血功能。"
+    },
+    "entities": [
+      {
+        "mention": "凝血功能",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      }
+    ],
+    "relations": [
+      {
+        "head": "内镜下胃息肉切除术",
+        "pred": "需检查",
+        "tail": "检查项目集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "（6）凝血功能。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:053b99b3d0d69a60"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-EBE13D80-S027",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-EBE13D80",
+      "title": "内镜下胃息肉切除术",
+      "version": "2019",
+      "section": "1.必需的检查项目",
+      "locator": "段落28",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（7）心电图、腹部超声、Ｘ线胸片。"
+    },
+    "entities": [
+      {
+        "mention": "超声",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "心电图",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "胸片",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "线胸",
+        "type": "Drug",
+        "std_id": null,
+        "role": "用药",
+        "conf": 0.75
+      }
+    ],
+    "relations": [
+      {
+        "head": "内镜下胃息肉切除术",
+        "pred": "需检查",
+        "tail": "检查项目集合",
+        "evidence_based": true
+      },
+      {
+        "head": "内镜下胃息肉切除术",
+        "pred": "推荐治疗",
+        "tail": "治疗/用药集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "（7）心电图、腹部超声、Ｘ线胸片。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:5492c9b2afc91a54"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.78,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-EBE13D80-S028",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-EBE13D80",
+      "title": "内镜下胃息肉切除术",
+      "version": "2019",
+      "section": "2.根据患者情况可选择的检查项目",
+      "locator": "段落29",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "2.根据患者情况可选择的检查项目"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "2.根据患者情况可选择的检查项目",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:5cc94c015f1648f9"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-EBE13D80-S029",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-EBE13D80",
+      "title": "内镜下胃息肉切除术",
+      "version": "2019",
+      "section": "2.根据患者情况可选择的检查项目",
+      "locator": "段落30",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（1）消化道肿瘤指标筛查（CA19-9、CA242、CEA、CA72-4等）。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（1）消化道肿瘤指标筛查（CA19-9、CA242、CEA、CA72-4等）。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:5f0bcb768ad6804e"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-EBE13D80-S030",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-EBE13D80",
+      "title": "内镜下胃息肉切除术",
+      "version": "2019",
+      "section": "2.根据患者情况可选择的检查项目",
+      "locator": "段落31",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（2）超声内镜。"
+    },
+    "entities": [
+      {
+        "mention": "超声",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      }
+    ],
+    "relations": [
+      {
+        "head": "内镜下胃息肉切除术",
+        "pred": "需检查",
+        "tail": "检查项目集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "（2）超声内镜。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:7fa029297333d0e1"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-EBE13D80-S031",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-EBE13D80",
+      "title": "内镜下胃息肉切除术",
+      "version": "2019",
+      "section": "2.根据患者情况可选择的检查项目",
+      "locator": "段落32",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（3）结肠镜检查。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（3）结肠镜检查。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:f1b2d4d88ff9637e"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-EBE13D80-S032",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-EBE13D80",
+      "title": "内镜下胃息肉切除术",
+      "version": "2019",
+      "section": "2.根据患者情况可选择的检查项目",
+      "locator": "段落33",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（4）对于增生性息肉和腺瘤性息肉者，应进行幽门螺杆菌检测。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（4）对于增生性息肉和腺瘤性息肉者，应进行幽门螺杆菌检测。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:73ffb1862c1353ff"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-EBE13D80-S033",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-EBE13D80",
+      "title": "内镜下胃息肉切除术",
+      "version": "2019",
+      "section": "（七）内镜下治疗为住院后第2～3天",
+      "locator": "段落34",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（七）内镜下治疗为住院后第2～3天"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（七）内镜下治疗为住院后第2～3天",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:d55b1864043a6ae6"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-EBE13D80-S034",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-EBE13D80",
+      "title": "内镜下胃息肉切除术",
+      "version": "2019",
+      "section": "1.术前签署胃镜检查和治疗同意书。",
+      "locator": "段落35",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "1.术前签署胃镜检查和治疗同意书。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "1.术前签署胃镜检查和治疗同意书。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:1bd376476ce72310"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-EBE13D80-S035",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-EBE13D80",
+      "title": "内镜下胃息肉切除术",
+      "version": "2019",
+      "section": "2.可使用镇静或麻醉药：术中需监测生命体征，术后要在内镜室观察至清醒后返回病房。",
+      "locator": "段落36",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "2.可使用镇静或麻醉药：术中需监测生命体征，术后要在内镜室观察至清醒后返回病房。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "2.可使用镇静或麻醉药：术中需监测生命体征，术后要在内镜室观察至清醒后返回病房。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:4f4c94d76afe5d97"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-EBE13D80-S036",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-EBE13D80",
+      "title": "内镜下胃息肉切除术",
+      "version": "2019",
+      "section": "3.按顺序进行常规胃镜检查。",
+      "locator": "段落37",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "3.按顺序进行常规胃镜检查。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "3.按顺序进行常规胃镜检查。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:e5bac546eaf6b869"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-EBE13D80-S037",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-EBE13D80",
+      "title": "内镜下胃息肉切除术",
+      "version": "2019",
+      "section": "3.按顺序进行常规胃镜检查。",
+      "locator": "段落38",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "4.根据术中所见息肉形态、大小、数目等决定内镜下治疗方案并按胃息肉内镜治疗规范实施治疗；以上的息肉应完全切除并进行病理评估，以除外上皮内瘤变。围手术期采用适当措施避免可能的治疗并发症。"
+    },
+    "entities": [
+      {
+        "mention": "病理",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "手术",
+        "type": "Operation",
+        "std_id": null,
+        "role": "治疗操作",
+        "conf": 0.8
+      }
+    ],
+    "relations": [
+      {
+        "head": "内镜下胃息肉切除术",
+        "pred": "需检查",
+        "tail": "检查项目集合",
+        "evidence_based": true
+      },
+      {
+        "head": "内镜下胃息肉切除术",
+        "pred": "推荐治疗",
+        "tail": "治疗/用药集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "4.根据术中所见息肉形态、大小、数目等决定内镜下治疗方案并按胃息肉内镜治疗规范实施治疗；以上的息肉应完全切除并进行病理评估，以除外上皮内瘤变。围手术期采用适当措施避免可能的治疗并发症。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:97903124c6009516"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.74,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-EBE13D80-S038",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-EBE13D80",
+      "title": "内镜下胃息肉切除术",
+      "version": "2019",
+      "section": "5.抗血小板药物停用5天或以上。",
+      "locator": "段落39",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "5.抗血小板药物停用5天或以上。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "5.抗血小板药物停用5天或以上。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:b68372f970ba0aca"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-EBE13D80-S039",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-EBE13D80",
+      "title": "内镜下胃息肉切除术",
+      "version": "2019",
+      "section": "6.尽可能回收切除标本送病理检查。",
+      "locator": "段落40",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "6.尽可能回收切除标本送病理检查。"
+    },
+    "entities": [
+      {
+        "mention": "病理",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      }
+    ],
+    "relations": [
+      {
+        "head": "内镜下胃息肉切除术",
+        "pred": "需检查",
+        "tail": "检查项目集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "6.尽可能回收切除标本送病理检查。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:7b5e72cc7736a11f"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-EBE13D80-S040",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-EBE13D80",
+      "title": "内镜下胃息肉切除术",
+      "version": "2019",
+      "section": "7.术后密切观察病情，及时发现并处理可能的并发症。",
+      "locator": "段落41",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "7.术后密切观察病情，及时发现并处理可能的并发症。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "7.术后密切观察病情，及时发现并处理可能的并发症。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:e3e0647f3ad70700"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-EBE13D80-S041",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-EBE13D80",
+      "title": "内镜下胃息肉切除术",
+      "version": "2019",
+      "section": "（八）选择用药",
+      "locator": "段落42",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（八）选择用药"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（八）选择用药",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:6973a360a00fdf8d"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-EBE13D80-S042",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-EBE13D80",
+      "title": "内镜下胃息肉切除术",
+      "version": "2019",
+      "section": "1.使用抑酸剂[如质子泵抑制剂（PPI）或 H2受体拮抗剂（Ｈ2RA）]。",
+      "locator": "段落43",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "1.使用抑酸剂[如质子泵抑制剂（PPI）或 H2受体拮抗剂（Ｈ2RA）]。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "1.使用抑酸剂[如质子泵抑制剂（PPI）或 H2受体拮抗剂（Ｈ2RA）]。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:62e0db0aa75df57d"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-EBE13D80-S043",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-EBE13D80",
+      "title": "内镜下胃息肉切除术",
+      "version": "2019",
+      "section": "2.使用黏膜保护剂。",
+      "locator": "段落44",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "2.使用黏膜保护剂。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "2.使用黏膜保护剂。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:8e2410c1db9727f3"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-EBE13D80-S044",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-EBE13D80",
+      "title": "内镜下胃息肉切除术",
+      "version": "2019",
+      "section": "3.必要时使用抗菌药物。",
+      "locator": "段落45",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "3.必要时使用抗菌药物。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "3.必要时使用抗菌药物。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:a7b7c466fc39c425"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-EBE13D80-S045",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-EBE13D80",
+      "title": "内镜下胃息肉切除术",
+      "version": "2019",
+      "section": "（九）出院标准",
+      "locator": "段落46",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（九）出院标准"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（九）出院标准",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:df2ca5122828ce04"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-EBE13D80-S046",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-EBE13D80",
+      "title": "内镜下胃息肉切除术",
+      "version": "2019",
+      "section": "1.无出血、穿孔、感染等并发症。",
+      "locator": "段落47",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "1.无出血、穿孔、感染等并发症。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "1.无出血、穿孔、感染等并发症。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:49648c6fdbb2f1ae"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-EBE13D80-S047",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-EBE13D80",
+      "title": "内镜下胃息肉切除术",
+      "version": "2019",
+      "section": "2.患者一般情况允许。",
+      "locator": "段落48",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "2.患者一般情况允许。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "2.患者一般情况允许。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:f0904648eac1451f"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-EBE13D80-S048",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-EBE13D80",
+      "title": "内镜下胃息肉切除术",
+      "version": "2019",
+      "section": "（十）变异及原因分析",
+      "locator": "段落49",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（十）变异及原因分析"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（十）变异及原因分析",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:15a86fc63fdbe641"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-EBE13D80-S049",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-EBE13D80",
+      "title": "内镜下胃息肉切除术",
+      "version": "2019",
+      "section": "1.年龄＜18岁或＞65岁的患者，进入特殊人群临床路径。",
+      "locator": "段落50",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "1.年龄＜18岁或＞65岁的患者，进入特殊人群临床路径。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "1.年龄＜18岁或＞65岁的患者，进入特殊人群临床路径。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:b5fa5701e31f4c22"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-EBE13D80-S050",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-EBE13D80",
+      "title": "内镜下胃息肉切除术",
+      "version": "2019",
+      "section": "1.年龄＜18岁或＞65岁的患者，进入特殊人群临床路径。",
+      "locator": "段落51",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "2.具有胃镜操作禁忌证的患者进入特殊人群临床路径：如心肺等重要脏器功能障碍及凝血功能障碍，有精神疾患不能配合者，上消化道穿孔的急性期或消化道手术的围术期，严重咽喉部疾患内镜不能插入，腐蚀性食管损伤的急性期等。"
+    },
+    "entities": [
+      {
+        "mention": "凝血功能",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "手术",
+        "type": "Operation",
+        "std_id": null,
+        "role": "治疗操作",
+        "conf": 0.8
+      }
+    ],
+    "relations": [
+      {
+        "head": "内镜下胃息肉切除术",
+        "pred": "需检查",
+        "tail": "检查项目集合",
+        "evidence_based": true
+      },
+      {
+        "head": "内镜下胃息肉切除术",
+        "pred": "推荐治疗",
+        "tail": "治疗/用药集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "2.具有胃镜操作禁忌证的患者进入特殊人群临床路径：如心肺等重要脏器功能障碍及凝血功能障碍，有精神疾患不能配合者，上消化道穿孔的急性期或消化道手术的围术期，严重咽喉部疾患内镜不能插入，腐蚀性食管损伤的急性期等。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:c62480a025e70947"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.74,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-EBE13D80-S051",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-EBE13D80",
+      "title": "内镜下胃息肉切除术",
+      "version": "2019",
+      "section": "3.应用影响血小板及凝血功能药物者，进入特殊人群临床路径。",
+      "locator": "段落52",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "3.应用影响血小板及凝血功能药物者，进入特殊人群临床路径。"
+    },
+    "entities": [
+      {
+        "mention": "凝血功能",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      }
+    ],
+    "relations": [
+      {
+        "head": "内镜下胃息肉切除术",
+        "pred": "需检查",
+        "tail": "检查项目集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "3.应用影响血小板及凝血功能药物者，进入特殊人群临床路径。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:16cc23bdde66f50d"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-EBE13D80-S052",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-EBE13D80",
+      "title": "内镜下胃息肉切除术",
+      "version": "2019",
+      "section": "4.息肉不符合内镜治疗指征，或患者存在内镜治疗禁忌证，出院或转外科，进入胃肿瘤外科治疗临床路径。",
+      "locator": "段落53",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "4.息肉不符合内镜治疗指征，或患者存在内镜治疗禁忌证，出院或转外科，进入胃肿瘤外科治疗临床路径。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "4.息肉不符合内镜治疗指征，或患者存在内镜治疗禁忌证，出院或转外科，进入胃肿瘤外科治疗临床路径。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:c52fb1c6096b006a"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-EBE13D80-S053",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-EBE13D80",
+      "title": "内镜下胃息肉切除术",
+      "version": "2019",
+      "section": "5.合并急性消化道大出血，进入消化道出血临床路径，进行内镜下止血，必要转外科手术。",
+      "locator": "段落54",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "5.合并急性消化道大出血，进入消化道出血临床路径，进行内镜下止血，必要转外科手术。"
+    },
+    "entities": [
+      {
+        "mention": "手术",
+        "type": "Operation",
+        "std_id": null,
+        "role": "治疗操作",
+        "conf": 0.8
+      }
+    ],
+    "relations": [
+      {
+        "head": "内镜下胃息肉切除术",
+        "pred": "推荐治疗",
+        "tail": "治疗/用药集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "5.合并急性消化道大出血，进入消化道出血临床路径，进行内镜下止血，必要转外科手术。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:88477ad3ae223f51"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-EBE13D80-S054",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-EBE13D80",
+      "title": "内镜下胃息肉切除术",
+      "version": "2019",
+      "section": "6.合并感染，需要继续抗感染治疗，进入消化道感染临床路径。",
+      "locator": "段落55",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "6.合并感染，需要继续抗感染治疗，进入消化道感染临床路径。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "6.合并感染，需要继续抗感染治疗，进入消化道感染临床路径。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:2028cd18fe42d2fc"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-EBE13D80-S055",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-EBE13D80",
+      "title": "内镜下胃息肉切除术",
+      "version": "2019",
+      "section": "7.合并消化道穿孔，转外科手术，进入相应临床路径。",
+      "locator": "段落56",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "7.合并消化道穿孔，转外科手术，进入相应临床路径。"
+    },
+    "entities": [
+      {
+        "mention": "手术",
+        "type": "Operation",
+        "std_id": null,
+        "role": "治疗操作",
+        "conf": 0.8
+      }
+    ],
+    "relations": [
+      {
+        "head": "内镜下胃息肉切除术",
+        "pred": "推荐治疗",
+        "tail": "治疗/用药集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "7.合并消化道穿孔，转外科手术，进入相应临床路径。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:0e6b7927844429f5"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-EBE13D80-S056",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-EBE13D80",
+      "title": "内镜下胃息肉切除术",
+      "version": "2019",
+      "section": "8.病理提示恶性，转外科手术，进入其他路径。",
+      "locator": "段落57",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "8.病理提示恶性，转外科手术，进入其他路径。"
+    },
+    "entities": [
+      {
+        "mention": "病理",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "手术",
+        "type": "Operation",
+        "std_id": null,
+        "role": "治疗操作",
+        "conf": 0.8
+      }
+    ],
+    "relations": [
+      {
+        "head": "内镜下胃息肉切除术",
+        "pred": "需检查",
+        "tail": "检查项目集合",
+        "evidence_based": true
+      },
+      {
+        "head": "内镜下胃息肉切除术",
+        "pred": "推荐治疗",
+        "tail": "治疗/用药集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "8.病理提示恶性，转外科手术，进入其他路径。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:f03b9bfa382e042b"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.74,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-EBE13D80-S057",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-EBE13D80",
+      "title": "内镜下胃息肉切除术",
+      "version": "2019",
+      "section": "9.多发息肉、大息肉或复杂情况：多发＞3枚，或息肉直径≥或广基息肉或粗蒂息肉（蒂直径≥），进入相应临床路径。",
+      "locator": "段落58",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "9.多发息肉、大息肉或复杂情况：多发＞3枚，或息肉直径≥或广基息肉或粗蒂息肉（蒂直径≥），进入相应临床路径。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "9.多发息肉、大息肉或复杂情况：多发＞3枚，或息肉直径≥或广基息肉或粗蒂息肉（蒂直径≥），进入相应临床路径。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:6522ae7c12722906"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-EBE13D80-S058",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-EBE13D80",
+      "title": "内镜下胃息肉切除术",
+      "version": "2019",
+      "section": "二、内镜下胃息肉切除术临床路径表单",
+      "locator": "段落59",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "二、内镜下胃息肉切除术临床路径表单"
+    },
+    "entities": [
+      {
+        "mention": "内镜下胃息肉切除术",
+        "type": "Disease",
+        "std_id": null,
+        "role": "第一诊断",
+        "conf": 0.95
+      },
+      {
+        "mention": "切除术",
+        "type": "Operation",
+        "std_id": null,
+        "role": "治疗操作",
+        "conf": 0.8
+      }
+    ],
+    "relations": [
+      {
+        "head": "内镜下胃息肉切除术",
+        "pred": "推荐治疗",
+        "tail": "治疗/用药集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "二、内镜下胃息肉切除术临床路径表单",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:e2ad1885cbdedcc2"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.74,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-EBE13D80-S059",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-EBE13D80",
+      "title": "内镜下胃息肉切除术",
+      "version": "2019",
+      "section": "二、内镜下胃息肉切除术临床路径表单",
+      "locator": "段落60",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "适用对象：第一诊断为胃息肉（ICD-10：K31.7/D13.1）"
+    },
+    "entities": [
+      {
+        "mention": "K31.7",
+        "type": "Code",
+        "std_id": "ICD-10:K31.7",
+        "role": "标准编码",
+        "conf": 0.99
+      }
+    ],
+    "relations": [
+      {
+        "head": "内镜下胃息肉切除术",
+        "pred": "对应标准编码",
+        "tail": "ICD-10:K31.7",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "适用对象：第一诊断为胃息肉（ICD-10：K31.7/D13.1）",
+      "page": null,
+      "standard_ref": [
+        "ICD-10:K31.7"
+      ],
+      "source_hash": "sha256:46502cc0fe20fc97"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.77,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-EBE13D80-S060",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-EBE13D80",
+      "title": "内镜下胃息肉切除术",
+      "version": "2019",
+      "section": "二、内镜下胃息肉切除术临床路径表单",
+      "locator": "段落61",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "行内镜下胃息肉切除（ICD-9-CM-3：43.41）"
+    },
+    "entities": [
+      {
+        "mention": "43.41",
+        "type": "Code",
+        "std_id": "ICD-9-CM-3:43.41",
+        "role": "手术操作编码",
+        "conf": 0.99
+      }
+    ],
+    "relations": [
+      {
+        "head": "内镜下胃息肉切除术",
+        "pred": "对应标准编码",
+        "tail": "ICD-9-CM-3:43.41",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "行内镜下胃息肉切除（ICD-9-CM-3：43.41）",
+      "page": null,
+      "standard_ref": [
+        "ICD-9-CM-3:43.41"
+      ],
+      "source_hash": "sha256:8638fa35ff725884"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.77,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-EBE13D80-S061",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-EBE13D80",
+      "title": "内镜下胃息肉切除术",
+      "version": "2019",
+      "section": "二、内镜下胃息肉切除术临床路径表单",
+      "locator": "段落62",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "患者姓名：          性别：        年龄：       门诊号：      住院号："
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "患者姓名：          性别：        年龄：       门诊号：      住院号：",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:140dad55e6b8d5b3"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-EBE13D80-S062",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-EBE13D80",
+      "title": "内镜下胃息肉切除术",
+      "version": "2019",
+      "section": "二、内镜下胃息肉切除术临床路径表单",
+      "locator": "段落63",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "住院日期：     年    月    日  出院日期：     年    月    日 标准住院日：5～7日"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "住院日期：     年    月    日  出院日期：     年    月    日 标准住院日：5～7日",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:b8a35e8d84acb004"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-EBE13D80-S063",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-EBE13D80",
+      "title": "内镜下胃息肉切除术",
+      "version": "2019",
+      "section": "路径表单1",
+      "locator": "表1 行2（表头: 日期 | 住院第1天 | 住院第2天 | 住院第3天）",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "主 要 诊 疗 工 作 | □ 完成询问病史和体格检查 □ 完成病历书写 □ 开实验室检查单，完善术前检查 □ 确认停止服用阿司匹林、波利维等抗血小板药物至少5天以上 | □ 上级医师查房 □ 评估内镜下治疗的指征与风险 □ 确定胃镜检查时间、落实术前检查 □ 确定内镜下治疗方案，向患者及其家属交待手术前、手术中和手术后注意事项 □ 与患者及家属签署胃镜检查及治疗同意书 □ 签署自费用品协议书 □ 完成上级医师查房记录 □ 根据需要，请相关科室会诊 | □ 术前禁食、禁水8小时 □ 上级医师查房 □ 完成查房记录 □ 行胃镜检查治疗，酌情行超声內镜检查，根据检查所见采用相应内镜下治疗措施切除息肉 □ 将回收标本送病理检查 □ 观察有无胃镜治疗后并发症（如穿孔、出血等） □ 病程记录"
+    },
+    "entities": [
+      {
+        "mention": "超声",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "病理",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "手术",
+        "type": "Operation",
+        "std_id": null,
+        "role": "治疗操作",
+        "conf": 0.8
+      }
+    ],
+    "relations": [
+      {
+        "head": "内镜下胃息肉切除术",
+        "pred": "需检查",
+        "tail": "检查项目集合",
+        "evidence_based": true
+      },
+      {
+        "head": "内镜下胃息肉切除术",
+        "pred": "推荐治疗",
+        "tail": "治疗/用药集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "主 要 诊 疗 工 作 | □ 完成询问病史和体格检查 □ 完成病历书写 □ 开实验室检查单，完善术前检查 □ 确认停止服用阿司匹林、波利维等抗血小板药物至少5天以上 | □ 上级医师查房 □ 评估内镜下治疗的指征与风险 □ 确定胃镜检查时间、落实术前检查 □ 确定内镜下治疗方案，向患者及其家属交待手术前、手术中和手术后注意事项 □ 与患者及家属签署胃镜检查及治疗同意书 □ 签署自费用品协议书 □ 完成上级医师查房记录 □ 根据需要，请相关科室会诊 | □ 术前禁食、禁水8小时 □ 上级医师查房 □ 完成查房记录 □ 行胃镜检查治疗，酌情行超声內镜检查，根据检查所见采用相应内镜下治疗措施切除息",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:6b727527ca2bcdce"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.76,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-EBE13D80-S064",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-EBE13D80",
+      "title": "内镜下胃息肉切除术",
+      "version": "2019",
+      "section": "路径表单1",
+      "locator": "表1 行3（表头: 日期 | 住院第1天 | 住院第2天 | 住院第3天）",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "重 点 医 嘱 | 长期医嘱 □ 内科护理常规 □ 二级护理 □ 少渣饮食 临时医嘱 □ 血常规、血型、Rh因子（急查） □ 尿常规 □ 粪便常规+隐血 □ 肝肾功能、电解质、血糖 □ 感染指标筛查 □ 凝血功能（急查） □ 心电图、腹部超声、Ｘ线胸片 □ 肿瘤指标筛查（必要时） | 长期医嘱 □ 内科护理常规 □ 一级护理 □ 少渣饮食 临时医嘱 □ 次晨禁食、禁水 □ 相关科室会诊（必要时） □ 24小时备血（必要时） | 长期医嘱 □ 内科护理常规 □ 一级护理 □ 禁食不禁水（检查治疗后） □ 酌情予静脉输液治疗 □ PPI治疗 □ 黏膜保护剂 临时医嘱 □ 利多卡因胶浆 □ 术前半小时静脉滴注1次抗菌药物（必要时） □ 心电监护（必要时） □ 术后静脉滴注抗菌药物（必要时）"
+    },
+    "entities": [
+      {
+        "mention": "超声",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "血常规",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "尿常规",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "肾功能",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "凝血功能",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "心电图",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "胸片",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "线胸",
+        "type": "Drug",
+        "std_id": null,
+        "role": "用药",
+        "conf": 0.75
+      }
+    ],
+    "relations": [
+      {
+        "head": "内镜下胃息肉切除术",
+        "pred": "需检查",
+        "tail": "检查项目集合",
+        "evidence_based": true
+      },
+      {
+        "head": "内镜下胃息肉切除术",
+        "pred": "推荐治疗",
+        "tail": "治疗/用药集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "重 点 医 嘱 | 长期医嘱 □ 内科护理常规 □ 二级护理 □ 少渣饮食 临时医嘱 □ 血常规、血型、Rh因子（急查） □ 尿常规 □ 粪便常规+隐血 □ 肝肾功能、电解质、血糖 □ 感染指标筛查 □ 凝血功能（急查） □ 心电图、腹部超声、Ｘ线胸片 □ 肿瘤指标筛查（必要时） | 长期医嘱 □ 内科护理常规 □ 一级护理 □ 少渣饮食 临时医嘱 □ 次晨禁食、禁水 □ 相关科室会诊（必要时） □ 24小时备血（必要时） | 长期医嘱 □ 内科护理常规 □ 一级护理 □ 禁食不禁水（检查治疗后） □ 酌情予静脉输液治疗 □ PPI治疗 □ 黏膜保护剂 临时医嘱 □ 利多卡因胶浆 □ 术前半小",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:2aa64395adbe739f"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.86,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-EBE13D80-S065",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-EBE13D80",
+      "title": "内镜下胃息肉切除术",
+      "version": "2019",
+      "section": "路径表单1",
+      "locator": "表1 行4（表头: 日期 | 住院第1天 | 住院第2天 | 住院第3天）",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "主要 护理 工作 | □ 协助患者及家属办理入院手续 □ 进行入院宣教 □ 准备次晨空腹静脉抽血 | □ 基本生活和心理护理 □ 进行关于胃镜检查宣教 | □ 基本生活和心理护理 □ 检查及治疗后常规护理 □ 治疗后饮食生活宣教 □ 并发症观察"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "主要 护理 工作 | □ 协助患者及家属办理入院手续 □ 进行入院宣教 □ 准备次晨空腹静脉抽血 | □ 基本生活和心理护理 □ 进行关于胃镜检查宣教 | □ 基本生活和心理护理 □ 检查及治疗后常规护理 □ 治疗后饮食生活宣教 □ 并发症观察",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:942340ea9f3b2989"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-EBE13D80-S066",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-EBE13D80",
+      "title": "内镜下胃息肉切除术",
+      "version": "2019",
+      "section": "路径表单1",
+      "locator": "表1 行5（表头: 日期 | 住院第1天 | 住院第2天 | 住院第3天）",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "病情 变异 记录 | □无  □有，原因： 1. 2. | □无  □有，原因： 1. 2. | □无  □有，原因： 1. 2."
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "病情 变异 记录 | □无  □有，原因： 1. 2. | □无  □有，原因： 1. 2. | □无  □有，原因： 1. 2.",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:5cb0d6e1faec3b2f"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-EBE13D80-S067",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-EBE13D80",
+      "title": "内镜下胃息肉切除术",
+      "version": "2019",
+      "section": "路径表单1",
+      "locator": "表1 行6（表头: 日期 | 住院第1天 | 住院第2天 | 住院第3天）",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "护士 签名 |  |  | "
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "护士 签名 |  |  | ",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:71444dc46c840a87"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-EBE13D80-S068",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-EBE13D80",
+      "title": "内镜下胃息肉切除术",
+      "version": "2019",
+      "section": "路径表单1",
+      "locator": "表1 行7（表头: 日期 | 住院第1天 | 住院第2天 | 住院第3天）",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "医师 签名 |  |  | "
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "医师 签名 |  |  | ",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:0eb37740e19a1c96"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-EBE13D80-S069",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-EBE13D80",
+      "title": "内镜下胃息肉切除术",
+      "version": "2019",
+      "section": "路径表单2",
+      "locator": "表2 行2（表头: 日期 | 住院第4天 | 住院第5天 | 住院第6～7天 （出院日））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "主 要 诊 疗 工 作 | □ 观察患者生命体征、腹部症状和体征，观察粪便性状，注意有无消化道出血、感染及穿孔 □ 上级医师查房 □ 完成病程记录 | □ 继续观察患者腹部症状和体征，注意观察有无并发症情况 □ 上级医师查房 □ 完成查房记录 | □ 继续观察患者腹部症状和体征，注意观察有无并发症 如果患者可以出院 □ 通知出院处 □ 通知患者及家属今日出院 □ 向患者及家属交代出院后注意事项，不适及时就诊 □ 饮食宣教，预约复诊时间，随诊胃息肉病理报告 □ 将出院记录的副本交给患者 □ 准备出院带药及出院证明 □ 如果患者不能出院，在病程记录中说明原因和继续治疗的方案"
+    },
+    "entities": [
+      {
+        "mention": "病理",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      }
+    ],
+    "relations": [
+      {
+        "head": "内镜下胃息肉切除术",
+        "pred": "需检查",
+        "tail": "检查项目集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "主 要 诊 疗 工 作 | □ 观察患者生命体征、腹部症状和体征，观察粪便性状，注意有无消化道出血、感染及穿孔 □ 上级医师查房 □ 完成病程记录 | □ 继续观察患者腹部症状和体征，注意观察有无并发症情况 □ 上级医师查房 □ 完成查房记录 | □ 继续观察患者腹部症状和体征，注意观察有无并发症 如果患者可以出院 □ 通知出院处 □ 通知患者及家属今日出院 □ 向患者及家属交代出院后注意事项，不适及时就诊 □ 饮食宣教，预约复诊时间，随诊胃息肉病理报告 □ 将出院记录的副本交给患者 □ 准备出院带药及出院证明 □ 如果患者不能出院，在病程记录中说明原因和继续治疗的方案",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:f647df9ed5207549"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-EBE13D80-S070",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-EBE13D80",
+      "title": "内镜下胃息肉切除术",
+      "version": "2019",
+      "section": "路径表单2",
+      "locator": "表2 行3（表头: 日期 | 住院第4天 | 住院第5天 | 住院第6～7天 （出院日））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "重 点 医 嘱 | 长期医嘱 □ 消化内科护理常规 □ 一级护理 □ 酌情禁食不禁水或半流质 □ PPI治疗 □ 黏膜保护剂 临时医嘱 □ 复查血常规 □ 粪便常规 □ 抗菌药物（必要时） | 长期医嘱 □ 消化内科护理常规 □ 二级护理 □ 少渣饮食 □ PPI治疗 □ 黏膜保护剂 □ 抗菌药物（必要时） | 长期医嘱 □ 消化内科护理常规 □ 二级护理 □ 少渣饮食 □ PPI治疗 □ 黏膜保护剂 临时医嘱 □ 出院带药"
+    },
+    "entities": [
+      {
+        "mention": "血常规",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      }
+    ],
+    "relations": [
+      {
+        "head": "内镜下胃息肉切除术",
+        "pred": "需检查",
+        "tail": "检查项目集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "重 点 医 嘱 | 长期医嘱 □ 消化内科护理常规 □ 一级护理 □ 酌情禁食不禁水或半流质 □ PPI治疗 □ 黏膜保护剂 临时医嘱 □ 复查血常规 □ 粪便常规 □ 抗菌药物（必要时） | 长期医嘱 □ 消化内科护理常规 □ 二级护理 □ 少渣饮食 □ PPI治疗 □ 黏膜保护剂 □ 抗菌药物（必要时） | 长期医嘱 □ 消化内科护理常规 □ 二级护理 □ 少渣饮食 □ PPI治疗 □ 黏膜保护剂 临时医嘱 □ 出院带药",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:fe611ba670ab277c"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-EBE13D80-S071",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-EBE13D80",
+      "title": "内镜下胃息肉切除术",
+      "version": "2019",
+      "section": "路径表单2",
+      "locator": "表2 行4（表头: 日期 | 住院第4天 | 住院第5天 | 住院第6～7天 （出院日））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "主要 护理 工作 | □ 基本生活和心理护理 □ 检查治疗后常规护理 □ 饮食生活宣教、并发症观察 | □ 基本生活和心理护理 □ 检查治疗后常规护理 | □ 帮助患者办理出院手续、交费等事宜 □ 出院指导"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "主要 护理 工作 | □ 基本生活和心理护理 □ 检查治疗后常规护理 □ 饮食生活宣教、并发症观察 | □ 基本生活和心理护理 □ 检查治疗后常规护理 | □ 帮助患者办理出院手续、交费等事宜 □ 出院指导",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:194b3d4aa57d081b"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-EBE13D80-S072",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-EBE13D80",
+      "title": "内镜下胃息肉切除术",
+      "version": "2019",
+      "section": "路径表单2",
+      "locator": "表2 行5（表头: 日期 | 住院第4天 | 住院第5天 | 住院第6～7天 （出院日））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "病情 变异 记录 | □无  □有，原因： 1. 2. | □无  □有，原因： 1. 2. | □无  □有，原因： 1. 2."
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "病情 变异 记录 | □无  □有，原因： 1. 2. | □无  □有，原因： 1. 2. | □无  □有，原因： 1. 2.",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:5cb0d6e1faec3b2f"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-EBE13D80-S073",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-EBE13D80",
+      "title": "内镜下胃息肉切除术",
+      "version": "2019",
+      "section": "路径表单2",
+      "locator": "表2 行6（表头: 日期 | 住院第4天 | 住院第5天 | 住院第6～7天 （出院日））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "护士 签字 |  |  | "
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "护士 签字 |  |  | ",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:82234dc6330fed0d"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-EBE13D80-S074",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-EBE13D80",
+      "title": "内镜下胃息肉切除术",
+      "version": "2019",
+      "section": "路径表单2",
+      "locator": "表2 行7（表头: 日期 | 住院第4天 | 住院第5天 | 住院第6～7天 （出院日））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "医师 签字 |  |  | "
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "医师 签字 |  |  | ",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:be715c5712a19fd3"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  }
+]

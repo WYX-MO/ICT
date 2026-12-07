@@ -1,0 +1,3227 @@
+[
+  {
+    "asset_id": "CP-4A460D66-S001",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-4A460D66",
+      "title": "不稳定型心绞痛介入治疗",
+      "version": "2019",
+      "section": "文档开头",
+      "locator": "段落1",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "不稳定型心绞痛介入治疗临床路径"
+    },
+    "entities": [
+      {
+        "mention": "不稳定型心绞痛介入治疗",
+        "type": "Disease",
+        "std_id": null,
+        "role": "第一诊断",
+        "conf": 0.95
+      }
+    ],
+    "relations": [],
+    "provenance": {
+      "quote": "不稳定型心绞痛介入治疗临床路径",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:e4f72266739a7a02"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-4A460D66-S002",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-4A460D66",
+      "title": "不稳定型心绞痛介入治疗",
+      "version": "2019",
+      "section": "文档开头",
+      "locator": "段落2",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（2019年版）"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（2019年版）",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:cfef7e8e7ea5a19b"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-4A460D66-S003",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-4A460D66",
+      "title": "不稳定型心绞痛介入治疗",
+      "version": "2019",
+      "section": "一、不稳定型心绞痛介入治疗临床路径标准住院流程",
+      "locator": "段落4",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "一、不稳定型心绞痛介入治疗临床路径标准住院流程"
+    },
+    "entities": [
+      {
+        "mention": "不稳定型心绞痛介入治疗",
+        "type": "Disease",
+        "std_id": null,
+        "role": "第一诊断",
+        "conf": 0.95
+      }
+    ],
+    "relations": [],
+    "provenance": {
+      "quote": "一、不稳定型心绞痛介入治疗临床路径标准住院流程",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:ef5e4f2700f353fe"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-4A460D66-S004",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-4A460D66",
+      "title": "不稳定型心绞痛介入治疗",
+      "version": "2019",
+      "section": "（一）适用对象",
+      "locator": "段落5",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（一）适用对象"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（一）适用对象",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:1fa4c1576625704d"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-4A460D66-S005",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-4A460D66",
+      "title": "不稳定型心绞痛介入治疗",
+      "version": "2019",
+      "section": "（一）适用对象",
+      "locator": "段落6",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "第一诊断为不稳定型心绞痛（ICD-10：I20.0/20.1）。"
+    },
+    "entities": [
+      {
+        "mention": "I20.0",
+        "type": "Code",
+        "std_id": "ICD-10:I20.0",
+        "role": "标准编码",
+        "conf": 0.99
+      }
+    ],
+    "relations": [
+      {
+        "head": "不稳定型心绞痛介入治疗",
+        "pred": "对应标准编码",
+        "tail": "ICD-10:I20.0",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "第一诊断为不稳定型心绞痛（ICD-10：I20.0/20.1）。",
+      "page": null,
+      "standard_ref": [
+        "ICD-10:I20.0"
+      ],
+      "source_hash": "sha256:cd82f3abe626adaf"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.77,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-4A460D66-S006",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-4A460D66",
+      "title": "不稳定型心绞痛介入治疗",
+      "version": "2019",
+      "section": "（一）适用对象",
+      "locator": "段落7",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "行冠状动脉内支架置入术（ICD-9-CM-3：36.06/36.07）。"
+    },
+    "entities": [
+      {
+        "mention": "36.06/36.07",
+        "type": "Code",
+        "std_id": "ICD-9-CM-3:36.06/36.07",
+        "role": "手术操作编码",
+        "conf": 0.99
+      }
+    ],
+    "relations": [
+      {
+        "head": "不稳定型心绞痛介入治疗",
+        "pred": "对应标准编码",
+        "tail": "ICD-9-CM-3:36.06/36.07",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "行冠状动脉内支架置入术（ICD-9-CM-3：36.06/36.07）。",
+      "page": null,
+      "standard_ref": [
+        "ICD-9-CM-3:36.06/36.07"
+      ],
+      "source_hash": "sha256:b201d6a52a408ef3"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.77,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-4A460D66-S007",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-4A460D66",
+      "title": "不稳定型心绞痛介入治疗",
+      "version": "2019",
+      "section": "（二）诊断依据",
+      "locator": "段落8",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（二）诊断依据"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（二）诊断依据",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:db8c88524d1ecbff"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-4A460D66-S008",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-4A460D66",
+      "title": "不稳定型心绞痛介入治疗",
+      "version": "2019",
+      "section": "（二）诊断依据",
+      "locator": "段落9",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "根据《非ST 段抬高型急性冠状动脉综合征诊断和治疗指南》（中华医学会心血管病学分会，2016年）及《非ST 段抬高型急性冠状动脉综合征管理指南》（ESC，2015年）。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "根据《非ST 段抬高型急性冠状动脉综合征诊断和治疗指南》（中华医学会心血管病学分会，2016年）及《非ST 段抬高型急性冠状动脉综合征管理指南》（ESC，2015年）。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:3b891bd2680b9a3b"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-4A460D66-S009",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-4A460D66",
+      "title": "不稳定型心绞痛介入治疗",
+      "version": "2019",
+      "section": "（二）诊断依据",
+      "locator": "段落10",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "1. 患者的临床特点包括：长时间(>20 min)静息性心绞痛；新发心绞痛，表现为自发性心绞痛或劳力型心绞痛(CCS Ⅱ或Ⅲ级)；过去稳定性心绞痛最近1个月内症状加重，且具有至少CCSⅢ级的特点(恶化性心绞痛)；心肌梗死后1个月内发作心绞痛。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "1. 患者的临床特点包括：长时间(>20 min)静息性心绞痛；新发心绞痛，表现为自发性心绞痛或劳力型心绞痛(CCS Ⅱ或Ⅲ级)；过去稳定性心绞痛最近1个月内症状加重，且具有至少CCSⅢ级的特点(恶化性心绞痛)；心肌梗死后1个月内发作心绞痛。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:b52ac3724602c849"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-4A460D66-S010",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-4A460D66",
+      "title": "不稳定型心绞痛介入治疗",
+      "version": "2019",
+      "section": "（二）诊断依据",
+      "locator": "段落11",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "2.心电图表现：症状发作时相邻两个或两个以上导联心电图ST段压低或抬高＞0.1mV ，或T波倒置≥0.2mV，症状缓解后ST-T变化可恢复。"
+    },
+    "entities": [
+      {
+        "mention": "心电图",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      }
+    ],
+    "relations": [
+      {
+        "head": "不稳定型心绞痛介入治疗",
+        "pred": "需检查",
+        "tail": "检查项目集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "2.心电图表现：症状发作时相邻两个或两个以上导联心电图ST段压低或抬高＞0.1mV ，或T波倒置≥0.2mV，症状缓解后ST-T变化可恢复。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:9bf3f089dabc9590"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-4A460D66-S011",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-4A460D66",
+      "title": "不稳定型心绞痛介入治疗",
+      "version": "2019",
+      "section": "3.心肌损伤标记物（心脏特异的肌钙蛋白T或I或肌酸激酶CK、CKMB）不升高。",
+      "locator": "段落12",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "3.心肌损伤标记物（心脏特异的肌钙蛋白T或I或肌酸激酶CK、CKMB）不升高。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "3.心肌损伤标记物（心脏特异的肌钙蛋白T或I或肌酸激酶CK、CKMB）不升高。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:862e7f6abfc0e4e4"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-4A460D66-S012",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-4A460D66",
+      "title": "不稳定型心绞痛介入治疗",
+      "version": "2019",
+      "section": "（三）治疗方案的选择及依据",
+      "locator": "段落13",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（三）治疗方案的选择及依据"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（三）治疗方案的选择及依据",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:e8fea5e650acfee9"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-4A460D66-S013",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-4A460D66",
+      "title": "不稳定型心绞痛介入治疗",
+      "version": "2019",
+      "section": "（三）治疗方案的选择及依据",
+      "locator": "段落14",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "根据《非ST 段抬高型急性冠状动脉综合征诊断和治疗指南》（中华医学会心血管病学分会，2016年）及《非ST 段抬高型急性冠状动脉综合征管理指南》（ESC，2015年）、《中国经皮冠状动脉介入治疗指南》（中华医学会心血管病学分会，2016年）、《冠心病合理用药指南（第2 版）》（国家卫生计生委合理用药专家委员会，中国药师协会，2018年）。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "根据《非ST 段抬高型急性冠状动脉综合征诊断和治疗指南》（中华医学会心血管病学分会，2016年）及《非ST 段抬高型急性冠状动脉综合征管理指南》（ESC，2015年）、《中国经皮冠状动脉介入治疗指南》（中华医学会心血管病学分会，2016年）、《冠心病合理用药指南（第2 版）》（国家卫生计生委合理用药专家委员会，中国药师协会，2018年）。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:e2bde3a6957dbaf0"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-4A460D66-S014",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-4A460D66",
+      "title": "不稳定型心绞痛介入治疗",
+      "version": "2019",
+      "section": "（三）治疗方案的选择及依据",
+      "locator": "段落15",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "1.危险度分层：根据GRACE 评或TIMI风险评分和患者心绞痛发作类型及严重程度、心肌缺血持续时间、心电图和心肌损伤标志物测定结果进行缺血风险评估，分为低、中、高危和极高危。根据CRUSADE 评分进行出血风险评估。"
+    },
+    "entities": [
+      {
+        "mention": "心电图",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      }
+    ],
+    "relations": [
+      {
+        "head": "不稳定型心绞痛介入治疗",
+        "pred": "需检查",
+        "tail": "检查项目集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "1.危险度分层：根据GRACE 评或TIMI风险评分和患者心绞痛发作类型及严重程度、心肌缺血持续时间、心电图和心肌损伤标志物测定结果进行缺血风险评估，分为低、中、高危和极高危。根据CRUSADE 评分进行出血风险评估。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:09c41fe4ae929d45"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-4A460D66-S015",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-4A460D66",
+      "title": "不稳定型心绞痛介入治疗",
+      "version": "2019",
+      "section": "2.药物治疗：抗心肌缺血药物、抗血小板药物、抗凝药物、调脂药物。",
+      "locator": "段落16",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "2.药物治疗：抗心肌缺血药物、抗血小板药物、抗凝药物、调脂药物。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "2.药物治疗：抗心肌缺血药物、抗血小板药物、抗凝药物、调脂药物。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:34d536ede5ba4c2f"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-4A460D66-S016",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-4A460D66",
+      "title": "不稳定型心绞痛介入治疗",
+      "version": "2019",
+      "section": "2.药物治疗：抗心肌缺血药物、抗血小板药物、抗凝药物、调脂药物。",
+      "locator": "段落17",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "3.冠状动脉血运重建治疗：在强化药物治疗的基础上，中危、高危和极高危患者可优先选择经皮冠状动脉介入治疗（PCI）或冠状动脉旁路移植术（CABG）。对于合并心力衰竭及LVEF≦35%的患者行心肌血运重建，优先考虑冠状动脉旁路移植术(CABG)，PCI可做为CABG的替代治疗。"
+    },
+    "entities": [
+      {
+        "mention": "移植术",
+        "type": "Operation",
+        "std_id": null,
+        "role": "治疗操作",
+        "conf": 0.8
+      },
+      {
+        "mention": "旁路移植术",
+        "type": "Operation",
+        "std_id": null,
+        "role": "治疗操作",
+        "conf": 0.8
+      }
+    ],
+    "relations": [
+      {
+        "head": "不稳定型心绞痛介入治疗",
+        "pred": "推荐治疗",
+        "tail": "治疗/用药集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "3.冠状动脉血运重建治疗：在强化药物治疗的基础上，中危、高危和极高危患者可优先选择经皮冠状动脉介入治疗（PCI）或冠状动脉旁路移植术（CABG）。对于合并心力衰竭及LVEF≦35%的患者行心肌血运重建，优先考虑冠状动脉旁路移植术(CABG)，PCI可做为CABG的替代治疗。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:05de0fcb9e4de3db"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.74,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-4A460D66-S017",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-4A460D66",
+      "title": "不稳定型心绞痛介入治疗",
+      "version": "2019",
+      "section": "2.药物治疗：抗心肌缺血药物、抗血小板药物、抗凝药物、调脂药物。",
+      "locator": "段落18",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（1）极高危标准：①血流动力学不稳定或心源性休克；②药物难治性胸痛复发或持续性胸痛；③危及生命的心律失常或心搏骤停；④急性心力衰竭伴顽固性心绞痛或ST 段下移；⑤ ST 段或T波重复性动态演变，尤其是伴有间歇性ST 段抬高；⑥ 合并机械并发症无上述指征的中、高危患者可于入院后24～72小时内进行早期介入治疗。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（1）极高危标准：①血流动力学不稳定或心源性休克；②药物难治性胸痛复发或持续性胸痛；③危及生命的心律失常或心搏骤停；④急性心力衰竭伴顽固性心绞痛或ST 段下移；⑤ ST 段或T波重复性动态演变，尤其是伴有间歇性ST 段抬高；⑥ 合并机械并发症无上述指征的中、高危患者可于入院后24～72小时内进行早期介入治疗。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:812f4a99a3e843b6"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-4A460D66-S018",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-4A460D66",
+      "title": "不稳定型心绞痛介入治疗",
+      "version": "2019",
+      "section": "2.药物治疗：抗心肌缺血药物、抗血小板药物、抗凝药物、调脂药物。",
+      "locator": "段落19",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（2）高危标准：①心肌梗死相关的肌钙蛋白上升或下降；②sT-T动态改变(有或无症状)；③GRACE评分＞140。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（2）高危标准：①心肌梗死相关的肌钙蛋白上升或下降；②sT-T动态改变(有或无症状)；③GRACE评分＞140。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:b6e8a2c3125a1663"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-4A460D66-S019",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-4A460D66",
+      "title": "不稳定型心绞痛介入治疗",
+      "version": "2019",
+      "section": "2.药物治疗：抗心肌缺血药物、抗血小板药物、抗凝药物、调脂药物。",
+      "locator": "段落20",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（3）中危标准：①糖尿病；②肾功能不全[(eGFR<60 ml/(min·)]；③LVEF<40％或慢性心力衰竭；④早期心肌梗死后心绞痛；⑤PCI史或CABG史；⑥ 109＜GRACE评分＜140。"
+    },
+    "entities": [
+      {
+        "mention": "肾功能",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      }
+    ],
+    "relations": [
+      {
+        "head": "不稳定型心绞痛介入治疗",
+        "pred": "需检查",
+        "tail": "检查项目集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "（3）中危标准：①糖尿病；②肾功能不全[(eGFR<60 ml/(min·)]；③LVEF<40％或慢性心力衰竭；④早期心肌梗死后心绞痛；⑤PCI史或CABG史；⑥ 109＜GRACE评分＜140。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:c996aaedc389d77d"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-4A460D66-S020",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-4A460D66",
+      "title": "不稳定型心绞痛介入治疗",
+      "version": "2019",
+      "section": "2.药物治疗：抗心肌缺血药物、抗血小板药物、抗凝药物、调脂药物。",
+      "locator": "段落21",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "4.主动脉内球囊反搏术：在强化药物治疗后仍有心肌缺血复发，在完成冠状动脉造影和血运重建前血流动力学不稳定的患者,可应用主动脉内球囊反搏术。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "4.主动脉内球囊反搏术：在强化药物治疗后仍有心肌缺血复发，在完成冠状动脉造影和血运重建前血流动力学不稳定的患者,可应用主动脉内球囊反搏术。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:dd37ccada338307c"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-4A460D66-S021",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-4A460D66",
+      "title": "不稳定型心绞痛介入治疗",
+      "version": "2019",
+      "section": "2.药物治疗：抗心肌缺血药物、抗血小板药物、抗凝药物、调脂药物。",
+      "locator": "段落22",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "5.保守治疗：对于低危患者，可优先选择保守治疗，在强化药物治疗的基础上，病情稳定后可进行负荷试验检查，择期冠状动脉造影和血运重建治疗。非阻塞性冠心病、冠状动脉血栓栓塞、冠状动脉痉挛、冠状动脉微血管病变、自发性冠状动脉夹层也应保守治疗。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "5.保守治疗：对于低危患者，可优先选择保守治疗，在强化药物治疗的基础上，病情稳定后可进行负荷试验检查，择期冠状动脉造影和血运重建治疗。非阻塞性冠心病、冠状动脉血栓栓塞、冠状动脉痉挛、冠状动脉微血管病变、自发性冠状动脉夹层也应保守治疗。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:b249df3076ae239c"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-4A460D66-S022",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-4A460D66",
+      "title": "不稳定型心绞痛介入治疗",
+      "version": "2019",
+      "section": "6.控制危险因素。",
+      "locator": "段落23",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "6.控制危险因素。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "6.控制危险因素。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:7f2fd00e6f9ce1d2"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-4A460D66-S023",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-4A460D66",
+      "title": "不稳定型心绞痛介入治疗",
+      "version": "2019",
+      "section": "（四）标准住院日为≤7天",
+      "locator": "段落24",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（四）标准住院日为≤7天"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（四）标准住院日为≤7天",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:a6664fb3d7982108"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-4A460D66-S024",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-4A460D66",
+      "title": "不稳定型心绞痛介入治疗",
+      "version": "2019",
+      "section": "（五）进入路径标准",
+      "locator": "段落25",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（五）进入路径标准"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（五）进入路径标准",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:41b9c9c005d257f9"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-4A460D66-S025",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-4A460D66",
+      "title": "不稳定型心绞痛介入治疗",
+      "version": "2019",
+      "section": "1.第一诊断必须符合ICD-10：I20.0/20.1不稳定型心绞痛疾病编码。",
+      "locator": "段落26",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "1.第一诊断必须符合ICD-10：I20.0/20.1不稳定型心绞痛疾病编码。"
+    },
+    "entities": [
+      {
+        "mention": "I20.0",
+        "type": "Code",
+        "std_id": "ICD-10:I20.0",
+        "role": "标准编码",
+        "conf": 0.99
+      }
+    ],
+    "relations": [
+      {
+        "head": "不稳定型心绞痛介入治疗",
+        "pred": "对应标准编码",
+        "tail": "ICD-10:I20.0",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "1.第一诊断必须符合ICD-10：I20.0/20.1不稳定型心绞痛疾病编码。",
+      "page": null,
+      "standard_ref": [
+        "ICD-10:I20.0"
+      ],
+      "source_hash": "sha256:3e8cc8ee356a9287"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.77,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-4A460D66-S026",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-4A460D66",
+      "title": "不稳定型心绞痛介入治疗",
+      "version": "2019",
+      "section": "2.除外急性心肌梗死、主动脉夹层、急性肺栓塞、急性心包炎或心肌炎、消化系统疾病等疾病。",
+      "locator": "段落27",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "2.除外急性心肌梗死、主动脉夹层、急性肺栓塞、急性心包炎或心肌炎、消化系统疾病等疾病。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "2.除外急性心肌梗死、主动脉夹层、急性肺栓塞、急性心包炎或心肌炎、消化系统疾病等疾病。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:9a3579b36844965d"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-4A460D66-S027",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-4A460D66",
+      "title": "不稳定型心绞痛介入治疗",
+      "version": "2019",
+      "section": "3.如患有其他非心血管疾病，但在住院期间不需特殊处理（检查和治疗），也不影响第一诊断时，可以进入路径。",
+      "locator": "段落28",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "3.如患有其他非心血管疾病，但在住院期间不需特殊处理（检查和治疗），也不影响第一诊断时，可以进入路径。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "3.如患有其他非心血管疾病，但在住院期间不需特殊处理（检查和治疗），也不影响第一诊断时，可以进入路径。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:f77591f10aaee8ec"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-4A460D66-S028",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-4A460D66",
+      "title": "不稳定型心绞痛介入治疗",
+      "version": "2019",
+      "section": "（六）术前准备（术前评估）0～3天",
+      "locator": "段落29",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（六）术前准备（术前评估）0～3天"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（六）术前准备（术前评估）0～3天",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:136ca1612f0d6a38"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-4A460D66-S029",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-4A460D66",
+      "title": "不稳定型心绞痛介入治疗",
+      "version": "2019",
+      "section": "1.必需的检查项目",
+      "locator": "段落30",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "1.必需的检查项目"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "1.必需的检查项目",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:186e12928281bc36"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-4A460D66-S030",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-4A460D66",
+      "title": "不稳定型心绞痛介入治疗",
+      "version": "2019",
+      "section": "1.必需的检查项目",
+      "locator": "段落31",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（1）血清心肌损伤标记物包括肌酸激酶同工酶、高敏肌钙蛋白（hs-cTn）。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（1）血清心肌损伤标记物包括肌酸激酶同工酶、高敏肌钙蛋白（hs-cTn）。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:1db50c2f788b846c"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-4A460D66-S031",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-4A460D66",
+      "title": "不稳定型心绞痛介入治疗",
+      "version": "2019",
+      "section": "1.必需的检查项目",
+      "locator": "段落32",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（2）心电图，常规12导联心电图，必要时18导联心电图。"
+    },
+    "entities": [
+      {
+        "mention": "心电图",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      }
+    ],
+    "relations": [
+      {
+        "head": "不稳定型心绞痛介入治疗",
+        "pred": "需检查",
+        "tail": "检查项目集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "（2）心电图，常规12导联心电图，必要时18导联心电图。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:5b693d72d7f7312b"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-4A460D66-S032",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-4A460D66",
+      "title": "不稳定型心绞痛介入治疗",
+      "version": "2019",
+      "section": "1.必需的检查项目",
+      "locator": "段落33",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（3）血常规、尿常规、大便常规+隐血、肝功能、肾功能、电解质、血糖、血脂、凝血功能、甲状腺功能、感染性疾病筛查（乙型肝炎、丙型肝炎、艾滋病、梅毒等）。"
+    },
+    "entities": [
+      {
+        "mention": "血常规",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "尿常规",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "肝功能",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "肾功能",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "凝血功能",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      }
+    ],
+    "relations": [
+      {
+        "head": "不稳定型心绞痛介入治疗",
+        "pred": "需检查",
+        "tail": "检查项目集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "（3）血常规、尿常规、大便常规+隐血、肝功能、肾功能、电解质、血糖、血脂、凝血功能、甲状腺功能、感染性疾病筛查（乙型肝炎、丙型肝炎、艾滋病、梅毒等）。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:c436aa53dcdcca1d"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.8,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-4A460D66-S033",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-4A460D66",
+      "title": "不稳定型心绞痛介入治疗",
+      "version": "2019",
+      "section": "1.必需的检查项目",
+      "locator": "段落34",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（4）胸部影像学检查、超声心动图。"
+    },
+    "entities": [
+      {
+        "mention": "超声",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      }
+    ],
+    "relations": [
+      {
+        "head": "不稳定型心绞痛介入治疗",
+        "pred": "需检查",
+        "tail": "检查项目集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "（4）胸部影像学检查、超声心动图。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:1a4d530619b40df2"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-4A460D66-S034",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-4A460D66",
+      "title": "不稳定型心绞痛介入治疗",
+      "version": "2019",
+      "section": "2.根据患者具体情况可：",
+      "locator": "段落35",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "2.根据患者具体情况可："
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "2.根据患者具体情况可：",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:bdda076e8976cb2f"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-4A460D66-S035",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-4A460D66",
+      "title": "不稳定型心绞痛介入治疗",
+      "version": "2019",
+      "section": "2.根据患者具体情况可：",
+      "locator": "段落36",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（1）血气分析、脑钠肽、D-二聚体、红细胞沉降率、C反应蛋白或高敏C反应蛋白。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（1）血气分析、脑钠肽、D-二聚体、红细胞沉降率、C反应蛋白或高敏C反应蛋白。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:6e926e89b5abd9c3"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-4A460D66-S036",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-4A460D66",
+      "title": "不稳定型心绞痛介入治疗",
+      "version": "2019",
+      "section": "2.根据患者具体情况可：",
+      "locator": "段落37",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（2）24小时动态心电图、心脏负荷试验。"
+    },
+    "entities": [
+      {
+        "mention": "心电图",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      }
+    ],
+    "relations": [
+      {
+        "head": "不稳定型心绞痛介入治疗",
+        "pred": "需检查",
+        "tail": "检查项目集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "（2）24小时动态心电图、心脏负荷试验。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:2ae7c8780474b1de"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-4A460D66-S037",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-4A460D66",
+      "title": "不稳定型心绞痛介入治疗",
+      "version": "2019",
+      "section": "2.根据患者具体情况可：",
+      "locator": "段落38",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（3）心肌缺血评估（低危、非急诊血运重建患者）。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（3）心肌缺血评估（低危、非急诊血运重建患者）。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:3e4ac5fc3eed5ade"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-4A460D66-S038",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-4A460D66",
+      "title": "不稳定型心绞痛介入治疗",
+      "version": "2019",
+      "section": "（七）选择用药",
+      "locator": "段落39",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（七）选择用药"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（七）选择用药",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:27a7e12dd8a64a38"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-4A460D66-S039",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-4A460D66",
+      "title": "不稳定型心绞痛介入治疗",
+      "version": "2019",
+      "section": "（七）选择用药",
+      "locator": "段落40",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "1.抗血小板治疗：阿司匹林是抗血小板治疗的基石，如无禁忌证，无论采用何种治疗策略，所有患者均应口服阿司匹林首剂负荷量150～300 mg(未服用过阿司匹林的患者)并以75～100 mg／d的剂量长期服用。除非有极高出血风险等禁忌证，在阿司匹林基础上应联合应用一种P2Y12 受体拮抗剂，并维持至少12 个月，P2Y12 受体拮抗剂选择包括替格瑞洛（180mg负荷量，90mg、2次/天维持）或氯吡格雷（300mg~600mg负荷量，75mg/d维持），对于阿司匹林不耐受或胃肠道反应较大者，可考虑使用其他抗血小板药物替代。。对介入治疗术中的高危病变患者，可考虑静脉应用GPⅡb/Ⅲa受体拮抗剂，但不常规推荐。2.抗凝药物：可用低分子肝素或普通肝素或磺达肝癸钠，对高出血风险患者可应用比伐芦定，除有其他用药指征，否则PCI术后都应停用抗凝药。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "1.抗血小板治疗：阿司匹林是抗血小板治疗的基石，如无禁忌证，无论采用何种治疗策略，所有患者均应口服阿司匹林首剂负荷量150～300 mg(未服用过阿司匹林的患者)并以75～100 mg／d的剂量长期服用。除非有极高出血风险等禁忌证，在阿司匹林基础上应联合应用一种P2Y12 受体拮抗剂，并维持至少12 个月，P2Y12 受体拮抗剂选择包括替格瑞洛（180mg负荷量，90mg、2次/天维持）或氯吡格雷（300mg~600mg负荷量，75mg/d维持），对于阿司匹林不耐受或胃肠道反应较大者，可考虑使用其他抗血小板药物替代。。对介入治疗术中的高危病变患者，可考虑静脉应用GPⅡb/Ⅲa受体拮抗剂，但不常",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:3c75d82292923e34"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-4A460D66-S040",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-4A460D66",
+      "title": "不稳定型心绞痛介入治疗",
+      "version": "2019",
+      "section": "3.抗心肌缺血药物：β受体阻滞剂、硝酸酯类、钙通道阻滞剂等。",
+      "locator": "段落41",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "3.抗心肌缺血药物：β受体阻滞剂、硝酸酯类、钙通道阻滞剂等。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "3.抗心肌缺血药物：β受体阻滞剂、硝酸酯类、钙通道阻滞剂等。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:16b0d2cc0bb71a7a"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-4A460D66-S041",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-4A460D66",
+      "title": "不稳定型心绞痛介入治疗",
+      "version": "2019",
+      "section": "3.抗心肌缺血药物：β受体阻滞剂、硝酸酯类、钙通道阻滞剂等。",
+      "locator": "段落42",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（1）β受体阻滞剂：无禁忌证者24小时内常规口服。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（1）β受体阻滞剂：无禁忌证者24小时内常规口服。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:5f24e4b476bc413c"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-4A460D66-S042",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-4A460D66",
+      "title": "不稳定型心绞痛介入治疗",
+      "version": "2019",
+      "section": "3.抗心肌缺血药物：β受体阻滞剂、硝酸酯类、钙通道阻滞剂等。",
+      "locator": "段落43",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（2）硝酸酯类：舌下或静脉使用。如患者有反复心绞痛发作，难以控制的高血压或心力衰竭，静脉使用硝酸酯类药物。（3）钙通道阻滞剂：在应用β受体阻滞剂和硝酸酯类药物后患者仍然存在心绞痛症状或难以控制的高血压，可加用长效钙通道阻滞剂。可疑或证实血管痉挛性心绞痛的患者，可考虑使用钙通道阻滞剂和硝酸酯类药物，避免使用β受体阻滞剂。也可作为持续或反复缺血发作、并且存在β受体阻滞剂禁忌患者的初始治疗。在无β受体阻滞剂治疗时，短效硝苯地平不用于不稳定型心绞痛患者。（4）钾通道开放剂尼可地尔：适用于对硝酸酯类不能耐受或效差的患者。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（2）硝酸酯类：舌下或静脉使用。如患者有反复心绞痛发作，难以控制的高血压或心力衰竭，静脉使用硝酸酯类药物。（3）钙通道阻滞剂：在应用β受体阻滞剂和硝酸酯类药物后患者仍然存在心绞痛症状或难以控制的高血压，可加用长效钙通道阻滞剂。可疑或证实血管痉挛性心绞痛的患者，可考虑使用钙通道阻滞剂和硝酸酯类药物，避免使用β受体阻滞剂。也可作为持续或反复缺血发作、并且存在β受体阻滞剂禁忌患者的初始治疗。在无β受体阻滞剂治疗时，短效硝苯地平不用于不稳定型心绞痛患者。（4）钾通道开放剂尼可地尔：适用于对硝酸酯类不能耐受或效差的患者。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:2ade48bf771552c9"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-4A460D66-S043",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-4A460D66",
+      "title": "不稳定型心绞痛介入治疗",
+      "version": "2019",
+      "section": "4.镇静镇痛药：硝酸酯类不能缓解症状或出现急性肺充血时，可静脉注射吗啡。",
+      "locator": "段落44",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "4.镇静镇痛药：硝酸酯类不能缓解症状或出现急性肺充血时，可静脉注射吗啡。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "4.镇静镇痛药：硝酸酯类不能缓解症状或出现急性肺充血时，可静脉注射吗啡。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:6d794a6a50fa3f65"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-4A460D66-S044",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-4A460D66",
+      "title": "不稳定型心绞痛介入治疗",
+      "version": "2019",
+      "section": "5.调脂药物：无禁忌证的患者均应早期和长期服用他汀类药物，必要时需加用其他种类的调脂药。",
+      "locator": "段落45",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "5.调脂药物：无禁忌证的患者均应早期和长期服用他汀类药物，必要时需加用其他种类的调脂药。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "5.调脂药物：无禁忌证的患者均应早期和长期服用他汀类药物，必要时需加用其他种类的调脂药。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:d6da07bd92894397"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-4A460D66-S045",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-4A460D66",
+      "title": "不稳定型心绞痛介入治疗",
+      "version": "2019",
+      "section": "5.调脂药物：无禁忌证的患者均应早期和长期服用他汀类药物，必要时需加用其他种类的调脂药。",
+      "locator": "段落46",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "6. 血管紧张素转换酶抑制剂（ACEI）或血管紧张素Ⅱ受体拮抗剂（ARB）：所有合并高血压、糖尿病、心力衰竭或左心室收缩功能不全的高危患者，如无禁忌证，均应使用ACEI，不能耐受者可选用ARB治疗。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "6. 血管紧张素转换酶抑制剂（ACEI）或血管紧张素Ⅱ受体拮抗剂（ARB）：所有合并高血压、糖尿病、心力衰竭或左心室收缩功能不全的高危患者，如无禁忌证，均应使用ACEI，不能耐受者可选用ARB治疗。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:1a937111062c2bc9"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-4A460D66-S046",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-4A460D66",
+      "title": "不稳定型心绞痛介入治疗",
+      "version": "2019",
+      "section": "7.抗心律失常药物：有心律失常时应用。",
+      "locator": "段落47",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "7.抗心律失常药物：有心律失常时应用。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "7.抗心律失常药物：有心律失常时应用。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:c5eb1aed0e0836db"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-4A460D66-S047",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-4A460D66",
+      "title": "不稳定型心绞痛介入治疗",
+      "version": "2019",
+      "section": "8.质子泵抑制剂：有高胃肠出血风险的患者可以使用，优先选择泮托拉唑或雷贝拉唑。",
+      "locator": "段落48",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "8.质子泵抑制剂：有高胃肠出血风险的患者可以使用，优先选择泮托拉唑或雷贝拉唑。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "8.质子泵抑制剂：有高胃肠出血风险的患者可以使用，优先选择泮托拉唑或雷贝拉唑。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:44f3d0ddbe415452"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-4A460D66-S048",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-4A460D66",
+      "title": "不稳定型心绞痛介入治疗",
+      "version": "2019",
+      "section": "9.其他药物：伴随疾病的治疗药物等。",
+      "locator": "段落49",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "9.其他药物：伴随疾病的治疗药物等。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "9.其他药物：伴随疾病的治疗药物等。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:8ef0a864e568e7c8"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-4A460D66-S049",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-4A460D66",
+      "title": "不稳定型心绞痛介入治疗",
+      "version": "2019",
+      "section": "（八）手术日为入院第0～5天（如需要进行手术）",
+      "locator": "段落50",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（八）手术日为入院第0～5天（如需要进行手术）"
+    },
+    "entities": [
+      {
+        "mention": "手术",
+        "type": "Operation",
+        "std_id": null,
+        "role": "治疗操作",
+        "conf": 0.8
+      }
+    ],
+    "relations": [
+      {
+        "head": "不稳定型心绞痛介入治疗",
+        "pred": "推荐治疗",
+        "tail": "治疗/用药集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "（八）手术日为入院第0～5天（如需要进行手术）",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:165c74ebe080e547"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-4A460D66-S050",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-4A460D66",
+      "title": "不稳定型心绞痛介入治疗",
+      "version": "2019",
+      "section": "1.麻醉方式：局部麻醉。",
+      "locator": "段落51",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "1.麻醉方式：局部麻醉。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "1.麻醉方式：局部麻醉。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:e2445b6d4b8b3934"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-4A460D66-S051",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-4A460D66",
+      "title": "不稳定型心绞痛介入治疗",
+      "version": "2019",
+      "section": "2.手术方式：冠状动脉造影（必要时冠状动脉内影像或生理评估）+支架置入术或药物球囊等处理。",
+      "locator": "段落52",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "2.手术方式：冠状动脉造影（必要时冠状动脉内影像或生理评估）+支架置入术或药物球囊等处理。"
+    },
+    "entities": [
+      {
+        "mention": "手术",
+        "type": "Operation",
+        "std_id": null,
+        "role": "治疗操作",
+        "conf": 0.8
+      }
+    ],
+    "relations": [
+      {
+        "head": "不稳定型心绞痛介入治疗",
+        "pred": "推荐治疗",
+        "tail": "治疗/用药集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "2.手术方式：冠状动脉造影（必要时冠状动脉内影像或生理评估）+支架置入术或药物球囊等处理。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:762c3d0d43590f70"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-4A460D66-S052",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-4A460D66",
+      "title": "不稳定型心绞痛介入治疗",
+      "version": "2019",
+      "section": "3.手术内置物：冠状动脉内支架。",
+      "locator": "段落53",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "3.手术内置物：冠状动脉内支架。"
+    },
+    "entities": [
+      {
+        "mention": "手术",
+        "type": "Operation",
+        "std_id": null,
+        "role": "治疗操作",
+        "conf": 0.8
+      }
+    ],
+    "relations": [
+      {
+        "head": "不稳定型心绞痛介入治疗",
+        "pred": "推荐治疗",
+        "tail": "治疗/用药集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "3.手术内置物：冠状动脉内支架。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:8c621ed0962d80d6"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-4A460D66-S053",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-4A460D66",
+      "title": "不稳定型心绞痛介入治疗",
+      "version": "2019",
+      "section": "4.术中用药：抗血栓药（肝素化，必要时可使用GPⅡb/Ⅲa受体拮抗剂）、血管活性药、抗心律失常药等。",
+      "locator": "段落54",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "4.术中用药：抗血栓药（肝素化，必要时可使用GPⅡb/Ⅲa受体拮抗剂）、血管活性药、抗心律失常药等。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "4.术中用药：抗血栓药（肝素化，必要时可使用GPⅡb/Ⅲa受体拮抗剂）、血管活性药、抗心律失常药等。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:f56565a2bf54e3ca"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-4A460D66-S054",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-4A460D66",
+      "title": "不稳定型心绞痛介入治疗",
+      "version": "2019",
+      "section": "5.介入术后即刻需检查项目：生命体征检查、心电监测、心电图、穿刺部位的检查。",
+      "locator": "段落55",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "5.介入术后即刻需检查项目：生命体征检查、心电监测、心电图、穿刺部位的检查。"
+    },
+    "entities": [
+      {
+        "mention": "穿刺",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "心电图",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      }
+    ],
+    "relations": [
+      {
+        "head": "不稳定型心绞痛介入治疗",
+        "pred": "需检查",
+        "tail": "检查项目集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "5.介入术后即刻需检查项目：生命体征检查、心电监测、心电图、穿刺部位的检查。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:890dfadc6266fd6e"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.74,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-4A460D66-S055",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-4A460D66",
+      "title": "不稳定型心绞痛介入治疗",
+      "version": "2019",
+      "section": "6.必要时，介入术后入CCU。",
+      "locator": "段落56",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "6.必要时，介入术后入CCU。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "6.必要时，介入术后入CCU。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:e87e9e6adcce7c70"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-4A460D66-S056",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-4A460D66",
+      "title": "不稳定型心绞痛介入治疗",
+      "version": "2019",
+      "section": "6.必要时，介入术后入CCU。",
+      "locator": "段落57",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "7.介入术后第1天需检查项目：血常规、尿常规、心电图、心肌损伤标志物（根据患者病情选择）。必要时根据病情检查：大便隐血、肝功能、肾功能、电解质、血糖、凝血功能、超声心动图、X线胸片、血气分析等。"
+    },
+    "entities": [
+      {
+        "mention": "超声",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "血常规",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "尿常规",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "肝功能",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "肾功能",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "凝血功能",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "心电图",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "胸片",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "线胸",
+        "type": "Drug",
+        "std_id": null,
+        "role": "用药",
+        "conf": 0.75
+      }
+    ],
+    "relations": [
+      {
+        "head": "不稳定型心绞痛介入治疗",
+        "pred": "需检查",
+        "tail": "检查项目集合",
+        "evidence_based": true
+      },
+      {
+        "head": "不稳定型心绞痛介入治疗",
+        "pred": "推荐治疗",
+        "tail": "治疗/用药集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "7.介入术后第1天需检查项目：血常规、尿常规、心电图、心肌损伤标志物（根据患者病情选择）。必要时根据病情检查：大便隐血、肝功能、肾功能、电解质、血糖、凝血功能、超声心动图、X线胸片、血气分析等。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:9f311cd4f0f247f4"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.88,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-4A460D66-S057",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-4A460D66",
+      "title": "不稳定型心绞痛介入治疗",
+      "version": "2019",
+      "section": "（九）术后住院恢复1～3天",
+      "locator": "段落58",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（九）术后住院恢复1～3天"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（九）术后住院恢复1～3天",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:49bf23e080a8de4d"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-4A460D66-S058",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-4A460D66",
+      "title": "不稳定型心绞痛介入治疗",
+      "version": "2019",
+      "section": "（九）术后住院恢复1～3天",
+      "locator": "段落59",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "必须复查的检查项目："
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "必须复查的检查项目：",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:56aca0ff1b9f577a"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-4A460D66-S059",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-4A460D66",
+      "title": "不稳定型心绞痛介入治疗",
+      "version": "2019",
+      "section": "1.观察患者心肌缺血等不适症状，及时发现和处理并发症。",
+      "locator": "段落60",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "1.观察患者心肌缺血等不适症状，及时发现和处理并发症。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "1.观察患者心肌缺血等不适症状，及时发现和处理并发症。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:954322981ff7b5e7"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-4A460D66-S060",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-4A460D66",
+      "title": "不稳定型心绞痛介入治疗",
+      "version": "2019",
+      "section": "2.继续严密观察穿刺部位情况。",
+      "locator": "段落61",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "2.继续严密观察穿刺部位情况。"
+    },
+    "entities": [
+      {
+        "mention": "穿刺",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      }
+    ],
+    "relations": [
+      {
+        "head": "不稳定型心绞痛介入治疗",
+        "pred": "需检查",
+        "tail": "检查项目集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "2.继续严密观察穿刺部位情况。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:243488add26e64ef"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-4A460D66-S061",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-4A460D66",
+      "title": "不稳定型心绞痛介入治疗",
+      "version": "2019",
+      "section": "（十）出院标准",
+      "locator": "段落62",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（十）出院标准"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（十）出院标准",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:9b379c2a4e6cd8c8"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-4A460D66-S062",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-4A460D66",
+      "title": "不稳定型心绞痛介入治疗",
+      "version": "2019",
+      "section": "1.生命体征平稳。",
+      "locator": "段落63",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "1.生命体征平稳。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "1.生命体征平稳。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:d30419114e964e01"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-4A460D66-S063",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-4A460D66",
+      "title": "不稳定型心绞痛介入治疗",
+      "version": "2019",
+      "section": "2.血流动力学稳定。",
+      "locator": "段落64",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "2.血流动力学稳定。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "2.血流动力学稳定。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:66aece99e9988ae2"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-4A460D66-S064",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-4A460D66",
+      "title": "不稳定型心绞痛介入治疗",
+      "version": "2019",
+      "section": "3.心肌缺血症状得到有效控制。",
+      "locator": "段落65",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "3.心肌缺血症状得到有效控制。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "3.心肌缺血症状得到有效控制。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:e4a147bfae60cb32"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-4A460D66-S065",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-4A460D66",
+      "title": "不稳定型心绞痛介入治疗",
+      "version": "2019",
+      "section": "4.无其他需要继续住院的并发症。",
+      "locator": "段落66",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "4.无其他需要继续住院的并发症。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "4.无其他需要继续住院的并发症。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:18942458ce36262a"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-4A460D66-S066",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-4A460D66",
+      "title": "不稳定型心绞痛介入治疗",
+      "version": "2019",
+      "section": "（十一）变异及原因分析",
+      "locator": "段落67",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（十一）变异及原因分析"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（十一）变异及原因分析",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:1bb680a537f58388"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-4A460D66-S067",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-4A460D66",
+      "title": "不稳定型心绞痛介入治疗",
+      "version": "2019",
+      "section": "1.冠状动脉造影后转外科行急诊冠状动脉旁路移植术。",
+      "locator": "段落68",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "1.冠状动脉造影后转外科行急诊冠状动脉旁路移植术。"
+    },
+    "entities": [
+      {
+        "mention": "移植术",
+        "type": "Operation",
+        "std_id": null,
+        "role": "治疗操作",
+        "conf": 0.8
+      },
+      {
+        "mention": "旁路移植术",
+        "type": "Operation",
+        "std_id": null,
+        "role": "治疗操作",
+        "conf": 0.8
+      }
+    ],
+    "relations": [
+      {
+        "head": "不稳定型心绞痛介入治疗",
+        "pred": "推荐治疗",
+        "tail": "治疗/用药集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "1.冠状动脉造影后转外科行急诊冠状动脉旁路移植术。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:79caa6dd0a2d1ca5"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.74,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-4A460D66-S068",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-4A460D66",
+      "title": "不稳定型心绞痛介入治疗",
+      "version": "2019",
+      "section": "2.等待二次PCI或择期冠状动脉旁路移植术。",
+      "locator": "段落69",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "2.等待二次PCI或择期冠状动脉旁路移植术。"
+    },
+    "entities": [
+      {
+        "mention": "移植术",
+        "type": "Operation",
+        "std_id": null,
+        "role": "治疗操作",
+        "conf": 0.8
+      },
+      {
+        "mention": "旁路移植术",
+        "type": "Operation",
+        "std_id": null,
+        "role": "治疗操作",
+        "conf": 0.8
+      }
+    ],
+    "relations": [
+      {
+        "head": "不稳定型心绞痛介入治疗",
+        "pred": "推荐治疗",
+        "tail": "治疗/用药集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "2.等待二次PCI或择期冠状动脉旁路移植术。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:6c37064282bc16db"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.74,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-4A460D66-S069",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-4A460D66",
+      "title": "不稳定型心绞痛介入治疗",
+      "version": "2019",
+      "section": "3.病情危重。",
+      "locator": "段落70",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "3.病情危重。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "3.病情危重。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:264651a81b95ff2d"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-4A460D66-S070",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-4A460D66",
+      "title": "不稳定型心绞痛介入治疗",
+      "version": "2019",
+      "section": "4.出现严重并发症。",
+      "locator": "段落71",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "4.出现严重并发症。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "4.出现严重并发症。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:a15b09d2c8da7457"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-4A460D66-S071",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-4A460D66",
+      "title": "不稳定型心绞痛介入治疗",
+      "version": "2019",
+      "section": "二、不稳定型心绞痛介入治疗临床路径表单",
+      "locator": "段落72",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "二、不稳定型心绞痛介入治疗临床路径表单"
+    },
+    "entities": [
+      {
+        "mention": "不稳定型心绞痛介入治疗",
+        "type": "Disease",
+        "std_id": null,
+        "role": "第一诊断",
+        "conf": 0.95
+      }
+    ],
+    "relations": [],
+    "provenance": {
+      "quote": "二、不稳定型心绞痛介入治疗临床路径表单",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:301abe50696df9bc"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-4A460D66-S072",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-4A460D66",
+      "title": "不稳定型心绞痛介入治疗",
+      "version": "2019",
+      "section": "二、不稳定型心绞痛介入治疗临床路径表单",
+      "locator": "段落73",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "适用对象：第一诊断为不稳定型心绞痛（ICD-10：I20.0/20.1）"
+    },
+    "entities": [
+      {
+        "mention": "I20.0",
+        "type": "Code",
+        "std_id": "ICD-10:I20.0",
+        "role": "标准编码",
+        "conf": 0.99
+      }
+    ],
+    "relations": [
+      {
+        "head": "不稳定型心绞痛介入治疗",
+        "pred": "对应标准编码",
+        "tail": "ICD-10:I20.0",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "适用对象：第一诊断为不稳定型心绞痛（ICD-10：I20.0/20.1）",
+      "page": null,
+      "standard_ref": [
+        "ICD-10:I20.0"
+      ],
+      "source_hash": "sha256:00a671ede976356d"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.77,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-4A460D66-S073",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-4A460D66",
+      "title": "不稳定型心绞痛介入治疗",
+      "version": "2019",
+      "section": "二、不稳定型心绞痛介入治疗临床路径表单",
+      "locator": "段落74",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "行冠状动脉内支架植入术（ICD-9-CM-3：36.06/36.07）"
+    },
+    "entities": [
+      {
+        "mention": "36.06/36.07",
+        "type": "Code",
+        "std_id": "ICD-9-CM-3:36.06/36.07",
+        "role": "手术操作编码",
+        "conf": 0.99
+      }
+    ],
+    "relations": [
+      {
+        "head": "不稳定型心绞痛介入治疗",
+        "pred": "对应标准编码",
+        "tail": "ICD-9-CM-3:36.06/36.07",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "行冠状动脉内支架植入术（ICD-9-CM-3：36.06/36.07）",
+      "page": null,
+      "standard_ref": [
+        "ICD-9-CM-3:36.06/36.07"
+      ],
+      "source_hash": "sha256:1aadc8f5c20bc51b"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.77,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-4A460D66-S074",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-4A460D66",
+      "title": "不稳定型心绞痛介入治疗",
+      "version": "2019",
+      "section": "二、不稳定型心绞痛介入治疗临床路径表单",
+      "locator": "段落75",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "患者姓名：      性别：    年龄：    门诊号：      住院号："
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "患者姓名：      性别：    年龄：    门诊号：      住院号：",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:7dfc925988716d92"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-4A460D66-S075",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-4A460D66",
+      "title": "不稳定型心绞痛介入治疗",
+      "version": "2019",
+      "section": "二、不稳定型心绞痛介入治疗临床路径表单",
+      "locator": "段落76",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "住院日期：    年   月   日   出院日期：    年   月   日   标准住院日≤7天"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "住院日期：    年   月   日   出院日期：    年   月   日   标准住院日≤7天",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:3ca9f8e59b07eae8"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-4A460D66-S076",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-4A460D66",
+      "title": "不稳定型心绞痛介入治疗",
+      "version": "2019",
+      "section": "二、不稳定型心绞痛介入治疗临床路径表单",
+      "locator": "段落77",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "发病时间：    年   月   日   时   分   到达急诊科时间：    年   月   日   时   分"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "发病时间：    年   月   日   时   分   到达急诊科时间：    年   月   日   时   分",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:da40915bb3a7410a"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-4A460D66-S077",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-4A460D66",
+      "title": "不稳定型心绞痛介入治疗",
+      "version": "2019",
+      "section": "路径表单1",
+      "locator": "表1 行2（表头: 时间 | 到达急诊科（0～10分钟） | 到达急诊科（0～30分钟））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "主要 诊疗 工作 | □完成病史采集与体格检查 □描记18导联心电图，评价初始18导联心电图 □明确诊断，立即口服阿司匹林及P2Y12受体拮抗剂（有禁忌除外） □开始常规治疗（参见不稳定型心绞痛诊断与常规治疗） | □心血管内科专科医师急会诊 □迅速危险分层，评估尽早血运重建治疗或保守治疗的适应证和禁忌证 □确定急诊冠状动脉造影及血运重建（直接PCI和急诊CABG）治疗方案 □对于在急诊科未行紧急有创治疗者，尽快将患者转入CCU继续治疗，再次评估早期血运重建的必要性及风险"
+    },
+    "entities": [
+      {
+        "mention": "心电图",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      }
+    ],
+    "relations": [
+      {
+        "head": "不稳定型心绞痛介入治疗",
+        "pred": "需检查",
+        "tail": "检查项目集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "主要 诊疗 工作 | □完成病史采集与体格检查 □描记18导联心电图，评价初始18导联心电图 □明确诊断，立即口服阿司匹林及P2Y12受体拮抗剂（有禁忌除外） □开始常规治疗（参见不稳定型心绞痛诊断与常规治疗） | □心血管内科专科医师急会诊 □迅速危险分层，评估尽早血运重建治疗或保守治疗的适应证和禁忌证 □确定急诊冠状动脉造影及血运重建（直接PCI和急诊CABG）治疗方案 □对于在急诊科未行紧急有创治疗者，尽快将患者转入CCU继续治疗，再次评估早期血运重建的必要性及风险",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:aa37f2b1625b442d"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-4A460D66-S078",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-4A460D66",
+      "title": "不稳定型心绞痛介入治疗",
+      "version": "2019",
+      "section": "路径表单1",
+      "locator": "表1 行3（表头: 时间 | 到达急诊科（0～10分钟） | 到达急诊科（0～30分钟））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "重点 医嘱 | 长期医嘱: □持续心电、血压和血氧饱和度监测等 □吸氧（酌情） 临时医嘱： □描记18导联心电图，X线胸片 □血清心肌损伤标志物测定 □血常规 □尿常规 □大便常规+隐血 □血脂、血糖、肝功能、肾功能、电解质 □凝血功能 □感染性疾病筛查 □建立静脉通道 □必要时查血气分析、脑钠肽、D-二聚体、红细胞沉降率、C反应蛋白； □其他特殊医嘱 | 长期医嘱: □不稳定型心绞痛护理常规 □一级护理或二级护理 □记24小时出入量 □卧床 □持续心电、血压和血氧饱和度监测等 □吸氧（酌情） □镇静镇痛：吗啡（酌情） □静脉滴注硝酸酯类药物"
+    },
+    "entities": [
+      {
+        "mention": "血常规",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "尿常规",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "肝功能",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "肾功能",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "凝血功能",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "心电图",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "胸片",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "线胸",
+        "type": "Drug",
+        "std_id": null,
+        "role": "用药",
+        "conf": 0.75
+      }
+    ],
+    "relations": [
+      {
+        "head": "不稳定型心绞痛介入治疗",
+        "pred": "需检查",
+        "tail": "检查项目集合",
+        "evidence_based": true
+      },
+      {
+        "head": "不稳定型心绞痛介入治疗",
+        "pred": "推荐治疗",
+        "tail": "治疗/用药集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "重点 医嘱 | 长期医嘱: □持续心电、血压和血氧饱和度监测等 □吸氧（酌情） 临时医嘱： □描记18导联心电图，X线胸片 □血清心肌损伤标志物测定 □血常规 □尿常规 □大便常规+隐血 □血脂、血糖、肝功能、肾功能、电解质 □凝血功能 □感染性疾病筛查 □建立静脉通道 □必要时查血气分析、脑钠肽、D-二聚体、红细胞沉降率、C反应蛋白； □其他特殊医嘱 | 长期医嘱: □不稳定型心绞痛护理常规 □一级护理或二级护理 □记24小时出入量 □卧床 □持续心电、血压和血氧饱和度监测等 □吸氧（酌情） □镇静镇痛：吗啡（酌情） □静脉滴注硝酸酯类药物",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:3cbcc86582b75da0"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.86,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-4A460D66-S079",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-4A460D66",
+      "title": "不稳定型心绞痛介入治疗",
+      "version": "2019",
+      "section": "路径表单1",
+      "locator": "表1 行4（表头: 时间 | 到达急诊科（0～10分钟） | 到达急诊科（0～30分钟））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "主要 护理 工作 | □协助患者或家属完成急诊挂号、交费和办理入院手续等工作 □采血、并建立静脉通道 □记录患者一般情况和用药 | □密切观察生命体征 □不稳定型心绞痛护理常规 □一级护理或二级护理 □给予患者及家属心理支持 □告知采取检查、治疗的意义及注意事项"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "主要 护理 工作 | □协助患者或家属完成急诊挂号、交费和办理入院手续等工作 □采血、并建立静脉通道 □记录患者一般情况和用药 | □密切观察生命体征 □不稳定型心绞痛护理常规 □一级护理或二级护理 □给予患者及家属心理支持 □告知采取检查、治疗的意义及注意事项",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:53e77da34da1adf5"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-4A460D66-S080",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-4A460D66",
+      "title": "不稳定型心绞痛介入治疗",
+      "version": "2019",
+      "section": "路径表单1",
+      "locator": "表1 行5（表头: 时间 | 到达急诊科（0～10分钟） | 到达急诊科（0～30分钟））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "病情 变异 记录 | □无  □有，原因： 1. 2. | □无  □有，原因： 1. 2."
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "病情 变异 记录 | □无  □有，原因： 1. 2. | □无  □有，原因： 1. 2.",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:049e972035debc49"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-4A460D66-S081",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-4A460D66",
+      "title": "不稳定型心绞痛介入治疗",
+      "version": "2019",
+      "section": "路径表单1",
+      "locator": "表1 行6（表头: 时间 | 到达急诊科（0～10分钟） | 到达急诊科（0～30分钟））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "护士 签名 |  | "
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "护士 签名 |  | ",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:ba2f2c2b33aeb858"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-4A460D66-S082",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-4A460D66",
+      "title": "不稳定型心绞痛介入治疗",
+      "version": "2019",
+      "section": "路径表单1",
+      "locator": "表1 行7（表头: 时间 | 到达急诊科（0～10分钟） | 到达急诊科（0～30分钟））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "医师 签名 |  | "
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "医师 签名 |  | ",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:090375de01b650b7"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-4A460D66-S083",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-4A460D66",
+      "title": "不稳定型心绞痛介入治疗",
+      "version": "2019",
+      "section": "路径表单2",
+      "locator": "表2 行2（表头: 时间 | 到达急诊科（0～60分钟） | 住院第1天（CCU））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "主要 诊疗 工作 | 对需要进行急诊冠状动脉造影和血运重建治疗的高危和极高危患者： □向患者及家属交代病情和治疗措施 □签署手术知情同意书 □行急诊冠状动脉造影和血运重建治疗 □术前服用足量的抗血小板药物（阿司匹林及P2Y12受体拮抗剂） □术前水化（肾功能不全者） □维持合适的血压、心率、心律、心功能和重要脏器功能，能承受急诊冠状动脉造影及血运重建 □完成常规术前医嘱（预防性抗菌药物，必要时） □手术后将患者转入CCU或外科恢复室继续治疗 | □监测血压、心率、心律、尿量、呼吸、药物反应等情况 □观察穿刺部位情况；观察有无心电图变化；动态监测血红蛋白水平及心肌损伤标志物变化 □上级医师查房：危险性分层，监护强度和治疗效果评估，制订下一步诊疗方案 □完成病历及上级医师查房记录 □不稳定型心绞痛常规药物治疗 □预防手术并发症 □预防感染（必要时） □对于在急诊科未行早期有创治疗者，再次危险分层,评价手术必要性及风险，对于中、高危患者应在入院后24小时内完成冠状动脉造影和血运重建"
+    },
+    "entities": [
+      {
+        "mention": "穿刺",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "肾功能",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "心电图",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "手术",
+        "type": "Operation",
+        "std_id": null,
+        "role": "治疗操作",
+        "conf": 0.8
+      }
+    ],
+    "relations": [
+      {
+        "head": "不稳定型心绞痛介入治疗",
+        "pred": "需检查",
+        "tail": "检查项目集合",
+        "evidence_based": true
+      },
+      {
+        "head": "不稳定型心绞痛介入治疗",
+        "pred": "推荐治疗",
+        "tail": "治疗/用药集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "主要 诊疗 工作 | 对需要进行急诊冠状动脉造影和血运重建治疗的高危和极高危患者： □向患者及家属交代病情和治疗措施 □签署手术知情同意书 □行急诊冠状动脉造影和血运重建治疗 □术前服用足量的抗血小板药物（阿司匹林及P2Y12受体拮抗剂） □术前水化（肾功能不全者） □维持合适的血压、心率、心律、心功能和重要脏器功能，能承受急诊冠状动脉造影及血运重建 □完成常规术前医嘱（预防性抗菌药物，必要时） □手术后将患者转入CCU或外科恢复室继续治疗 | □监测血压、心率、心律、尿量、呼吸、药物反应等情况 □观察穿刺部位情况；观察有无心电图变化；动态监测血红蛋白水平及心肌损伤标志物变化 □上级医师查房：",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:51a276742bc0b9a3"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.78,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-4A460D66-S084",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-4A460D66",
+      "title": "不稳定型心绞痛介入治疗",
+      "version": "2019",
+      "section": "路径表单2",
+      "locator": "表2 行3（表头: 时间 | 到达急诊科（0～60分钟） | 住院第1天（CCU））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "重点 医嘱 | 长期医嘱: □不稳定型心绞痛护理常规 □一级护理或二级护理 □卧床 □持续心电、血压和血氧饱和度监测等 □吸氧（酌情） □记24小时出入量 □镇静止痛：吗啡（酌情） □静脉滴注硝酸酯类药物 □急诊血运重建治疗 临时医嘱： □术前镇静 □术前水化（肾功能不全时） □术前禁食 □预防性抗感染（必要时） □足量使用抗血小板药物（阿司匹林+P2Y12受体拮抗剂） | 长期医嘱: □不稳定型心绞痛护理常规 □一级护理或二级护理 □吸氧（酌情） □病危通知 □卧床或床旁活动 □低盐低脂饮食 □持续心电、血压和血氧饱和度监测等 □保持排便通畅 □β受体阻滞剂（无禁忌证者常规使用） □ACEI（酌情），不能耐受者可选用ARB治疗 □硝酸酯类药物 □阿司匹林或吲哚布芬或西洛他唑+P2Y12受体拮抗剂联合应用 □抗凝药物：可用低分子肝素或普通肝素或磺达肝癸钠，对高出血风险患者可应用比伐芦定，血运重建术后应停用。如有房颤，可考虑应用凝血酶原抑制剂或者Xa因子抑制剂。 □调脂治疗：他汀类药物，必要时加用其他种类的调脂药物 □钙离子通道阻滞剂（酌情） □质子泵抑制剂（酌情），优先选择泮托拉唑或雷贝拉唑 □伴随疾病的治疗药物 临时医嘱： □心电图 □动态监测心肌损伤标志物 □血常规、肾功能、血电解质及异常指标复查 □术后水化（肾功能不全时） □X线胸片 □超声心动图"
+    },
+    "entities": [
+      {
+        "mention": "超声",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "血常规",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "肾功能",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "心电图",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "胸片",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "线胸",
+        "type": "Drug",
+        "std_id": null,
+        "role": "用药",
+        "conf": 0.75
+      }
+    ],
+    "relations": [
+      {
+        "head": "不稳定型心绞痛介入治疗",
+        "pred": "需检查",
+        "tail": "检查项目集合",
+        "evidence_based": true
+      },
+      {
+        "head": "不稳定型心绞痛介入治疗",
+        "pred": "推荐治疗",
+        "tail": "治疗/用药集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "重点 医嘱 | 长期医嘱: □不稳定型心绞痛护理常规 □一级护理或二级护理 □卧床 □持续心电、血压和血氧饱和度监测等 □吸氧（酌情） □记24小时出入量 □镇静止痛：吗啡（酌情） □静脉滴注硝酸酯类药物 □急诊血运重建治疗 临时医嘱： □术前镇静 □术前水化（肾功能不全时） □术前禁食 □预防性抗感染（必要时） □足量使用抗血小板药物（阿司匹林+P2Y12受体拮抗剂） | 长期医嘱: □不稳定型心绞痛护理常规 □一级护理或二级护理 □吸氧（酌情） □病危通知 □卧床或床旁活动 □低盐低脂饮食 □持续心电、血压和血氧饱和度监测等 □保持排便通畅 □β受体阻滞剂（无禁忌证者常规使用） □ACEI",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:279b17224945bee2"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.82,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-4A460D66-S085",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-4A460D66",
+      "title": "不稳定型心绞痛介入治疗",
+      "version": "2019",
+      "section": "路径表单2",
+      "locator": "表2 行4（表头: 时间 | 到达急诊科（0～60分钟） | 住院第1天（CCU））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "主要 护理 工作 | □密切观察生命体征 □不稳定型心绞痛护理常规 □一级护理或二级护理 □给予患者及家属心理支持 □告知采取检查、治疗的意义及注意事项 | 疾病恢复期心理与生活护理 根据患者病情和危险性分层，指导并监督患者恢复期的治疗与活动"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "主要 护理 工作 | □密切观察生命体征 □不稳定型心绞痛护理常规 □一级护理或二级护理 □给予患者及家属心理支持 □告知采取检查、治疗的意义及注意事项 | 疾病恢复期心理与生活护理 根据患者病情和危险性分层，指导并监督患者恢复期的治疗与活动",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:40ffc65d5945833d"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-4A460D66-S086",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-4A460D66",
+      "title": "不稳定型心绞痛介入治疗",
+      "version": "2019",
+      "section": "路径表单2",
+      "locator": "表2 行5（表头: 时间 | 到达急诊科（0～60分钟） | 住院第1天（CCU））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "病情 变异 记录 | □无  □有，原因： 1. 2. | □无  □有，原因： 1. 2."
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "病情 变异 记录 | □无  □有，原因： 1. 2. | □无  □有，原因： 1. 2.",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:049e972035debc49"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-4A460D66-S087",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-4A460D66",
+      "title": "不稳定型心绞痛介入治疗",
+      "version": "2019",
+      "section": "路径表单2",
+      "locator": "表2 行6（表头: 时间 | 到达急诊科（0～60分钟） | 住院第1天（CCU））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "护士 签名 |  | "
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "护士 签名 |  | ",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:ba2f2c2b33aeb858"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-4A460D66-S088",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-4A460D66",
+      "title": "不稳定型心绞痛介入治疗",
+      "version": "2019",
+      "section": "路径表单2",
+      "locator": "表2 行7（表头: 时间 | 到达急诊科（0～60分钟） | 住院第1天（CCU））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "医师签名 |  | "
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "医师签名 |  | ",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:907610c8130e3760"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-4A460D66-S089",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-4A460D66",
+      "title": "不稳定型心绞痛介入治疗",
+      "version": "2019",
+      "section": "路径表单3",
+      "locator": "表3 行2（表头: 时间 | 住院第2～3天（CCU） | 住院第3～6天 （普通病房第1～3天） | 住院第5～7天 （出院日））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "主要 诊疗 工作 | □继续心电监护 □观察穿刺部位情况 □观察有无心电图变化 □动态监测有无血红蛋白水平及心肌损伤标志物变化 □上级医师查房：评估治疗效果，修订诊疗方案 □完成病历、病程记录、上级医师查房记录 □继续不稳定型心绞痛常规药物治疗 □对于保守治疗患者，随时评价进行急诊血运重建的必要性，并强化抗心肌缺血药物治疗 □确定患者是否可以转出CCU □转出者完成转科记录 | □上级医师查房与诊疗评估 □确定下一步治疗方案 □完成上级医师查房记录 □完成转科记录 □完成上级医师查房记录 □血运重建术（PCI或CABG）患者术后治疗 □预防手术并发症 □再次血运重建治疗评估，包括PCI、CABG □完成择期PCI □心功能再评价 □治疗效果、预后和出院评估 □确定患者是否可以出院 □康复和宣教 | 如果患者可以出院： □通知患者及其家属出院 □向患者交代出院后注意事项，预约复诊日期 □将出院小结交给患者 □如果患者不能出院，在病程记录中说明原因和继续治疗 □二级预防的方案"
+    },
+    "entities": [
+      {
+        "mention": "穿刺",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "心电图",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "手术",
+        "type": "Operation",
+        "std_id": null,
+        "role": "治疗操作",
+        "conf": 0.8
+      }
+    ],
+    "relations": [
+      {
+        "head": "不稳定型心绞痛介入治疗",
+        "pred": "需检查",
+        "tail": "检查项目集合",
+        "evidence_based": true
+      },
+      {
+        "head": "不稳定型心绞痛介入治疗",
+        "pred": "推荐治疗",
+        "tail": "治疗/用药集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "主要 诊疗 工作 | □继续心电监护 □观察穿刺部位情况 □观察有无心电图变化 □动态监测有无血红蛋白水平及心肌损伤标志物变化 □上级医师查房：评估治疗效果，修订诊疗方案 □完成病历、病程记录、上级医师查房记录 □继续不稳定型心绞痛常规药物治疗 □对于保守治疗患者，随时评价进行急诊血运重建的必要性，并强化抗心肌缺血药物治疗 □确定患者是否可以转出CCU □转出者完成转科记录 | □上级医师查房与诊疗评估 □确定下一步治疗方案 □完成上级医师查房记录 □完成转科记录 □完成上级医师查房记录 □血运重建术（PCI或CABG）患者术后治疗 □预防手术并发症 □再次血运重建治疗评估，包括PCI、CAB",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:3926bb85e6240164"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.76,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-4A460D66-S090",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-4A460D66",
+      "title": "不稳定型心绞痛介入治疗",
+      "version": "2019",
+      "section": "路径表单3",
+      "locator": "表3 行3（表头: 时间 | 住院第2～3天（CCU） | 住院第3～6天 （普通病房第1～3天） | 住院第5～7天 （出院日））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "重点 医嘱 | 长期医嘱: □不稳定型心绞痛护理常规 □一级护理或二级护理 □床旁活动 □低盐低脂普通饮食 □持续心电、血压和血氧饱和度监测等 □保持排便通畅 □β受体阻断剂（无禁忌证者常规使用） □ACEI或ARB治疗（酌情） □硝酸酯类药物 □阿司匹林或吲哚布芬或西洛他唑+P2Y12受体拮抗剂联合应用 □调脂治疗：他汀类药物，必要时加用其他种类的调脂药物 □钙离子通道阻滞剂（酌情） □质子泵抑制剂（酌情），优先选择泮托拉唑或雷贝拉唑 □伴随疾病的治疗药物 临时医嘱： □心电图 □心肌损伤标志物 □血常规、肾功能、血电解质及异常指标复查 | 长期医嘱: □不稳定型心绞痛护理常规 □二级护理  □室内或室外活动 □低盐低脂普通饮食 □β受体阻滞剂（无禁忌证者常规使用） □ACEI或ARB治疗（酌情） □口服硝酸酯类药物 □阿司匹林或吲哚布芬或西洛他唑+P2Y12受体拮抗剂联用 □调脂治疗：他汀类药物，必要时加用其他种类的调脂药物 □钙离子通道阻滞剂（酌情） □质子泵抑制剂（酌情），优先选择泮托拉唑或雷贝拉唑 □伴随疾病的治疗药物 临时医嘱： □心电图 □心肌损伤标志物 □血常规、肾功能、血电解质及异常指标复查 | 出院医嘱: □低盐低脂饮食、适当运动、改善生活方式（戒烟） □控制高血压、高血脂、糖尿病等危险因素 □出院带药（根据情况）：他汀类药物、抗血小板药物、β受体阻滞剂、ACEI、钙离子通道阻滞剂等 □定期复查"
+    },
+    "entities": [
+      {
+        "mention": "血常规",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "肾功能",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "心电图",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      }
+    ],
+    "relations": [
+      {
+        "head": "不稳定型心绞痛介入治疗",
+        "pred": "需检查",
+        "tail": "检查项目集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "重点 医嘱 | 长期医嘱: □不稳定型心绞痛护理常规 □一级护理或二级护理 □床旁活动 □低盐低脂普通饮食 □持续心电、血压和血氧饱和度监测等 □保持排便通畅 □β受体阻断剂（无禁忌证者常规使用） □ACEI或ARB治疗（酌情） □硝酸酯类药物 □阿司匹林或吲哚布芬或西洛他唑+P2Y12受体拮抗剂联合应用 □调脂治疗：他汀类药物，必要时加用其他种类的调脂药物 □钙离子通道阻滞剂（酌情） □质子泵抑制剂（酌情），优先选择泮托拉唑或雷贝拉唑 □伴随疾病的治疗药物 临时医嘱： □心电图 □心肌损伤标志物 □血常规、肾功能、血电解质及异常指标复查 | 长期医嘱: □不稳定型心绞痛护理常规 □二级护理 ",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:84ed9aca7a7e5a03"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.76,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-4A460D66-S091",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-4A460D66",
+      "title": "不稳定型心绞痛介入治疗",
+      "version": "2019",
+      "section": "路径表单3",
+      "locator": "表3 行4（表头: 时间 | 住院第2～3天（CCU） | 住院第3～6天 （普通病房第1～3天） | 住院第5～7天 （出院日））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "主要护理工作 | 配合急救和诊疗 生活与心理护理 根据患者病情和危险性分层指导患者恢复期的康复和锻炼 配合稳定患者由CCU转至普通病房 | 配合医疗工作 生活与心理护理 配合康复和二级预防宣教 如果患者可以转出CCU：办理转出CCU事项 如果患者不能转出CCU：记录原因 | 疾病恢复期心理与生活护理 根据患者病情和危险性分层，指导并监督患者恢复期的治疗与活动 二级预防教育 出院准备指导"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "主要护理工作 | 配合急救和诊疗 生活与心理护理 根据患者病情和危险性分层指导患者恢复期的康复和锻炼 配合稳定患者由CCU转至普通病房 | 配合医疗工作 生活与心理护理 配合康复和二级预防宣教 如果患者可以转出CCU：办理转出CCU事项 如果患者不能转出CCU：记录原因 | 疾病恢复期心理与生活护理 根据患者病情和危险性分层，指导并监督患者恢复期的治疗与活动 二级预防教育 出院准备指导",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:2542dd5880fe2e4c"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-4A460D66-S092",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-4A460D66",
+      "title": "不稳定型心绞痛介入治疗",
+      "version": "2019",
+      "section": "路径表单3",
+      "locator": "表3 行5（表头: 时间 | 住院第2～3天（CCU） | 住院第3～6天 （普通病房第1～3天） | 住院第5～7天 （出院日））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "病情 变异 记录 | □无  □有，原因： 1. 2. | □无  □有，原因： 1. 2. | "
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "病情 变异 记录 | □无  □有，原因： 1. 2. | □无  □有，原因： 1. 2. | ",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:1cbb0cf2b32eaf6c"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-4A460D66-S093",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-4A460D66",
+      "title": "不稳定型心绞痛介入治疗",
+      "version": "2019",
+      "section": "路径表单3",
+      "locator": "表3 行6（表头: 时间 | 住院第2～3天（CCU） | 住院第3～6天 （普通病房第1～3天） | 住院第5～7天 （出院日））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "医师 签名 |  |  | "
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "医师 签名 |  |  | ",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:0eb37740e19a1c96"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  }
+]
