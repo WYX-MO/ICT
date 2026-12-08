@@ -11,7 +11,7 @@ docker stop $(docker ps -q --filter name=nexent-)
 
 qwen模型apikey：
 ```
-sk-ws-H.XHIHHXH.A7fv.MEUCIG9aKZCd3qdTuQJzyhxrDn-WZWROi__fkZ8e3RMO5hZSAiEA7bfx_4uLaGGcvCaEiOi_bz6oz5TaLE1182jA4opf4F8
+【真实 API Key，见内部文档；不入公开仓库】
 ```
 
 

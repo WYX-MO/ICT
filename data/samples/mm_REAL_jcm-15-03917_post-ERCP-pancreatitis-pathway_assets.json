@@ -1,0 +1,316 @@
+[
+  {
+    "asset_id": "MM-387D22D8-P002",
+    "modality": "mixed",
+    "asset_type": "pdf_page_image",
+    "source": {
+      "doc_id": "MM-387D22D8",
+      "title": "REAL_jcm-15-03917_post-ERCP-pancreatitis-pathway",
+      "version": "n/a",
+      "section": "图文（PDF 页面图像）",
+      "locator": "第2页 图1张（Im0.png）",
+      "effective_date": null
+    },
+    "content": {
+      "text": "J. Clin. Med. 2026, 15, 3917 2 of 15\nOne reason is that PEP prevention is often approached as a series of isolated inter-\nventions rather than as a continuous peri-procedural process. In daily practice, risk is not\ndetermined solely before ERCP . Instead, it evolves according to baseline patient character-\nistics, the planned indication and complexity of the procedure, and intra-procedural events\nsuch as difficult cannulation, repeated pancreatic duct access, or the need for advanced\naccess techniques. Post-procedural symptoms and early pancreatic enzyme measurements\nmay further refine the need for observation, admission, or discharge. A static, single-time-\npoint approach therefore does not fully reflect the way PEP risk develops in real-world\nERCP care.\nCurrent guidelines provide strong evidence-based recommendations for individual\npreventive measures but are less explicit about how these measures should be integrated\ninto a pragmatic workflow spanning the pre-, intra-, and early post-procedural phases.\nThe gap in many centers often lies less in the absence of knowledge than in inconsistent\nimplementation, delayed reassessment, and limited integration between prophylaxis and\nearly triage. This is particularly relevant as ERCP practice increasingly emphasizes both\npatient safety and efficient resource utilization, including selective same-day discharge\nwhen clinically appropriate.\nIn this narrative review, we aim to synthesize existing evidence into a pragmatic\nclinical pathway for routine ERCP practice. Specifically, we review baseline risk assessment\nbefore ERCP , summarize core preventive measures according to routine use versus selective\nescalation, discuss intra-procedural risk modifiers that should trigger reassessment, and\nexamine the role of early post-ERCP symptom and enzyme-based triage. By linking\nprevention to reassessment and disposition, we seek to provide an implementation-oriented\nframework that may support more consistent and clinically actionable PEP prevention; the\noverall peri-procedural structure of this framework is summarized in Figure 1.\nFigure 1. Integrated peri-procedural clinical pathway for PEP prevention and early triage.\n2. What This Review Adds Beyond Existing Guidelines\nCurrent society guidelines provide a robust evidence-based foundation for the pre-\nvention of PEP and have substantially improved standardization of care. Across major\nrecommendations, there is broad agreement regarding the central role of rectal NSAIDs, the\nvalue of appropriate hydration, the importance of minimizing pancreatic duct trauma, and\nhttps://doi.org/10.3390/jcm15103917\nBefore ERCP\nDuring ERCP\nAfter ERCP\nBaseline risk assessment\nIntra-procedural reassessment\nEarly triage and disposition\n· Patient factors\n·Difficultcannulation\n· Symptom assessment\n· Procedure indication\n· PD instrumentation\n· 4-h amylase / lipase\n· Operator and center\n· Advanced techniques\n· Disposition decision\nPreventive actions\nInitial prophylaxis\nSelective escalation\nRisk-adapted disposition\nRectal NSAIDs\nMinimize PD trauma\nDischarge if low concern\nPeriprocedural hydration\nProphylactic PD stent\nReassess if intermediate\nPlan technique\nAdjust monitoring plan\nAdmit if higher concern\nContinuous risk integration: Risk evolves dynamically across the three phases - preventive intensity should match the\npatient's evolving clinical and procedural profile.",
+      "native_text": "J. Clin. Med. 2026, 15, 3917 2 of 15\nOne reason is that PEP prevention is often approached as a series of isolated inter-\nventions rather than as a continuous peri-procedural process. In daily practice, risk is not\ndetermined solely before ERCP . Instead, it evolves according to baseline patient character-\nistics, the planned indication and complexity of the procedure, and intra-procedural events\nsuch as difficult cannulation, repeated pancreatic duct access, or the need for advanced\naccess techniques. Post-procedural symptoms and early pancreatic enzyme measurements\nmay further refine the need for observation, admission, or discharge. A static, single-time-\npoint approach therefore does not fully reflect the way PEP risk develops in real-world\nERCP care.\nCurrent guidelines provide strong evidence-based recommendations for individual\npreventive measures but are less explicit about how these measures should be integrated\ninto a pragmatic workflow spanning the pre-, intra-, and early post-procedural phases.\nThe gap in many centers often lies less in the absence of knowledge than in inconsistent\nimplementation, delayed reassessment, and limited integration between prophylaxis and\nearly triage. This is particularly relevant as ERCP practice increasingly emphasizes both\npatient safety and efficient resource utilization, including selective same-day discharge\nwhen clinically appropriate.\nIn this narrative review, we aim to synthesize existing evidence into a pragmatic\nclinical pathway for routine ERCP practice. Specifically, we review baseline risk assessment\nbefore ERCP , summarize core preventive measures according to routine use versus selective\nescalation, discuss intra-procedural risk modifiers that should trigger reassessment, and\nexamine the role of early post-ERCP symptom and enzyme-based triage. By linking\nprevention to reassessment and disposition, we seek to provide an implementation-oriented\nframework that may support more consistent and clinically actionable PEP prevention; the\noverall peri-procedural structure of this framework is summarized in Figure 1.\nFigure 1. Integrated peri-procedural clinical pathway for PEP prevention and early triage.\n2. What This Review Adds Beyond Existing Guidelines\nCurrent society guidelines provide a robust evidence-based foundation for the pre-\nvention of PEP and have substantially improved standardization of care. Across major\nrecommendations, there is broad agreement regarding the central role of rectal NSAIDs, the\nvalue of appropriate hydration, the importance of minimizing pancreatic duct trauma, and\nhttps://doi.org/10.3390/jcm15103917",
+      "ocr_text": "Before ERCP\nDuring ERCP\nAfter ERCP\nBaseline risk assessment\nIntra-procedural reassessment\nEarly triage and disposition\n· Patient factors\n·Difficultcannulation\n· Symptom assessment\n· Procedure indication\n· PD instrumentation\n· 4-h amylase / lipase\n· Operator and center\n· Advanced techniques\n· Disposition decision\nPreventive actions\nInitial prophylaxis\nSelective escalation\nRisk-adapted disposition\nRectal NSAIDs\nMinimize PD trauma\nDischarge if low concern\nPeriprocedural hydration\nProphylactic PD stent\nReassess if intermediate\nPlan technique\nAdjust monitoring plan\nAdmit if higher concern\nContinuous risk integration: Risk evolves dynamically across the three phases - preventive intensity should match the\npatient's evolving clinical and procedural profile.",
+      "ocr": {
+        "engine": "rapidocr-onnxruntime",
+        "mean_conf": 0.985,
+        "n_boxes": 30,
+        "lines": [
+          {
+            "text": "Before ERCP",
+            "conf": 0.975
+          },
+          {
+            "text": "During ERCP",
+            "conf": 0.999
+          },
+          {
+            "text": "After ERCP",
+            "conf": 0.978
+          },
+          {
+            "text": "Baseline risk assessment",
+            "conf": 0.958
+          },
+          {
+            "text": "Intra-procedural reassessment",
+            "conf": 0.998
+          },
+          {
+            "text": "Early triage and disposition",
+            "conf": 0.988
+          },
+          {
+            "text": "· Patient factors",
+            "conf": 0.965
+          },
+          {
+            "text": "·Difficultcannulation",
+            "conf": 0.965
+          },
+          {
+            "text": "· Symptom assessment",
+            "conf": 0.977
+          },
+          {
+            "text": "· Procedure indication",
+            "conf": 0.987
+          },
+          {
+            "text": "· PD instrumentation",
+            "conf": 0.985
+          },
+          {
+            "text": "· 4-h amylase / lipase",
+            "conf": 0.975
+          },
+          {
+            "text": "· Operator and center",
+            "conf": 0.988
+          },
+          {
+            "text": "· Advanced techniques",
+            "conf": 0.978
+          },
+          {
+            "text": "· Disposition decision",
+            "conf": 0.971
+          },
+          {
+            "text": "Preventive actions",
+            "conf": 0.996
+          },
+          {
+            "text": "Initial prophylaxis",
+            "conf": 0.991
+          },
+          {
+            "text": "Selective escalation",
+            "conf": 0.998
+          },
+          {
+            "text": "Risk-adapted disposition",
+            "conf": 0.966
+          },
+          {
+            "text": "Rectal NSAIDs",
+            "conf": 0.997
+          },
+          {
+            "text": "Minimize PD trauma",
+            "conf": 0.999
+          },
+          {
+            "text": "Discharge if low concern",
+            "conf": 0.993
+          },
+          {
+            "text": "Periprocedural hydration",
+            "conf": 0.98
+          },
+          {
+            "text": "Prophylactic PD stent",
+            "conf": 0.999
+          },
+          {
+            "text": "Reassess if intermediate",
+            "conf": 0.999
+          },
+          {
+            "text": "Plan technique",
+            "conf": 1.0
+          },
+          {
+            "text": "Adjust monitoring plan",
+            "conf": 0.979
+          },
+          {
+            "text": "Admit if higher concern",
+            "conf": 0.997
+          },
+          {
+            "text": "Continuous risk integration: Risk evolves dynamically across the three phases - preventive intensity should match the",
+            "conf": 0.988
+          },
+          {
+            "text": "patient's evolving clinical and procedural profile.",
+            "conf": 0.99
+          }
+        ],
+        "error": null
+      }
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "J. Clin. Med. 2026, 15, 3917 2 of 15\nOne reason is that PEP prevention is often approached as a series of isolated inter-\nventions rather than as a continuous peri-procedural process. In daily practice, risk is not\ndetermined solely before ERCP . Instead, it evolves according to baseline patient cha",
+      "page": 2,
+      "image_index": 1,
+      "standard_ref": [],
+      "source_hash": "sha256:48d1a74ee146409c"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.97
+  },
+  {
+    "asset_id": "MM-387D22D8-P008",
+    "modality": "mixed",
+    "asset_type": "pdf_page_image",
+    "source": {
+      "doc_id": "MM-387D22D8",
+      "title": "REAL_jcm-15-03917_post-ERCP-pancreatitis-pathway",
+      "version": "n/a",
+      "section": "图文（PDF 页面图像）",
+      "locator": "第8页 图1张（Im0.png）",
+      "effective_date": null
+    },
+    "content": {
+      "text": "J. Clin. Med. 2026, 15, 3917 8 of 15\nFigure 2. Early post-ERCP triage and disposition algorithm (~4 h).\n6. Early Post-ERCP Triage and Disposition\nEarly post-procedural evaluation represents the final step in a practical peri-procedural\nprevention pathway. Even when preventive measures have been appropriately applied,\nthe immediate post-ERCP period remains clinically important because it is the stage at\nwhich evolving symptoms, procedural events, and biochemical markers can be integrated\nto identify patients who require closer monitoring and those who may be considered\nfor discharge in appropriately selected settings [ 2,15,61]. This final step of the pathway\nis presented in detail in Figure 2, which organizes early post-ERCP triage as a vertical\nalgorithm integrating baseline susceptibility, procedural events, symptoms, and early\nenzyme measurements.\n6.1. Rationale for Early Triage\nTraditional delayed assessment pathways may be unnecessarily restrictive for some\npatients while still insufficiently individualized for others. In contrast, an early struc-\ntured assessment at approximately 4 h may help refine post-procedural concern in a more\nclinically actionable way [13,62]. In the revised algorithm, early symptoms, procedural\nmodifiers, and 4 h enzyme levels are interpreted sequentially within a single integrated\nassessment step, emphasizing that biomarkers should support rather than replace clinical\njudgment. This approach is particularly relevant because the significance of an elevated\namylase or lipase level depends on the broader peri-procedural context, including baseline\nsusceptibility and the degree of intra-procedural pancreatic manipulation. This timing\nis supported by consistent diagnostic performance data. A meta-analysis of 18 studies\n(11,790 ERCPs) demonstrated that serum lipase measured at 2–4 h post-ERCP yielded the\nhighest pooled sensitivity (92%) for PEP , while amylase in the same window provided the\nhighest specificity (93%) [13]. Earlier prospective work by Lee et al. (n = 516) similarly re-\nported areas under the curve of 0.919 and 0.933 for 4 h amylase and lipase, respectively [14],\nand a recent multicenter prospective study confirmed these findings with AUCs of 0.877\nand 0.893 [ 15]. The 4 h window therefore reflects an evidence-based balance between\ndiagnostic accuracy and clinical actionability rather than an expert-derived cutoff.\n6.2. Biochemical Assessment\nAlthough specific cutoff values vary across studies and assays, serum amylase or\nlipase levels exceeding 3 times the upper limit of normal at 4 h post-procedure have been\ncommonly used as a threshold for heightened clinical concern. From this integrated assess-\nhttps://doi.org/10.3390/jcm15103917\nERCP completed\nIntegrated assessment at approximately 4 hours\n1.Baseline susceptibility (patient and procedure indication)\n2. Intra-procedural events (cannulation, PD access, advanced techniques)\n3. Symptoms (abdominal pain, persistent discomfort)\n4. 4-h serum amylase or lipase (interpreted against local laboratory ULN)\nStratify into one of three tiers\nLow concern\nIntermediate concern\nHigher concern\n· Minimal symptoms\n· Mild symptoms\n· Persistent pain\n· No major procedural risk modifiers\n· Limited procedural risk modifiers\n· Major procedural risk modifiers\n· Equivocal enzyme elevation (1.5-3x ULN)\n· Marked enzyme elevation (≥3x ULN)\nLow enzyme levels (typically <1.5x ULN)\nConsider discharge\nShort-interval reassessment\nObservation or admission\nIn appropriately selected settings\nRepeat clinical and\nCloser monitoring and\nwith return precautions\nbiochemical evaluation\nearly supportive care\nKey principle: Enzyme thresholds should be interpreted as practical reference ranges rather than rigid cutoffs. Borderline values should not lead to under-\nrecognition of complications in high-risk clinical contexts.",
+      "native_text": "J. Clin. Med. 2026, 15, 3917 8 of 15\nFigure 2. Early post-ERCP triage and disposition algorithm (~4 h).\n6. Early Post-ERCP Triage and Disposition\nEarly post-procedural evaluation represents the final step in a practical peri-procedural\nprevention pathway. Even when preventive measures have been appropriately applied,\nthe immediate post-ERCP period remains clinically important because it is the stage at\nwhich evolving symptoms, procedural events, and biochemical markers can be integrated\nto identify patients who require closer monitoring and those who may be considered\nfor discharge in appropriately selected settings [ 2,15,61]. This final step of the pathway\nis presented in detail in Figure 2, which organizes early post-ERCP triage as a vertical\nalgorithm integrating baseline susceptibility, procedural events, symptoms, and early\nenzyme measurements.\n6.1. Rationale for Early Triage\nTraditional delayed assessment pathways may be unnecessarily restrictive for some\npatients while still insufficiently individualized for others. In contrast, an early struc-\ntured assessment at approximately 4 h may help refine post-procedural concern in a more\nclinically actionable way [13,62]. In the revised algorithm, early symptoms, procedural\nmodifiers, and 4 h enzyme levels are interpreted sequentially within a single integrated\nassessment step, emphasizing that biomarkers should support rather than replace clinical\njudgment. This approach is particularly relevant because the significance of an elevated\namylase or lipase level depends on the broader peri-procedural context, including baseline\nsusceptibility and the degree of intra-procedural pancreatic manipulation. This timing\nis supported by consistent diagnostic performance data. A meta-analysis of 18 studies\n(11,790 ERCPs) demonstrated that serum lipase measured at 2–4 h post-ERCP yielded the\nhighest pooled sensitivity (92%) for PEP , while amylase in the same window provided the\nhighest specificity (93%) [13]. Earlier prospective work by Lee et al. (n = 516) similarly re-\nported areas under the curve of 0.919 and 0.933 for 4 h amylase and lipase, respectively [14],\nand a recent multicenter prospective study confirmed these findings with AUCs of 0.877\nand 0.893 [ 15]. The 4 h window therefore reflects an evidence-based balance between\ndiagnostic accuracy and clinical actionability rather than an expert-derived cutoff.\n6.2. Biochemical Assessment\nAlthough specific cutoff values vary across studies and assays, serum amylase or\nlipase levels exceeding 3 times the upper limit of normal at 4 h post-procedure have been\ncommonly used as a threshold for heightened clinical concern. From this integrated assess-\nhttps://doi.org/10.3390/jcm15103917",
+      "ocr_text": "ERCP completed\nIntegrated assessment at approximately 4 hours\n1.Baseline susceptibility (patient and procedure indication)\n2. Intra-procedural events (cannulation, PD access, advanced techniques)\n3. Symptoms (abdominal pain, persistent discomfort)\n4. 4-h serum amylase or lipase (interpreted against local laboratory ULN)\nStratify into one of three tiers\nLow concern\nIntermediate concern\nHigher concern\n· Minimal symptoms\n· Mild symptoms\n· Persistent pain\n· No major procedural risk modifiers\n· Limited procedural risk modifiers\n· Major procedural risk modifiers\n· Equivocal enzyme elevation (1.5-3x ULN)\n· Marked enzyme elevation (≥3x ULN)\nLow enzyme levels (typically <1.5x ULN)\nConsider discharge\nShort-interval reassessment\nObservation or admission\nIn appropriately selected settings\nRepeat clinical and\nCloser monitoring and\nwith return precautions\nbiochemical evaluation\nearly supportive care\nKey principle: Enzyme thresholds should be interpreted as practical reference ranges rather than rigid cutoffs. Borderline values should not lead to under-\nrecognition of complications in high-risk clinical contexts.",
+      "ocr": {
+        "engine": "rapidocr-onnxruntime",
+        "mean_conf": 0.987,
+        "n_boxes": 30,
+        "lines": [
+          {
+            "text": "ERCP completed",
+            "conf": 0.996
+          },
+          {
+            "text": "Integrated assessment at approximately 4 hours",
+            "conf": 0.997
+          },
+          {
+            "text": "1.Baseline susceptibility (patient and procedure indication)",
+            "conf": 0.969
+          },
+          {
+            "text": "2. Intra-procedural events (cannulation, PD access, advanced techniques)",
+            "conf": 0.991
+          },
+          {
+            "text": "3. Symptoms (abdominal pain, persistent discomfort)",
+            "conf": 0.991
+          },
+          {
+            "text": "4. 4-h serum amylase or lipase (interpreted against local laboratory ULN)",
+            "conf": 0.99
+          },
+          {
+            "text": "Stratify into one of three tiers",
+            "conf": 0.997
+          },
+          {
+            "text": "Low concern",
+            "conf": 0.985
+          },
+          {
+            "text": "Intermediate concern",
+            "conf": 0.999
+          },
+          {
+            "text": "Higher concern",
+            "conf": 0.975
+          },
+          {
+            "text": "· Minimal symptoms",
+            "conf": 0.969
+          },
+          {
+            "text": "· Mild symptoms",
+            "conf": 0.973
+          },
+          {
+            "text": "· Persistent pain",
+            "conf": 0.964
+          },
+          {
+            "text": "· No major procedural risk modifiers",
+            "conf": 0.987
+          },
+          {
+            "text": "· Limited procedural risk modifiers",
+            "conf": 0.987
+          },
+          {
+            "text": "· Major procedural risk modifiers",
+            "conf": 0.981
+          },
+          {
+            "text": "· Equivocal enzyme elevation (1.5-3x ULN)",
+            "conf": 0.972
+          },
+          {
+            "text": "· Marked enzyme elevation (≥3x ULN)",
+            "conf": 0.965
+          },
+          {
+            "text": "Low enzyme levels (typically <1.5x ULN)",
+            "conf": 0.982
+          },
+          {
+            "text": "Consider discharge",
+            "conf": 0.998
+          },
+          {
+            "text": "Short-interval reassessment",
+            "conf": 1.0
+          },
+          {
+            "text": "Observation or admission",
+            "conf": 0.999
+          },
+          {
+            "text": "In appropriately selected settings",
+            "conf": 0.992
+          },
+          {
+            "text": "Repeat clinical and",
+            "conf": 1.0
+          },
+          {
+            "text": "Closer monitoring and",
+            "conf": 0.995
+          },
+          {
+            "text": "with return precautions",
+            "conf": 0.998
+          },
+          {
+            "text": "biochemical evaluation",
+            "conf": 0.999
+          },
+          {
+            "text": "early supportive care",
+            "conf": 0.986
+          },
+          {
+            "text": "Key principle: Enzyme thresholds should be interpreted as practical reference ranges rather than rigid cutoffs. Borderline values should not lead to under-",
+            "conf": 0.991
+          },
+          {
+            "text": "recognition of complications in high-risk clinical contexts.",
+            "conf": 0.972
+          }
+        ],
+        "error": null
+      }
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "J. Clin. Med. 2026, 15, 3917 8 of 15\nFigure 2. Early post-ERCP triage and disposition algorithm (~4 h).\n6. Early Post-ERCP Triage and Disposition\nEarly post-procedural evaluation represents the final step in a practical peri-procedural\nprevention pathway. Even when preventive measures have been appr",
+      "page": 8,
+      "image_index": 2,
+      "standard_ref": [],
+      "source_hash": "sha256:9a469a41f416d07c"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.97
+  }
+]

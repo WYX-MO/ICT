@@ -1,0 +1,10 @@
+# 图文（image/mixed）链路依赖 —— 独立于 MCP 主链路，未安装时 med_asset 自动降级
+# 安装：python3 -m venv ~/venvs/ict-mm && ~/venvs/ict-mm/bin/pip install -r requirements-multimodal.txt
+# 实测环境：macOS 14 (Apple Silicon, arm64) + Python 3.9.6
+rapidocr-onnxruntime==1.4.4   # OCR 引擎：PaddleOCR PP-OCR 模型的 ONNX 推理版，无需编译、无 paddle 依赖
+onnxruntime==1.19.2           # rapidocr 后端（macOS arm64 universal2 wheel）
+opencv-python==5.1.0.95       # rapidocr 预处理
+pypdf==6.21.4                 # PDF 页面图像抽取 + 页面原生文字
+pillow==11.3.0                # 图像解码/渲染（合成样本生成亦依赖）
+numpy==2.0.2
+python-docx==1.2.0            # docx 解析与合成样本生成

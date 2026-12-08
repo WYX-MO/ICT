@@ -11,6 +11,7 @@ import argparse
 import hashlib
 import json
 import re
+import sys
 from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any
@@ -121,8 +122,13 @@ def _asset(
     }
 
 
-def parse_medical_asset(file_path: str, asset_type: str = "auto") -> str:
-    """解析临床路径 docx，返回资产 JSON 数组字符串（FastMCP 可直接暴露为 tool）。"""
+def parse_medical_asset(file_path: str, asset_type: str = "auto",
+                        include_images: bool = True) -> str:
+    """解析临床路径 docx，返回资产 JSON 数组字符串（FastMCP 可直接暴露为 tool）。
+
+    include_images=True 时追加内嵌图片的图文资产（OCR 见 image_asset.py）；
+    纯文本文档无内嵌图片，输出与关闭该开关时逐字节一致。
+    """
     path = Path(file_path)
     if not path.is_file():
         raise FileNotFoundError(f"文件不存在: {file_path}")
@@ -154,6 +160,17 @@ def parse_medical_asset(file_path: str, asset_type: str = "auto") -> str:
                 f"路径表单{ti + 1}", f"表{ti + 1} 行{ri}（表头: {header[:80]}）",
                 text, disease,
             ))
+
+    # 图文这一路：无图片文档零新增资产；OCR 依赖缺失时保留资产并标注原因，不静默丢图。
+    if include_images:
+        try:
+            from image_asset import docx_image_assets
+
+            assets.extend(docx_image_assets(path))
+        except ImportError as e:  # 未安装 pypdf/Pillow 等图片依赖
+            print(f"[med_asset] 跳过图文抽取（缺少依赖: {e}）", file=sys.stderr)
+        except Exception as e:  # 图片异常不应影响文本/表格主链路
+            print(f"[med_asset] 图文抽取失败: {type(e).__name__}: {e}", file=sys.stderr)
 
     return json.dumps(assets, ensure_ascii=False, indent=2)
 

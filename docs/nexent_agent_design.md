@@ -1,6 +1,6 @@
 # Nexent 智能体设计说明（第二份交付物 · 基础稿）
 
-> 版本：v0.1 ｜ 日期：2026-12-06 ｜ 适用赛题：第十一届华为 ICT 大赛 · 开发赛赛题 3
+> 版本：v0.2 ｜ 初稿 2026-12-06 ｜ 更新 2026-12-08（ALOR 外接码表值校验定稿、图文链路落地验证、云端知识库扩充至 235 文档 / 1494 切片）｜ 适用赛题：第十一届华为 ICT 大赛 · 开发赛赛题 3
 > 场景：医疗 ｜ 平台：华为 ModelEngine Nexent（本地 v2.8.5 / 云端 v2.9.0）
 > 配套文档：`docs/design.md`（第一份交付物：整体技术设计方案）、`agent.md`（跨会话交接文档）
 >
@@ -48,7 +48,7 @@ Agent 不是通用聊天机器人：所有回答以「证据三要素」（`asse
 | 能做 | 不做 / 限制 |
 |---|---|
 | 基于已入库的临床路径 PDF 切片回答诊疗规范、编码、禁忌等问题 | 不回答知识库中不存在的证据；检索不到时明确回复「未找到相关证据」 |
-| 解析 `.docx` 临床路径为统一资产 JSON，标识文本/表格单元 | `.doc` 需先用 LibreOffice 转换；当前离线解析仅支持 `.docx` |
+| 解析 `.docx` 临床路径为统一资产 JSON，标识文本/表格/内嵌图片（图文）单元 | 自研离线管线仅支持 `.docx`（`.doc` 需转换）；云端知识库的 169 份 `.doc` 经 **Nexent 平台内置解析器**入库（见 6.4 节） |
 | 把实体对齐到 ICD-10 / ICD-9-CM-3 标准编码，并用 35,862 条国标表校验 | 不提供患者个体诊断、治疗建议，不用于真实临床决策 |
 | 在图库上做多跳检索并输出每跳可溯源决策链 | 自研 MCP 工具只读本地 JSON/SQLite，**不包含云端知识库文档**；云端问答必须先走 `knowledge_base_search` |
 | 审核候选项、触发本体版本升级并展示 v0.1→v0.3 的 diff | 低置信度候选不自动入库，必须走人工审核；不编造标准编码 |
@@ -94,7 +94,7 @@ flowchart TB
     end
 
     subgraph N[Nexent 平台层]
-        N1[知识库 ES<br/>本地 28 / 云端 147 切片]
+        N1[知识库 ES<br/>本地 28 / 云端 1494 切片]
         N2[knowledge_base_search<br/>Nexent 自带检索工具]
         N3[AgentOS 编排<br/>系统提示词 + 模型]
         N4[Skill 模板 ×4]
@@ -169,7 +169,7 @@ sequenceDiagram
 | 创建方式 | Agent 开发页创建并挂载 | **必须界面新建**，再用 SQL 绑工具/改提示词（见 9.4 节） |
 | 模型 | OpenAI 兼容模型（凭据见 `Operations.md`，本文不公开） | `qwen3.7-plus` |
 | 系统提示词 | `docs/agent_system_prompt.md` | 同左，约 1,208 字 |
-| 知识库 | `clinical-pathway-2023`（4 份 PDF / 28 切片） | ES 索引 `1-681baaad...`（11 份 PDF / 147 切片） |
+| 知识库 | `clinical-pathway-2023`（4 份 PDF / 28 切片） | ES 索引 `1-681baaad...`（**235 份文档 / 1494 切片**，11 PDF + 55 docx + 169 doc，2026-12-08 扩充，见 6.4） |
 | MCP 服务注册名 | `mcpserver1` | 服务进程 `medasset-mcp`（systemd） |
 | MCP URL | `http://host.docker.internal:8000/sse` | `http://172.18.0.1:8000/sse` |
 | 挂载工具 | 自研工具 + 知识库检索 | `knowledge_base_search` + 10 个自研工具（8 主 + 2 辅助） |
@@ -188,7 +188,7 @@ sequenceDiagram
 | 工具名 | 来源 | 类别 | 作用 |
 |---|---|---|---|
 | `knowledge_base_search` | Nexent 自带 | 检索（**首选**） | 检索 Nexent 知识库（ES 切片），云端问答必经入口 |
-| `parse_medical_asset` | 自研 | 资产认知 | 解析 `.docx` 为统一资产 JSON（文本/表格，带 `asset_id` 与 `provenance`） |
+| `parse_medical_asset` | 自研 | 资产认知 | 解析 `.docx` 为统一资产 JSON（文本/表格/内嵌图片三路；图片经 `image_asset.py` OCR 成 `image`/`mixed` 资产，MM- 前缀，带 `asset_id` 与 `provenance`） |
 | `extract_ontology_candidates` | 自研 | 弱监督抽取 | 从资产中抽取候选实体/关系，返回证据句与置信度 |
 | `align_to_standard` | 自研 | 标准对齐 | 对齐 ICD-10 / ICD-9-CM-3 / ATC，返回 `std_id` 与相似度 |
 | `kg_upsert` | 自研 | 知识入库 | 三元组版本化写入 SQLite 图库，返回 added/skipped/diff |
@@ -254,7 +254,7 @@ sequenceDiagram
 
 ### 4.5 离线验证
 
-`evaluation/verify_mcp_tools.py` 不依赖 Nexent，直接调用工具实现函数，输出 `data/evaluation_report.json`：**9/9 PASS**。
+`evaluation/verify_mcp_tools.py` 不依赖 Nexent，直接调用工具实现函数，输出 `data/evaluation_report.json`：**10/10 PASS**（2026-12-08 整合态复跑）。
 
 | 检查项 | 结果摘要 |
 |---|---|
@@ -266,9 +266,10 @@ sequenceDiagram
 | `trace_decision_chain` | 1 跳，traceable=true |
 | `review_candidate` | 触发版本升级 |
 | `ontology_version_diff` | 新增 8 / 删除 0 |
+| `review_ontology_candidates` | 3 候选排序正常；默认配置返回 `centrality_status="disabled"` 与 `code_check` 字段 |
 | `cross_document_multi_hop` | 1 条跨文档路径 |
 
-另有 `evaluation/verify_standards.py`：国标校验命中率 100%（`data/samples/alignment_check.json`，35,862 条标准中 `C22.0` 命中 `C22.000`）。
+另有 `evaluation/verify_standards.py`：国标校验命中率 100%（`data/samples/alignment_check.json`，35,862 条标准中 `C22.0` 命中 `C22.000`）；图文链路专项验证 `evaluation/verify_image_pipeline.py`（见第 12 章「多模态」行）。
 
 ### 4.6 Nexent 云端 MCP 服务注册实证（截图）
 
@@ -316,28 +317,33 @@ flowchart LR
 
 - 医疗 → 政务：种子本体换成「政务服务事项分类 + 法规层级」，实体词典换为事项名称，Skill 工作流不变。
 - 医疗 → 金融：种子本体换成行业分类代码 / 监管规则，复用「弱监督候选 + 标准对齐 + 人在回路 + 版本 diff」四步法。
-- 换模态：图文文档增加 OCR 步骤，把描述写入 `content.text`，`modality` 标为 `image/mixed`（**该路径为迁移设计，尚未落地代码**；当前数据源实测无嵌入图片，风险评估与准入门禁工具见第 12 章「多模态/图文处理」行）。
+- 换模态：图文文档增加 OCR 步骤，把描述写入 `content.text`，`modality` 标为 `image/mixed`——**该路径已落地**：`mcp_server/image_asset.py`（RapidOCR onnxruntime 离线引擎 + pypdf）已挂接进 `parse_medical_asset`，小规模样本已验证（14 资产、检索 3/3 Top-1、合成中文 100%/99.8%、真实英文 93.0%/96.6%；边界与限制见第 12 章「多模态/图文处理」行）。
 
 ### 5.5 算法创新衔接：ALOR 本体候选审核优先级排序
 
 `mcp_server/active_learning_review.py` 实现「本体候选审核优先级排序（ALOR，Assessment of Learned Ontology Reliability）」，已封装为 MCP 工具 `review_ontology_candidates` 接入 Agent（见 4.6 节 11/11 工具截图），作为 `ontology-evolve` Skill 的候选筛选增强。**当前为静态规则排序、无反馈闭环**（审核结果不回写调整权重），未来可扩展为真正的主动学习：
 
-- 打分公式：`score = 0.4 * U + 0.3 * C + 0.3 * S`。
+- 打分公式：`score = α·U + β·C + γ·S`，**现行默认 α=0.5、β=0、γ=0.5（C 维默认关闭）+ S 维启用外接标准码表值校验**。
   - `U` 不确定性：`1 - conf` + 标准锚点缺失惩罚 + 支撑稀疏惩罚；
-  - `C` 结构信号（现行版本为 **tail_rarity 尾部稀有度**：`1 - min(deg(tail), 5) / 5`，tail 节点在既有图中越像"新节点"→ 越缺乏共识佐证 → 越应优先审核。原版为 head/tail 度中心性均值，已在 v0.4 评测中被证伪，保留为 `centrality_mode="degree"` 对照复现模式，见下文演进）；
-  - `S` 标准冲突度：本体 domain/range 违反、标准编码体系错位、同体系多编码冲突等。
-- 接口：`score_candidates()` / `select_top_k(ratio=0.2)` / `review_report()`，复用现有 SQLite 图库，零外部依赖。
+  - `C` 结构信号：**默认关闭**（`centrality_mode="none"`）。历史模式保留为对照开关：`tail_rarity`（尾部稀有度 `1 - min(deg(tail),5)/5`）与 `degree`（head/tail 度中心性均值，最早版本）。MCP 输出中关闭状态以 `centrality_status="disabled"` 显式标注（`centrality` 字段为 `null`），避免误读为"计算出 0"；
+  - `S` 标准冲突度：本体 domain/range 违反、标准编码体系错位、同体系多编码冲突，以及**值校验**——"编码格式合法但官方标准库中不存在"直接命中 `VALUE_NOT_IN_STD=0.9`。数据底座 `mcp_server/std_codebook.py`：纯 stdlib 解析仓库内置《ICD-10-国家临床版2.0》xlsx（35,862 条），双向前缀匹配（国家临床版是 WHO 首发码扩展，`C22.0 ⊂ C22.000` 判 valid）；ICD-9-CM-3 / ATC 仓库内**无官方码表 → 如实返回 uncovered、不惩罚、不编造**；表缺失/损坏时静默降级为不校验。
 
-**评测演进（诚实呈现全过程）**：
+**评测演进（诚实呈现全过程，各阶段快照均保留于 `evaluation/`）**：
 
 1. **v0.3 基线（51 边小图）**：容易类 98.0%、困难类 16.0%（低于随机 0.86×）、总体 57.0%——总体数字主要由容易类驱动，不可单独引用。
-2. **v0.4 数据扩充（纳入 55 份临床路径 docx，348 边）**：总体 71.0%、困难类 50%。但分层与消融揭示：改善几乎全部来自 S 分量（编码体系错位 5%→100%）；**C 分量假设被证伪**——C-only 消融跌至 0.5%，根因分析（`evaluation/analyze_c_component.py`）表明"度数高=风险高"在本错误模型下方向性错误：度数排序选出的是 hub 边（纯 C 排序 Top-20% 的 730 个槽位中 600 个是"是实体"边），而错误三元组的 fake tail 因不在图中恒得 C=0，β·C 系统性把正确边排到错误之上；同时 `fake_code_value` 归零（0%），暴露度中心性无法识别"格式合规但值伪造"。
-3. **C 重设计（现行版本 = tail_rarity）**：消融对比 novelty / tail_rarity / 去C 三种方案后采纳 tail_rarity（`score_candidates` 默认 `centrality_mode="tail_rarity"`）。现行评测（10 轮 × 20 合成错误，`PYTHONHASHSEED=0` 可完全复现）：**总体 Recall@20% = 99.0% ± 3.0%（4.96× vs 随机 20%），容易类 98.0% ± 6.0%，困难类 100.0%（编码体系错位 100% + 伪造编码值 0%→100%）**。消融显示 tail_rarity 单维即可抓满两类困难错误且与 U/S 互补（单维容易类 0%）；权重敏感性在 α∈[0.33,0.5]、γ∈[0.2,0.6] 区间总体稳定于 99%~100%。
+2. **v0.4 数据扩充（纳入 55 份临床路径 docx，348 边）**：总体 71.0%、困难类 50%。分层与消融揭示改善几乎全部来自 S 分量（编码体系错位 5%→100%）；**C 分量原设计（度中心性）被证伪**——C-only 消融跌至 0.5%，根因分析（`evaluation/analyze_c_component.py`）表明"度数高=风险高"在本错误模型下方向性错误，`fake_code_value` 归零（0%）。
+3. **C 重设计（tail_rarity 过渡版本）**：`C = 1 - min(deg(tail),5)/5`，总体 99.0% / 困难类 100% / fake_code 0→100%。但该信号依赖"假编码不在既有图中"的注入机制，**对全新正确实体会同样误标**（过拟合保留意见）。
+4. **反例实锤 + 值校验接管（现行默认）**：保留意见被受控反例证实——在图中植入 100 个"国标表内真实存在、但图内未出现过"的正确新编码，tail_rarity 旧默认**误报 100/100**。启用 S 值校验后：探针误报 **0/100**，而 `fake_code_value` 仍抓到 **49/50**（漏掉一例 Z90.9x 系"合法首位截断"，属前缀匹配已知边界）——**99%+ 不再依赖合成注入机制**。现行默认（0.5/0/0.5 + 值校验，10 轮 × 20 错误，`PYTHONHASHSEED=0` 可复现）：**总体 99.5% ± 1.5%（4.97× vs 随机 20%）、容易类 100.0%、困难类 99.0%（编码体系错位 100% + 伪造编码值 49/50）、全新正确编码误报 0/100**。对照组：去C + 值校验关闭时跌至 75.0%（fake_code 0/50），证明值校验接管了 tail_rarity 原有的抓伪造职责，且依据是事实（表内存在性）而非结构巧合。
 
-**必须如实标注的保留意见（过拟合风险）**：tail_rarity 的有效性依赖合成错误的注入机制——假编码 tail 不在既有图中（degree=0）。现实中**全新的正确实体（新药名、新检查项目）具有完全相同的结构特征，会被同样标记**，因此它是"目标缺图内佐证"的弱代理指标，而非"编码是否存在于标准库"的直接校验。99%/100% 是**合成错误设定下**的数字，不能外推为真实场景的同等表现。根本解法：接入完整 ICD-10 / ICD-9-CM-3 / ATC 标准代码表，把值校验做成 S 维度的可判定事实——已列为后续工作。
+**必须如实标注的能力边界**：
 
-- 其他边界：容易类 Recall 高，但仅靠"低置信度 + domain/range 规则"即可识别，三维融合对容易类的增量价值有限；无反馈闭环。
-- 当前状态：算法、评测、MCP 工具封装与云端部署均已完成；改进前后快照均保留（`evaluation/active_learning_report.json` 现行主报告含 `baseline_degree` 对照配置，`evaluation/active_learning_report_v04_preC_baseline.json` 为 v0.4 改进前快照），`docs/design.md` 已同步。
+- **覆盖边界**：值校验仅覆盖 ICD-10；ICD-9-CM-3 / ATC 无官方表可入，`uncovered` 不参与惩罚（待接入官方表后启用），这两类实体仍靠体系错位等既有 S 信号。
+- **匹配语义代价**：双向前缀匹配是"国家临床版=WHO 码扩展"的必要妥协，代价是约 **17%** 的 Z90 系合成伪造码被判 valid 放行——设计上宁可漏判也不误伤正确码。
+- **判存在、不判搭配**：值校验回答"编码是否真实存在"，**不能回答"编码是否挂对了地方"**（语义错配仍需 S 维 domain/range 规则与人工审核）。
+- **真实数据副产品**：该信号在既有图谱中查出真实 `invalid` 边（如 `H05.302`、`D59.001`），已列入待人工复核清单。
+- 99.5% 仍是**合成错误设定下**的数字，不可外推真实场景；容易类 Recall 高但仅靠"低置信度 + domain/range 规则"即可识别，三维融合对容易类增量有限；无反馈闭环。
+
+- 当前状态：算法（含外接码表值校验）、评测、MCP 工具封装与云端部署均已完成；旧行为全部保留为开关（`code_validation=True/False`、`centrality_mode=none/tail_rarity/degree/novelty`），v0.3→现行共 5 个快照保留在 `evaluation/active_learning_report*.json`，`docs/design.md` 已同步。
 
 ---
 
@@ -347,19 +353,21 @@ flowchart LR
 
 | 库 | 载体 | 职责 | 数据来源 |
 |---|---|---|---|
-| Nexent 知识库（向量/ES） | 本地 `clinical-pathway-2023`；云端 ES 索引 `1-681baaad...` | 语义召回，回答临床路径原文类问题 | 临床路径 PDF（本地 4 份 / 云端 11 份） |
+| Nexent 知识库（向量/ES） | 本地 `clinical-pathway-2023`；云端 ES 索引 `1-681baaad...` | 语义召回，回答临床路径原文类问题 | 本地 4 份 PDF / 28 切片；云端 **235 份（11 PDF + 55 docx + 169 doc）/ 1494 切片**（2026-12-08 扩充，见 6.4） |
 | 本地结构化资产库 + 图库 | `data/samples/*.json` + `data/kg/knowledge_graph.db`（SQLite） | 精确取回 `asset_id`、多跳推理、版本 diff | 由 `parse_medical_asset` / `parse_drug_label.py` / `build_graph.py` 生成 |
 
 > 重要边界：自研 MCP 的 `hybrid_search` / `kg_multi_hop_query` 读取本地 JSON/SQLite，**看不到云端知识库里的 PDF 切片**。因此系统提示词强制规定：用户问临床路径问题时，`knowledge_base_search` 必须是第一个被调用的检索工具（见 7.3 节）。
 
-> **v0.4 扩充范围说明（重要区分，避免误导）**：2026-12-07 的「55 份临床路径 docx 数据扩充」扩充的是**本体图谱与结构化资产侧**，不是 Nexent 知识库（RAG）侧。两者当前状态必须分开陈述：
+> **扩充范围说明（重要区分，2026-12-08 更新）**：数据扩充分本体图谱与 RAG 知识库两侧，当前状态必须分开陈述：
 >
 > | 侧 | 扩充内容 | 状态 |
 > |---|---|---|
-> | 本体图谱（SQLite 图库） | v0.3 51 边 → **v0.4 348 边**（新增 297、去重跳过 517），批量解析资产 4446 条（`data/samples/pathways/CP-*.json`） | ✅ 已完成，本地 + 云端已随 git（`59a7712`）同步 |
-> | Nexent 知识库（RAG/ES） | 上述 55 份 docx 原始文档 | ❌ **未上传 / 未索引**。云端知识库仍是最初的 **11 份 PDF / 147 切片**，本地仍是 4 份 PDF / 28 切片，均无变化 |
+> | 本体图谱（SQLite 图库） | v0.3 51 边 → **v0.4 348 边**（新增 297、去重跳过 517），批量解析资产 4446 条（`data/samples/pathways/CP-*.json`）；语料仅 55 份 docx（`.doc` 未进图谱构建管线） | ✅ 已完成，本地 + 云端随 git（`59a7712`）同步 |
+> | Nexent 知识库（RAG/ES） | **2026-12-08 经 Nexent Web 上传** 55 份 docx + 169 份 doc（`.doc` 走平台内置解析器），`clinical-pathway-2023` 达 **235 文档 / 1494 切片 / 18.7MB**（embedding：text-embedding-v4）；ES 索引实测 count=1494，与界面一致 | ✅ 已完成（详见 6.4 节，含失败件如实记录） |
 >
-> 影响：图谱推理类工具（`kg_multi_hop_query`、`trace_decision_chain`、ALOR `review_ontology_candidates` 等）已覆盖扩充后的 v0.4 数据；但 **RAG 语义检索（`knowledge_base_search`）目前查不到这 55 份新文档的原文内容**。后续计划将 55 份 docx 手动上传知识库补索引（尚未执行）；完成后需更新本节与 6.4 / 6.7 节的切片计数。
+> RAG 检索实测：ES `match` 查"口腔念珠菌病"（docx 批次病种）Top-1 命中 `口腔念珠菌病临床路径（2019年版）.docx`；查"肺良性肿瘤"（仅存在于 .doc 的病种）Top-1 命中 `肺良性肿瘤临床路径（2019年版）.doc`——docx 与平台解析的 doc 均能被 `knowledge_base_search` 查回。失败如实记录：169 份 `.doc` 中 **1 份解析失败**（`颅前窝底脑膜瘤临床路径（2019年版）.doc`，error_code 000401）；界面计 235 份 = 成功数（PG 生命周期表 delete_flag='N' 共 236 行 − 1 FAILED）；PG 中 docx 行为 56 = 本批 55 + 1 份早期样例（`原发性肝细胞癌临床路径（2019年版）.docx`）。
+>
+> 影响：图谱推理类工具与 `knowledge_base_search` 现均覆盖扩充数据；但自研 `hybrid_search`/`kg_multi_hop_query` 仍只读本地 JSON/SQLite，**云端知识库文档不在其数据面内**（见 6.1 重要边界与 7.3 首选工具约束）。
 
 ### 6.2 统一资产 Schema（结构化侧）
 
@@ -385,7 +393,7 @@ flowchart LR
 
 `asset_id` 由「来源 doc_id（标题 SHA1 前 8 位）+ 序号」生成，文档更新后可比对；`provenance.quote` 保留原文，是溯源演示的证据弹药。
 
-**Schema 与实现的差距（如实说明）**：schema 预留了 `modality: image | mixed` 取值与 `provenance.page` 字段，但当前 `med_asset.py` 只实现文本/表格两路解析，实际产出全部为 `text`/`table`，`page` 恒为 `null`（docx 无页码概念）。图片/OCR 分支未落地，现状实测与风险评估见第 12 章「多模态/图文处理」行。
+**Schema 与实现的对应关系（如实说明，2026-12-08 更新）**：`modality: image | mixed` 与 `provenance.page` 已从预留变为**实际产出**——由新增 `mcp_server/image_asset.py`（RapidOCR + pypdf）生成：docx 内嵌图片 → `image`/`mixed` 资产（`MM-` 前缀 doc_id）、PDF 页面 → `page` 资产并携带页码；`parse_medical_asset` 已挂接该模块（`include_images=True`），纯文本 docx 的输出与挂接前**逐字节 hash 一致**（回归验证 PASS），历史样本全部保持 `text`/`table`。小样本验证数字与已知限制见第 12 章「多模态/图文处理」行。
 
 ### 6.3 本地知识库构建（v2.8.5）
 
@@ -397,12 +405,12 @@ flowchart LR
 
 ### 6.4 云端知识库构建（v2.9.0）
 
-1. 云端数据目录 `/root/ICT/data/raw/clinical-pathways/` 放置 **11 份 2023 版骨科临床路径 PDF**（含「三踝骨折切开复位内固定术」路径）。
-2. 通过 Nexent 知识库上传并解析，ES 索引为 `1-681baaad...`，共 **147 个切片**。
+1. 云端数据目录 `/root/ICT/data/raw/clinical-pathways/` 放置 **11 份 2023 版骨科临床路径 PDF**（含「三踝骨折切开复位内固定术」路径），作为初始入库（147 切片基线）。
+2. **2026-12-08 经 Nexent Web 界面扩充**：上传 55 份 2019 版临床路径 docx + 169 份 .doc，知识库 `clinical-pathway-2023` 现为 **235 份文档 / 1494 个切片 / 18.7MB**（embedding 模型 text-embedding-v4）；ES 索引 `1-681baaad...` 实测 count=1494，与界面一致。`.doc` 走 **Nexent 平台内置解析器**入库（自研离线管线仍只支持 `.docx`，图谱 v0.4 语料也只用了 55 份 docx）。
 3. Embedding 配置注意 `base_url` 必须带 `/embeddings`（见 3.2 节）。
 4. Agent `test1`（agent_id=5）挂载 `knowledge_base_search` + 10 个自研工具 + 约 1,208 字系统提示词。
-5. 验证：三踝骨折编码问答，答案与官方 PDF 原文核对一致（见 8.1 节）。
-6. **当前状态注记（2026-12-07）**：知识库仍为这 11 份 PDF / 147 切片——v0.4 扩充的 55 份临床路径 docx **尚未上传索引**（原因与影响见 6.1 节「v0.4 扩充范围说明」；后续手动上传完成后需更新此处计数，并验证 ES 切片增长）。
+5. 验证：三踝骨折编码问答，答案与官方 PDF 原文核对一致（见 8.1 节，该实测发生在 147 切片基线期，扩充后原路径可检索性不受影响）。
+6. **失败与差异如实记录（2026-12-08 核对）**：169 份 `.doc` 中 **1 份平台解析失败**（`颅前窝底脑膜瘤临床路径（2019年版）.doc`，error_code 000401），其余 168 份成功；界面显示 235 份为成功数（PG 生命周期表有效行 236 = 235 + 1 FAILED）；PG 中 `.docx` 行共 56 = 本批 55 + 1 份早期样例（`原发性肝细胞癌临床路径（2019年版）.docx`，即 `data/raw/pathways/` 内那份）。检索实测见 6.1 节。
 
 ### 6.5 切片 metadata 设计
 
@@ -425,11 +433,11 @@ flowchart LR
 | 维度 | 本地 v2.8.5 | 云端 v2.9.0 |
 |---|---|---|
 | 知识库标识 | `clinical-pathway-2023` | ES 索引 `1-681baaad...` |
-| PDF 数 | 4 | 11（2023 版骨科路径） |
-| 切片数 | 28 | 147 |
-| 验证案例 | 奥沙利铂禁忌（3 跳，conf 0.97） | 三踝骨折 ICD 编码（PASS，原文一致） |
+| 文档数 | 4（PDF） | **235**（11 PDF + 55 docx + 169 doc；另有 1 份 .doc 解析失败，见 6.4） |
+| 切片数 | 28 | **1494**（2026-12-08 由 147 扩充，ES count 实测核对） |
+| 验证案例 | 奥沙利铂禁忌（3 跳，conf 0.97） | 三踝骨折 ICD 编码（PASS，原文一致）；扩充后抽测「口腔念珠菌病」(docx) / 「肺良性肿瘤」(doc) Top-1 均命中 |
 | MCP 访问地址 | `host.docker.internal:8000` | `172.18.0.1:8000` |
-| v0.4 扩充的 55 份 docx | 未入库 | 未入库（图谱侧已覆盖，见 6.1 节；待手动上传后更新） |
+| v0.4 扩充的 55 份 docx | 未入库 | ✅ 已入库（2026-12-08 平台上传；169 份 .doc 同批入库，见 6.1/6.4） |
 
 ---
 
@@ -613,7 +621,7 @@ flowchart LR
 
 1. SSH 连接：`root@【云端IP】 -p 【SSH端口，见内部文档】`（使用 paramiko，密码见 `agent.md`；无 sshpass）。
 2. 仓库位于 `/root/ICT`，venv 位于 `/root/venvs/nexent-mcp`；MCP 服务由 systemd 管理：`systemctl status medasset-mcp`。
-3. 上传 11 份骨科 PDF 至 `/root/ICT/data/raw/clinical-pathways/`，在 Nexent 知识库页面入库，得到 147 切片（索引 `1-681baaad...`）。
+3. 上传 11 份骨科 PDF 至 `/root/ICT/data/raw/clinical-pathways/`，在 Nexent 知识库页面入库，基线 147 切片（索引 `1-681baaad...`）；2026-12-08 再经 Web 界面上传 55 docx + 169 doc 扩充至 235 文档 / 1494 切片（见 6.4）。
 4. **Agent 必须通过界面新建**（`test1`，agent_id=5）；随后用 SQL 绑定工具与系统提示词，改完执行 `docker restart nexent-config`。
 5. 配置对两个租户都写入：真实租户 `【真实租户ID，见内部文档】` 与占位租户 `tenant_id`。
 6. 确认 `mem1` / `mem2` 为 ADMIN，否则看不到 Agent 创建入口。
@@ -645,13 +653,13 @@ docker restart nexent-config
 docker exec nexent-postgresql psql -U root -d nexent
 ```
 
-> 仓库中的代码已改为可移植（路径基于 `__file__`），内置 ICD 国标表与 docx 样本，本地/云端均可独立复现 9/9 验证。
+> 仓库中的代码已改为可移植（路径基于 `__file__`），内置 ICD 国标表与 docx 样本，本地/云端均可独立复现 10/10 验证。
 
 ---
 
 ## 10. 调试迭代经验
 
-1. **先跑离线验证再上平台**：`evaluation/verify_mcp_tools.py` 直接调实现函数，能在没有 Nexent 的情况下定位工具层问题；9/9 通过后再做平台挂载。
+1. **先跑离线验证再上平台**：`evaluation/verify_mcp_tools.py` 直接调实现函数，能在没有 Nexent 的情况下定位工具层问题；10/10 通过后再做平台挂载。
 2. **知识库与自研工具的数据边界**：这是云端第一次端到端失败的根因——自研工具读本地 JSON，不含 PDF 切片。修复方式是把 `knowledge_base_search` 写进提示词并被强制首选（提交 `383827f`）。
 3. **v2.9.0 Agent 不能写库创建**：新字段 NOT NULL 导致前端加载失败，必须界面新建（见 9.4）。
 4. **改库必重启**：`nexent-config` 缓存配置，SQL 修改后不重启不生效。
@@ -659,7 +667,7 @@ docker exec nexent-postgresql psql -U root -d nexent
 6. **容器网络差异**：本地 `host.docker.internal`，云端 `172.18.0.1`，MCP URL 不能照抄。
 7. **Ray CPU=0 解析卡死**：通过 `RAY_ACTOR_NUM_CPUS=1` 与 `DP_PART_PROCESSOR_COUNT=4` 规避。
 8. **文本证据可移植性**：`data/raw/` 内置 docx 样本、`data/standards/` 内置 ICD 国标表，保证换机器仍可复现。
-9. **.doc 处理**：169 份 `.doc` 需 LibreOffice 转换，当前环境未安装，暂不使用；仅用 55 份 `.docx` 与 11 份云端 PDF。
+9. **.doc 处理**：自研离线管线至今仅支持 `.docx`（`.doc` 需 LibreOffice 转换，环境未装）；云端知识库的 169 份 `.doc` 改走 **Nexent 平台内置解析器**入库（2026-12-08，1 份失败，见 6.4）；图谱 v0.4 语料仍只用 55 份 `.docx` 与 11 份云端 PDF。
 10. **Skill 字段兼容**：云端 frontmatter 用 `allowed-tools`（提交 `c819717`），避免 Skill 不生效。
 
 ---
@@ -685,14 +693,20 @@ docker exec nexent-postgresql psql -U root -d nexent
 | `data/kg/graph_report.json` | JSON | 图库构建与版本 diff 报告（含 v0.4 扩充：新增 297 / 去重跳过 517） |
 | `data/samples/*.json` | JSON | 7 份资产样本 + 标准对齐校验结果 |
 | `data/evidence/*.json` / `*.txt` | 证据 | 云端问答成功案例、决策链、MCP 调用日志 |
-| `data/evaluation_report.json` | JSON | 工具验证 9/9 报告 |
+| `data/evaluation_report.json` | JSON | 工具验证 10/10 报告（含 `review_ontology_candidates` 项，2026-12-08 整合态复跑） |
 | `evaluation/verify_mcp_tools.py` / `verify_standards.py` | 代码 | 离线验证脚本 |
-| `mcp_server/active_learning_review.py` | 代码 | ALOR 审核优先级排序算法（静态规则排序、无反馈闭环；C 分量现行 tail_rarity，degree 保留对照；见 5.5 节） |
-| `evaluation/eval_active_learning.py` | 代码 | ALOR 评测脚本（合成错误注入 + 分层/消融/权重敏感性 + Top-20% 对比随机基线，`PYTHONHASHSEED=0` 可复现） |
+| `mcp_server/active_learning_review.py` | 代码 | ALOR 审核优先级排序算法（现行默认权重 0.5/0/0.5，C 维默认 disabled + S 维外接码表值校验；tail_rarity/degree/novelty 保留为对照模式；见 5.5 节） |
+| `mcp_server/std_codebook.py` | 代码 | 外接标准码表查询模块（纯 stdlib 解析国标 ICD-10 表 35,862 条，双向前缀匹配；ICD-9-CM-3/ATC 无官方表 → uncovered 不惩罚；值校验数据底座） |
+| `evaluation/eval_active_learning.py` | 代码 | ALOR 评测脚本（合成错误注入 + **表内真实新码反例探针** + 分层/消融/权重敏感性/值校验开关对照 + Top-20% 对比随机基线，`PYTHONHASHSEED=0` 可复现） |
 | `evaluation/analyze_c_component.py` | 代码 | C 分量失效根因分析（错误/正常三元组度数分布对比） |
-| `evaluation/active_learning_report.json` | JSON | ALOR 现行主报告（C=tail_rarity：总体 99.0% / 困难类 100% / fake_code 0→100%；含 baseline_degree 改进前对照） |
-| `evaluation/active_learning_report_v04_preC_baseline.json` | JSON | v0.4 改进前快照（C=degree：总体 71.5% / 困难 50% / C-only 0.5%），保留作改进过程证据 |
-| `data/samples/pathways/CP-*.json` | 数据 | v0.4 扩充：55 份临床路径 docx 批量解析资产（4446 条）+ `_manifest.json`（**本体图谱/结构化资产侧**；这 55 份原始 docx 未入 RAG 知识库，见 6.1 节） |
+| `evaluation/active_learning_report.json` | JSON | ALOR 现行主报告（默认 0.5/0/0.5 + 值校验：总体 99.5% / fake_code 49/50 / 全新正确码误报 0/100；含 tail_rarity、degree 等对照配置与值校验开关对照） |
+| `evaluation/active_learning_report_v04_preC_baseline.json` / `evaluation/active_learning_report_v04_tail_rarity_snapshot.json` | JSON | 演进快照：C=degree（总体 71.5%）与 C=tail_rarity（99.0%、探针误报 100/100 反例）两阶段证据，保留作过程诚实材料 |
+| `mcp_server/image_asset.py` | 代码 | 图文资产解析（RapidOCR onnxruntime 离线引擎 + pypdf；产出 image/mixed/page 模态、MM- 前缀资产；挂接 `parse_medical_asset`） |
+| `evaluation/verify_image_pipeline.py` / `evaluation/build_synthetic_multimodal_samples.py` | 代码 | 图文链路专项验证（14 资产检索/准确率/回归）与中文合成样本构造 |
+| `requirements-multimodal.txt` | 依赖 | 多模态可选依赖（OCR 引擎等，未装时图文路优雅降级不影响其他工具） |
+| `data/samples/mm_*.json` / `data/raw/multimodal/**` | 数据 | 图文资产样本（真实截图/扫描 + 合成）及其原始件；`data/raw/multimodal/SOURCES.md` 载明来源与许可 |
+| `data/evaluation_image_pipeline_report.json` | JSON | 图文链路小规模验证报告（检索 3/3 Top-1；合成中文 100%/99.8%、真实英文 93.0%/96.6%；纯文本 docx 输出 hash 一致） |
+| `data/samples/pathways/CP-*.json` | 数据 | v0.4 扩充：55 份临床路径 docx 批量解析资产（4446 条）+ `_manifest.json`（**本体图谱/结构化资产侧**；这 55 份原始 docx 已于 2026-12-08 上传 RAG 知识库，见 6.1） |
 | `evaluation/detect_pdf_images.py` | 代码 | 零依赖 PDF 嵌入图片检测器（实测 55 份临床路径 docx 全量扫描无图后的风险管控工具，新文档源准入门禁；见第 12 章） |
 | `data/raw/` 样本 | 数据 | 肝癌临床路径 docx + 奥沙利铂说明书（不提交完整原始数据压缩包） |
 | `data/SOURCES.md` | 文档 | 数据来源与合规声明 |
@@ -702,7 +716,7 @@ docker exec nexent-postgresql psql -U root -d nexent
 
 - 【队伍信息】学校、队名、队员姓名（≤3）、指导老师、队长电话/邮箱、团队合照、分工说明——用户尚未提供；提交时在本文与 Word 文档同一位置填写。
 - 【截图 A–F】见 8.5 节，需从本地/云端 Nexent 界面截取。
-- 【知识库切片参数】本地 28 / 云端 147 切片的 chunk size / overlap 等平台参数，需从平台导出后补入 6.3 / 6.4 节。
+- 【知识库切片参数】本地 28 / 云端 1494 切片的 chunk size / overlap 等平台参数，需从平台导出后补入 6.3 / 6.4 节。
 
 ---
 
@@ -710,12 +724,12 @@ docker exec nexent-postgresql psql -U root -d nexent
 
 | 项 | 状态 | 说明 |
 |---|---|---|
-| 算法创新性（评分 25%） | ✅ ALOR 完成并已接入 MCP 工具链（11/11 中的 `review_ontology_candidates`）；C 分量经根因分析重设计（度中心性→tail_rarity） | 现行评测（v0.4，348 边，10 轮）：**总体 99.0% ± 3.0%（4.96×）、容易类 98.0%、困难类 100%**（编码体系错位 100% + 伪造编码值 0→100%）。演进过程如实呈现：v0.3 困难类曾低于随机（16%）→ v0.4 扩充证伪度中心性假设（C-only 0.5%）→ tail_rarity 重设计。**⚠️ 保留意见**：tail_rarity 依赖"合成错误假编码不在图中"的机制，对全新正确实体会同样误标（过拟合风险），99% 是合成设定下数字不可外推；根本解法为接入完整标准代码表做值校验 + 审核反馈闭环——列为后续工作。详见 5.5 节 |
-| 多模态/图文处理（赛题硬性要求，如实评估） | ⚠️ **赛题要求三种模态（文本/表格/图文），当前仅实现文本+表格两路；OCR/多模态为设计规划，未落地代码** | 赛题原文要求「对文本、表格、图文等多元行业数据的统一识别、理解与资产标识」。`med_asset.py` 实测逻辑：仅提取段落与表格文本，docx 内嵌图片会被**静默跳过**（无报错、无占位记录，`modality` 只产出 text/table）。风险程度实测：① 官方 2019 临床路径发布 zip 全量清点 = 169 份 `.doc` + 55 份 `.docx`、0 份 PDF；② 已解析的 55 份 `.docx` 逐个扫描（zipfile 检查 `word/media`/chart/OLE）——**0 份含真实嵌入图片**（唯一例外为 1 份文档内 3 个空白 VML 占位形状，无图片内容），4446 条资产 JSON 亦无图片占位符 → **图片丢失在当前数据范围内是边缘情况，未真实触发**。未来风险：扩展到诊疗指南类（CSCO/NCCN 常见流程图/生存曲线图）或扫描件说明书时，现有管线会无痕丢失图片内容。管控工具：`evaluation/detect_pdf_images.py`（零依赖 PDF 图片检测器，已用本地样本验证：纯文字 PDF 无误报、含图 PDF 正确检出）——建议作为**新文档源准入门禁**，接入前先跑一遍，检出图片再决定是否实施 OCR/多模态。云端 11 份 2023 版骨科路径 PDF 的带图检测因服务器临时不可达未完成，恢复后补测 |
+| 算法创新性（评分 25%） | ✅ **ALOR 已落地并闭环「过拟合质疑」**（11/11 工具中的 `review_ontology_candidates`）：演进链度中心性（v0.4 证伪，C-only 0.5%）→ tail_rarity（99.0%，但反例实锤对表内真实新码**误报 100/100**）→ **外接国标码表值校验接管 S 维、C 维默认关闭** | 现行默认（0.5/0/0.5 + 值校验，v0.4 348 边，10 轮）：**总体 99.5% ± 1.5%（4.97×）、容易类 100%、困难类 99.0%（编码体系错位 100% + 伪造编码值 49/50）、全新正确编码误报 0/100**——数字不再依赖"假编码不在图中"的注入机制。⚠️ 如实边界：值校验仅覆盖 ICD-10（无 ICD-9-CM-3/ATC 官方表 → uncovered 不惩罚）；前缀匹配语义致约 17% Z90 系伪码放行；判"编码存在"不判"挂对地方"（语义错配仍需 S 规则+人工）；图内真实 invalid 边（H05.302/D59.001）待复核；99.5% 仍是合成设定数字不可外推；无反馈闭环。详见 5.5 节 |
+| 多模态/图文处理（赛题硬性要求） | ✅ **文本/表格/图文三种模态全部有实现**；图文一路已落地并以小规模样本验证（并行分支交付） | 赛题要求「文本、表格、图文」统一识别。文本+表格（`med_asset.py`）早已落地；图文新增 `mcp_server/image_asset.py`：docx 内嵌图片经 RapidOCR（onnxruntime，离线）→ `image`/`mixed` 资产（MM- 前缀），PDF 页面 → `page` 资产带页码；已挂接 `parse_medical_asset`，**纯文本 docx 输出与挂接前 hash 逐字节一致**（无回归）。小规模实测（`evaluation/verify_image_pipeline.py`，14 资产）：资产检索 3/3 Top-1（hybrid_search 可查到 MM- 资产）；文字保真——合成中文样本 **100%（字符级 99.8%）**、真实英文样本 **93.0%（字符级 96.6%）**。⚠️ 限制如实说明：真实样本仅英文，**尚无真实中文图文样本**（合成中文+真实英文覆盖两端）；流程图**箭头与分支方向丢失**（OCR 只保文字）；OCR 引擎自报置信度偏乐观；EMF/WMF 矢量图是检测盲区；英文实体对齐暂空。既有数据"55 份 docx 无嵌入图片"结论不变（图文路是为未来指南/扫描件语料准备的）；云端 11 份 PDF 带图检测因服务器临时不可达仍待补测 |
 | 截图 | ❌ 待补 | 见 8.5 节 |
 | 队伍信息 | ❌ 待补 | 见第 11 章占位符 |
 | Word 文档定稿 | ⚠️ 初版已生成 | `docs/build_docx.py` 可重新生成；需补队伍信息、插入截图、核对官方模板三章结构 |
-| git push | ⚠️ 主链已 push（`59a7712`，含 v0.4 扩充 + ALOR tail_rarity 改进），本轮文档同步待后续统一提交 | 需在 2026-12-15 截止前完成最终提交 |
+| git push | ⚠️ 主链已 push（`59a7712`，含 v0.4 扩充 + ALOR tail_rarity 改进）；2026-12-08 统一交付提交（ALOR 值校验定稿 + 图文链路 + KB 扩充文档同步）随本轮 push，最终 hash 见 `git log` | 需在 2026-12-15 截止前完成最终提交 |
 | A2A 发布 | ⚠️ 规划中 | 当前验证以 Web 问答完成 |
 | 用户纠错写入 Nexent 记忆 | ⚠️ 规划中 | 当前主要靠提示词 + 工具链 |
 
@@ -730,7 +744,8 @@ docker exec nexent-postgresql psql -U root -d nexent
 | `data/evidence/cross_document_decision_chain.json` | 跨文档 2 跳决策链（conf 0.9） |
 | `data/evidence/mcp_call_log.txt` | MCP 服务端/SSE 调用实证 |
 | `data/kg/graph_report.json` | 390 样例资产 / v0.1→v0.4 版本 diff / 全库 348 三元组（v0.4 新增 297、去重跳过 517、pathway 语料 4446 资产） |
-| `data/evaluation_report.json` | 9/9 工具验证结果 |
+| `data/evaluation_report.json` | 10/10 工具验证结果（2026-12-08 整合态复跑，含 ALOR 项） |
+| `data/evaluation_image_pipeline_report.json` | 图文链路小规模验证（14 资产；检索 3/3 Top-1；合成中文 100%/99.8%、真实英文 93.0%/96.6%；纯文本 hash 回归） |
 | `data/samples/alignment_check.json` | 国标校验命中率 100% |
 | `docs/agent_system_prompt.md` | Agent 系统提示词全文 |
 | `agent.md` | 跨会话交接文档（环境、账号、已完成清单、下一步） |

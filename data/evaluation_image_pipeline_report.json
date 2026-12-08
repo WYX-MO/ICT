@@ -1,0 +1,405 @@
+{
+  "generated_at": "2026-12-08T07:56:46+00:00",
+  "os": "darwin arm64",
+  "python": "3.9.6",
+  "ocr_engine": "rapidocr-onnxruntime",
+  "ocr_available": true,
+  "samples": [
+    {
+      "file": "REAL_genes-12-00958_hereditary-RBC-disorders-diagnostic-workflow.pdf",
+      "kind": "real",
+      "suffix": ".pdf",
+      "detect": {
+        "file": "REAL_genes-12-00958_hereditary-RBC-disorders-diagnostic-workflow.pdf",
+        "extractable": 7,
+        "skipped": [],
+        "pages_with_images": [
+          1,
+          7,
+          8
+        ],
+        "detect_pdf_images": {
+          "raw": 7,
+          "objstm": 0,
+          "mask": 0,
+          "verdict": "HAS_IMAGES"
+        }
+      },
+      "n_assets": 3,
+      "assets": [
+        {
+          "asset_id": "MM-6B3AED41-P001",
+          "modality": "mixed",
+          "page": 1,
+          "image_index": 1,
+          "ocr_conf": 0.737,
+          "ocr_chars": 7,
+          "text_chars": 4894,
+          "ocr_error": null,
+          "saved_to": "data/samples/mm_REAL_genes-12-00958_hereditary-RBC-disorders-diagnostic_assets.json"
+        },
+        {
+          "asset_id": "MM-6B3AED41-P007",
+          "modality": "mixed",
+          "page": 7,
+          "image_index": 2,
+          "ocr_conf": 0.984,
+          "ocr_chars": 382,
+          "text_chars": 6113,
+          "ocr_error": null,
+          "saved_to": "data/samples/mm_REAL_genes-12-00958_hereditary-RBC-disorders-diagnostic_assets.json"
+        },
+        {
+          "asset_id": "MM-6B3AED41-P008",
+          "modality": "mixed",
+          "page": 8,
+          "image_index": 3,
+          "ocr_conf": 0.967,
+          "ocr_chars": 431,
+          "text_chars": 6113,
+          "ocr_error": null,
+          "saved_to": "data/samples/mm_REAL_genes-12-00958_hereditary-RBC-disorders-diagnostic_assets.json"
+        }
+      ],
+      "seconds": 13.9
+    },
+    {
+      "file": "REAL_jcm-15-03917_post-ERCP-pancreatitis-pathway.pdf",
+      "kind": "real",
+      "suffix": ".pdf",
+      "detect": {
+        "file": "REAL_jcm-15-03917_post-ERCP-pancreatitis-pathway.pdf",
+        "extractable": 2,
+        "skipped": [],
+        "pages_with_images": [
+          2,
+          8
+        ],
+        "detect_pdf_images": {
+          "raw": 4,
+          "objstm": 0,
+          "mask": 0,
+          "verdict": "HAS_IMAGES"
+        }
+      },
+      "n_assets": 2,
+      "assets": [
+        {
+          "asset_id": "MM-387D22D8-P002",
+          "modality": "mixed",
+          "page": 2,
+          "image_index": 1,
+          "ocr_conf": 0.985,
+          "ocr_chars": 760,
+          "text_chars": 3386,
+          "ocr_error": null,
+          "saved_to": "data/samples/mm_REAL_jcm-15-03917_post-ERCP-pancreatitis-pathway_assets.json"
+        },
+        {
+          "asset_id": "MM-387D22D8-P008",
+          "modality": "mixed",
+          "page": 8,
+          "image_index": 2,
+          "ocr_conf": 0.987,
+          "ocr_chars": 1115,
+          "text_chars": 3839,
+          "ocr_error": null,
+          "saved_to": "data/samples/mm_REAL_jcm-15-03917_post-ERCP-pancreatitis-pathway_assets.json"
+        }
+      ],
+      "seconds": 13.3
+    },
+    {
+      "file": "REAL_jpm-14-00130_risk-stratified-prostate-cancer-pathways.pdf",
+      "kind": "real",
+      "suffix": ".pdf",
+      "detect": {
+        "file": "REAL_jpm-14-00130_risk-stratified-prostate-cancer-pathways.pdf",
+        "extractable": 12,
+        "skipped": [],
+        "pages_with_images": [
+          1,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "detect_pdf_images": {
+          "raw": 20,
+          "objstm": 0,
+          "mask": 0,
+          "verdict": "HAS_IMAGES"
+        }
+      },
+      "n_assets": 6,
+      "assets": [
+        {
+          "asset_id": "MM-E6868AAA-P001",
+          "modality": "mixed",
+          "page": 1,
+          "image_index": 1,
+          "ocr_conf": 0.737,
+          "ocr_chars": 7,
+          "text_chars": 4525,
+          "ocr_error": null,
+          "saved_to": "data/samples/mm_REAL_jpm-14-00130_risk-stratified-prostate-cancer-pathwa_assets.json"
+        },
+        {
+          "asset_id": "MM-E6868AAA-P006",
+          "modality": "mixed",
+          "page": 6,
+          "image_index": 2,
+          "ocr_conf": 0.993,
+          "ocr_chars": 195,
+          "text_chars": 4189,
+          "ocr_error": null,
+          "saved_to": "data/samples/mm_REAL_jpm-14-00130_risk-stratified-prostate-cancer-pathwa_assets.json"
+        },
+        {
+          "asset_id": "MM-E6868AAA-P007",
+          "modality": "mixed",
+          "page": 7,
+          "image_index": 3,
+          "ocr_conf": 0.988,
+          "ocr_chars": 509,
+          "text_chars": 4043,
+          "ocr_error": null,
+          "saved_to": "data/samples/mm_REAL_jpm-14-00130_risk-stratified-prostate-cancer-pathwa_assets.json"
+        },
+        {
+          "asset_id": "MM-E6868AAA-P008",
+          "modality": "mixed",
+          "page": 8,
+          "image_index": 4,
+          "ocr_conf": 0.979,
+          "ocr_chars": 1606,
+          "text_chars": 4301,
+          "ocr_error": null,
+          "saved_to": "data/samples/mm_REAL_jpm-14-00130_risk-stratified-prostate-cancer-pathwa_assets.json"
+        },
+        {
+          "asset_id": "MM-E6868AAA-P009",
+          "modality": "mixed",
+          "page": 9,
+          "image_index": 5,
+          "ocr_conf": 0.983,
+          "ocr_chars": 1583,
+          "text_chars": 4277,
+          "ocr_error": null,
+          "saved_to": "data/samples/mm_REAL_jpm-14-00130_risk-stratified-prostate-cancer-pathwa_assets.json"
+        },
+        {
+          "asset_id": "MM-E6868AAA-P010",
+          "modality": "mixed",
+          "page": 10,
+          "image_index": 6,
+          "ocr_conf": 0.986,
+          "ocr_chars": 646,
+          "text_chars": 4835,
+          "ocr_error": null,
+          "saved_to": "data/samples/mm_REAL_jpm-14-00130_risk-stratified-prostate-cancer-pathwa_assets.json"
+        }
+      ],
+      "seconds": 69.2
+    },
+    {
+      "file": "SYNTH_合成_STEMI急诊再灌注决策流程图.docx",
+      "kind": "synthetic",
+      "suffix": ".docx",
+      "detect": {
+        "file": "SYNTH_合成_STEMI急诊再灌注决策流程图.docx",
+        "extractable": 1,
+        "skipped": [],
+        "pages_with_images": []
+      },
+      "n_assets": 1,
+      "assets": [
+        {
+          "asset_id": "MM-332625A0-IMG001",
+          "modality": "image",
+          "page": null,
+          "image_index": 1,
+          "ocr_conf": 0.962,
+          "ocr_chars": 217,
+          "text_chars": 217,
+          "ocr_error": null,
+          "saved_to": "data/samples/mm_SYNTH_-_STEMI_assets.json"
+        }
+      ],
+      "seconds": 3.6
+    },
+    {
+      "file": "SYNTH_合成_注射用奥沙利铂说明书扫描件.pdf",
+      "kind": "synthetic",
+      "suffix": ".pdf",
+      "detect": {
+        "file": "SYNTH_合成_注射用奥沙利铂说明书扫描件.pdf",
+        "extractable": 2,
+        "skipped": [],
+        "pages_with_images": [
+          1,
+          2
+        ],
+        "detect_pdf_images": {
+          "raw": 2,
+          "objstm": 0,
+          "mask": 0,
+          "verdict": "HAS_IMAGES"
+        }
+      },
+      "n_assets": 2,
+      "assets": [
+        {
+          "asset_id": "MM-5014C060-P001",
+          "modality": "image",
+          "page": 1,
+          "image_index": 1,
+          "ocr_conf": 0.993,
+          "ocr_chars": 243,
+          "text_chars": 243,
+          "ocr_error": null,
+          "saved_to": "data/samples/mm_synth-pdf-430095_assets.json"
+        },
+        {
+          "asset_id": "MM-5014C060-P002",
+          "modality": "image",
+          "page": 2,
+          "image_index": 2,
+          "ocr_conf": 0.987,
+          "ocr_chars": 270,
+          "text_chars": 270,
+          "ocr_error": null,
+          "saved_to": "data/samples/mm_synth-pdf-430095_assets.json"
+        }
+      ],
+      "seconds": 7.3
+    }
+  ],
+  "retrieval": [
+    {
+      "query": "补救性PCI",
+      "target_file": "SYNTH_合成_STEMI急诊再灌注决策流程图.docx",
+      "total_hits": 1,
+      "hit_rank": 1,
+      "hit_asset": "MM-332625A0-IMG001",
+      "hit_modality": "image",
+      "query_in_ocr_text": true,
+      "passed": true
+    },
+    {
+      "query": "肌酐清除率",
+      "target_file": "SYNTH_合成_注射用奥沙利铂说明书扫描件.pdf",
+      "total_hits": 4,
+      "hit_rank": 1,
+      "hit_asset": "MM-5014C060-P002",
+      "hit_modality": "image",
+      "query_in_ocr_text": true,
+      "passed": true
+    },
+    {
+      "query": "Prophylactic PD stent",
+      "target_file": "REAL_jcm-15-03917_post-ERCP-pancreatitis-pathway.pdf",
+      "total_hits": 11,
+      "hit_rank": 1,
+      "hit_asset": "MM-387D22D8-P002",
+      "hit_modality": "mixed",
+      "query_in_ocr_text": true,
+      "passed": true
+    }
+  ],
+  "hook_integration": {
+    "doc": "SYNTH_合成_STEMI急诊再灌注决策流程图.docx",
+    "assets_with_hook": 11,
+    "assets_without_hook": 10,
+    "image_assets": [
+      {
+        "asset_id": "MM-332625A0-IMG001",
+        "modality": "image",
+        "confidence": 0.96,
+        "chars": 217
+      }
+    ],
+    "text_table_unchanged": true,
+    "passed": true
+  },
+  "regression": [
+    {
+      "doc": "原发性肝细胞癌临床路径（2019年版）.docx",
+      "n_assets": 98,
+      "modalities": [
+        "table",
+        "text"
+      ],
+      "identical_with_hook_on_off": true,
+      "hash": "981d8d969081e2fa"
+    },
+    {
+      "doc": "胆总管结石临床路径（2019年版）.docx",
+      "n_assets": 66,
+      "modalities": [
+        "table",
+        "text"
+      ],
+      "identical_with_hook_on_off": true,
+      "hash": "7864fc590d7ccdcd"
+    }
+  ],
+  "accuracy": [
+    {
+      "sample": "SYNTH_合成_STEMI急诊再灌注决策流程图.docx",
+      "kind": "synthetic",
+      "scope": "内嵌图片#1",
+      "ref_chars": 189,
+      "ocr_chars": 192,
+      "cer_concat": 0.0159,
+      "char_acc_line_aligned": 1.0,
+      "line_exact_rate": 1.0,
+      "line_contains_rate": 1.0,
+      "conf": 0.96,
+      "failures": []
+    },
+    {
+      "sample": "SYNTH_合成_注射用奥沙利铂说明书扫描件.pdf",
+      "kind": "synthetic",
+      "scope": "第1-2页",
+      "ref_chars": 427,
+      "ocr_chars": 432,
+      "cer_concat": 0.2342,
+      "char_acc_line_aligned": 0.9977,
+      "line_exact_rate": 0.969,
+      "line_contains_rate": 0.969,
+      "conf": 0.99,
+      "failures": []
+    },
+    {
+      "sample": "REAL_jcm-15-03917_post-ERCP-pancreatitis-pathway.pdf 第2页 Figure",
+      "kind": "real",
+      "scope": "单张流程图（英文版式，人工转录真值）",
+      "ref_chars": 646,
+      "ocr_chars": 646,
+      "cer_concat": 0.4381,
+      "char_acc_line_aligned": 0.9303,
+      "line_exact_rate": 0.966,
+      "line_contains_rate": 1.0,
+      "conf": 0.97,
+      "failures": [
+        {
+          "ref": "Continuous risk integration: Risk evolves dynamically across the three phases — preventive intensity should match the patient's evolving clinical and procedural profile.",
+          "ocr_best": "Continuous risk integration: Risk evolves dynamically across the three phases - preventive intensity should match the",
+          "sim": 0.69
+        }
+      ]
+    }
+  ],
+  "elapsed_seconds": 111.3,
+  "verdict": "PASS",
+  "limitations": [
+    "真实样本均为英文公开论文图（MDPI 开放获取），中文真实医疗扫描件未取得（卫健委/指南站点被 WAF 拦截），中文场景目前只有合成样本。",
+    "合成样本为数字渲染 + 轻噪声/JPEG 压缩，OCR 属易例，准确率不能代表扫描件真实水平。",
+    "流程图只还原文字节点，不还原箭头指向与分支语义（结构关系丢失）；无法据此自动生成可执行决策路径。",
+    "手写体、印章、低分辨率拍照、表格跨页未覆盖。",
+    "docx 无页概念，provenance.page 为 None，仅记录图片序号与近似段落序号。",
+    "实体识别仍用 med_asset 的中文词典与 ICD 正则，英文样本的 entities 为空（OCR 文本进了 content.text 与检索，未进本体）。"
+  ]
+}

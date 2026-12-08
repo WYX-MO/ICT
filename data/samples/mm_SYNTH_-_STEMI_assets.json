@@ -1,0 +1,130 @@
+[
+  {
+    "asset_id": "MM-332625A0-IMG001",
+    "modality": "image",
+    "asset_type": "embedded_image",
+    "source": {
+      "doc_id": "MM-332625A0",
+      "title": "SYNTH_合成_STEMI急诊再灌注决策流程图",
+      "version": "n/a",
+      "section": "图文（内嵌图片）",
+      "locator": "内嵌图片#1（word/media/image1.png，约第0段落，1400x1006）",
+      "effective_date": null
+    },
+    "content": {
+      "text": "急性ST段抬高型心肌梗死急诊再灌注决策流程\n(合成样本)\n疑似STEMI患者到院\n胸痛持续时间≤12小时\n10分钟内完成12导联心电图\n个\nST段抬高≥2个相邻导联？\n个\n否：按非ST段抬高型ACS流程处理\n是：启动再灌注治疗评估\nV\n预计120分钟内可完成直接PCI？\n能：首选直接PCI\n不能：无禁忌证者30分钟内静脉溶栓\n溶栓成功？\n是：2至24小时内转运行冠状动脉造影\n否：立即行补救性PCI\n术后双联抗血小板治疗至少12个月",
+      "ocr": {
+        "engine": "rapidocr-onnxruntime",
+        "text": "急性ST段抬高型心肌梗死急诊再灌注决策流程\n(合成样本)\n疑似STEMI患者到院\n胸痛持续时间≤12小时\n10分钟内完成12导联心电图\n个\nST段抬高≥2个相邻导联？\n个\n否：按非ST段抬高型ACS流程处理\n是：启动再灌注治疗评估\nV\n预计120分钟内可完成直接PCI？\n能：首选直接PCI\n不能：无禁忌证者30分钟内静脉溶栓\n溶栓成功？\n是：2至24小时内转运行冠状动脉造影\n否：立即行补救性PCI\n术后双联抗血小板治疗至少12个月",
+        "mean_conf": 0.962,
+        "n_boxes": 18,
+        "lines": [
+          {
+            "text": "急性ST段抬高型心肌梗死急诊再灌注决策流程",
+            "conf": 0.99
+          },
+          {
+            "text": "(合成样本)",
+            "conf": 0.999
+          },
+          {
+            "text": "疑似STEMI患者到院",
+            "conf": 0.998
+          },
+          {
+            "text": "胸痛持续时间≤12小时",
+            "conf": 0.998
+          },
+          {
+            "text": "10分钟内完成12导联心电图",
+            "conf": 0.999
+          },
+          {
+            "text": "个",
+            "conf": 0.618
+          },
+          {
+            "text": "ST段抬高≥2个相邻导联？",
+            "conf": 0.957
+          },
+          {
+            "text": "个",
+            "conf": 0.952
+          },
+          {
+            "text": "否：按非ST段抬高型ACS流程处理",
+            "conf": 0.984
+          },
+          {
+            "text": "是：启动再灌注治疗评估",
+            "conf": 0.999
+          },
+          {
+            "text": "V",
+            "conf": 0.907
+          },
+          {
+            "text": "预计120分钟内可完成直接PCI？",
+            "conf": 0.968
+          },
+          {
+            "text": "能：首选直接PCI",
+            "conf": 0.998
+          },
+          {
+            "text": "不能：无禁忌证者30分钟内静脉溶栓",
+            "conf": 0.998
+          },
+          {
+            "text": "溶栓成功？",
+            "conf": 0.95
+          },
+          {
+            "text": "是：2至24小时内转运行冠状动脉造影",
+            "conf": 0.998
+          },
+          {
+            "text": "否：立即行补救性PCI",
+            "conf": 0.999
+          },
+          {
+            "text": "术后双联抗血小板治疗至少12个月",
+            "conf": 0.999
+          }
+        ],
+        "error": null
+      },
+      "image": {
+        "name": "word/media/image1.png",
+        "width": 1400,
+        "height": 1006
+      }
+    },
+    "entities": [
+      {
+        "mention": "心电图",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      }
+    ],
+    "relations": [
+      {
+        "head": "SYNTH_合成_STEMI急诊再灌注决策流程图",
+        "pred": "需检查",
+        "tail": "检查项目集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "急性ST段抬高型心肌梗死急诊再灌注决策流程\n(合成样本)\n疑似STEMI患者到院\n胸痛持续时间≤12小时\n10分钟内完成12导联心电图\n个\nST段抬高≥2个相邻导联？\n个\n否：按非ST段抬高型ACS流程处理\n是：启动再灌注治疗评估\nV\n预计120分钟内可完成直接PCI？\n能：首选直接PCI\n不能：无禁忌证者30分钟内静脉溶栓\n溶栓成功？\n是：2至24小时内转运行冠状动脉造影\n否：立即行补救性PCI\n术后双联抗血小板治疗至少12个月",
+      "page": null,
+      "image_index": 1,
+      "standard_ref": [],
+      "source_hash": "sha256:1d5e8b36ed572b67"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.96
+  }
+]

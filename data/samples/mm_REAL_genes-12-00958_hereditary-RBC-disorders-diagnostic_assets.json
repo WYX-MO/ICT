@@ -1,0 +1,753 @@
+[
+  {
+    "asset_id": "MM-6B3AED41-P001",
+    "modality": "mixed",
+    "asset_type": "pdf_page_image",
+    "source": {
+      "doc_id": "MM-6B3AED41",
+      "title": "REAL_genes-12-00958_hereditary-RBC-disorders-diagnostic-workflow",
+      "version": "n/a",
+      "section": "图文（PDF 页面图像）",
+      "locator": "第1页 图5张（R10.tif, R11.tif, R12.tif, R9.tif, R5.png）",
+      "effective_date": null
+    },
+    "content": {
+      "text": "genes\nG C A T\nT A C G\nG C A T\nArticle\nComplex Modes of Inheritance in Hereditary Red Blood Cell\nDisorders: A Case Series Study of 155 Patients\nImmacolata Andolfo 1,2\n , Stefania Martone 1,2 , Barbara Eleni Rosato 1,2 , Roberta Marra 1,2 , Antonella Gambale 2,3 ,\nGian Luca Forni 4, Valeria Pinto 4\n , Magnus Göransson 5, Vasiliki Papadopoulou 6, Mathilde Gavillet 6,\nMohsen Elalfy 7\n , Antonella Panarelli 2, Giovanna Tomaiuolo 2,8 , Achille Iolascon 1,2, *\n and Roberta Russo 1\n/gid00030/gid00035/gid00032/gid00030/gid00038/gid00001/gid00033/gid00042/gid00045/gid00001\n/gid00048/gid00043/gid00031/gid00028/gid00047/gid00032/gid00046\nCitation: Andolfo, I.; Martone, S.;\nRosato, B.E.; Marra, R.; Gambale, A.;\nForni, G.L.; Pinto, V .; Göransson, M.;\nPapadopoulou, V .; Gavillet, M.; et al.\nComplex Modes of Inheritance in\nHereditary Red Blood Cell Disorders:\nA Case Series Study of 155 Patients.\nGenes 2021, 12, 958. https://doi.org/\n10.3390/genes12070958\nAcademic Editor: Julia Horsﬁeld\nReceived: 27 May 2021\nAccepted: 19 June 2021\nPublished: 23 June 2021\nPublisher’s Note: MDPI stays neutral\nwith regard to jurisdictional claims in\npublished maps and institutional afﬁl-\niations.\nCopyright: © 2021 by the authors.\nLicensee MDPI, Basel, Switzerland.\nThis article is an open access article\ndistributed under the terms and\nconditions of the Creative Commons\nAttribution (CC BY) license (https://\ncreativecommons.org/licenses/by/\n4.0/).\n1 Dipartimento di Medicina Molecolare e Biotecnologie Mediche, Università degli Studi di Napoli Federico II,\n80131 Napoli, Italy; andolfo@ceinge.unina.it (I.A.); stefaniamartone85@libero.it (S.M.);\nrosato.barbara@gmail.com (B.E.R.); robertamarra.r@gmail.com (R.M.); roberta.russo@unina.it (R.R.)\n2 CEINGE Biotecnologie Avanzate, 80145 Naples, Italy; antonellagambale@gmail.com (A.G.);\npanarelli@ceinge.unina.it (A.P .); g.tomaiuolo@unina.it (G.T.)\n3 Department of Laboratory Medicine (DAIMedLab), UOC Medical Genetics, ‘Federico II’ University Hospital,\n80131 Naples, Italy\n4 Centro della Microcitemia e delle Anemie Congenite, Ospedale Galliera, 16128 Genoa, Italy;\ngianluca.forni@galliera.it (G.L.F.); valeria.pinto@galliera.it (V .P .)\n5 Department of Paediatrics, The Queen Silvia Children’s Hospital, Sahlgrenska University Hospital,\n41345 Gothenburg, Sweden; magnus.l.goransson@vgregion.se\n6 Service and Central Laboratory of Haematology, Department of Oncology and Department of Laboratory\nMedicine and Pathology, Lausanne University Hospital (CHUV), 1011 Lausanne, Switzerland;\nvasiliki.papadopoulou@chuv.ch (V .P .); mathilde.gavillet@chuv.ch (M.G.)\n7 Thalassemia Centre, Faculty of Medicine, Ain Shams University, Cairo 11566, Egypt; elalfym@hotmail.com\n8 Department of Chemical Engineering, Materials and Industrial Production, ‘Federico II’ University of Naples,\n80125 Naples, Italy\n* Correspondence: achille.iolascon@unina.it\nAbstract: Hereditary erythrocytes disorders include a large group of conditions with heteroge-\nneous molecular bases and phenotypes. We analyzed here a case series of 155 consecutive patients\nwith clinical suspicion of hereditary erythrocyte defects referred to the Medical Genetics Unit from\n2018 to 2020. All of the cases followed a diagnostic workﬂow based on a targeted next-generation\nsequencing panel of 86 genes causative of hereditary red blood cell defects. We obtained an overall\ndiagnostic yield of 84% of the tested patients. Monogenic inheritance was seen for 69% (107/155),\nand multi-locus inheritance for 15% (23/155). PIEZO1 and SPTA1 were the most mutated loci.\nAccordingly,16/23 patients with multi-locus inheritance showed dual molecular diagnosis of dehy-\ndrated hereditary stomatocytosis/xerocytosis and hereditary spherocytosis. These dual inheritance\ncases were fully characterized and were clinically indistinguishable from patients with hereditary\nspherocytosis. Additionally, their ektacytometry curves highlighted alterations of dual inheritance\npatients compared to both dehydrated hereditary stomatocytosis and hereditary spherocytosis. Our\nﬁndings expand the genotypic spectrum of red blood cell disorders and indicate that multi-locus\ninheritance should be considered for analysis and counseling of these patients. Of note, the genetic\ntesting was crucial for diagnosis of patients with a complex mode of inheritance.\nKeywords: red blood cell defects; targeted next-generation sequencing; multi-locus inheritance;\nPIEZO1; SPTA1\n1. Introduction\nHereditary anemias are a heterogeneous group of conditions that are characterized\nby complex genotype–phenotype correlations. Based on clinical manifestations and mor-\nphological red blood cell (RBC) alterations, hereditary anemias can be broadly classiﬁed\ninto four different subtypes: (i) disorders of hemoglobin synthesis, such as thalassemia\nGenes 2021, 12, 958. https://doi.org/10.3390/genes12070958 https://www.mdpi.com/journal/genes\n中\ncC\nBY",
+      "native_text": "genes\nG C A T\nT A C G\nG C A T\nArticle\nComplex Modes of Inheritance in Hereditary Red Blood Cell\nDisorders: A Case Series Study of 155 Patients\nImmacolata Andolfo 1,2\n , Stefania Martone 1,2 , Barbara Eleni Rosato 1,2 , Roberta Marra 1,2 , Antonella Gambale 2,3 ,\nGian Luca Forni 4, Valeria Pinto 4\n , Magnus Göransson 5, Vasiliki Papadopoulou 6, Mathilde Gavillet 6,\nMohsen Elalfy 7\n , Antonella Panarelli 2, Giovanna Tomaiuolo 2,8 , Achille Iolascon 1,2, *\n and Roberta Russo 1\n/gid00030/gid00035/gid00032/gid00030/gid00038/gid00001/gid00033/gid00042/gid00045/gid00001\n/gid00048/gid00043/gid00031/gid00028/gid00047/gid00032/gid00046\nCitation: Andolfo, I.; Martone, S.;\nRosato, B.E.; Marra, R.; Gambale, A.;\nForni, G.L.; Pinto, V .; Göransson, M.;\nPapadopoulou, V .; Gavillet, M.; et al.\nComplex Modes of Inheritance in\nHereditary Red Blood Cell Disorders:\nA Case Series Study of 155 Patients.\nGenes 2021, 12, 958. https://doi.org/\n10.3390/genes12070958\nAcademic Editor: Julia Horsﬁeld\nReceived: 27 May 2021\nAccepted: 19 June 2021\nPublished: 23 June 2021\nPublisher’s Note: MDPI stays neutral\nwith regard to jurisdictional claims in\npublished maps and institutional afﬁl-\niations.\nCopyright: © 2021 by the authors.\nLicensee MDPI, Basel, Switzerland.\nThis article is an open access article\ndistributed under the terms and\nconditions of the Creative Commons\nAttribution (CC BY) license (https://\ncreativecommons.org/licenses/by/\n4.0/).\n1 Dipartimento di Medicina Molecolare e Biotecnologie Mediche, Università degli Studi di Napoli Federico II,\n80131 Napoli, Italy; andolfo@ceinge.unina.it (I.A.); stefaniamartone85@libero.it (S.M.);\nrosato.barbara@gmail.com (B.E.R.); robertamarra.r@gmail.com (R.M.); roberta.russo@unina.it (R.R.)\n2 CEINGE Biotecnologie Avanzate, 80145 Naples, Italy; antonellagambale@gmail.com (A.G.);\npanarelli@ceinge.unina.it (A.P .); g.tomaiuolo@unina.it (G.T.)\n3 Department of Laboratory Medicine (DAIMedLab), UOC Medical Genetics, ‘Federico II’ University Hospital,\n80131 Naples, Italy\n4 Centro della Microcitemia e delle Anemie Congenite, Ospedale Galliera, 16128 Genoa, Italy;\ngianluca.forni@galliera.it (G.L.F.); valeria.pinto@galliera.it (V .P .)\n5 Department of Paediatrics, The Queen Silvia Children’s Hospital, Sahlgrenska University Hospital,\n41345 Gothenburg, Sweden; magnus.l.goransson@vgregion.se\n6 Service and Central Laboratory of Haematology, Department of Oncology and Department of Laboratory\nMedicine and Pathology, Lausanne University Hospital (CHUV), 1011 Lausanne, Switzerland;\nvasiliki.papadopoulou@chuv.ch (V .P .); mathilde.gavillet@chuv.ch (M.G.)\n7 Thalassemia Centre, Faculty of Medicine, Ain Shams University, Cairo 11566, Egypt; elalfym@hotmail.com\n8 Department of Chemical Engineering, Materials and Industrial Production, ‘Federico II’ University of Naples,\n80125 Naples, Italy\n* Correspondence: achille.iolascon@unina.it\nAbstract: Hereditary erythrocytes disorders include a large group of conditions with heteroge-\nneous molecular bases and phenotypes. We analyzed here a case series of 155 consecutive patients\nwith clinical suspicion of hereditary erythrocyte defects referred to the Medical Genetics Unit from\n2018 to 2020. All of the cases followed a diagnostic workﬂow based on a targeted next-generation\nsequencing panel of 86 genes causative of hereditary red blood cell defects. We obtained an overall\ndiagnostic yield of 84% of the tested patients. Monogenic inheritance was seen for 69% (107/155),\nand multi-locus inheritance for 15% (23/155). PIEZO1 and SPTA1 were the most mutated loci.\nAccordingly,16/23 patients with multi-locus inheritance showed dual molecular diagnosis of dehy-\ndrated hereditary stomatocytosis/xerocytosis and hereditary spherocytosis. These dual inheritance\ncases were fully characterized and were clinically indistinguishable from patients with hereditary\nspherocytosis. Additionally, their ektacytometry curves highlighted alterations of dual inheritance\npatients compared to both dehydrated hereditary stomatocytosis and hereditary spherocytosis. Our\nﬁndings expand the genotypic spectrum of red blood cell disorders and indicate that multi-locus\ninheritance should be considered for analysis and counseling of these patients. Of note, the genetic\ntesting was crucial for diagnosis of patients with a complex mode of inheritance.\nKeywords: red blood cell defects; targeted next-generation sequencing; multi-locus inheritance;\nPIEZO1; SPTA1\n1. Introduction\nHereditary anemias are a heterogeneous group of conditions that are characterized\nby complex genotype–phenotype correlations. Based on clinical manifestations and mor-\nphological red blood cell (RBC) alterations, hereditary anemias can be broadly classiﬁed\ninto four different subtypes: (i) disorders of hemoglobin synthesis, such as thalassemia\nGenes 2021, 12, 958. https://doi.org/10.3390/genes12070958 https://www.mdpi.com/journal/genes",
+      "ocr_text": "中\ncC\nBY",
+      "ocr": {
+        "engine": "rapidocr-onnxruntime",
+        "mean_conf": 0.737,
+        "n_boxes": 3,
+        "lines": [
+          {
+            "text": "中",
+            "conf": 0.51
+          },
+          {
+            "text": "cC",
+            "conf": 0.702
+          },
+          {
+            "text": "BY",
+            "conf": 0.999
+          }
+        ],
+        "error": null
+      }
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "genes\nG C A T\nT A C G\nG C A T\nArticle\nComplex Modes of Inheritance in Hereditary Red Blood Cell\nDisorders: A Case Series Study of 155 Patients\nImmacolata Andolfo 1,2\n , Stefania Martone 1,2 , Barbara Eleni Rosato 1,2 , Roberta Marra 1,2 , Antonella Gambale 2,3 ,\nGian Luca Forni 4, Valeria Pinto 4\n ,",
+      "page": 1,
+      "image_index": 1,
+      "standard_ref": [],
+      "source_hash": "sha256:80d980d6c6c92c4d"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.84
+  },
+  {
+    "asset_id": "MM-6B3AED41-P007",
+    "modality": "mixed",
+    "asset_type": "pdf_page_image",
+    "source": {
+      "doc_id": "MM-6B3AED41",
+      "title": "REAL_genes-12-00958_hereditary-RBC-disorders-diagnostic-workflow",
+      "version": "n/a",
+      "section": "图文（PDF 页面图像）",
+      "locator": "第7页 图1张（Im5.jpg）",
+      "effective_date": null
+    },
+    "content": {
+      "text": "Genes 2021, 12, 958 7 of 15\n2.5. Statistical Analysis\nQuantitative data were compared using Mann–Whitney tests. Multiple comparisons\nwere performed using Kruskal–Wallis tests, with post-hoc correction using Dunn’s multiple\ncomparison tests. Qualitative data were compared using chi-squared tests. A two-sided\np < 0.05 was considered as statistically signiﬁcant.\n3. Results\n3.1. NGS-Based Genetic Testing for Identiﬁcation of Multiple Disease-Causing Genotypes\nAmong the 155 patients originally suspected of red blood cell defects, ﬁnal diagnoses\nwere reached for 130/155 (84%). Overall, 69% (107/155) showed monogenic inheritance,\nand 15% (23/155) showed multi-locus inheritance (Figure 1A). The genetic features of the\npatients with multi-locus inheritance patterns are summarized in Table 2. The complete\nclinical features were available for only 20/23 patients within this subset (Table S2).\nGenes 2021, 12, x FOR PEER REVIEW 9 of 17 \n \n \n \nFigure 1. Molecular features of patients with hereditary red blood cell disorders. (A) Pie chart showing the proportions of \npatients diagnosed as monogenic (single gene condition) and multi-locus diseases. The undiagnosed cases evaluated by \nextended targeted next-generation sequencing  for hereditary anemias are also shown. ( B) Bubble chart defining the \nlengths of the coding sequences of each hereditary anemia causative gene and their relative Residual Variation Intolerance \nScore (RVIS) percentiles. Low RVIS percen tiles identify increased constraints (intol erance to variation). The size of each \nbubble represents the frequency of the mutations in each gene, as calculated by the ratio of the number of mutated alleles \nfor each gene and the overall count of disease alleles (n = 207). \n3.2. Blood Count, Hemolytic Markers, and Iron Balance of Dual Inheritance Patients \nIn total, 16 of the 23 patients with multi-locus diagnosis (70%) showed dual molecular \ndiagnosis of hereditary stomatocytosis, most  of which were affected by dehydrated he-\nreditary stomatocytosis type 1 (DHS1), and hereditary spherocytosis mainly due to bial-\nlelic SPTA1 variants (Table 2). Here, we named this combination as “dual inheritance”. \nThe family segregation of the variants identified in some of the patients with multi-locus \ninheritance is summarized in Figure S2. \nTo investigate the multi-locus contributions to the hematological phenotype in these \ndual inheritance patients (only those patients with dual inheritance of DHS and HS (n =16) \nwith code P1, P3-P9, P11-P15, P18_P20, indicated in bold in Table 2), some RBC indices \nwere compared with those with DHS1 (n = 37, patients with clinical and molecular diag-\nnosis described in [16]) and HS ( n = 21, patients with clinical and molecular diagnosis \nincluded in the 155 ones here described): hemoglobin (Hb), mean corpuscular volume \n[MCV], mean corpuscular hemoglobin [MCH], and ferritin:age ratio (Figure 2A and Table \n3). Overall, there were no differences in these RBC indices between dual inheritance and \nHS, while significant differences were seen for dual inheritance versus DHS1 (Figure 2A \nand Table 3). Indeed, dual inheritance patients showed lower Hb, MCV, and MCH com-\npared to DHS1 patients. As expected, MCV and MCH were higher in DHS1 patients than \nHS patients (Figure 2A and Table 3). Intere stingly, DHS1 patients showed significantly \nhigher ferritin:age ratio compared to both du al inheritance and HS patients (Figure 2A \nand Table 3). \nFigure 1. Molecular features of patients with hereditary red blood cell disorders. (A) Pie chart showing the proportions of\npatients diagnosed as monogenic (single gene condition) and multi-locus diseases. The undiagnosed cases evaluated by\nextended targeted next-generation sequencing for hereditary anemias are also shown. (B) Bubble chart deﬁning the lengths\nof the coding sequences of each hereditary anemia causative gene and their relative Residual Variation Intolerance Score\n(RVIS) percentiles. Low RVIS percentiles identify increased constraints (intolerance to variation). The size of each bubble\nrepresents the frequency of the mutations in each gene, as calculated by the ratio of the number of mutated alleles for each\ngene and the overall count of disease alleles (n = 207).\nAmong the patients with multi-locus molecular diagnosis, 18/23 (78%) showed vari-\nants of the PIEZO1 gene, and 7/23 (30%) showed SPTA1 variants. In agreement with this,\nPIEZO1 and SPTA1 were the most mutated loci among the other causative genes identiﬁed\nin this case series (Figure 1B). Of note, the high frequencies of mutations in both of these\ngenes were mainly related to their low genic intolerance, as suggested by the high values\nof the RVIS percentiles for both genes (Figure 1B). Accordingly, most of the variants in\nPIEZO1 and SPTA1 genes were originally predicted as variants of uncertain signiﬁcance\n(VUS) or likely benign (Table 1). Interestingly, the reevaluation of PIEZO1 and SPTA1\npathogenic variants by ACMG rules demonstrated that 26/35 (74%) and 17/35 (48.6%)\nPIEZO1 variants were predicted as VUS by InterVar and Varsome tools, respectively. Simi-\nlarly, SPTA1 pathogenic variants were predicted as VUS in a range from 43.8% (Varsome)\nto 93.8% (InterVar) (Figure S1). Accordingly, whenever possible, automated outputs were\nadjusted and explained using the available evidence for each patient (Table 1 and Table S1).\n3.2. Blood Count, Hemolytic Markers, and Iron Balance of Dual Inheritance Patients\nIn total, 16 of the 23 patients with multi-locus diagnosis (70%) showed dual molec-\nular diagnosis of hereditary stomatocytosis, most of which were affected by dehydrated\nhereditary stomatocytosis type 1 (DHS1), and hereditary spherocytosis mainly due to\nB\n130\n110\nNon-\nABCG5\n1.0%\nSPTA1\ndiagnosed\nTMPRSS6\n16.4%\n16%\npercentile\n90\n1.0%\nSLC25A38\n2.0%\nSEC23B\nPIEZO1\n70\nVHL\n8.0%\n29.9%\nMulti-locus\n1.5%\nPKLR\ninheritance\n9.0%\nS\n50\nABCB6\n15%\nMonogenic\nRVIS\nKCNN4\n4.5%\nG6PD\n2.0%\ninheritance\n2.5%\nEGLN1\n69%\n30\n1.0%\nSLC4A1\nLARS2\n5.5%\nANK1\n10\n1.0%\nCDAN1\n5.0%\nEPAS1\n1.0%\nSPTB\n1.0%\nHK1\n6.0%\n1.0%\n-10\n250\n2250\n4250\n6250\n8250\nCoding sequence lenght (nt)",
+      "native_text": "Genes 2021, 12, 958 7 of 15\n2.5. Statistical Analysis\nQuantitative data were compared using Mann–Whitney tests. Multiple comparisons\nwere performed using Kruskal–Wallis tests, with post-hoc correction using Dunn’s multiple\ncomparison tests. Qualitative data were compared using chi-squared tests. A two-sided\np < 0.05 was considered as statistically signiﬁcant.\n3. Results\n3.1. NGS-Based Genetic Testing for Identiﬁcation of Multiple Disease-Causing Genotypes\nAmong the 155 patients originally suspected of red blood cell defects, ﬁnal diagnoses\nwere reached for 130/155 (84%). Overall, 69% (107/155) showed monogenic inheritance,\nand 15% (23/155) showed multi-locus inheritance (Figure 1A). The genetic features of the\npatients with multi-locus inheritance patterns are summarized in Table 2. The complete\nclinical features were available for only 20/23 patients within this subset (Table S2).\nGenes 2021, 12, x FOR PEER REVIEW 9 of 17 \n \n \n \nFigure 1. Molecular features of patients with hereditary red blood cell disorders. (A) Pie chart showing the proportions of \npatients diagnosed as monogenic (single gene condition) and multi-locus diseases. The undiagnosed cases evaluated by \nextended targeted next-generation sequencing  for hereditary anemias are also shown. ( B) Bubble chart defining the \nlengths of the coding sequences of each hereditary anemia causative gene and their relative Residual Variation Intolerance \nScore (RVIS) percentiles. Low RVIS percen tiles identify increased constraints (intol erance to variation). The size of each \nbubble represents the frequency of the mutations in each gene, as calculated by the ratio of the number of mutated alleles \nfor each gene and the overall count of disease alleles (n = 207). \n3.2. Blood Count, Hemolytic Markers, and Iron Balance of Dual Inheritance Patients \nIn total, 16 of the 23 patients with multi-locus diagnosis (70%) showed dual molecular \ndiagnosis of hereditary stomatocytosis, most  of which were affected by dehydrated he-\nreditary stomatocytosis type 1 (DHS1), and hereditary spherocytosis mainly due to bial-\nlelic SPTA1 variants (Table 2). Here, we named this combination as “dual inheritance”. \nThe family segregation of the variants identified in some of the patients with multi-locus \ninheritance is summarized in Figure S2. \nTo investigate the multi-locus contributions to the hematological phenotype in these \ndual inheritance patients (only those patients with dual inheritance of DHS and HS (n =16) \nwith code P1, P3-P9, P11-P15, P18_P20, indicated in bold in Table 2), some RBC indices \nwere compared with those with DHS1 (n = 37, patients with clinical and molecular diag-\nnosis described in [16]) and HS ( n = 21, patients with clinical and molecular diagnosis \nincluded in the 155 ones here described): hemoglobin (Hb), mean corpuscular volume \n[MCV], mean corpuscular hemoglobin [MCH], and ferritin:age ratio (Figure 2A and Table \n3). Overall, there were no differences in these RBC indices between dual inheritance and \nHS, while significant differences were seen for dual inheritance versus DHS1 (Figure 2A \nand Table 3). Indeed, dual inheritance patients showed lower Hb, MCV, and MCH com-\npared to DHS1 patients. As expected, MCV and MCH were higher in DHS1 patients than \nHS patients (Figure 2A and Table 3). Intere stingly, DHS1 patients showed significantly \nhigher ferritin:age ratio compared to both du al inheritance and HS patients (Figure 2A \nand Table 3). \nFigure 1. Molecular features of patients with hereditary red blood cell disorders. (A) Pie chart showing the proportions of\npatients diagnosed as monogenic (single gene condition) and multi-locus diseases. The undiagnosed cases evaluated by\nextended targeted next-generation sequencing for hereditary anemias are also shown. (B) Bubble chart deﬁning the lengths\nof the coding sequences of each hereditary anemia causative gene and their relative Residual Variation Intolerance Score\n(RVIS) percentiles. Low RVIS percentiles identify increased constraints (intolerance to variation). The size of each bubble\nrepresents the frequency of the mutations in each gene, as calculated by the ratio of the number of mutated alleles for each\ngene and the overall count of disease alleles (n = 207).\nAmong the patients with multi-locus molecular diagnosis, 18/23 (78%) showed vari-\nants of the PIEZO1 gene, and 7/23 (30%) showed SPTA1 variants. In agreement with this,\nPIEZO1 and SPTA1 were the most mutated loci among the other causative genes identiﬁed\nin this case series (Figure 1B). Of note, the high frequencies of mutations in both of these\ngenes were mainly related to their low genic intolerance, as suggested by the high values\nof the RVIS percentiles for both genes (Figure 1B). Accordingly, most of the variants in\nPIEZO1 and SPTA1 genes were originally predicted as variants of uncertain signiﬁcance\n(VUS) or likely benign (Table 1). Interestingly, the reevaluation of PIEZO1 and SPTA1\npathogenic variants by ACMG rules demonstrated that 26/35 (74%) and 17/35 (48.6%)\nPIEZO1 variants were predicted as VUS by InterVar and Varsome tools, respectively. Simi-\nlarly, SPTA1 pathogenic variants were predicted as VUS in a range from 43.8% (Varsome)\nto 93.8% (InterVar) (Figure S1). Accordingly, whenever possible, automated outputs were\nadjusted and explained using the available evidence for each patient (Table 1 and Table S1).\n3.2. Blood Count, Hemolytic Markers, and Iron Balance of Dual Inheritance Patients\nIn total, 16 of the 23 patients with multi-locus diagnosis (70%) showed dual molec-\nular diagnosis of hereditary stomatocytosis, most of which were affected by dehydrated\nhereditary stomatocytosis type 1 (DHS1), and hereditary spherocytosis mainly due to",
+      "ocr_text": "B\n130\n110\nNon-\nABCG5\n1.0%\nSPTA1\ndiagnosed\nTMPRSS6\n16.4%\n16%\npercentile\n90\n1.0%\nSLC25A38\n2.0%\nSEC23B\nPIEZO1\n70\nVHL\n8.0%\n29.9%\nMulti-locus\n1.5%\nPKLR\ninheritance\n9.0%\nS\n50\nABCB6\n15%\nMonogenic\nRVIS\nKCNN4\n4.5%\nG6PD\n2.0%\ninheritance\n2.5%\nEGLN1\n69%\n30\n1.0%\nSLC4A1\nLARS2\n5.5%\nANK1\n10\n1.0%\nCDAN1\n5.0%\nEPAS1\n1.0%\nSPTB\n1.0%\nHK1\n6.0%\n1.0%\n-10\n250\n2250\n4250\n6250\n8250\nCoding sequence lenght (nt)",
+      "ocr": {
+        "engine": "rapidocr-onnxruntime",
+        "mean_conf": 0.984,
+        "n_boxes": 65,
+        "lines": [
+          {
+            "text": "B",
+            "conf": 1.0
+          },
+          {
+            "text": "130",
+            "conf": 0.999
+          },
+          {
+            "text": "110",
+            "conf": 0.999
+          },
+          {
+            "text": "Non-",
+            "conf": 0.997
+          },
+          {
+            "text": "ABCG5",
+            "conf": 0.994
+          },
+          {
+            "text": "1.0%",
+            "conf": 0.936
+          },
+          {
+            "text": "SPTA1",
+            "conf": 0.995
+          },
+          {
+            "text": "diagnosed",
+            "conf": 0.996
+          },
+          {
+            "text": "TMPRSS6",
+            "conf": 0.993
+          },
+          {
+            "text": "16.4%",
+            "conf": 0.982
+          },
+          {
+            "text": "16%",
+            "conf": 0.881
+          },
+          {
+            "text": "percentile",
+            "conf": 0.998
+          },
+          {
+            "text": "90",
+            "conf": 0.999
+          },
+          {
+            "text": "1.0%",
+            "conf": 0.944
+          },
+          {
+            "text": "SLC25A38",
+            "conf": 0.998
+          },
+          {
+            "text": "2.0%",
+            "conf": 0.9
+          },
+          {
+            "text": "SEC23B",
+            "conf": 0.995
+          },
+          {
+            "text": "PIEZO1",
+            "conf": 0.97
+          },
+          {
+            "text": "70",
+            "conf": 0.999
+          },
+          {
+            "text": "VHL",
+            "conf": 0.994
+          },
+          {
+            "text": "8.0%",
+            "conf": 0.999
+          },
+          {
+            "text": "29.9%",
+            "conf": 0.948
+          },
+          {
+            "text": "Multi-locus",
+            "conf": 0.992
+          },
+          {
+            "text": "1.5%",
+            "conf": 0.998
+          },
+          {
+            "text": "PKLR",
+            "conf": 0.994
+          },
+          {
+            "text": "inheritance",
+            "conf": 0.994
+          },
+          {
+            "text": "9.0%",
+            "conf": 1.0
+          },
+          {
+            "text": "S",
+            "conf": 0.756
+          },
+          {
+            "text": "50",
+            "conf": 0.999
+          },
+          {
+            "text": "ABCB6",
+            "conf": 0.994
+          },
+          {
+            "text": "15%",
+            "conf": 1.0
+          },
+          {
+            "text": "Monogenic",
+            "conf": 0.996
+          },
+          {
+            "text": "RVIS",
+            "conf": 0.974
+          },
+          {
+            "text": "KCNN4",
+            "conf": 0.994
+          },
+          {
+            "text": "4.5%",
+            "conf": 0.901
+          },
+          {
+            "text": "G6PD",
+            "conf": 0.999
+          },
+          {
+            "text": "2.0%",
+            "conf": 0.999
+          },
+          {
+            "text": "inheritance",
+            "conf": 0.959
+          },
+          {
+            "text": "2.5%",
+            "conf": 0.983
+          },
+          {
+            "text": "EGLN1",
+            "conf": 0.996
+          },
+          {
+            "text": "69%",
+            "conf": 0.999
+          },
+          {
+            "text": "30",
+            "conf": 1.0
+          },
+          {
+            "text": "1.0%",
+            "conf": 0.999
+          },
+          {
+            "text": "SLC4A1",
+            "conf": 0.996
+          },
+          {
+            "text": "LARS2",
+            "conf": 0.993
+          },
+          {
+            "text": "5.5%",
+            "conf": 0.998
+          },
+          {
+            "text": "ANK1",
+            "conf": 0.996
+          },
+          {
+            "text": "10",
+            "conf": 0.999
+          },
+          {
+            "text": "1.0%",
+            "conf": 0.999
+          },
+          {
+            "text": "CDAN1",
+            "conf": 0.995
+          },
+          {
+            "text": "5.0%",
+            "conf": 0.999
+          },
+          {
+            "text": "EPAS1",
+            "conf": 0.996
+          },
+          {
+            "text": "1.0%",
+            "conf": 0.998
+          },
+          {
+            "text": "SPTB",
+            "conf": 0.99
+          },
+          {
+            "text": "1.0%",
+            "conf": 0.999
+          },
+          {
+            "text": "HK1",
+            "conf": 0.996
+          },
+          {
+            "text": "6.0%",
+            "conf": 0.999
+          },
+          {
+            "text": "1.0%",
+            "conf": 1.0
+          },
+          {
+            "text": "-10",
+            "conf": 0.994
+          },
+          {
+            "text": "250",
+            "conf": 1.0
+          },
+          {
+            "text": "2250",
+            "conf": 1.0
+          },
+          {
+            "text": "4250",
+            "conf": 0.999
+          },
+          {
+            "text": "6250",
+            "conf": 1.0
+          },
+          {
+            "text": "8250",
+            "conf": 1.0
+          },
+          {
+            "text": "Coding sequence lenght (nt)",
+            "conf": 0.975
+          }
+        ],
+        "error": null
+      }
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "Genes 2021, 12, 958 7 of 15\n2.5. Statistical Analysis\nQuantitative data were compared using Mann–Whitney tests. Multiple comparisons\nwere performed using Kruskal–Wallis tests, with post-hoc correction using Dunn’s multiple\ncomparison tests. Qualitative data were compared using chi-squared tests. A t",
+      "page": 7,
+      "image_index": 2,
+      "standard_ref": [],
+      "source_hash": "sha256:0487b98a729ee834"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.97
+  },
+  {
+    "asset_id": "MM-6B3AED41-P008",
+    "modality": "mixed",
+    "asset_type": "pdf_page_image",
+    "source": {
+      "doc_id": "MM-6B3AED41",
+      "title": "REAL_genes-12-00958_hereditary-RBC-disorders-diagnostic-workflow",
+      "version": "n/a",
+      "section": "图文（PDF 页面图像）",
+      "locator": "第8页 图1张（Im6.jpg）",
+      "effective_date": null
+    },
+    "content": {
+      "text": "Genes 2021, 12, 958 8 of 15\nbiallelic SPTA1 variants (Table 2). Here, we named this combination as “dual inheritance”.\nThe family segregation of the variants identiﬁed in some of the patients with multi-locus\ninheritance is summarized in Figure S2.\nTo investigate the multi-locus contributions to the hematological phenotype in these\ndual inheritance patients (only those patients with dual inheritance of DHS and HS (n = 16)\nwith code P1, P3-P9, P11-P15, P18_P20, indicated in bold in Table 2), some RBC indices were\ncompared with those with DHS1 (n = 37, patients with clinical and molecular diagnosis\ndescribed in [16]) and HS (n = 21, patients with clinical and molecular diagnosis included\nin the 155 ones here described): hemoglobin (Hb), mean corpuscular volume [MCV], mean\ncorpuscular hemoglobin [MCH], and ferritin:age ratio (Figure 2A and Table 3). Overall,\nthere were no differences in these RBC indices between dual inheritance and HS, while\nsigniﬁcant differences were seen for dual inheritance versus DHS1 (Figure 2A and Table 3).\nIndeed, dual inheritance patients showed lower Hb, MCV , and MCH compared to DHS1\npatients. As expected, MCV and MCH were higher in DHS1 patients than HS patients\n(Figure 2A and Table 3). Interestingly, DHS1 patients showed signiﬁcantly higher fer-\nritin:age ratio compared to both dual inheritance and HS patients (Figure 2A and Table 3).\nGenes 2021, 12, x FOR PEER REVIEW 13 of 17 \n \n \n3.3. Hydration and Deformability Status of Dual Inheritance Patients \nTo investigate the multi-locus contributi ons to the hydration and deformability of \nRBCs of some representative dual inheritance patients (n = 11), the ektacytometry curves \nwere analyzed in comparison with DHS1 (n = 18, patients with clinical and molecular di-\nagnosis described in [16]) and HS ( n = 116, on the basis of the recently published study \n[17]). Some of these Osmoscan profiles for the dual inheritance patients are reported in \nFigure S3. Three Osmoscan parameters were evaluated across the three subgroups of pa-\ntients: (i) the minimum osmolality of ‘O min’, as the osmolality at which the deformability \nreaches a minimum, which represents 50% of RBC hemolysis in conventional osmotic fra-\ngility assays, and reflects the mean cell surface:volume ratio; (ii) the maximum elongation \nindex as ‘EI max’, which corresponds to the maximal deformability or elongation obtained \nnear the isotonic osmolality, and is an expression of the membrane surface; and (iii) the \nhypertonic osmolality as ‘O hyper’, which represents the osmolality in the hypertonic re-\ngion that corresponds to 50% of the EI max, and which reflects the mean cell hydration \nstatus. Overall, there were no significant differences in ‘Omin’ and ‘EI max’ between dual \ninheritance and DHS1 (Figure 2B). Indeed, these analyses demonstrated lower O min and \nO hyper for dual inheritance compared to HS , while EI max was significantly higher in \ndual inheritance compared to HS (Figure 2B). The parameter ‘O hyper’ was decreased in \ndual inheritance compared to both DHS1 and HS demonstrating a substantial dehydra-\ntion status of RBCs (Figure 2B). \n \nFigure 2. Hematological features and Osmoscan indices of digenic/oligogenic patients . (A) Hemoglobin (Hb) ( n = 16), \nmean corpuscular volume (MCV) (n = 16), mean corpuscular hemoglobin (MCH) (n = 16), and ferritin/age levels in patients \nwith dual inheritance (n = 16, patients indicated in bold in Table 2), de hydrated hereditary stomatocytosis type 1 (DHS1; \nn = 37), and hereditary spherocytosis (HS; n = 21). Data are medians and whiskers for 10-90 percentiles. (B). O min, EI max, \nand O hyper values from Osmoscan profiles of patients with dual inheritance (n = 11), DHS1 (n = 18), and HS (n = 16). Data \nare medians and interquartile range. °, p <0.05 (dual inheritance vs. DHS1, Student’s t test). *, p < 0.05; ***, p < 0.0001 (dual \ninheritance vs. DHS1). +++, p < 0.0001 (HS vs. DHS1). §§, p < 0.001 (dual inheritance vs. HS). §§§, p < 0.0001 (dual inheritance \nvs. HS) (Kruskal–Wallis tests, with post-hoc correction for internal comparisons by Dunn’s multiple comparison tests). \n4. Discussion \nMulti-locus inheritance defines a genetic disease that arises from mutations to more \nthan one gene. Such multi-locus cases can be caused by (i) biallelic or triallelic mutations \nin two distinct genes, in cis or trans; (ii) co-inheritance of pathogenic variants responsible \nfor two or more distinct disease entities, which can lead to a mixed phenotype; or (iii) \npseudo-multi-locus inheritance due to mono genic Mendelian conditions, with a broad \nspectrum of phenotypes due to co-inheritance of genetic modifiers [18]. It is now clear that \nFigure 2. Hematological features and Osmoscan indices of digenic/oligogenic patients.\n(A) Hemoglobin (Hb) ( n = 16), mean corpuscular volume (MCV) ( n = 16), mean corpuscular\nhemoglobin (MCH) ( n = 16), and ferritin/age levels in patients with dual inheritance ( n = 16,\npatients indicated in bold in Table 2), dehydrated hereditary stomatocytosis type 1 (DHS1;n = 37),\nand hereditary spherocytosis (HS; n = 21). Data are medians and whiskers for 10-90 percentiles.\n(B). O min, EI max, and O hyper values from Osmoscan proﬁles of patients with dual inheritance\n(n = 11), DHS1 ( n = 18), and HS ( n = 16). Data are medians and interquartile range. ◦, p <0.05\n(dual inheritance vs. DHS1, Student’s t test). *, p < 0.05; ***, p < 0.0001 (dual inheritance vs. DHS1).\n+++, p < 0.0001 (HS vs. DHS1). §§, p < 0.001 (dual inheritance vs. HS). §§§, p < 0.0001 (dual inher-\nitance vs. HS) (Kruskal–Wallis tests, with post-hoc correction for internal comparisons by Dunn’s\nmultiple comparison tests).\nA\n20\n150\n60\n500-\n*\n***\n+++\n50\n125\n***\n+++\n400-\n15-\n40\nlage\n(7p/6)\n100\n(6d)\n300\nFerritin/a\n10-\nMCV\nMCH\n30\nHb\n75\n200\n20\nF\n+++\n5-\n50\n10\n100\n25\n0\n0\nDual\nDHS1\nHS\nDual\nDHS1\nHS\nDual\nDHS1\nHS\nDual\nDHS1\nHS\ninheritance\ninheritance\ninheritance\ninheritance\nB\n250\n0.70-\n550\nSS\n0.65\n+++\nSSS\n500\n200-\n+++\n0.60\nhyper\n450\nmin\n150-\n0.55\no\n400-\n0.50\n100-\n0.45-\n350\n50\n0.40\n300\nDual\nDHS1\nHS\nDual\nDHS1\nHS\nDual\nDHS1\nHS\ninheritance\ninheritance\ninheritance",
+      "native_text": "Genes 2021, 12, 958 8 of 15\nbiallelic SPTA1 variants (Table 2). Here, we named this combination as “dual inheritance”.\nThe family segregation of the variants identiﬁed in some of the patients with multi-locus\ninheritance is summarized in Figure S2.\nTo investigate the multi-locus contributions to the hematological phenotype in these\ndual inheritance patients (only those patients with dual inheritance of DHS and HS (n = 16)\nwith code P1, P3-P9, P11-P15, P18_P20, indicated in bold in Table 2), some RBC indices were\ncompared with those with DHS1 (n = 37, patients with clinical and molecular diagnosis\ndescribed in [16]) and HS (n = 21, patients with clinical and molecular diagnosis included\nin the 155 ones here described): hemoglobin (Hb), mean corpuscular volume [MCV], mean\ncorpuscular hemoglobin [MCH], and ferritin:age ratio (Figure 2A and Table 3). Overall,\nthere were no differences in these RBC indices between dual inheritance and HS, while\nsigniﬁcant differences were seen for dual inheritance versus DHS1 (Figure 2A and Table 3).\nIndeed, dual inheritance patients showed lower Hb, MCV , and MCH compared to DHS1\npatients. As expected, MCV and MCH were higher in DHS1 patients than HS patients\n(Figure 2A and Table 3). Interestingly, DHS1 patients showed signiﬁcantly higher fer-\nritin:age ratio compared to both dual inheritance and HS patients (Figure 2A and Table 3).\nGenes 2021, 12, x FOR PEER REVIEW 13 of 17 \n \n \n3.3. Hydration and Deformability Status of Dual Inheritance Patients \nTo investigate the multi-locus contributi ons to the hydration and deformability of \nRBCs of some representative dual inheritance patients (n = 11), the ektacytometry curves \nwere analyzed in comparison with DHS1 (n = 18, patients with clinical and molecular di-\nagnosis described in [16]) and HS ( n = 116, on the basis of the recently published study \n[17]). Some of these Osmoscan profiles for the dual inheritance patients are reported in \nFigure S3. Three Osmoscan parameters were evaluated across the three subgroups of pa-\ntients: (i) the minimum osmolality of ‘O min’, as the osmolality at which the deformability \nreaches a minimum, which represents 50% of RBC hemolysis in conventional osmotic fra-\ngility assays, and reflects the mean cell surface:volume ratio; (ii) the maximum elongation \nindex as ‘EI max’, which corresponds to the maximal deformability or elongation obtained \nnear the isotonic osmolality, and is an expression of the membrane surface; and (iii) the \nhypertonic osmolality as ‘O hyper’, which represents the osmolality in the hypertonic re-\ngion that corresponds to 50% of the EI max, and which reflects the mean cell hydration \nstatus. Overall, there were no significant differences in ‘Omin’ and ‘EI max’ between dual \ninheritance and DHS1 (Figure 2B). Indeed, these analyses demonstrated lower O min and \nO hyper for dual inheritance compared to HS , while EI max was significantly higher in \ndual inheritance compared to HS (Figure 2B). The parameter ‘O hyper’ was decreased in \ndual inheritance compared to both DHS1 and HS demonstrating a substantial dehydra-\ntion status of RBCs (Figure 2B). \n \nFigure 2. Hematological features and Osmoscan indices of digenic/oligogenic patients . (A) Hemoglobin (Hb) ( n = 16), \nmean corpuscular volume (MCV) (n = 16), mean corpuscular hemoglobin (MCH) (n = 16), and ferritin/age levels in patients \nwith dual inheritance (n = 16, patients indicated in bold in Table 2), de hydrated hereditary stomatocytosis type 1 (DHS1; \nn = 37), and hereditary spherocytosis (HS; n = 21). Data are medians and whiskers for 10-90 percentiles. (B). O min, EI max, \nand O hyper values from Osmoscan profiles of patients with dual inheritance (n = 11), DHS1 (n = 18), and HS (n = 16). Data \nare medians and interquartile range. °, p <0.05 (dual inheritance vs. DHS1, Student’s t test). *, p < 0.05; ***, p < 0.0001 (dual \ninheritance vs. DHS1). +++, p < 0.0001 (HS vs. DHS1). §§, p < 0.001 (dual inheritance vs. HS). §§§, p < 0.0001 (dual inheritance \nvs. HS) (Kruskal–Wallis tests, with post-hoc correction for internal comparisons by Dunn’s multiple comparison tests). \n4. Discussion \nMulti-locus inheritance defines a genetic disease that arises from mutations to more \nthan one gene. Such multi-locus cases can be caused by (i) biallelic or triallelic mutations \nin two distinct genes, in cis or trans; (ii) co-inheritance of pathogenic variants responsible \nfor two or more distinct disease entities, which can lead to a mixed phenotype; or (iii) \npseudo-multi-locus inheritance due to mono genic Mendelian conditions, with a broad \nspectrum of phenotypes due to co-inheritance of genetic modifiers [18]. It is now clear that \nFigure 2. Hematological features and Osmoscan indices of digenic/oligogenic patients.\n(A) Hemoglobin (Hb) ( n = 16), mean corpuscular volume (MCV) ( n = 16), mean corpuscular\nhemoglobin (MCH) ( n = 16), and ferritin/age levels in patients with dual inheritance ( n = 16,\npatients indicated in bold in Table 2), dehydrated hereditary stomatocytosis type 1 (DHS1;n = 37),\nand hereditary spherocytosis (HS; n = 21). Data are medians and whiskers for 10-90 percentiles.\n(B). O min, EI max, and O hyper values from Osmoscan proﬁles of patients with dual inheritance\n(n = 11), DHS1 ( n = 18), and HS ( n = 16). Data are medians and interquartile range. ◦, p <0.05\n(dual inheritance vs. DHS1, Student’s t test). *, p < 0.05; ***, p < 0.0001 (dual inheritance vs. DHS1).\n+++, p < 0.0001 (HS vs. DHS1). §§, p < 0.001 (dual inheritance vs. HS). §§§, p < 0.0001 (dual inher-\nitance vs. HS) (Kruskal–Wallis tests, with post-hoc correction for internal comparisons by Dunn’s\nmultiple comparison tests).",
+      "ocr_text": "A\n20\n150\n60\n500-\n*\n***\n+++\n50\n125\n***\n+++\n400-\n15-\n40\nlage\n(7p/6)\n100\n(6d)\n300\nFerritin/a\n10-\nMCV\nMCH\n30\nHb\n75\n200\n20\nF\n+++\n5-\n50\n10\n100\n25\n0\n0\nDual\nDHS1\nHS\nDual\nDHS1\nHS\nDual\nDHS1\nHS\nDual\nDHS1\nHS\ninheritance\ninheritance\ninheritance\ninheritance\nB\n250\n0.70-\n550\nSS\n0.65\n+++\nSSS\n500\n200-\n+++\n0.60\nhyper\n450\nmin\n150-\n0.55\no\n400-\n0.50\n100-\n0.45-\n350\n50\n0.40\n300\nDual\nDHS1\nHS\nDual\nDHS1\nHS\nDual\nDHS1\nHS\ninheritance\ninheritance\ninheritance",
+      "ocr": {
+        "engine": "rapidocr-onnxruntime",
+        "mean_conf": 0.967,
+        "n_boxes": 92,
+        "lines": [
+          {
+            "text": "A",
+            "conf": 0.996
+          },
+          {
+            "text": "20",
+            "conf": 0.999
+          },
+          {
+            "text": "150",
+            "conf": 0.999
+          },
+          {
+            "text": "60",
+            "conf": 0.999
+          },
+          {
+            "text": "500-",
+            "conf": 0.881
+          },
+          {
+            "text": "*",
+            "conf": 0.99
+          },
+          {
+            "text": "***",
+            "conf": 0.993
+          },
+          {
+            "text": "+++",
+            "conf": 0.992
+          },
+          {
+            "text": "50",
+            "conf": 0.999
+          },
+          {
+            "text": "125",
+            "conf": 0.999
+          },
+          {
+            "text": "***",
+            "conf": 0.996
+          },
+          {
+            "text": "+++",
+            "conf": 0.99
+          },
+          {
+            "text": "400-",
+            "conf": 0.921
+          },
+          {
+            "text": "15-",
+            "conf": 0.88
+          },
+          {
+            "text": "40",
+            "conf": 0.999
+          },
+          {
+            "text": "lage",
+            "conf": 0.87
+          },
+          {
+            "text": "(7p/6)",
+            "conf": 0.847
+          },
+          {
+            "text": "100",
+            "conf": 0.999
+          },
+          {
+            "text": "(6d)",
+            "conf": 0.887
+          },
+          {
+            "text": "300",
+            "conf": 0.999
+          },
+          {
+            "text": "Ferritin/a",
+            "conf": 0.916
+          },
+          {
+            "text": "10-",
+            "conf": 0.94
+          },
+          {
+            "text": "MCV",
+            "conf": 0.991
+          },
+          {
+            "text": "MCH",
+            "conf": 0.995
+          },
+          {
+            "text": "30",
+            "conf": 0.999
+          },
+          {
+            "text": "Hb",
+            "conf": 0.999
+          },
+          {
+            "text": "75",
+            "conf": 0.999
+          },
+          {
+            "text": "200",
+            "conf": 0.999
+          },
+          {
+            "text": "20",
+            "conf": 0.999
+          },
+          {
+            "text": "F",
+            "conf": 0.896
+          },
+          {
+            "text": "+++",
+            "conf": 0.994
+          },
+          {
+            "text": "5-",
+            "conf": 0.871
+          },
+          {
+            "text": "50",
+            "conf": 0.999
+          },
+          {
+            "text": "10",
+            "conf": 0.994
+          },
+          {
+            "text": "100",
+            "conf": 0.999
+          },
+          {
+            "text": "25",
+            "conf": 1.0
+          },
+          {
+            "text": "0",
+            "conf": 0.974
+          },
+          {
+            "text": "0",
+            "conf": 0.803
+          },
+          {
+            "text": "Dual",
+            "conf": 0.988
+          },
+          {
+            "text": "DHS1",
+            "conf": 0.998
+          },
+          {
+            "text": "HS",
+            "conf": 0.997
+          },
+          {
+            "text": "Dual",
+            "conf": 0.993
+          },
+          {
+            "text": "DHS1",
+            "conf": 0.998
+          },
+          {
+            "text": "HS",
+            "conf": 0.999
+          },
+          {
+            "text": "Dual",
+            "conf": 0.992
+          },
+          {
+            "text": "DHS1",
+            "conf": 0.997
+          },
+          {
+            "text": "HS",
+            "conf": 0.996
+          },
+          {
+            "text": "Dual",
+            "conf": 0.991
+          },
+          {
+            "text": "DHS1",
+            "conf": 0.999
+          },
+          {
+            "text": "HS",
+            "conf": 0.997
+          },
+          {
+            "text": "inheritance",
+            "conf": 0.996
+          },
+          {
+            "text": "inheritance",
+            "conf": 0.995
+          },
+          {
+            "text": "inheritance",
+            "conf": 0.996
+          },
+          {
+            "text": "inheritance",
+            "conf": 0.996
+          },
+          {
+            "text": "B",
+            "conf": 1.0
+          },
+          {
+            "text": "250",
+            "conf": 0.999
+          },
+          {
+            "text": "0.70-",
+            "conf": 0.941
+          },
+          {
+            "text": "550",
+            "conf": 1.0
+          },
+          {
+            "text": "SS",
+            "conf": 0.588
+          },
+          {
+            "text": "0.65",
+            "conf": 0.998
+          },
+          {
+            "text": "+++",
+            "conf": 0.993
+          },
+          {
+            "text": "SSS",
+            "conf": 0.615
+          },
+          {
+            "text": "500",
+            "conf": 0.999
+          },
+          {
+            "text": "200-",
+            "conf": 0.915
+          },
+          {
+            "text": "+++",
+            "conf": 0.985
+          },
+          {
+            "text": "0.60",
+            "conf": 0.999
+          },
+          {
+            "text": "hyper",
+            "conf": 0.997
+          },
+          {
+            "text": "450",
+            "conf": 0.999
+          },
+          {
+            "text": "min",
+            "conf": 0.998
+          },
+          {
+            "text": "150-",
+            "conf": 0.972
+          },
+          {
+            "text": "0.55",
+            "conf": 0.998
+          },
+          {
+            "text": "o",
+            "conf": 0.746
+          },
+          {
+            "text": "400-",
+            "conf": 0.887
+          },
+          {
+            "text": "0.50",
+            "conf": 0.998
+          },
+          {
+            "text": "100-",
+            "conf": 0.957
+          },
+          {
+            "text": "0.45-",
+            "conf": 0.949
+          },
+          {
+            "text": "350",
+            "conf": 0.999
+          },
+          {
+            "text": "50",
+            "conf": 0.999
+          },
+          {
+            "text": "0.40",
+            "conf": 0.997
+          },
+          {
+            "text": "300",
+            "conf": 0.999
+          },
+          {
+            "text": "Dual",
+            "conf": 0.99
+          },
+          {
+            "text": "DHS1",
+            "conf": 0.999
+          },
+          {
+            "text": "HS",
+            "conf": 0.998
+          },
+          {
+            "text": "Dual",
+            "conf": 0.993
+          },
+          {
+            "text": "DHS1",
+            "conf": 0.997
+          },
+          {
+            "text": "HS",
+            "conf": 0.993
+          },
+          {
+            "text": "Dual",
+            "conf": 0.992
+          },
+          {
+            "text": "DHS1",
+            "conf": 0.998
+          },
+          {
+            "text": "HS",
+            "conf": 0.996
+          },
+          {
+            "text": "inheritance",
+            "conf": 0.997
+          },
+          {
+            "text": "inheritance",
+            "conf": 0.996
+          },
+          {
+            "text": "inheritance",
+            "conf": 0.98
+          }
+        ],
+        "error": null
+      }
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "Genes 2021, 12, 958 8 of 15\nbiallelic SPTA1 variants (Table 2). Here, we named this combination as “dual inheritance”.\nThe family segregation of the variants identiﬁed in some of the patients with multi-locus\ninheritance is summarized in Figure S2.\nTo investigate the multi-locus contributions to the",
+      "page": 8,
+      "image_index": 3,
+      "standard_ref": [],
+      "source_hash": "sha256:8f6ceb1436775770"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.96
+  }
+]

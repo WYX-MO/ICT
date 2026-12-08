@@ -1,0 +1,1274 @@
+[
+  {
+    "asset_id": "MM-E6868AAA-P001",
+    "modality": "mixed",
+    "asset_type": "pdf_page_image",
+    "source": {
+      "doc_id": "MM-E6868AAA",
+      "title": "REAL_jpm-14-00130_risk-stratified-prostate-cancer-pathways",
+      "version": "n/a",
+      "section": "图文（PDF 页面图像）",
+      "locator": "第1页 图1张（R5.png）",
+      "effective_date": null
+    },
+    "content": {
+      "text": "Citation: Morote, J.; Borque-Fernando,\nÁ.; Esteban, L.M.; Celma, A.;\nCampistol, M.; Miró, B.; Méndez, O.;\nTrilla, E. Investigating Efficient\nRisk-Stratified Pathways for the Early\nDetection of Clinically Significant\nProstate Cancer. J. Pers. Med. 2024, 14,\n130. https://doi.org/10.3390/\njpm14020130\nReceived: 3 January 2024\nRevised: 16 January 2024\nAccepted: 18 January 2024\nPublished: 23 January 2024\nCopyright: © 2024 by the authors.\nLicensee MDPI, Basel, Switzerland.\nThis article is an open access article\ndistributed under the terms and\nconditions of the Creative Commons\nAttribution (CC BY) license (https://\ncreativecommons.org/licenses/by/\n4.0/).\nJournal of\nPersonalized \nMedicine\nArticle\nInvestigating Efficient Risk-Stratified Pathways for the Early\nDetection of Clinically Significant Prostate Cancer\nJuan Morote 1,2,3, *,†, Ángel Borque-Fernando 4,†\n , Luis M. Esteban 5\n , Ana Celma 1,3 , Miriam Campistol 1,2 ,\nBerta Miró 6, Olga Méndez 3 and Enrique Trilla 1,2,3\n1 Department of Urology, Vall d’Hebron Hospital, 08035 Barcelona, Spain; ana.celma@vallhebron.cat (A.C.);\nmiriam.campistol@vallhebron.cat (M.C.); enrique.trilla@vallhebron.cat (E.T.)\n2 Department of Surgery, Universitat Autònoma de Barcelona, 08193 Bellaterra, Spain\n3 Research Group in Urology, Vall d’Hebron Research Institute, 08035 Barcelona, Spain; olga.menzez@vhir.org\n4 Department of Urology, Hospital Miguel Servet, IIS-Aragon, 50009 Zaragoza, Spain; aborque@comz.org\n5 Department of Applied Mathematics, Escuela Universitaria Politécnica La Almunia, Universidad de\nZaragoza, 50100 Zaragoza, Spain; lmeste@unizar.es\n6 Statistic Unit, Vall d’Hebron Research Institute, 08035 Barcelona, Spain; berta.miro@vhir.org\n* Correspondence: juan.morote@uab.cat\n† These authors contributed equally to this work.\nAbstract: Risk-stratified pathways (RSPs) are recommended by the European Association of Uro-logy\n(EAU) to improve the early detection of clinically significant prostate cancer (csPCa). RSPs can reduce\nmagnetic resonance imaging (MRI) demand, prostate biopsies, and the over-detection of insignificant\nPCa (iPCa). Our goal is to analyze the efficacy and cost-effectiveness of several RSPs by using\nsequential stratifications from the serum prostate-specific antigen level and digital rectal examination,\nthe Barcelona risk calculators (BCN-RCs), MRI, and Proclarix™. In a cohort of 567 men with a serum\nPSA level above 3.0 ng/mL who underwent multiparametric MRI (mpMRI) and targeted and/or\nsystematic biopsies, the risk of csPCa was retrospectively assessed using Proclarix™ and BCN-RCs\n1 and 2. Six RSPs were compared with those recommended by the EAU that, stratifying men from\nMRI, avoided 16.7% of prostate biopsies with a prostate imaging–reporting and data system score of\n<3, with 2.6% of csPCa cases remaining undetected. The most effective RSP avoided mpMRI exams\nin men with a serum PSA level of >10 ng/mL and suspicious DRE, following stratifications from\nBCN-RC 1, mpMRI, and Proclarix™. The demand for mpMRI decreased by 19.9%, prostate biopsies\nby 19.8%, and over-detection of iPCa by 22.7%, while 2.6% of csPCa remained undetected as in the\nrecommended RSP . Cost-effectiveness remained when the Proclarix™ price was assumed to be below\nEUR 200.\nKeywords: screening; prostate cancer; Barcelona risk calculator; Proclarix; risk-stratified pathway\n1. Introduction\nThirty years after the U.S. Food and Drug Administration (FDA) approved serum\nprostate-specific antigen (PSA) testing for the early detection of prostate cancer (PCa) [1,2],\nthe European Union (EU) recommended screening for PCa. The EU currently encourages\nmember states to assess the feasibility and effectiveness of a risk-organized PCa screening\nby utilizing PSA testing and magnetic resonance imaging (MRI) scanning as a follow-up\nmeasure [3–6]. The currently recommended screening focuses on the early detection of\nclinically significant PCa (csPCa), aiming to avoid an excessive number of unnecessary\nprostate biopsies and the over-detection of insignificant PCa (iPCa), which were highly\ncriticized in the past [7]. The last European Council meeting on cancer screening, in March\n2022, emphasized the importance of a stepwise approach involving pilot programs and\nfurther research to assess the feasibility and effectiveness of risk-organized PCa screening\nprograms [8]. These pilot programs will invite men at risk of PCa and will apply individual\nJ. Pers. Med. 2024, 14, 130. https://doi.org/10.3390/jpm14020130 https://www.mdpi.com/journal/jpm\n中\ncC\nBY",
+      "native_text": "Citation: Morote, J.; Borque-Fernando,\nÁ.; Esteban, L.M.; Celma, A.;\nCampistol, M.; Miró, B.; Méndez, O.;\nTrilla, E. Investigating Efficient\nRisk-Stratified Pathways for the Early\nDetection of Clinically Significant\nProstate Cancer. J. Pers. Med. 2024, 14,\n130. https://doi.org/10.3390/\njpm14020130\nReceived: 3 January 2024\nRevised: 16 January 2024\nAccepted: 18 January 2024\nPublished: 23 January 2024\nCopyright: © 2024 by the authors.\nLicensee MDPI, Basel, Switzerland.\nThis article is an open access article\ndistributed under the terms and\nconditions of the Creative Commons\nAttribution (CC BY) license (https://\ncreativecommons.org/licenses/by/\n4.0/).\nJournal of\nPersonalized \nMedicine\nArticle\nInvestigating Efficient Risk-Stratified Pathways for the Early\nDetection of Clinically Significant Prostate Cancer\nJuan Morote 1,2,3, *,†, Ángel Borque-Fernando 4,†\n , Luis M. Esteban 5\n , Ana Celma 1,3 , Miriam Campistol 1,2 ,\nBerta Miró 6, Olga Méndez 3 and Enrique Trilla 1,2,3\n1 Department of Urology, Vall d’Hebron Hospital, 08035 Barcelona, Spain; ana.celma@vallhebron.cat (A.C.);\nmiriam.campistol@vallhebron.cat (M.C.); enrique.trilla@vallhebron.cat (E.T.)\n2 Department of Surgery, Universitat Autònoma de Barcelona, 08193 Bellaterra, Spain\n3 Research Group in Urology, Vall d’Hebron Research Institute, 08035 Barcelona, Spain; olga.menzez@vhir.org\n4 Department of Urology, Hospital Miguel Servet, IIS-Aragon, 50009 Zaragoza, Spain; aborque@comz.org\n5 Department of Applied Mathematics, Escuela Universitaria Politécnica La Almunia, Universidad de\nZaragoza, 50100 Zaragoza, Spain; lmeste@unizar.es\n6 Statistic Unit, Vall d’Hebron Research Institute, 08035 Barcelona, Spain; berta.miro@vhir.org\n* Correspondence: juan.morote@uab.cat\n† These authors contributed equally to this work.\nAbstract: Risk-stratified pathways (RSPs) are recommended by the European Association of Uro-logy\n(EAU) to improve the early detection of clinically significant prostate cancer (csPCa). RSPs can reduce\nmagnetic resonance imaging (MRI) demand, prostate biopsies, and the over-detection of insignificant\nPCa (iPCa). Our goal is to analyze the efficacy and cost-effectiveness of several RSPs by using\nsequential stratifications from the serum prostate-specific antigen level and digital rectal examination,\nthe Barcelona risk calculators (BCN-RCs), MRI, and Proclarix™. In a cohort of 567 men with a serum\nPSA level above 3.0 ng/mL who underwent multiparametric MRI (mpMRI) and targeted and/or\nsystematic biopsies, the risk of csPCa was retrospectively assessed using Proclarix™ and BCN-RCs\n1 and 2. Six RSPs were compared with those recommended by the EAU that, stratifying men from\nMRI, avoided 16.7% of prostate biopsies with a prostate imaging–reporting and data system score of\n<3, with 2.6% of csPCa cases remaining undetected. The most effective RSP avoided mpMRI exams\nin men with a serum PSA level of >10 ng/mL and suspicious DRE, following stratifications from\nBCN-RC 1, mpMRI, and Proclarix™. The demand for mpMRI decreased by 19.9%, prostate biopsies\nby 19.8%, and over-detection of iPCa by 22.7%, while 2.6% of csPCa remained undetected as in the\nrecommended RSP . Cost-effectiveness remained when the Proclarix™ price was assumed to be below\nEUR 200.\nKeywords: screening; prostate cancer; Barcelona risk calculator; Proclarix; risk-stratified pathway\n1. Introduction\nThirty years after the U.S. Food and Drug Administration (FDA) approved serum\nprostate-specific antigen (PSA) testing for the early detection of prostate cancer (PCa) [1,2],\nthe European Union (EU) recommended screening for PCa. The EU currently encourages\nmember states to assess the feasibility and effectiveness of a risk-organized PCa screening\nby utilizing PSA testing and magnetic resonance imaging (MRI) scanning as a follow-up\nmeasure [3–6]. The currently recommended screening focuses on the early detection of\nclinically significant PCa (csPCa), aiming to avoid an excessive number of unnecessary\nprostate biopsies and the over-detection of insignificant PCa (iPCa), which were highly\ncriticized in the past [7]. The last European Council meeting on cancer screening, in March\n2022, emphasized the importance of a stepwise approach involving pilot programs and\nfurther research to assess the feasibility and effectiveness of risk-organized PCa screening\nprograms [8]. These pilot programs will invite men at risk of PCa and will apply individual\nJ. Pers. Med. 2024, 14, 130. https://doi.org/10.3390/jpm14020130 https://www.mdpi.com/journal/jpm",
+      "ocr_text": "中\ncC\nBY",
+      "ocr": {
+        "engine": "rapidocr-onnxruntime",
+        "mean_conf": 0.737,
+        "n_boxes": 3,
+        "lines": [
+          {
+            "text": "中",
+            "conf": 0.51
+          },
+          {
+            "text": "cC",
+            "conf": 0.702
+          },
+          {
+            "text": "BY",
+            "conf": 0.999
+          }
+        ],
+        "error": null
+      }
+    },
+    "entities": [
+      {
+        "mention": "MRI",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      }
+    ],
+    "relations": [
+      {
+        "head": "REAL_jpm-14-00130_risk-stratified-prostate-cancer-pathways",
+        "pred": "需检查",
+        "tail": "检查项目集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "Citation: Morote, J.; Borque-Fernando,\nÁ.; Esteban, L.M.; Celma, A.;\nCampistol, M.; Miró, B.; Méndez, O.;\nTrilla, E. Investigating Efficient\nRisk-Stratified Pathways for the Early\nDetection of Clinically Significant\nProstate Cancer. J. Pers. Med. 2024, 14,\n130. https://doi.org/10.3390/\njpm14020130\nR",
+      "page": 1,
+      "image_index": 1,
+      "standard_ref": [],
+      "source_hash": "sha256:316818661762aa46"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.84
+  },
+  {
+    "asset_id": "MM-E6868AAA-P006",
+    "modality": "mixed",
+    "asset_type": "pdf_page_image",
+    "source": {
+      "doc_id": "MM-E6868AAA",
+      "title": "REAL_jpm-14-00130_risk-stratified-prostate-cancer-pathways",
+      "version": "n/a",
+      "section": "图文（PDF 页面图像）",
+      "locator": "第6页 图1张（Im0.jpg）",
+      "effective_date": null
+    },
+    "content": {
+      "text": "J. Pers. Med. 2024, 14, 130 6 of 15\nTable 1. Cont.\nCharacteristic Measurement\ncsPCa detection, n (%) 230 (40.6)\niPCa detection, n (%) 66 (11.6)\nIQR—interquartile range; n—number; PCa—prostate cancer; csPCa—clinically significant PCa; iPCa—\ninsignificant PCa.\n3.2. Discrimination Ability for csPCa of T ools Used for Stratifications of Men Suspected of Having PCa\nOf 48 men with a serum PSA level higher than 10 ng/mL (8.5%) and suspicious DRE,\ncsPCa was detected in 43 (89.6%), while of 519 men with a serum PSA level of 10 ng/mL\nor lower and normal DRE, csPCa was detected in 66 (12.7%), p < 0.001. ROC curves of\nthe discrimination ability for csPCa of BCN-RC1, BCN-RC 2, Proclarix ™, and PI-RADS\nare presented in Figure 1. The AUCs were 0.809 (95% CI 0.772–0.845) for BCN-RC 1, 0.888\n(0.861–0.915) for BCN-RC 2, 0.755 (0.716–0.794) for Proclarix™, and 0.840 (0.807–0.873) for\nPI-RADS score, p < 0.001.\nJ. Pers. Med. 2024, 14, x FOR PEER REVIEW 6 of 15 \nPI-RADS, n (%) \n1–2 1\n00 (17.6)\n3 16\n9 (29.8) \n4 1\n90 (33.5)\n5 1\n08 (19.0)\nOverall PCa detec\ntion, n (%) 296 (52.2) \ncsPCa detection, n (%) 230 (40.6) \niPCa detection, n (%) 66 (11.6) \nIQR—interquartile range; n—number; PCa—prosta te cancer; csPCa—clinically significant PCa; \niPCa—insignificant PCa. \n3.2. Discrimination Ability for csPCa of Tools Used for Stratifications of Men Suspected of Having \nPCa \nOf 48 men with a serum PSA level higher than 10 ng/mL (8.5%) and suspicious DRE, \ncsPCa was detected in 43 (89.6%), while of 519 men with a serum PSA level of 10 ng/mL \nor lower and normal DRE, csPCa was detected in 66 (12.7%), p < 0.001. ROC curves of the \ndiscrimination ability for csPCa of BCN-RC1, BCN-RC 2, Proclarix TM, and PI-RADS are \npresented in Figure 1. The AUCs were 0.809 (95% CI 0.772–0.845) for BCN-RC 1, 0.888 \n(0.861–0.915) for BCN-RC 2, 0.755 (0.716–0.794) for ProclarixTM, and 0.840 (0.807–0.873) for \nPI-RADS score, p < 0.001. \nFigure 1. Receiving operating characteristic curves illu strating the discriminative ability for csPCa \nof the PI-RADS score, BCN-RC 1, BCN-RC 2, and ProclarixTM. \n3.3. Behavior and Clinical Effectiveness of Proposed RSPs \nCompared to the control pathway in which all men suspected of having PCa under-\nwent mpMRI and targeted and/or systematic biopsies, the first RSP, based on the PI-RADS \nstratification, showed six cases with misdiagnoses of csPCa (2.6%) among 100 men (17.6%) \nwith a PI-RADS score of less than 3 who would undergo follow-up. The 467 individuals \n(82.4%) with a PI-RADS score of 3 or higher  would undergo targeted and systematic bi-\nopsies. This RSP would reduce prostate biopsies in 100 cases (17.6%) and iPCa over-de-\ntection in 9 (13.6%), Figure 2. \nFigure 1. Receiving operating characteristic curves illustrating the discriminative ability for csPCa of\nthe PI-RADS score, BCN-RC 1, BCN-RC 2, and Proclarix™.\n3.3. Behavior and Clinical Effectiveness of Proposed RSPs\nCompared to the control pathway in which all men suspected of having PCa under-\nwent mpMRI and targeted and/or systematic biopsies, the first RSP , based on the PI-RADS\nstratification, showed six cases with misdiagnoses of csPCa (2.6%) among 100 men (17.6%)\nwith a PI-RADS score of less than 3 who would undergo follow-up. The 467 individuals\n(82.4%) with a PI-RADS score of 3 or higher would undergo targeted and systematic biop-\nsies. This RSP would reduce prostate biopsies in 100 cases (17.6%) and iPCa over-detection\nin 9 (13.6%), Figure 2.\nThe second RSP , based on PSA-DRE and PI-RADS stratifications, reduced MRI scans\nin 48 cases (8.5%), prostate biopsies in 96 (16.9%) when the PI-RADS score was less than 3,\nand iPCa over-detection in 9 (13.6%). Misdiagnosis of csPCa remained in six men (2.6%), as\nshown in Figure 3.\nThe third RSP , based on PSA-DRE and Proclarix™ stratifications, reduced MRI scans in\n144 cases (25.4%), prostate biopsies in 96 cases (16.9%), and iPCa over-detection in 11 cases\n(18.2%), and csPCa remained undetected in 6 cases (2.6%), as shown in Figure 4.\n1.0\n0.8\nSensitivity\n0.6\n0.4\nAUC(95%CI)\nBCN-RC1:0.809(0.772-0.845)\n0.2\nBCN-RC2:0.888(0.861-0.915)\nProclarix:0.755(0.716-0.794)\nPI-RADS:0.840(0.807-0.873)\n0.0\n0.0\n0.2\n0.4\n0.6\n0.8\n1.0\n1 -Specificity",
+      "native_text": "J. Pers. Med. 2024, 14, 130 6 of 15\nTable 1. Cont.\nCharacteristic Measurement\ncsPCa detection, n (%) 230 (40.6)\niPCa detection, n (%) 66 (11.6)\nIQR—interquartile range; n—number; PCa—prostate cancer; csPCa—clinically significant PCa; iPCa—\ninsignificant PCa.\n3.2. Discrimination Ability for csPCa of T ools Used for Stratifications of Men Suspected of Having PCa\nOf 48 men with a serum PSA level higher than 10 ng/mL (8.5%) and suspicious DRE,\ncsPCa was detected in 43 (89.6%), while of 519 men with a serum PSA level of 10 ng/mL\nor lower and normal DRE, csPCa was detected in 66 (12.7%), p < 0.001. ROC curves of\nthe discrimination ability for csPCa of BCN-RC1, BCN-RC 2, Proclarix ™, and PI-RADS\nare presented in Figure 1. The AUCs were 0.809 (95% CI 0.772–0.845) for BCN-RC 1, 0.888\n(0.861–0.915) for BCN-RC 2, 0.755 (0.716–0.794) for Proclarix™, and 0.840 (0.807–0.873) for\nPI-RADS score, p < 0.001.\nJ. Pers. Med. 2024, 14, x FOR PEER REVIEW 6 of 15 \nPI-RADS, n (%) \n1–2 1\n00 (17.6)\n3 16\n9 (29.8) \n4 1\n90 (33.5)\n5 1\n08 (19.0)\nOverall PCa detec\ntion, n (%) 296 (52.2) \ncsPCa detection, n (%) 230 (40.6) \niPCa detection, n (%) 66 (11.6) \nIQR—interquartile range; n—number; PCa—prosta te cancer; csPCa—clinically significant PCa; \niPCa—insignificant PCa. \n3.2. Discrimination Ability for csPCa of Tools Used for Stratifications of Men Suspected of Having \nPCa \nOf 48 men with a serum PSA level higher than 10 ng/mL (8.5%) and suspicious DRE, \ncsPCa was detected in 43 (89.6%), while of 519 men with a serum PSA level of 10 ng/mL \nor lower and normal DRE, csPCa was detected in 66 (12.7%), p < 0.001. ROC curves of the \ndiscrimination ability for csPCa of BCN-RC1, BCN-RC 2, Proclarix TM, and PI-RADS are \npresented in Figure 1. The AUCs were 0.809 (95% CI 0.772–0.845) for BCN-RC 1, 0.888 \n(0.861–0.915) for BCN-RC 2, 0.755 (0.716–0.794) for ProclarixTM, and 0.840 (0.807–0.873) for \nPI-RADS score, p < 0.001. \nFigure 1. Receiving operating characteristic curves illu strating the discriminative ability for csPCa \nof the PI-RADS score, BCN-RC 1, BCN-RC 2, and ProclarixTM. \n3.3. Behavior and Clinical Effectiveness of Proposed RSPs \nCompared to the control pathway in which all men suspected of having PCa under-\nwent mpMRI and targeted and/or systematic biopsies, the first RSP, based on the PI-RADS \nstratification, showed six cases with misdiagnoses of csPCa (2.6%) among 100 men (17.6%) \nwith a PI-RADS score of less than 3 who would undergo follow-up. The 467 individuals \n(82.4%) with a PI-RADS score of 3 or higher  would undergo targeted and systematic bi-\nopsies. This RSP would reduce prostate biopsies in 100 cases (17.6%) and iPCa over-de-\ntection in 9 (13.6%), Figure 2. \nFigure 1. Receiving operating characteristic curves illustrating the discriminative ability for csPCa of\nthe PI-RADS score, BCN-RC 1, BCN-RC 2, and Proclarix™.\n3.3. Behavior and Clinical Effectiveness of Proposed RSPs\nCompared to the control pathway in which all men suspected of having PCa under-\nwent mpMRI and targeted and/or systematic biopsies, the first RSP , based on the PI-RADS\nstratification, showed six cases with misdiagnoses of csPCa (2.6%) among 100 men (17.6%)\nwith a PI-RADS score of less than 3 who would undergo follow-up. The 467 individuals\n(82.4%) with a PI-RADS score of 3 or higher would undergo targeted and systematic biop-\nsies. This RSP would reduce prostate biopsies in 100 cases (17.6%) and iPCa over-detection\nin 9 (13.6%), Figure 2.\nThe second RSP , based on PSA-DRE and PI-RADS stratifications, reduced MRI scans\nin 48 cases (8.5%), prostate biopsies in 96 (16.9%) when the PI-RADS score was less than 3,\nand iPCa over-detection in 9 (13.6%). Misdiagnosis of csPCa remained in six men (2.6%), as\nshown in Figure 3.\nThe third RSP , based on PSA-DRE and Proclarix™ stratifications, reduced MRI scans in\n144 cases (25.4%), prostate biopsies in 96 cases (16.9%), and iPCa over-detection in 11 cases\n(18.2%), and csPCa remained undetected in 6 cases (2.6%), as shown in Figure 4.",
+      "ocr_text": "1.0\n0.8\nSensitivity\n0.6\n0.4\nAUC(95%CI)\nBCN-RC1:0.809(0.772-0.845)\n0.2\nBCN-RC2:0.888(0.861-0.915)\nProclarix:0.755(0.716-0.794)\nPI-RADS:0.840(0.807-0.873)\n0.0\n0.0\n0.2\n0.4\n0.6\n0.8\n1.0\n1 -Specificity",
+      "ocr": {
+        "engine": "rapidocr-onnxruntime",
+        "mean_conf": 0.993,
+        "n_boxes": 19,
+        "lines": [
+          {
+            "text": "1.0",
+            "conf": 1.0
+          },
+          {
+            "text": "0.8",
+            "conf": 0.999
+          },
+          {
+            "text": "Sensitivity",
+            "conf": 0.999
+          },
+          {
+            "text": "0.6",
+            "conf": 1.0
+          },
+          {
+            "text": "0.4",
+            "conf": 0.999
+          },
+          {
+            "text": "AUC(95%CI)",
+            "conf": 0.972
+          },
+          {
+            "text": "BCN-RC1:0.809(0.772-0.845)",
+            "conf": 0.979
+          },
+          {
+            "text": "0.2",
+            "conf": 0.999
+          },
+          {
+            "text": "BCN-RC2:0.888(0.861-0.915)",
+            "conf": 0.977
+          },
+          {
+            "text": "Proclarix:0.755(0.716-0.794)",
+            "conf": 0.981
+          },
+          {
+            "text": "PI-RADS:0.840(0.807-0.873)",
+            "conf": 0.98
+          },
+          {
+            "text": "0.0",
+            "conf": 0.999
+          },
+          {
+            "text": "0.0",
+            "conf": 0.999
+          },
+          {
+            "text": "0.2",
+            "conf": 0.999
+          },
+          {
+            "text": "0.4",
+            "conf": 0.999
+          },
+          {
+            "text": "0.6",
+            "conf": 1.0
+          },
+          {
+            "text": "0.8",
+            "conf": 1.0
+          },
+          {
+            "text": "1.0",
+            "conf": 0.999
+          },
+          {
+            "text": "1 -Specificity",
+            "conf": 0.978
+          }
+        ],
+        "error": null
+      }
+    },
+    "entities": [
+      {
+        "mention": "MRI",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      }
+    ],
+    "relations": [
+      {
+        "head": "REAL_jpm-14-00130_risk-stratified-prostate-cancer-pathways",
+        "pred": "需检查",
+        "tail": "检查项目集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "J. Pers. Med. 2024, 14, 130 6 of 15\nTable 1. Cont.\nCharacteristic Measurement\ncsPCa detection, n (%) 230 (40.6)\niPCa detection, n (%) 66 (11.6)\nIQR—interquartile range; n—number; PCa—prostate cancer; csPCa—clinically significant PCa; iPCa—\ninsignificant PCa.\n3.2. Discrimination Ability for csPCa of ",
+      "page": 6,
+      "image_index": 2,
+      "standard_ref": [],
+      "source_hash": "sha256:84bd36d0102ab348"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.97
+  },
+  {
+    "asset_id": "MM-E6868AAA-P007",
+    "modality": "mixed",
+    "asset_type": "pdf_page_image",
+    "source": {
+      "doc_id": "MM-E6868AAA",
+      "title": "REAL_jpm-14-00130_risk-stratified-prostate-cancer-pathways",
+      "version": "n/a",
+      "section": "图文（PDF 页面图像）",
+      "locator": "第7页 图1张（Im5.png）",
+      "effective_date": null
+    },
+    "content": {
+      "text": "J. Pers. Med. 2024, 14, 130 7 of 15\nJ. Pers. Med. 2024, 14, x FOR PEER REVIEW 7 of 15 \n \n \n \nFigure 2. Flowchart and efficacy of the currently recommended RSP-1, which stratifies men sus-\npected of having PCa according to the PI-RADS score. Green are overall efficacy. \nThe second RSP, based on PSA-DRE and PI-RADS stratifications, reduced MRI scans \nin 48 cases (8.5%), prostate biopsies in 96  (16.9%) when the PI-RADS score was less than \n3, and iPCa over-detection in 9 (13.6%). Misdiagnosis of csPCa remained in six men (2.6%), \nas shown in Figure 3. \n \nFigure 3. Flowchart and efficacy of the currently recommended RSP-2, which stratifies men sus-\npected of having PCa according to the PI-RADS score. Green are overall efficacy. \nThe third RSP, based on PSA-DRE and ProclarixTM stratifications, reduced MRI scans \nin 144 cases (25.4%), prostate biopsies in 96 cases (16.9%), and iPCa over-detection in 11 \ncases (18.2%), and csPCa remained undetected in 6 cases (2.6%), as shown in Figure 4. \nSuspected PCa cases: 567\ncsPCa detected: 230 (40.6%)\niPCa detected: 66 (11.6%)\nmpMRI PI-RADS 3-5467 (82.4)PI-RADS 1-2100 (17.6)\ncsPCa: 6 (2.6)\niPCa: 9 (13.6)\nTB and SB\ncsPCa: 224 (97.4)\niPCa: 57 (86.4)\nFollow-up\nEfficacy of REP\n↓ mpMRI: 0 (0)\n↓ PB: 100 (17.6)\n↓ csPCa : 6 (2.6)\n↓ iPCa: 9 (13.6)\n(%) referred to overall data, mpMRI multiparametric magnetic resonance imaging, PI-RADS\nprostate imaging-report and data system, csPCa clinically significant prostate cancer, iPCa\ninsignificant prostate cancer, PB prostate biopsy, TB targeted biopsy; SBs y s t e m a t i cb i o p s y ,R E Pr i s k\nstratified pathway\nFigure 2. Flowchart and efficacy of the currently recommended RSP-1, which stratifies men suspected\nof having PCa according to the PI-RADS score. Green are overall efficacy.\nJ. Pers. Med. 2024, 14, x FOR PEER REVIEW 7 of 15 \n \n \n \nFigure 2. Flowchart and efficacy of the currently recommended RSP-1, which stratifies men sus-\npected of having PCa according to the PI-RADS score. Green are overall efficacy. \nThe second RSP, based on PSA-DRE and PI-RADS stratifications, reduced MRI scans \nin 48 cases (8.5%), prostate biopsies in 96  (16.9%) when the PI-RADS score was less than \n3, and iPCa over-detection in 9 (13.6%). Misdiagnosis of csPCa remained in six men (2.6%), \nas shown in Figure 3. \n \nFigure 3. Flowchart and efficacy of the currently recommended RSP-2, which stratifies men sus-\npected of having PCa according to the PI-RADS score. Green are overall efficacy. \nThe third RSP, based on PSA-DRE and ProclarixTM stratifications, reduced MRI scans \nin 144 cases (25.4%), prostate biopsies in 96 cases (16.9%), and iPCa over-detection in 11 \ncases (18.2%), and csPCa remained undetected in 6 cases (2.6%), as shown in Figure 4. \nSuspected PCa cases: 567\ncsPCa detected: 230 (40.6%)\niPCa detected: 66 (11.6%)\nmpMRI PI-RADS 3-5467 (82.4)PI-RADS 1-2100 (17.6)\ncsPCa: 6 (2.6)\niPCa: 9 (13.6)\nTB and SB\ncsPCa: 224 (97.4)\niPCa: 57 (86.4)\nFollow-up\nEfficacy of REP\n↓ mpMRI: 0 (0)\n↓ PB: 100 (17.6)\n↓ csPCa : 6 (2.6)\n↓ iPCa: 9 (13.6)\n(%) referred to overall data, mpMRI multiparametric magnetic resonance imaging, PI-RADS\nprostate imaging-report and data system, csPCa clinically significant prostate cancer, iPCa\ninsignificant prostate cancer, PB prostate biopsy, TB targeted biopsy; SBs y s t e m a t i cb i o p s y ,R E Pr i s k\nstratified pathway\nFigure 3. Flowchart and efficacy of the currently recommended RSP-2, which stratifies men suspected\nof having PCa according to the PI-RADS score. Green are overall efficacy.\nSuspected PCa cases: 567\ncsPCadetected:230(40.6%)\niPCa detected: 66 (11.6%)\nPSA ≤10 ng/mLor -DRE\nPSA >10 ng/mLand +DRE\nPSA and DRE\n519 (91.5)\n48 (8.5)\nPI-RADS 1-2\nPI-RADS 3-5\nSB\nmpMRI\n96 (16.9)\n423 (74.6)\ncsPCa: 43 (18.7)\niPCa: 0 (0)\nFollow-up\nTB and SB\ncsPCa: 6 (2.6)\ncsPCa: 224 (97.4)\nEfficacy of REP\niPCa: 9 (13.6)\niPCa: 57 (86.4)\n↓ mpMRl: 48 (8.5)\n↓ PB: 96 (16.9)\n↓ csPCa : 6 (2.6)\nL iPCa: 9 (13.6)\nprostate cancer, PB prostate biopsy, TB targeted biopsy; SB systematic biopsy, REP risk stratified pathway",
+      "native_text": "J. Pers. Med. 2024, 14, 130 7 of 15\nJ. Pers. Med. 2024, 14, x FOR PEER REVIEW 7 of 15 \n \n \n \nFigure 2. Flowchart and efficacy of the currently recommended RSP-1, which stratifies men sus-\npected of having PCa according to the PI-RADS score. Green are overall efficacy. \nThe second RSP, based on PSA-DRE and PI-RADS stratifications, reduced MRI scans \nin 48 cases (8.5%), prostate biopsies in 96  (16.9%) when the PI-RADS score was less than \n3, and iPCa over-detection in 9 (13.6%). Misdiagnosis of csPCa remained in six men (2.6%), \nas shown in Figure 3. \n \nFigure 3. Flowchart and efficacy of the currently recommended RSP-2, which stratifies men sus-\npected of having PCa according to the PI-RADS score. Green are overall efficacy. \nThe third RSP, based on PSA-DRE and ProclarixTM stratifications, reduced MRI scans \nin 144 cases (25.4%), prostate biopsies in 96 cases (16.9%), and iPCa over-detection in 11 \ncases (18.2%), and csPCa remained undetected in 6 cases (2.6%), as shown in Figure 4. \nSuspected PCa cases: 567\ncsPCa detected: 230 (40.6%)\niPCa detected: 66 (11.6%)\nmpMRI PI-RADS 3-5467 (82.4)PI-RADS 1-2100 (17.6)\ncsPCa: 6 (2.6)\niPCa: 9 (13.6)\nTB and SB\ncsPCa: 224 (97.4)\niPCa: 57 (86.4)\nFollow-up\nEfficacy of REP\n↓ mpMRI: 0 (0)\n↓ PB: 100 (17.6)\n↓ csPCa : 6 (2.6)\n↓ iPCa: 9 (13.6)\n(%) referred to overall data, mpMRI multiparametric magnetic resonance imaging, PI-RADS\nprostate imaging-report and data system, csPCa clinically significant prostate cancer, iPCa\ninsignificant prostate cancer, PB prostate biopsy, TB targeted biopsy; SBs y s t e m a t i cb i o p s y ,R E Pr i s k\nstratified pathway\nFigure 2. Flowchart and efficacy of the currently recommended RSP-1, which stratifies men suspected\nof having PCa according to the PI-RADS score. Green are overall efficacy.\nJ. Pers. Med. 2024, 14, x FOR PEER REVIEW 7 of 15 \n \n \n \nFigure 2. Flowchart and efficacy of the currently recommended RSP-1, which stratifies men sus-\npected of having PCa according to the PI-RADS score. Green are overall efficacy. \nThe second RSP, based on PSA-DRE and PI-RADS stratifications, reduced MRI scans \nin 48 cases (8.5%), prostate biopsies in 96  (16.9%) when the PI-RADS score was less than \n3, and iPCa over-detection in 9 (13.6%). Misdiagnosis of csPCa remained in six men (2.6%), \nas shown in Figure 3. \n \nFigure 3. Flowchart and efficacy of the currently recommended RSP-2, which stratifies men sus-\npected of having PCa according to the PI-RADS score. Green are overall efficacy. \nThe third RSP, based on PSA-DRE and ProclarixTM stratifications, reduced MRI scans \nin 144 cases (25.4%), prostate biopsies in 96 cases (16.9%), and iPCa over-detection in 11 \ncases (18.2%), and csPCa remained undetected in 6 cases (2.6%), as shown in Figure 4. \nSuspected PCa cases: 567\ncsPCa detected: 230 (40.6%)\niPCa detected: 66 (11.6%)\nmpMRI PI-RADS 3-5467 (82.4)PI-RADS 1-2100 (17.6)\ncsPCa: 6 (2.6)\niPCa: 9 (13.6)\nTB and SB\ncsPCa: 224 (97.4)\niPCa: 57 (86.4)\nFollow-up\nEfficacy of REP\n↓ mpMRI: 0 (0)\n↓ PB: 100 (17.6)\n↓ csPCa : 6 (2.6)\n↓ iPCa: 9 (13.6)\n(%) referred to overall data, mpMRI multiparametric magnetic resonance imaging, PI-RADS\nprostate imaging-report and data system, csPCa clinically significant prostate cancer, iPCa\ninsignificant prostate cancer, PB prostate biopsy, TB targeted biopsy; SBs y s t e m a t i cb i o p s y ,R E Pr i s k\nstratified pathway\nFigure 3. Flowchart and efficacy of the currently recommended RSP-2, which stratifies men suspected\nof having PCa according to the PI-RADS score. Green are overall efficacy.",
+      "ocr_text": "Suspected PCa cases: 567\ncsPCadetected:230(40.6%)\niPCa detected: 66 (11.6%)\nPSA ≤10 ng/mLor -DRE\nPSA >10 ng/mLand +DRE\nPSA and DRE\n519 (91.5)\n48 (8.5)\nPI-RADS 1-2\nPI-RADS 3-5\nSB\nmpMRI\n96 (16.9)\n423 (74.6)\ncsPCa: 43 (18.7)\niPCa: 0 (0)\nFollow-up\nTB and SB\ncsPCa: 6 (2.6)\ncsPCa: 224 (97.4)\nEfficacy of REP\niPCa: 9 (13.6)\niPCa: 57 (86.4)\n↓ mpMRl: 48 (8.5)\n↓ PB: 96 (16.9)\n↓ csPCa : 6 (2.6)\nL iPCa: 9 (13.6)\nprostate cancer, PB prostate biopsy, TB targeted biopsy; SB systematic biopsy, REP risk stratified pathway",
+      "ocr": {
+        "engine": "rapidocr-onnxruntime",
+        "mean_conf": 0.988,
+        "n_boxes": 28,
+        "lines": [
+          {
+            "text": "Suspected PCa cases: 567",
+            "conf": 0.992
+          },
+          {
+            "text": "csPCadetected:230(40.6%)",
+            "conf": 0.984
+          },
+          {
+            "text": "iPCa detected: 66 (11.6%)",
+            "conf": 0.984
+          },
+          {
+            "text": "PSA ≤10 ng/mLor -DRE",
+            "conf": 0.978
+          },
+          {
+            "text": "PSA >10 ng/mLand +DRE",
+            "conf": 0.936
+          },
+          {
+            "text": "PSA and DRE",
+            "conf": 0.984
+          },
+          {
+            "text": "519 (91.5)",
+            "conf": 1.0
+          },
+          {
+            "text": "48 (8.5)",
+            "conf": 0.996
+          },
+          {
+            "text": "PI-RADS 1-2",
+            "conf": 0.954
+          },
+          {
+            "text": "PI-RADS 3-5",
+            "conf": 0.989
+          },
+          {
+            "text": "SB",
+            "conf": 1.0
+          },
+          {
+            "text": "mpMRI",
+            "conf": 0.992
+          },
+          {
+            "text": "96 (16.9)",
+            "conf": 1.0
+          },
+          {
+            "text": "423 (74.6)",
+            "conf": 0.991
+          },
+          {
+            "text": "csPCa: 43 (18.7)",
+            "conf": 0.998
+          },
+          {
+            "text": "iPCa: 0 (0)",
+            "conf": 0.998
+          },
+          {
+            "text": "Follow-up",
+            "conf": 1.0
+          },
+          {
+            "text": "TB and SB",
+            "conf": 0.999
+          },
+          {
+            "text": "csPCa: 6 (2.6)",
+            "conf": 0.998
+          },
+          {
+            "text": "csPCa: 224 (97.4)",
+            "conf": 0.988
+          },
+          {
+            "text": "Efficacy of REP",
+            "conf": 0.993
+          },
+          {
+            "text": "iPCa: 9 (13.6)",
+            "conf": 0.995
+          },
+          {
+            "text": "iPCa: 57 (86.4)",
+            "conf": 0.998
+          },
+          {
+            "text": "↓ mpMRl: 48 (8.5)",
+            "conf": 0.983
+          },
+          {
+            "text": "↓ PB: 96 (16.9)",
+            "conf": 0.994
+          },
+          {
+            "text": "↓ csPCa : 6 (2.6)",
+            "conf": 0.953
+          },
+          {
+            "text": "L iPCa: 9 (13.6)",
+            "conf": 0.995
+          },
+          {
+            "text": "prostate cancer, PB prostate biopsy, TB targeted biopsy; SB systematic biopsy, REP risk stratified pathway",
+            "conf": 0.989
+          }
+        ],
+        "error": null
+      }
+    },
+    "entities": [
+      {
+        "mention": "MRI",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      }
+    ],
+    "relations": [
+      {
+        "head": "REAL_jpm-14-00130_risk-stratified-prostate-cancer-pathways",
+        "pred": "需检查",
+        "tail": "检查项目集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "J. Pers. Med. 2024, 14, 130 7 of 15\nJ. Pers. Med. 2024, 14, x FOR PEER REVIEW 7 of 15 \n \n \n \nFigure 2. Flowchart and efficacy of the currently recommended RSP-1, which stratifies men sus-\npected of having PCa according to the PI-RADS score. Green are overall efficacy. \nThe second RSP, based on PSA-D",
+      "page": 7,
+      "image_index": 3,
+      "standard_ref": [],
+      "source_hash": "sha256:d110bebdd927be50"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.97
+  },
+  {
+    "asset_id": "MM-E6868AAA-P008",
+    "modality": "mixed",
+    "asset_type": "pdf_page_image",
+    "source": {
+      "doc_id": "MM-E6868AAA",
+      "title": "REAL_jpm-14-00130_risk-stratified-prostate-cancer-pathways",
+      "version": "n/a",
+      "section": "图文（PDF 页面图像）",
+      "locator": "第8页 图4张（Im6.png, Im7.png, Im8.png, Im9.png）",
+      "effective_date": null
+    },
+    "content": {
+      "text": "J. Pers. Med. 2024, 14, 130 8 of 15\nJ. Pers. Med. 2024, 14, x FOR PEER REVIEW 8 of 15 \n \n \n \nFigure 4. Flowchart and efficacy of the RSP-3, based on sequential stratifications from PSA-DRE, \nDRE, and ProclarixTM. Green is overall results. \nThe fourth RSP, based on PSA-DRE, BCN-RC 1, and BCN-RC 2 stratifications, re-\nduced the demand for MRI scans in 113 individuals (19.9%), prostate biopsies in 73 \n(12.9%), and the over-detection of iPCa in 10 (15.2%). Misdiagnosis of csPCa remained in \nsix cases (2.6%), as shown in Figure 5. \n \nFigure 5. Flowchart and efficacy of the RSP-4, based on sequential stratifications from PSA-DRE, \nBCN-RC 1, and BCN-RC 2. Green is overall results. \nThe fifth RSP, based on PSA-DRE, Proclarix TM, and BCN-RC 2 sequenced stratifica-\ntions, is presented in Figure 6. MRI demand  was reduced in 144 cases (25.4%), prostate \nbiopsies in 107 cases (18.9%), and over-detection of iPCa in 13 cases (19.7%). Misdiagnosis \nof csPCa remained in six cases (2.6%). \nFigure 4. Flowchart and efficacy of the RSP-3, based on sequential stratifications from PSA-DRE,\nDRE, and Proclarix™. Green is overall results.\nThe fourth RSP , based on PSA-DRE, BCN-RC 1, and BCN-RC 2 stratifications, reduced\nthe demand for MRI scans in 113 individuals (19.9%), prostate biopsies in 73 (12.9%), and\nthe over-detection of iPCa in 10 (15.2%). Misdiagnosis of csPCa remained in six cases (2.6%),\nas shown in Figure 5.\nJ. Pers. Med. 2024, 14, x FOR PEER REVIEW 8 of 15 \n \n \n \nFigure 4. Flowchart and efficacy of the RSP-3, based on sequential stratifications from PSA-DRE, \nDRE, and ProclarixTM. Green is overall results. \nThe fourth RSP, based on PSA-DRE, BCN-RC 1, and BCN-RC 2 stratifications, re-\nduced the demand for MRI scans in 113 individuals (19.9%), prostate biopsies in 73 \n(12.9%), and the over-detection of iPCa in 10 (15.2%). Misdiagnosis of csPCa remained in \nsix cases (2.6%), as shown in Figure 5. \n \nFigure 5. Flowchart and efficacy of the RSP-4, based on sequential stratifications from PSA-DRE, \nBCN-RC 1, and BCN-RC 2. Green is overall results. \nThe fifth RSP, based on PSA-DRE, Proclarix TM, and BCN-RC 2 sequenced stratifica-\ntions, is presented in Figure 6. MRI demand  was reduced in 144 cases (25.4%), prostate \nbiopsies in 107 cases (18.9%), and over-detection of iPCa in 13 cases (19.7%). Misdiagnosis \nof csPCa remained in six cases (2.6%). \nFigure 5. Flowchart and efficacy of the RSP-4, based on sequential stratifications from PSA-DRE,\nBCN-RC 1, and BCN-RC 2. Green is overall results.\nThe fifth RSP , based on PSA-DRE, Proclarix™, and BCN-RC 2 sequenced stratifications,\nis presented in Figure 6. MRI demand was reduced in 144 cases (25.4%), prostate biopsies\nSuspected PCa cases: 567\ncsPCa: 230 (40.6%)\niPCa: 66 (11.6%)\nPSA ≤10 ng/mLor -DRE\nPSA >10 ng/mLand +DRE\nPSA and DRE\n519 (91.5)\n48 (8.5)\n≤10%\n>10%\nProclarix\nSB\n96 (16.9)\n423 (74.6)\nmpMRl\ncsPCa:43(18.7)\nFollow-up\nand TB and/or SB\niPCa: 0 (0)\ncsPCa: 6 (2.6)\ncsPCa: 176 (76.5)\nEfficacy of REP\niPCa: 9 (13.6)\niPCa: 54 (81.8)\nmpMRl: 144 (25.4)\nPB:96 (16.9)\ncsPCa : 6 (2.6)\niPCa: 11 (18.2)\n(%) referred to overall data, PSA prostate-specific antigen, DRE digital rectal examination, mpMRl multiparametric magnetic resonance\nimaging, Pl-RADS prostate imaging-report and data system, csPCa clinically significant prostate cancer, iPCa insignificant prostate cancer, PB\nprostate biopsy, TB targeted biopsy; SB systematic biopsy, REP risk stratified pathway\nSuspected PCa cases: 567\ncsPCa: 230 (40.6%)\niPCa: 66 (11.6%)\nPSA ≤10 ng/mLor -DRE\nPSA >10 ng/ mLand +DRE\nPSA and DRE\n519 (91.5)\n48 (8.5)\n≤12%\n>12%\nBCN-RC 1\nSB\n65 (11.5)\n454 (80.1)\nsPCa:43(18.7)\nFollow-up\n<0.7%\nIWAdm\n>0.7%\nandBCN-RC2\niPCa: 0 (0)\n8 (1.4)\n446 (78.7)\ncsPCa: 6 (2.6)\nFollow-up\nTB and/or SB\nEfficacy of REP\niPCa: 9 (13.6)\nmpMRl: 113 (19.9)\nPB: 73 (12.9)\ncsPCa: 0 (0)\ncsPCa: 176 (76.5)\ncsPCa : 6 (2.6)\niPCa: 1 (1.5)\niPCa: 56 (84.8)\niPCa: 10 (15.2)\n(%) referred to overall data, PSA prostate-specific antigen, DRE digital rectal examination, mpMRl multiparametric magnetic resonance\nimaging, Pl-RADS prostate imaging-report and data system, csPCa clinically significant prostate cancer, iPCa insignificant prostate cancer, PB\nprostate biopsy, TB targeted biopsy; SB systematic biopsy, BCN-RC 2 Barcelona risk calculator 2, REP risk stratified pathway",
+      "native_text": "J. Pers. Med. 2024, 14, 130 8 of 15\nJ. Pers. Med. 2024, 14, x FOR PEER REVIEW 8 of 15 \n \n \n \nFigure 4. Flowchart and efficacy of the RSP-3, based on sequential stratifications from PSA-DRE, \nDRE, and ProclarixTM. Green is overall results. \nThe fourth RSP, based on PSA-DRE, BCN-RC 1, and BCN-RC 2 stratifications, re-\nduced the demand for MRI scans in 113 individuals (19.9%), prostate biopsies in 73 \n(12.9%), and the over-detection of iPCa in 10 (15.2%). Misdiagnosis of csPCa remained in \nsix cases (2.6%), as shown in Figure 5. \n \nFigure 5. Flowchart and efficacy of the RSP-4, based on sequential stratifications from PSA-DRE, \nBCN-RC 1, and BCN-RC 2. Green is overall results. \nThe fifth RSP, based on PSA-DRE, Proclarix TM, and BCN-RC 2 sequenced stratifica-\ntions, is presented in Figure 6. MRI demand  was reduced in 144 cases (25.4%), prostate \nbiopsies in 107 cases (18.9%), and over-detection of iPCa in 13 cases (19.7%). Misdiagnosis \nof csPCa remained in six cases (2.6%). \nFigure 4. Flowchart and efficacy of the RSP-3, based on sequential stratifications from PSA-DRE,\nDRE, and Proclarix™. Green is overall results.\nThe fourth RSP , based on PSA-DRE, BCN-RC 1, and BCN-RC 2 stratifications, reduced\nthe demand for MRI scans in 113 individuals (19.9%), prostate biopsies in 73 (12.9%), and\nthe over-detection of iPCa in 10 (15.2%). Misdiagnosis of csPCa remained in six cases (2.6%),\nas shown in Figure 5.\nJ. Pers. Med. 2024, 14, x FOR PEER REVIEW 8 of 15 \n \n \n \nFigure 4. Flowchart and efficacy of the RSP-3, based on sequential stratifications from PSA-DRE, \nDRE, and ProclarixTM. Green is overall results. \nThe fourth RSP, based on PSA-DRE, BCN-RC 1, and BCN-RC 2 stratifications, re-\nduced the demand for MRI scans in 113 individuals (19.9%), prostate biopsies in 73 \n(12.9%), and the over-detection of iPCa in 10 (15.2%). Misdiagnosis of csPCa remained in \nsix cases (2.6%), as shown in Figure 5. \n \nFigure 5. Flowchart and efficacy of the RSP-4, based on sequential stratifications from PSA-DRE, \nBCN-RC 1, and BCN-RC 2. Green is overall results. \nThe fifth RSP, based on PSA-DRE, Proclarix TM, and BCN-RC 2 sequenced stratifica-\ntions, is presented in Figure 6. MRI demand  was reduced in 144 cases (25.4%), prostate \nbiopsies in 107 cases (18.9%), and over-detection of iPCa in 13 cases (19.7%). Misdiagnosis \nof csPCa remained in six cases (2.6%). \nFigure 5. Flowchart and efficacy of the RSP-4, based on sequential stratifications from PSA-DRE,\nBCN-RC 1, and BCN-RC 2. Green is overall results.\nThe fifth RSP , based on PSA-DRE, Proclarix™, and BCN-RC 2 sequenced stratifications,\nis presented in Figure 6. MRI demand was reduced in 144 cases (25.4%), prostate biopsies",
+      "ocr_text": "Suspected PCa cases: 567\ncsPCa: 230 (40.6%)\niPCa: 66 (11.6%)\nPSA ≤10 ng/mLor -DRE\nPSA >10 ng/mLand +DRE\nPSA and DRE\n519 (91.5)\n48 (8.5)\n≤10%\n>10%\nProclarix\nSB\n96 (16.9)\n423 (74.6)\nmpMRl\ncsPCa:43(18.7)\nFollow-up\nand TB and/or SB\niPCa: 0 (0)\ncsPCa: 6 (2.6)\ncsPCa: 176 (76.5)\nEfficacy of REP\niPCa: 9 (13.6)\niPCa: 54 (81.8)\nmpMRl: 144 (25.4)\nPB:96 (16.9)\ncsPCa : 6 (2.6)\niPCa: 11 (18.2)\n(%) referred to overall data, PSA prostate-specific antigen, DRE digital rectal examination, mpMRl multiparametric magnetic resonance\nimaging, Pl-RADS prostate imaging-report and data system, csPCa clinically significant prostate cancer, iPCa insignificant prostate cancer, PB\nprostate biopsy, TB targeted biopsy; SB systematic biopsy, REP risk stratified pathway\nSuspected PCa cases: 567\ncsPCa: 230 (40.6%)\niPCa: 66 (11.6%)\nPSA ≤10 ng/mLor -DRE\nPSA >10 ng/ mLand +DRE\nPSA and DRE\n519 (91.5)\n48 (8.5)\n≤12%\n>12%\nBCN-RC 1\nSB\n65 (11.5)\n454 (80.1)\nsPCa:43(18.7)\nFollow-up\n<0.7%\nIWAdm\n>0.7%\nandBCN-RC2\niPCa: 0 (0)\n8 (1.4)\n446 (78.7)\ncsPCa: 6 (2.6)\nFollow-up\nTB and/or SB\nEfficacy of REP\niPCa: 9 (13.6)\nmpMRl: 113 (19.9)\nPB: 73 (12.9)\ncsPCa: 0 (0)\ncsPCa: 176 (76.5)\ncsPCa : 6 (2.6)\niPCa: 1 (1.5)\niPCa: 56 (84.8)\niPCa: 10 (15.2)\n(%) referred to overall data, PSA prostate-specific antigen, DRE digital rectal examination, mpMRl multiparametric magnetic resonance\nimaging, Pl-RADS prostate imaging-report and data system, csPCa clinically significant prostate cancer, iPCa insignificant prostate cancer, PB\nprostate biopsy, TB targeted biopsy; SB systematic biopsy, BCN-RC 2 Barcelona risk calculator 2, REP risk stratified pathway",
+      "ocr": {
+        "engine": "rapidocr-onnxruntime",
+        "mean_conf": 0.979,
+        "n_boxes": 70,
+        "lines": [
+          {
+            "text": "Suspected PCa cases: 567",
+            "conf": 0.983
+          },
+          {
+            "text": "csPCa: 230 (40.6%)",
+            "conf": 1.0
+          },
+          {
+            "text": "iPCa: 66 (11.6%)",
+            "conf": 0.978
+          },
+          {
+            "text": "PSA ≤10 ng/mLor -DRE",
+            "conf": 0.959
+          },
+          {
+            "text": "PSA >10 ng/mLand +DRE",
+            "conf": 0.997
+          },
+          {
+            "text": "PSA and DRE",
+            "conf": 0.974
+          },
+          {
+            "text": "519 (91.5)",
+            "conf": 1.0
+          },
+          {
+            "text": "48 (8.5)",
+            "conf": 0.999
+          },
+          {
+            "text": "≤10%",
+            "conf": 0.999
+          },
+          {
+            "text": ">10%",
+            "conf": 0.932
+          },
+          {
+            "text": "Proclarix",
+            "conf": 1.0
+          },
+          {
+            "text": "SB",
+            "conf": 1.0
+          },
+          {
+            "text": "96 (16.9)",
+            "conf": 0.986
+          },
+          {
+            "text": "423 (74.6)",
+            "conf": 0.999
+          },
+          {
+            "text": "mpMRl",
+            "conf": 0.761
+          },
+          {
+            "text": "csPCa:43(18.7)",
+            "conf": 0.972
+          },
+          {
+            "text": "Follow-up",
+            "conf": 1.0
+          },
+          {
+            "text": "and TB and/or SB",
+            "conf": 0.989
+          },
+          {
+            "text": "iPCa: 0 (0)",
+            "conf": 0.925
+          },
+          {
+            "text": "csPCa: 6 (2.6)",
+            "conf": 0.997
+          },
+          {
+            "text": "csPCa: 176 (76.5)",
+            "conf": 0.995
+          },
+          {
+            "text": "Efficacy of REP",
+            "conf": 0.994
+          },
+          {
+            "text": "iPCa: 9 (13.6)",
+            "conf": 0.999
+          },
+          {
+            "text": "iPCa: 54 (81.8)",
+            "conf": 0.999
+          },
+          {
+            "text": "mpMRl: 144 (25.4)",
+            "conf": 0.985
+          },
+          {
+            "text": "PB:96 (16.9)",
+            "conf": 0.988
+          },
+          {
+            "text": "csPCa : 6 (2.6)",
+            "conf": 0.998
+          },
+          {
+            "text": "iPCa: 11 (18.2)",
+            "conf": 0.999
+          },
+          {
+            "text": "(%) referred to overall data, PSA prostate-specific antigen, DRE digital rectal examination, mpMRl multiparametric magnetic resonance",
+            "conf": 0.99
+          },
+          {
+            "text": "imaging, Pl-RADS prostate imaging-report and data system, csPCa clinically significant prostate cancer, iPCa insignificant prostate cancer, PB",
+            "conf": 0.992
+          },
+          {
+            "text": "prostate biopsy, TB targeted biopsy; SB systematic biopsy, REP risk stratified pathway",
+            "conf": 0.98
+          },
+          {
+            "text": "Suspected PCa cases: 567",
+            "conf": 0.993
+          },
+          {
+            "text": "csPCa: 230 (40.6%)",
+            "conf": 0.988
+          },
+          {
+            "text": "iPCa: 66 (11.6%)",
+            "conf": 0.999
+          },
+          {
+            "text": "PSA ≤10 ng/mLor -DRE",
+            "conf": 0.942
+          },
+          {
+            "text": "PSA >10 ng/ mLand +DRE",
+            "conf": 0.989
+          },
+          {
+            "text": "PSA and DRE",
+            "conf": 0.999
+          },
+          {
+            "text": "519 (91.5)",
+            "conf": 1.0
+          },
+          {
+            "text": "48 (8.5)",
+            "conf": 0.999
+          },
+          {
+            "text": "≤12%",
+            "conf": 0.999
+          },
+          {
+            "text": ">12%",
+            "conf": 0.999
+          },
+          {
+            "text": "BCN-RC 1",
+            "conf": 0.998
+          },
+          {
+            "text": "SB",
+            "conf": 1.0
+          },
+          {
+            "text": "65 (11.5)",
+            "conf": 0.999
+          },
+          {
+            "text": "454 (80.1)",
+            "conf": 0.999
+          },
+          {
+            "text": "sPCa:43(18.7)",
+            "conf": 0.969
+          },
+          {
+            "text": "Follow-up",
+            "conf": 1.0
+          },
+          {
+            "text": "<0.7%",
+            "conf": 0.974
+          },
+          {
+            "text": "IWAdm",
+            "conf": 0.578
+          },
+          {
+            "text": ">0.7%",
+            "conf": 0.992
+          },
+          {
+            "text": "andBCN-RC2",
+            "conf": 0.973
+          },
+          {
+            "text": "iPCa: 0 (0)",
+            "conf": 0.993
+          },
+          {
+            "text": "8 (1.4)",
+            "conf": 0.995
+          },
+          {
+            "text": "446 (78.7)",
+            "conf": 0.965
+          },
+          {
+            "text": "csPCa: 6 (2.6)",
+            "conf": 0.997
+          },
+          {
+            "text": "Follow-up",
+            "conf": 1.0
+          },
+          {
+            "text": "TB and/or SB",
+            "conf": 0.978
+          },
+          {
+            "text": "Efficacy of REP",
+            "conf": 0.997
+          },
+          {
+            "text": "iPCa: 9 (13.6)",
+            "conf": 0.999
+          },
+          {
+            "text": "mpMRl: 113 (19.9)",
+            "conf": 0.983
+          },
+          {
+            "text": "PB: 73 (12.9)",
+            "conf": 0.961
+          },
+          {
+            "text": "csPCa: 0 (0)",
+            "conf": 0.948
+          },
+          {
+            "text": "csPCa: 176 (76.5)",
+            "conf": 0.934
+          },
+          {
+            "text": "csPCa : 6 (2.6)",
+            "conf": 0.99
+          },
+          {
+            "text": "iPCa: 1 (1.5)",
+            "conf": 0.98
+          },
+          {
+            "text": "iPCa: 56 (84.8)",
+            "conf": 0.998
+          },
+          {
+            "text": "iPCa: 10 (15.2)",
+            "conf": 0.965
+          },
+          {
+            "text": "(%) referred to overall data, PSA prostate-specific antigen, DRE digital rectal examination, mpMRl multiparametric magnetic resonance",
+            "conf": 0.99
+          },
+          {
+            "text": "imaging, Pl-RADS prostate imaging-report and data system, csPCa clinically significant prostate cancer, iPCa insignificant prostate cancer, PB",
+            "conf": 0.995
+          },
+          {
+            "text": "prostate biopsy, TB targeted biopsy; SB systematic biopsy, BCN-RC 2 Barcelona risk calculator 2, REP risk stratified pathway",
+            "conf": 0.989
+          }
+        ],
+        "error": null
+      }
+    },
+    "entities": [
+      {
+        "mention": "MRI",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      }
+    ],
+    "relations": [
+      {
+        "head": "REAL_jpm-14-00130_risk-stratified-prostate-cancer-pathways",
+        "pred": "需检查",
+        "tail": "检查项目集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "J. Pers. Med. 2024, 14, 130 8 of 15\nJ. Pers. Med. 2024, 14, x FOR PEER REVIEW 8 of 15 \n \n \n \nFigure 4. Flowchart and efficacy of the RSP-3, based on sequential stratifications from PSA-DRE, \nDRE, and ProclarixTM. Green is overall results. \nThe fourth RSP, based on PSA-DRE, BCN-RC 1, and BCN-RC 2 str",
+      "page": 8,
+      "image_index": 4,
+      "standard_ref": [],
+      "source_hash": "sha256:42f8dcef9c9fa29d"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.96
+  },
+  {
+    "asset_id": "MM-E6868AAA-P009",
+    "modality": "mixed",
+    "asset_type": "pdf_page_image",
+    "source": {
+      "doc_id": "MM-E6868AAA",
+      "title": "REAL_jpm-14-00130_risk-stratified-prostate-cancer-pathways",
+      "version": "n/a",
+      "section": "图文（PDF 页面图像）",
+      "locator": "第9页 图3张（Im10.png, Im11.png, Im12.png）",
+      "effective_date": null
+    },
+    "content": {
+      "text": "J. Pers. Med. 2024, 14, 130 9 of 15\nin 107 cases (18.9%), and over-detection of iPCa in 13 cases (19.7%). Misdiagnosis of csPCa\nremained in six cases (2.6%).\nJ. Pers. Med. 2024, 14, x FOR PEER REVIEW 9 of 15 \n \n \n \nFigure 6. Flowchart and efficacy of the RSP-5, based on sequential stratifications PSA-DRE, Procla-\nrixTM, and BCN-RC 2. Green is overall results. \nThe sixth RSP was based on sequential stratifications from PSA-DRE, BCN-RC 1, and \nProclarixTM, as shown in Figure 7. We note that 113 MRI scans (19.9%) would be avoided, \nas well as 67 prostate biopsies (11.8%) and 10 over-detected iPCa. Misdiagnosis of csPCa \nremained in six cases at 2.6%. \n \nFigure 7. Flowchart and efficacy of the RSP-6, based on sequential stratifications from PSA-DRE, \nBCN-RC 1, and ProclarixTM. Green is overall results. \nFinally, the seventh RSP analyzed was based on sequential stratifications from PSA-\nDRE, BCN-RC 1, MRI, and ProclarixTM, as shown in Figure 8. MRI demand was reduced \nin 113 individuals (19.9%), prostate biopsies in 112 (19.8%), and over-detection of iPCa in \n15 (22.7%). Misdiagnosis of csPCa remained in six men (2.6%). \nFigure 6. Flowchart and efficacy of the RSP-5, based on sequential stratifications PSA-DRE, Procla-\nrix™, and BCN-RC 2. Green is overall results.\nThe sixth RSP was based on sequential stratifications from PSA-DRE, BCN-RC 1, and\nProclarix™, as shown in Figure 7. We note that 113 MRI scans (19.9%) would be avoided,\nas well as 67 prostate biopsies (11.8%) and 10 over-detected iPCa. Misdiagnosis of csPCa\nremained in six cases at 2.6%.\nJ. Pers. Med. 2024, 14, x FOR PEER REVIEW 9 of 15 \n \n \n \nFigure 6. Flowchart and efficacy of the RSP-5, based on sequential stratifications PSA-DRE, Procla-\nrixTM, and BCN-RC 2. Green is overall results. \nThe sixth RSP was based on sequential stratifications from PSA-DRE, BCN-RC 1, and \nProclarixTM, as shown in Figure 7. We note that 113 MRI scans (19.9%) would be avoided, \nas well as 67 prostate biopsies (11.8%) and 10 over-detected iPCa. Misdiagnosis of csPCa \nremained in six cases at 2.6%. \n \nFigure 7. Flowchart and efficacy of the RSP-6, based on sequential stratifications from PSA-DRE, \nBCN-RC 1, and ProclarixTM. Green is overall results. \nFinally, the seventh RSP analyzed was based on sequential stratifications from PSA-\nDRE, BCN-RC 1, MRI, and ProclarixTM, as shown in Figure 8. MRI demand was reduced \nin 113 individuals (19.9%), prostate biopsies in 112 (19.8%), and over-detection of iPCa in \n15 (22.7%). Misdiagnosis of csPCa remained in six men (2.6%). \nFigure 7. Flowchart and efficacy of the RSP-6, based on sequential stratifications from PSA-DRE,\nBCN-RC 1, and Proclarix™. Green is overall results.\nSuspected PCa cases: 567\ncsPCa: 230 (40.6%)\niPCa: 66 (11.6%)\nPSA ≤10 ng/mLor -DRE\nPSA >10 ng/mLand +DRE\nPSA and DRE\n519 (91.5)\n48 (8.5)\n≤10%\n>10%\nProclarix\nSB\n96 (16.9)\n423 (74.6)\n≤0.6%\nmpMRI\n>0.6%\nFollow-up\nand BCN-RC 2\niPCa: 0 (0)\n11 (1.9)\n412 (72.7)\ncsPCa: 6 (2.6)\nFollow-up\nTB and/or SB\nEfficacy of REP\niPCa: 12 (18.2)\nmpMRl: 144 (25.4)\nPB:107 (18.9)\ncsPCa: 0 (0)\ncsPCa:176(76.5)\ncsPCa : 6 (2.6)\niPCa: 1 (1.5)\niPCa: 53 (80.3)\n↓ iPCa: 13 (19.7)\nimaging, Pl-RADS prostate imaging-report and data system, csPCa clinically significant prostate cancer, iPCa insignificant prostate cancer, PB\nprostate biopsy, TB targeted biopsy; SB systematic biopsy, BCN-RC 2 Barcelona risk calculator 2, REP risk stratified pathway\nSuspected PCa cases: 567\ncsPCa: 230 (40.6%)\niPCa: 66 (11.6%)\nPSA <10 ng/mLor -DRE\nPSA >10 ng/mLand +DRE\nPSA and DRE\n519 (91.5)\n48 (8.5)\n≤12%\n>12%\nBCN-RC 1\nSB\n65 (11.5)\n454 (80.1)\nsPCa: 43 (18.7)\n≤2%\nmpMRI\n>2%\nFollow-up\nand Proclarix\niPCa: 0 (0)\n2 (0.4)\n452 (79.7)\ncsPCa: 6 (2.6)\nFollow-up\nTB and/or SB\nEfficacy of REP\niPCa: 9 (13.6)\n↓ mpMRl: 113 (19.9)\n↓ PB: 67 (11.8)\ncsPCa: 0 (0)\ncsPCa: 176 (76.5)\n↓ csPCa : 6 (2.6)\niPCa: 1 (1.5)\niPCa: 56 (84.8)\n↓ iPCa: 10 (15.2)\n(%) referred to overall data, PSA prostate-specific antigen, DRE digital rectal examination, mpMRl multiparametric magnetic resonance\nimaging, Pl-RADS prostate imaging-report and data system, csPCa clinically significant prostate cancer, iPCa insignificant prostate cancer, PB\nprostate biopsy, TB targeted biopsy; SB systematic biopsy, BCN-RC 2 Barcelona risk calculator 2, REP risk stratified pathway",
+      "native_text": "J. Pers. Med. 2024, 14, 130 9 of 15\nin 107 cases (18.9%), and over-detection of iPCa in 13 cases (19.7%). Misdiagnosis of csPCa\nremained in six cases (2.6%).\nJ. Pers. Med. 2024, 14, x FOR PEER REVIEW 9 of 15 \n \n \n \nFigure 6. Flowchart and efficacy of the RSP-5, based on sequential stratifications PSA-DRE, Procla-\nrixTM, and BCN-RC 2. Green is overall results. \nThe sixth RSP was based on sequential stratifications from PSA-DRE, BCN-RC 1, and \nProclarixTM, as shown in Figure 7. We note that 113 MRI scans (19.9%) would be avoided, \nas well as 67 prostate biopsies (11.8%) and 10 over-detected iPCa. Misdiagnosis of csPCa \nremained in six cases at 2.6%. \n \nFigure 7. Flowchart and efficacy of the RSP-6, based on sequential stratifications from PSA-DRE, \nBCN-RC 1, and ProclarixTM. Green is overall results. \nFinally, the seventh RSP analyzed was based on sequential stratifications from PSA-\nDRE, BCN-RC 1, MRI, and ProclarixTM, as shown in Figure 8. MRI demand was reduced \nin 113 individuals (19.9%), prostate biopsies in 112 (19.8%), and over-detection of iPCa in \n15 (22.7%). Misdiagnosis of csPCa remained in six men (2.6%). \nFigure 6. Flowchart and efficacy of the RSP-5, based on sequential stratifications PSA-DRE, Procla-\nrix™, and BCN-RC 2. Green is overall results.\nThe sixth RSP was based on sequential stratifications from PSA-DRE, BCN-RC 1, and\nProclarix™, as shown in Figure 7. We note that 113 MRI scans (19.9%) would be avoided,\nas well as 67 prostate biopsies (11.8%) and 10 over-detected iPCa. Misdiagnosis of csPCa\nremained in six cases at 2.6%.\nJ. Pers. Med. 2024, 14, x FOR PEER REVIEW 9 of 15 \n \n \n \nFigure 6. Flowchart and efficacy of the RSP-5, based on sequential stratifications PSA-DRE, Procla-\nrixTM, and BCN-RC 2. Green is overall results. \nThe sixth RSP was based on sequential stratifications from PSA-DRE, BCN-RC 1, and \nProclarixTM, as shown in Figure 7. We note that 113 MRI scans (19.9%) would be avoided, \nas well as 67 prostate biopsies (11.8%) and 10 over-detected iPCa. Misdiagnosis of csPCa \nremained in six cases at 2.6%. \n \nFigure 7. Flowchart and efficacy of the RSP-6, based on sequential stratifications from PSA-DRE, \nBCN-RC 1, and ProclarixTM. Green is overall results. \nFinally, the seventh RSP analyzed was based on sequential stratifications from PSA-\nDRE, BCN-RC 1, MRI, and ProclarixTM, as shown in Figure 8. MRI demand was reduced \nin 113 individuals (19.9%), prostate biopsies in 112 (19.8%), and over-detection of iPCa in \n15 (22.7%). Misdiagnosis of csPCa remained in six men (2.6%). \nFigure 7. Flowchart and efficacy of the RSP-6, based on sequential stratifications from PSA-DRE,\nBCN-RC 1, and Proclarix™. Green is overall results.",
+      "ocr_text": "Suspected PCa cases: 567\ncsPCa: 230 (40.6%)\niPCa: 66 (11.6%)\nPSA ≤10 ng/mLor -DRE\nPSA >10 ng/mLand +DRE\nPSA and DRE\n519 (91.5)\n48 (8.5)\n≤10%\n>10%\nProclarix\nSB\n96 (16.9)\n423 (74.6)\n≤0.6%\nmpMRI\n>0.6%\nFollow-up\nand BCN-RC 2\niPCa: 0 (0)\n11 (1.9)\n412 (72.7)\ncsPCa: 6 (2.6)\nFollow-up\nTB and/or SB\nEfficacy of REP\niPCa: 12 (18.2)\nmpMRl: 144 (25.4)\nPB:107 (18.9)\ncsPCa: 0 (0)\ncsPCa:176(76.5)\ncsPCa : 6 (2.6)\niPCa: 1 (1.5)\niPCa: 53 (80.3)\n↓ iPCa: 13 (19.7)\nimaging, Pl-RADS prostate imaging-report and data system, csPCa clinically significant prostate cancer, iPCa insignificant prostate cancer, PB\nprostate biopsy, TB targeted biopsy; SB systematic biopsy, BCN-RC 2 Barcelona risk calculator 2, REP risk stratified pathway\nSuspected PCa cases: 567\ncsPCa: 230 (40.6%)\niPCa: 66 (11.6%)\nPSA <10 ng/mLor -DRE\nPSA >10 ng/mLand +DRE\nPSA and DRE\n519 (91.5)\n48 (8.5)\n≤12%\n>12%\nBCN-RC 1\nSB\n65 (11.5)\n454 (80.1)\nsPCa: 43 (18.7)\n≤2%\nmpMRI\n>2%\nFollow-up\nand Proclarix\niPCa: 0 (0)\n2 (0.4)\n452 (79.7)\ncsPCa: 6 (2.6)\nFollow-up\nTB and/or SB\nEfficacy of REP\niPCa: 9 (13.6)\n↓ mpMRl: 113 (19.9)\n↓ PB: 67 (11.8)\ncsPCa: 0 (0)\ncsPCa: 176 (76.5)\n↓ csPCa : 6 (2.6)\niPCa: 1 (1.5)\niPCa: 56 (84.8)\n↓ iPCa: 10 (15.2)\n(%) referred to overall data, PSA prostate-specific antigen, DRE digital rectal examination, mpMRl multiparametric magnetic resonance\nimaging, Pl-RADS prostate imaging-report and data system, csPCa clinically significant prostate cancer, iPCa insignificant prostate cancer, PB\nprostate biopsy, TB targeted biopsy; SB systematic biopsy, BCN-RC 2 Barcelona risk calculator 2, REP risk stratified pathway",
+      "ocr": {
+        "engine": "rapidocr-onnxruntime",
+        "mean_conf": 0.983,
+        "n_boxes": 76,
+        "lines": [
+          {
+            "text": "Suspected PCa cases: 567",
+            "conf": 0.98
+          },
+          {
+            "text": "csPCa: 230 (40.6%)",
+            "conf": 0.986
+          },
+          {
+            "text": "iPCa: 66 (11.6%)",
+            "conf": 1.0
+          },
+          {
+            "text": "PSA ≤10 ng/mLor -DRE",
+            "conf": 0.99
+          },
+          {
+            "text": "PSA >10 ng/mLand +DRE",
+            "conf": 0.98
+          },
+          {
+            "text": "PSA and DRE",
+            "conf": 0.978
+          },
+          {
+            "text": "519 (91.5)",
+            "conf": 0.994
+          },
+          {
+            "text": "48 (8.5)",
+            "conf": 1.0
+          },
+          {
+            "text": "≤10%",
+            "conf": 0.999
+          },
+          {
+            "text": ">10%",
+            "conf": 0.998
+          },
+          {
+            "text": "Proclarix",
+            "conf": 1.0
+          },
+          {
+            "text": "SB",
+            "conf": 1.0
+          },
+          {
+            "text": "96 (16.9)",
+            "conf": 0.996
+          },
+          {
+            "text": "423 (74.6)",
+            "conf": 0.999
+          },
+          {
+            "text": "≤0.6%",
+            "conf": 0.953
+          },
+          {
+            "text": "mpMRI",
+            "conf": 0.945
+          },
+          {
+            "text": ">0.6%",
+            "conf": 0.927
+          },
+          {
+            "text": "Follow-up",
+            "conf": 1.0
+          },
+          {
+            "text": "and BCN-RC 2",
+            "conf": 0.993
+          },
+          {
+            "text": "iPCa: 0 (0)",
+            "conf": 0.96
+          },
+          {
+            "text": "11 (1.9)",
+            "conf": 0.999
+          },
+          {
+            "text": "412 (72.7)",
+            "conf": 0.999
+          },
+          {
+            "text": "csPCa: 6 (2.6)",
+            "conf": 0.997
+          },
+          {
+            "text": "Follow-up",
+            "conf": 1.0
+          },
+          {
+            "text": "TB and/or SB",
+            "conf": 0.991
+          },
+          {
+            "text": "Efficacy of REP",
+            "conf": 0.999
+          },
+          {
+            "text": "iPCa: 12 (18.2)",
+            "conf": 0.998
+          },
+          {
+            "text": "mpMRl: 144 (25.4)",
+            "conf": 0.965
+          },
+          {
+            "text": "PB:107 (18.9)",
+            "conf": 0.998
+          },
+          {
+            "text": "csPCa: 0 (0)",
+            "conf": 0.965
+          },
+          {
+            "text": "csPCa:176(76.5)",
+            "conf": 0.965
+          },
+          {
+            "text": "csPCa : 6 (2.6)",
+            "conf": 0.985
+          },
+          {
+            "text": "iPCa: 1 (1.5)",
+            "conf": 0.917
+          },
+          {
+            "text": "iPCa: 53 (80.3)",
+            "conf": 0.969
+          },
+          {
+            "text": "↓ iPCa: 13 (19.7)",
+            "conf": 0.899
+          },
+          {
+            "text": "imaging, Pl-RADS prostate imaging-report and data system, csPCa clinically significant prostate cancer, iPCa insignificant prostate cancer, PB",
+            "conf": 0.99
+          },
+          {
+            "text": "prostate biopsy, TB targeted biopsy; SB systematic biopsy, BCN-RC 2 Barcelona risk calculator 2, REP risk stratified pathway",
+            "conf": 0.989
+          },
+          {
+            "text": "Suspected PCa cases: 567",
+            "conf": 0.996
+          },
+          {
+            "text": "csPCa: 230 (40.6%)",
+            "conf": 0.997
+          },
+          {
+            "text": "iPCa: 66 (11.6%)",
+            "conf": 0.999
+          },
+          {
+            "text": "PSA <10 ng/mLor -DRE",
+            "conf": 0.96
+          },
+          {
+            "text": "PSA >10 ng/mLand +DRE",
+            "conf": 0.99
+          },
+          {
+            "text": "PSA and DRE",
+            "conf": 0.998
+          },
+          {
+            "text": "519 (91.5)",
+            "conf": 1.0
+          },
+          {
+            "text": "48 (8.5)",
+            "conf": 0.996
+          },
+          {
+            "text": "≤12%",
+            "conf": 0.891
+          },
+          {
+            "text": ">12%",
+            "conf": 0.998
+          },
+          {
+            "text": "BCN-RC 1",
+            "conf": 0.999
+          },
+          {
+            "text": "SB",
+            "conf": 1.0
+          },
+          {
+            "text": "65 (11.5)",
+            "conf": 0.999
+          },
+          {
+            "text": "454 (80.1)",
+            "conf": 0.999
+          },
+          {
+            "text": "sPCa: 43 (18.7)",
+            "conf": 0.984
+          },
+          {
+            "text": "≤2%",
+            "conf": 0.999
+          },
+          {
+            "text": "mpMRI",
+            "conf": 0.996
+          },
+          {
+            "text": ">2%",
+            "conf": 0.873
+          },
+          {
+            "text": "Follow-up",
+            "conf": 1.0
+          },
+          {
+            "text": "and Proclarix",
+            "conf": 0.999
+          },
+          {
+            "text": "iPCa: 0 (0)",
+            "conf": 0.978
+          },
+          {
+            "text": "2 (0.4)",
+            "conf": 0.997
+          },
+          {
+            "text": "452 (79.7)",
+            "conf": 1.0
+          },
+          {
+            "text": "csPCa: 6 (2.6)",
+            "conf": 0.981
+          },
+          {
+            "text": "Follow-up",
+            "conf": 1.0
+          },
+          {
+            "text": "TB and/or SB",
+            "conf": 0.958
+          },
+          {
+            "text": "Efficacy of REP",
+            "conf": 0.973
+          },
+          {
+            "text": "iPCa: 9 (13.6)",
+            "conf": 0.995
+          },
+          {
+            "text": "↓ mpMRl: 113 (19.9)",
+            "conf": 0.934
+          },
+          {
+            "text": "↓ PB: 67 (11.8)",
+            "conf": 0.98
+          },
+          {
+            "text": "csPCa: 0 (0)",
+            "conf": 0.99
+          },
+          {
+            "text": "csPCa: 176 (76.5)",
+            "conf": 0.99
+          },
+          {
+            "text": "↓ csPCa : 6 (2.6)",
+            "conf": 0.939
+          },
+          {
+            "text": "iPCa: 1 (1.5)",
+            "conf": 0.946
+          },
+          {
+            "text": "iPCa: 56 (84.8)",
+            "conf": 0.979
+          },
+          {
+            "text": "↓ iPCa: 10 (15.2)",
+            "conf": 0.968
+          },
+          {
+            "text": "(%) referred to overall data, PSA prostate-specific antigen, DRE digital rectal examination, mpMRl multiparametric magnetic resonance",
+            "conf": 0.994
+          },
+          {
+            "text": "imaging, Pl-RADS prostate imaging-report and data system, csPCa clinically significant prostate cancer, iPCa insignificant prostate cancer, PB",
+            "conf": 0.99
+          },
+          {
+            "text": "prostate biopsy, TB targeted biopsy; SB systematic biopsy, BCN-RC 2 Barcelona risk calculator 2, REP risk stratified pathway",
+            "conf": 0.998
+          }
+        ],
+        "error": null
+      }
+    },
+    "entities": [
+      {
+        "mention": "MRI",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      }
+    ],
+    "relations": [
+      {
+        "head": "REAL_jpm-14-00130_risk-stratified-prostate-cancer-pathways",
+        "pred": "需检查",
+        "tail": "检查项目集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "J. Pers. Med. 2024, 14, 130 9 of 15\nin 107 cases (18.9%), and over-detection of iPCa in 13 cases (19.7%). Misdiagnosis of csPCa\nremained in six cases (2.6%).\nJ. Pers. Med. 2024, 14, x FOR PEER REVIEW 9 of 15 \n \n \n \nFigure 6. Flowchart and efficacy of the RSP-5, based on sequential stratifications PS",
+      "page": 9,
+      "image_index": 5,
+      "standard_ref": [],
+      "source_hash": "sha256:4f28a343da1642cd"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.97
+  },
+  {
+    "asset_id": "MM-E6868AAA-P010",
+    "modality": "mixed",
+    "asset_type": "pdf_page_image",
+    "source": {
+      "doc_id": "MM-E6868AAA",
+      "title": "REAL_jpm-14-00130_risk-stratified-prostate-cancer-pathways",
+      "version": "n/a",
+      "section": "图文（PDF 页面图像）",
+      "locator": "第10页 图2张（Im13.png, Im14.png）",
+      "effective_date": null
+    },
+    "content": {
+      "text": "J. Pers. Med. 2024, 14, 130 10 of 15\nFinally, the seventh RSP analyzed was based on sequential stratifications from PSA-\nDRE, BCN-RC 1, MRI, and Proclarix™, as shown in Figure 8. MRI demand was reduced in\n113 individuals (19.9%), prostate biopsies in 112 (19.8%), and over-detection of iPCa in 15\n(22.7%). Misdiagnosis of csPCa remained in six men (2.6%).\nJ. Pers. Med. 2024, 14, x FOR PEER REVIEW 10 of 15 \n \n \n \nFigure 8. Flowchart and efficacy of the RSP-7, based on sequential stratifications from PSA-DRE, \nBCN-RC 1, mpMRI, and ProclarixTM. Green is overall results. \n3.4. Efficacy of Proposed RSPs \nThe clinical efficacy of the proposed RS Ps, based on the avoidance of mpMRIs and \nprostate biopsies and the reduction in the over-detection of iPCa, is summarized in Table \n2. We note that the 2.6% rate of undetected csPCa in the currently recommended RSP [33] \nwas fixed for all RSPs to facilitate compar isons between them. The decrease in demand \nfor mpMRI ranged from 8.5 to 25.4%, while the decrease in prostate biopsies ranged from \n12.9% to 19.8%. The decrease in over-detection  of iPCa ranged from 13.6 to 22.7%. Selec-\nting the most efficient RSP is challenging since there are three endpoint variables for com-\nparison. However, if we consider the decrease in prostate biopsies as the most relevant \noutcome variable, only RSP-5 and -7 reduced prostate biopsies regarding the currently \nrecommended RSP, in which 17.6% of prostate biopsies were avoided compared to 18.9% \n(p < 0.001) and 19.8% (p < 0.001), respectively. Significant differences were also found be-\ntween RSP-5 and -7 (p < 0.001). \n3.5. Cost-Effectiveness Approximative Analysis \nSince four of the proposed RSPs included stratifications with ProclarixTM at different \ntimes, there was additional cost. We conducted a simple and limited cost-effectiveness \napproximation, evaluating savings according to the avoided costs of MRIs and prostate \nbiopsies, which are EUR 280 and EUR 1200 each, respectively, as shown in Table 3. The \nRSP with sequencing stratifications based on PSA-DRE, BCN-RC 1, mpMRI, and Procla-\nrixTM was the most cost-effective while assuming that the price of ProclarixTM remained at \nless than EUR 200. The cost-effectiveness was similar to that of the recommended RSP \nwhen the price of Proclarix was EUR 200. \nFigure 8. Flowchart and efficacy of the RSP-7, based on sequential stratifications from PSA-DRE,\nBCN-RC 1, mpMRI, and Proclarix™. Green is overall results.\n3.4. Efficacy of Proposed RSPs\nThe clinical efficacy of the proposed RSPs, based on the avoidance of mpMRIs and\nprostate biopsies and the reduction in the over-detection of iPCa, is summarized in Table 2.\nWe note that the 2.6% rate of undetected csPCa in the currently recommended RSP [ 33]\nwas fixed for all RSPs to facilitate comparisons between them. The decrease in demand for\nmpMRI ranged from 8.5 to 25.4%, while the decrease in prostate biopsies ranged from 12.9%\nto 19.8%. The decrease in over-detection of iPCa ranged from 13.6 to 22.7%. Selec-ting the\nmost efficient RSP is challenging since there are three endpoint variables for comparison.\nHowever, if we consider the decrease in prostate biopsies as the most relevant outcome\nvariable, only RSP-5 and -7 reduced prostate biopsies regarding the currently recommended\nRSP , in which 17.6% of prostate biopsies were avoided compared to 18.9% (p < 0.001) and\n19.8% (p < 0.001), respectively. Significant differences were also found between RSP-5 and\n-7 (p < 0.001).\n3.5. Cost-Effectiveness Approximative Analysis\nSince four of the proposed RSPs included stratifications with Proclarix™ at different\ntimes, there was additional cost. We conducted a simple and limited cost-effectiveness\napproximation, evaluating savings according to the avoided costs of MRIs and prostate\nbiopsies, which are EUR 280 and EUR 1200 each, respectively, as shown in Table 3. The\nRSP with sequencing stratifications based on PSA-DRE, BCN-RC 1, mpMRI, and Procla-\nrix™ was the most cost-effective while assuming that the price of Proclarix ™ remained\nat less than EUR 200. The cost-effectiveness was similar to that of the recommended RSP\nwhen the price of Proclarix was EUR 200.\nSuspectedPCacases:567\ncsPCa: 230 (40.6%)\niPCa: 66 (11.6%)\nPSA ≤10 ng/mLor -DRE\nPSA >10 ng/mLand +DRE\nPSA and DRE\n519 (91.5)\n48 (8.5)\n<12%\n>12%\nBCN-RC 1\n454 (80.1)\nSB\n65 (11.5)\nFollow-up\nsPCa: 43 (18.7)\nPI-RADS<3\nPI-RADS>3\nmpMRI\n238 (42.0)\niPCa: 0 (0)\n216 (38.1)\ncsPCa: 6 (2.6)\niPCa: 9 (13.6)\nTB and SB\n<10%\n>10%\nProclarix\n65 (11.5)\n65 (11.5)\ncsPCa: 155 (67.4)\niPCa: 27 (40.9)\nFollow-up\nTBand/orSB\nEfficacy of REP\n↓ mpMRl: 113 (19.9)\n↓PB: 112 (19.8)\ncsPCa: 0 (0)\ncsPCa: 155 (67.4)\ncsPCa : 6 (2.6)\niPCa: 1 (1.5)\niPCa: 27 (40.9)\niPCa: 15 (22.7)\ntargeted biopsy; SB systematic biopsy, BCN-RC 2 Barcelona risk calculator 2, REP risk stratified pathway",
+      "native_text": "J. Pers. Med. 2024, 14, 130 10 of 15\nFinally, the seventh RSP analyzed was based on sequential stratifications from PSA-\nDRE, BCN-RC 1, MRI, and Proclarix™, as shown in Figure 8. MRI demand was reduced in\n113 individuals (19.9%), prostate biopsies in 112 (19.8%), and over-detection of iPCa in 15\n(22.7%). Misdiagnosis of csPCa remained in six men (2.6%).\nJ. Pers. Med. 2024, 14, x FOR PEER REVIEW 10 of 15 \n \n \n \nFigure 8. Flowchart and efficacy of the RSP-7, based on sequential stratifications from PSA-DRE, \nBCN-RC 1, mpMRI, and ProclarixTM. Green is overall results. \n3.4. Efficacy of Proposed RSPs \nThe clinical efficacy of the proposed RS Ps, based on the avoidance of mpMRIs and \nprostate biopsies and the reduction in the over-detection of iPCa, is summarized in Table \n2. We note that the 2.6% rate of undetected csPCa in the currently recommended RSP [33] \nwas fixed for all RSPs to facilitate compar isons between them. The decrease in demand \nfor mpMRI ranged from 8.5 to 25.4%, while the decrease in prostate biopsies ranged from \n12.9% to 19.8%. The decrease in over-detection  of iPCa ranged from 13.6 to 22.7%. Selec-\nting the most efficient RSP is challenging since there are three endpoint variables for com-\nparison. However, if we consider the decrease in prostate biopsies as the most relevant \noutcome variable, only RSP-5 and -7 reduced prostate biopsies regarding the currently \nrecommended RSP, in which 17.6% of prostate biopsies were avoided compared to 18.9% \n(p < 0.001) and 19.8% (p < 0.001), respectively. Significant differences were also found be-\ntween RSP-5 and -7 (p < 0.001). \n3.5. Cost-Effectiveness Approximative Analysis \nSince four of the proposed RSPs included stratifications with ProclarixTM at different \ntimes, there was additional cost. We conducted a simple and limited cost-effectiveness \napproximation, evaluating savings according to the avoided costs of MRIs and prostate \nbiopsies, which are EUR 280 and EUR 1200 each, respectively, as shown in Table 3. The \nRSP with sequencing stratifications based on PSA-DRE, BCN-RC 1, mpMRI, and Procla-\nrixTM was the most cost-effective while assuming that the price of ProclarixTM remained at \nless than EUR 200. The cost-effectiveness was similar to that of the recommended RSP \nwhen the price of Proclarix was EUR 200. \nFigure 8. Flowchart and efficacy of the RSP-7, based on sequential stratifications from PSA-DRE,\nBCN-RC 1, mpMRI, and Proclarix™. Green is overall results.\n3.4. Efficacy of Proposed RSPs\nThe clinical efficacy of the proposed RSPs, based on the avoidance of mpMRIs and\nprostate biopsies and the reduction in the over-detection of iPCa, is summarized in Table 2.\nWe note that the 2.6% rate of undetected csPCa in the currently recommended RSP [ 33]\nwas fixed for all RSPs to facilitate comparisons between them. The decrease in demand for\nmpMRI ranged from 8.5 to 25.4%, while the decrease in prostate biopsies ranged from 12.9%\nto 19.8%. The decrease in over-detection of iPCa ranged from 13.6 to 22.7%. Selec-ting the\nmost efficient RSP is challenging since there are three endpoint variables for comparison.\nHowever, if we consider the decrease in prostate biopsies as the most relevant outcome\nvariable, only RSP-5 and -7 reduced prostate biopsies regarding the currently recommended\nRSP , in which 17.6% of prostate biopsies were avoided compared to 18.9% (p < 0.001) and\n19.8% (p < 0.001), respectively. Significant differences were also found between RSP-5 and\n-7 (p < 0.001).\n3.5. Cost-Effectiveness Approximative Analysis\nSince four of the proposed RSPs included stratifications with Proclarix™ at different\ntimes, there was additional cost. We conducted a simple and limited cost-effectiveness\napproximation, evaluating savings according to the avoided costs of MRIs and prostate\nbiopsies, which are EUR 280 and EUR 1200 each, respectively, as shown in Table 3. The\nRSP with sequencing stratifications based on PSA-DRE, BCN-RC 1, mpMRI, and Procla-\nrix™ was the most cost-effective while assuming that the price of Proclarix ™ remained\nat less than EUR 200. The cost-effectiveness was similar to that of the recommended RSP\nwhen the price of Proclarix was EUR 200.",
+      "ocr_text": "SuspectedPCacases:567\ncsPCa: 230 (40.6%)\niPCa: 66 (11.6%)\nPSA ≤10 ng/mLor -DRE\nPSA >10 ng/mLand +DRE\nPSA and DRE\n519 (91.5)\n48 (8.5)\n<12%\n>12%\nBCN-RC 1\n454 (80.1)\nSB\n65 (11.5)\nFollow-up\nsPCa: 43 (18.7)\nPI-RADS<3\nPI-RADS>3\nmpMRI\n238 (42.0)\niPCa: 0 (0)\n216 (38.1)\ncsPCa: 6 (2.6)\niPCa: 9 (13.6)\nTB and SB\n<10%\n>10%\nProclarix\n65 (11.5)\n65 (11.5)\ncsPCa: 155 (67.4)\niPCa: 27 (40.9)\nFollow-up\nTBand/orSB\nEfficacy of REP\n↓ mpMRl: 113 (19.9)\n↓PB: 112 (19.8)\ncsPCa: 0 (0)\ncsPCa: 155 (67.4)\ncsPCa : 6 (2.6)\niPCa: 1 (1.5)\niPCa: 27 (40.9)\niPCa: 15 (22.7)\ntargeted biopsy; SB systematic biopsy, BCN-RC 2 Barcelona risk calculator 2, REP risk stratified pathway",
+      "ocr": {
+        "engine": "rapidocr-onnxruntime",
+        "mean_conf": 0.986,
+        "n_boxes": 44,
+        "lines": [
+          {
+            "text": "SuspectedPCacases:567",
+            "conf": 0.984
+          },
+          {
+            "text": "csPCa: 230 (40.6%)",
+            "conf": 0.999
+          },
+          {
+            "text": "iPCa: 66 (11.6%)",
+            "conf": 0.981
+          },
+          {
+            "text": "PSA ≤10 ng/mLor -DRE",
+            "conf": 0.958
+          },
+          {
+            "text": "PSA >10 ng/mLand +DRE",
+            "conf": 0.962
+          },
+          {
+            "text": "PSA and DRE",
+            "conf": 0.977
+          },
+          {
+            "text": "519 (91.5)",
+            "conf": 1.0
+          },
+          {
+            "text": "48 (8.5)",
+            "conf": 1.0
+          },
+          {
+            "text": "<12%",
+            "conf": 0.998
+          },
+          {
+            "text": ">12%",
+            "conf": 0.996
+          },
+          {
+            "text": "BCN-RC 1",
+            "conf": 0.999
+          },
+          {
+            "text": "454 (80.1)",
+            "conf": 0.999
+          },
+          {
+            "text": "SB",
+            "conf": 1.0
+          },
+          {
+            "text": "65 (11.5)",
+            "conf": 0.999
+          },
+          {
+            "text": "Follow-up",
+            "conf": 1.0
+          },
+          {
+            "text": "sPCa: 43 (18.7)",
+            "conf": 0.995
+          },
+          {
+            "text": "PI-RADS<3",
+            "conf": 0.952
+          },
+          {
+            "text": "PI-RADS>3",
+            "conf": 0.992
+          },
+          {
+            "text": "mpMRI",
+            "conf": 0.986
+          },
+          {
+            "text": "238 (42.0)",
+            "conf": 0.999
+          },
+          {
+            "text": "iPCa: 0 (0)",
+            "conf": 0.995
+          },
+          {
+            "text": "216 (38.1)",
+            "conf": 1.0
+          },
+          {
+            "text": "csPCa: 6 (2.6)",
+            "conf": 0.981
+          },
+          {
+            "text": "iPCa: 9 (13.6)",
+            "conf": 0.997
+          },
+          {
+            "text": "TB and SB",
+            "conf": 0.955
+          },
+          {
+            "text": "<10%",
+            "conf": 0.997
+          },
+          {
+            "text": ">10%",
+            "conf": 0.995
+          },
+          {
+            "text": "Proclarix",
+            "conf": 0.999
+          },
+          {
+            "text": "65 (11.5)",
+            "conf": 0.999
+          },
+          {
+            "text": "65 (11.5)",
+            "conf": 0.997
+          },
+          {
+            "text": "csPCa: 155 (67.4)",
+            "conf": 0.953
+          },
+          {
+            "text": "iPCa: 27 (40.9)",
+            "conf": 0.998
+          },
+          {
+            "text": "Follow-up",
+            "conf": 0.982
+          },
+          {
+            "text": "TBand/orSB",
+            "conf": 0.998
+          },
+          {
+            "text": "Efficacy of REP",
+            "conf": 0.995
+          },
+          {
+            "text": "↓ mpMRl: 113 (19.9)",
+            "conf": 0.9
+          },
+          {
+            "text": "↓PB: 112 (19.8)",
+            "conf": 0.935
+          },
+          {
+            "text": "csPCa: 0 (0)",
+            "conf": 0.971
+          },
+          {
+            "text": "csPCa: 155 (67.4)",
+            "conf": 0.992
+          },
+          {
+            "text": "csPCa : 6 (2.6)",
+            "conf": 0.983
+          },
+          {
+            "text": "iPCa: 1 (1.5)",
+            "conf": 0.987
+          },
+          {
+            "text": "iPCa: 27 (40.9)",
+            "conf": 0.998
+          },
+          {
+            "text": "iPCa: 15 (22.7)",
+            "conf": 0.981
+          },
+          {
+            "text": "targeted biopsy; SB systematic biopsy, BCN-RC 2 Barcelona risk calculator 2, REP risk stratified pathway",
+            "conf": 0.998
+          }
+        ],
+        "error": null
+      }
+    },
+    "entities": [
+      {
+        "mention": "MRI",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      }
+    ],
+    "relations": [
+      {
+        "head": "REAL_jpm-14-00130_risk-stratified-prostate-cancer-pathways",
+        "pred": "需检查",
+        "tail": "检查项目集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "J. Pers. Med. 2024, 14, 130 10 of 15\nFinally, the seventh RSP analyzed was based on sequential stratifications from PSA-\nDRE, BCN-RC 1, MRI, and Proclarix™, as shown in Figure 8. MRI demand was reduced in\n113 individuals (19.9%), prostate biopsies in 112 (19.8%), and over-detection of iPCa in 15\n(22",
+      "page": 10,
+      "image_index": 6,
+      "standard_ref": [],
+      "source_hash": "sha256:66f5fd87d4ed3a78"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.97
+  }
+]
