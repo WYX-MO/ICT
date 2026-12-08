@@ -139,7 +139,13 @@ def tool_kg_multi_hop_query(start_entity: str, max_hops: int = 3, relation_filte
 def tool_hybrid_search(query: str, top_k: int = 5, filters: str | None = None) -> str:
     tokens = [t for t in re.split(r"[\s,，、;；]+", query) if t]
     hits: list[dict[str, Any]] = []
-    for p in ASSET_DIR.glob("*.json"):
+    # v0.4 覆盖：顶层样例 + pathways/ 子目录（55 份临床路径批量资产）。
+    # 仅本工具读取 pathways；build_graph.py 独立管理图谱导入，不受影响、无重复导入。
+    asset_files = sorted(ASSET_DIR.glob("*.json"))
+    pathway_dir = ASSET_DIR / "pathways"
+    if pathway_dir.is_dir():
+        asset_files += sorted(p for p in pathway_dir.glob("*.json") if p.name != "_manifest.json")
+    for p in asset_files:
         try:
             for a in json.loads(p.read_text(encoding="utf-8")):
                 text = a.get("content", {}).get("text", "")

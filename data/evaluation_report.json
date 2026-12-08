@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T10:05:02+00:00",
+  "generated_at": "2026-12-08T06:56:07+00:00",
   "total": 10,
   "passed": 10,
   "results": [
@@ -24,13 +24,13 @@
     {
       "tool": "kg_upsert + kg_multi_hop_query",
       "status": "PASS",
-      "detail": "17",
+      "detail": "10",
       "error": null
     },
     {
       "tool": "hybrid_search",
       "status": "PASS",
-      "detail": "43",
+      "detail": "134",
       "error": null
     },
     {
@@ -60,7 +60,7 @@
     {
       "tool": "cross_document_multi_hop",
       "status": "PASS",
-      "detail": "1",
+      "detail": "4",
       "error": null
     }
   ]

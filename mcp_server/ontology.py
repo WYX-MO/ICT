@@ -113,7 +113,10 @@ def multi_hop_query(start: str, max_hops: int = 3, relation_filter: str | None =
             node, hop, trail = frontier.pop(0)
             if hop >= max_hops:
                 continue
-            sql = "SELECT * FROM triples WHERE head=?"
+            # DISTINCT：同一三元组在 v0.1~v0.4 各存一行而输出 step 不含版本号；
+            # 不去重时重复 1-hop 高 conf 边会挤占 Top-10，跨文档链被截断（v0.4 后回归）。
+            sql = ("SELECT DISTINCT head,pred,tail,asset_id,quote,std_ref,conf,status"
+                   " FROM triples WHERE head=?")
             params: list[Any] = [node]
             if relation_filter:
                 sql += " AND pred=?"
