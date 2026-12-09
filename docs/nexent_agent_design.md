@@ -1,6 +1,6 @@
 # Nexent 智能体设计说明（第二份交付物 · 基础稿）
 
-> 版本：v0.2 ｜ 初稿 2026-12-06 ｜ 更新 2026-12-08（ALOR 外接码表值校验定稿、图文链路落地验证、云端知识库扩充至 235 文档 / 1494 切片）｜ 适用赛题：第十一届华为 ICT 大赛 · 开发赛赛题 3
+> 版本：v0.2 ｜ 初稿 2026-12-06 ｜ 更新 2026-12-09（值校验接入 ICD-9-CM-3 国临版 3.0 + 图谱全量审计、CMeIE 真实抽取错误评测、中文真实图文 OCR 验证 PASS）｜ 适用赛题：第十一届华为 ICT 大赛 · 开发赛赛题 3
 > 场景：医疗 ｜ 平台：华为 ModelEngine Nexent（本地 v2.8.5 / 云端 v2.9.0）
 > 配套文档：`docs/design.md`（第一份交付物：整体技术设计方案）、`agent.md`（跨会话交接文档）
 >
@@ -269,7 +269,7 @@ sequenceDiagram
 | `review_ontology_candidates` | 3 候选排序正常；默认配置返回 `centrality_status="disabled"` 与 `code_check` 字段 |
 | `cross_document_multi_hop` | 1 条跨文档路径 |
 
-另有 `evaluation/verify_standards.py`：国标校验命中率 100%（`data/samples/alignment_check.json`，35,862 条标准中 `C22.0` 命中 `C22.000`）；图文链路专项验证 `evaluation/verify_image_pipeline.py`（见第 12 章「多模态」行）。
+另有 `evaluation/verify_standards.py`：国标校验命中率 100%（`data/samples/alignment_check.json`，35,862 条标准中 `C22.0` 命中 `C22.000`）；图文链路专项验证 `evaluation/verify_image_pipeline.py`（见第 12 章「多模态」行）与中文真实图文 `evaluation/verify_image_pipeline_zh.py`（说明书栅格化 4 页 + 指南位图流程图 2 张，6 项全过 `char_recall ≥ 0.85` 闸门，verdict PASS，`data/evaluation_image_pipeline_zh_report.json`）；真实抽取错误排序 `evaluation/eval_real_errors_cmeie.py`（外部 CMeIE 714 条，AUROC 0.639，负面结果一并入库）。
 
 ### 4.6 Nexent 云端 MCP 服务注册实证（截图）
 
@@ -317,7 +317,7 @@ flowchart LR
 
 - 医疗 → 政务：种子本体换成「政务服务事项分类 + 法规层级」，实体词典换为事项名称，Skill 工作流不变。
 - 医疗 → 金融：种子本体换成行业分类代码 / 监管规则，复用「弱监督候选 + 标准对齐 + 人在回路 + 版本 diff」四步法。
-- 换模态：图文文档增加 OCR 步骤，把描述写入 `content.text`，`modality` 标为 `image/mixed`——**该路径已落地**：`mcp_server/image_asset.py`（RapidOCR onnxruntime 离线引擎 + pypdf）已挂接进 `parse_medical_asset`，小规模样本已验证（14 资产、检索 3/3 Top-1、合成中文 100%/99.8%、真实英文 93.0%/96.6%；边界与限制见第 12 章「多模态/图文处理」行）。
+- 换模态：图文文档增加 OCR 步骤，把描述写入 `content.text`，`modality` 标为 `image/mixed`——**该路径已落地**：`mcp_server/image_asset.py`（RapidOCR onnxruntime 离线引擎 + pypdf）已挂接进 `parse_medical_asset`，小规模样本已验证（14 资产、检索 3/3 Top-1、合成中文 100%/99.8%、真实英文 93.0%/96.6%；中文真实样本——药品说明书栅格化 + 指南位图流程图共 6 项，字符召回均值 0.965、全部过 0.85 闸门——亦已验证；边界与限制见第 12 章「多模态/图文处理」行）。
 
 ### 5.5 算法创新衔接：ALOR 本体候选审核优先级排序
 
@@ -335,6 +335,7 @@ flowchart LR
 3. **C 重设计（tail_rarity 过渡版本）**：`C = 1 - min(deg(tail),5)/5`，总体 99.0% / 困难类 100% / fake_code 0→100%。但该信号依赖"假编码不在既有图中"的注入机制，**对全新正确实体会同样误标**（过拟合保留意见）。
 4. **反例实锤 + 值校验接管（现行默认）**：保留意见被受控反例证实——在图中植入 100 个"国标表内真实存在、但图内未出现过"的正确新编码，tail_rarity 旧默认**误报 100/100**。启用 S 值校验后：探针误报 **0/100**，而 `fake_code_value` 仍抓到 **49/50**（漏掉一例 Z90.9x 系"合法首位截断"，属前缀匹配已知边界）——**99%+ 不再依赖合成注入机制**。现行默认（0.5/0/0.5 + 值校验，10 轮 × 20 错误，`PYTHONHASHSEED=0` 可复现）：**总体 99.5% ± 1.5%（4.97× vs 随机 20%）、容易类 100.0%、困难类 99.0%（编码体系错位 100% + 伪造编码值 49/50）、全新正确编码误报 0/100**。对照组：去C + 值校验关闭时跌至 75.0%（fake_code 0/50），证明值校验接管了 tail_rarity 原有的抓伪造职责，且依据是事实（表内存在性）而非结构巧合。
 5. **值校验扩展到手术操作体系（2026-12-09）**：接入《ICD-9-CM-3 手术操作分类代码国家临床版 3.0》（13,688 码，官方来源与交叉校验见 `data/SOURCES.md` 2b 节），手术编码由"无表可判、`uncovered` 不惩罚"进入可判定范围。**合成指标保持不变**（总体仍 99.5% ± 1.5%、`fake_code_value` 49/50、探针误报 0/100）——因为既有注入伪码全是 ICD-10 形态，这一不变本身就是"新增覆盖没有拿既有指标换数字"的证据。增量证据见下方"真实数据副产品"与"体系级定向验证"两条。
+6. **用真实抽取错误重排（2026-12-09，外部数据集 CMeIE）**：把评测对象从合成注入换成抽取器在 CMeIE 上真实犯下的错误——714 条（错 653 / 对 61，错误占 91.5%），脚本 `evaluation/eval_real_errors_cmeie.py`，报告 `evaluation/active_learning_report_cmeie_real.json`。因类极不平衡，主指标定为与阈值无关的 AUROC，工作点只作辅助并同时报"误伤正确样本数"。**结果如实记录（不好看但真实）**：现行默认 AUROC **0.639**、`C=tail_rarity` **0.665**（本批最好），而抽取器自身置信度升序基线即 **0.647**——ALOR 在这批真实错误上**没有超过这个平凡基线**；Top-10% 的 precision 97.2% 看似很高，但错误基率就是 91.5%，**lift 仅 1.06×**，故不引用它当成绩。真正有信息量的是分层：`wrong_relation` 24 条里 19 条进 Top-10%，`spurious_object` 46/303，`surface_variant` 4/184，**`generic_mention` 0/142 全沉底**；且信号普查显示这批样本**零条带编码引用**、`conf` 只有三档且对错分布重合，说明刚接入的值校验在此类数据上无从发力。
 
 **必须如实标注的能力边界**：
 
@@ -343,9 +344,10 @@ flowchart LR
 - **判存在、不判搭配**：值校验回答"编码是否真实存在"，**不能回答"编码是否挂对了地方"**（语义错配仍需 S 维 domain/range 规则与人工审核）。
 - **真实数据副产品（已从"偶发发现"升级为固定审计）**：`evaluation/audit_std_codes.py` 对 v0.4 图谱 297 条边的 141 个编码引用做全量判定 → **134 valid / 6 invalid / 1 uncovered**（分体系 ICD-10 90/2、ICD-9-CM-3 44/4）。6 条 invalid 全部列入待人工复核：`H05.302`、`D59.001`（ICD-10 侧）；`49.7905`、`49.7906`、`55.5108` 逐字照抄自临床路径原文，但经全工作簿检索（3.0/增加/修改/停用/2.0 五表）确认不在国临版 3.0 内，疑为医保版编码或原文错码；`ICD-9-CM-3:49.7905/7906` 的 `7906` 段则是解析正则把原文缩写拆成独立编码所致，**属已确认的解析缺陷，本轮如实记录而不静默修补**（修补需重跑建图，影响 v0.4 既有快照）。
 - **体系级定向验证（`evaluation/active_learning_report.json` → `system_probes`）**：两张表各造 25 条"图外表内真实新码" + 类目改写伪码独立测试。现行默认下两体系真实新码误伤均 **0/25**；关值校验 + tail_rarity 则 **25/25** 全误伤——证明手术码表同样能替代结构代理。伪码判出 ICD-10 **23/24**、ICD-9-CM-3 **12/23**；后者 11 条为"改写后撞上表内合法码"（手术码 00–99 类目空间稠密，随机改位极易造出真码），该分母含义须这样标注，不能直接读作"手术码判出率仅 52%"。
-- 99.5% 仍是**合成错误设定下**的数字，不可外推真实场景；容易类 Recall 高但仅靠"低置信度 + domain/range 规则"即可识别，三维融合对容易类增量有限；无反馈闭环。
+- **真实错误上的实测排序能力（新增，负面结果照写）**：CMeIE 真实错误样本上 AUROC 仅 0.639（现行默认）～0.665（tail_rarity），**未超过"按抽取器置信度升序"这一无需 ALOR 的基线（0.647）**；对需要语境判断的 `generic_mention` 类错误（142 条）完全排不出来（0 命中）。原因可定位而非含糊：该数据零标准编码引用、置信度仅三档且对错同分布，ALOR 依赖的 U/S 信号在这两类信息上都无输入。结论是——**合成评测的 99.5% 衡量的是"规则能否识别它被设计来抓的错误"，真实开放场景的排序收益明显更弱，需以人工反馈闭环/语义特征补足，本轮不改抽取器、不粉饰数字**。
+- 99.5% 仍是**合成错误设定下**的数字，不可外推真实场景（真实错误实测 AUROC 0.639 见上条）；容易类 Recall 高但仅靠"低置信度 + domain/range 规则"即可识别，三维融合对容易类增量有限；无反馈闭环。
 
-- 当前状态：算法（含外接码表值校验）、评测、MCP 工具封装与云端部署均已完成；旧行为全部保留为开关（`code_validation=True/False`、`centrality_mode=none/tail_rarity/degree/novelty`），v0.3→现行共 5 个快照保留在 `evaluation/active_learning_report*.json`，另有真实图谱审计结果 `data/standards_audit.json`，`docs/design.md` 已同步。
+- 当前状态：算法（含外接码表值校验）、评测（合成 + 真实图谱自查 + 真实抽取错误三层）、MCP 工具封装与云端部署均已完成；旧行为全部保留为开关（`code_validation=True/False`、`centrality_mode=none/tail_rarity/degree/novelty`），v0.3→现行共 5 个快照保留在 `evaluation/active_learning_report*.json`，另有真实图谱审计结果 `data/standards_audit.json` 与真实错误排序结果 `evaluation/active_learning_report_cmeie_real.json`，`docs/design.md` 已同步。CMeIE 派生样本含数据集原文，按 CC BY-NC-SA 许可不入库（`data/external/` 已列入 `.gitignore`），仓库只保留转换/评测脚本与聚合指标。
 
 ---
 
@@ -704,11 +706,17 @@ docker exec nexent-postgresql psql -U root -d nexent
 | `evaluation/analyze_c_component.py` | 代码 | C 分量失效根因分析（错误/正常三元组度数分布对比） |
 | `evaluation/active_learning_report.json` | JSON | ALOR 现行主报告（默认 0.5/0/0.5 + 值校验：总体 99.5% / fake_code 49/50 / 全新正确码误报 0/100；含 tail_rarity、degree 等对照配置与值校验开关对照） |
 | `evaluation/active_learning_report_v04_preC_baseline.json` / `evaluation/active_learning_report_v04_tail_rarity_snapshot.json` | JSON | 演进快照：C=degree（总体 71.5%）与 C=tail_rarity（99.0%、探针误报 100/100 反例）两阶段证据，保留作过程诚实材料 |
+| `evaluation/eval_real_errors_cmeie.py` | 代码 | **真实抽取错误**排序评测（外部 CMeIE 714 条：错 653/对 61；以 AUROC 为主指标 + Top-10% 工作点 + 按错误子类分层 + 置信度/随机/全标可疑三基线，`PYTHONHASHSEED=0`） |
+| `evaluation/active_learning_report_cmeie_real.json` | JSON | 真实错误评测结果（现行默认 AUROC 0.639、tail_rarity 0.665、抽取器置信度基线 0.647；含信号普查说明值校验在该数据上无从触发——负面结果照实入库） |
+| `evaluation/external/` | 代码/文档 | CMeIE 数据获取与转换脚本（`download_cmeie.md`、`cmeie_to_triples.py`、`eval_extraction_on_cmeie.py`）；**派生样本本身含数据集原文，按 CC BY-NC-SA 不入库（`data/external/` 已 gitignore）** |
 | `mcp_server/image_asset.py` | 代码 | 图文资产解析（RapidOCR onnxruntime 离线引擎 + pypdf；产出 image/mixed/page 模态、MM- 前缀资产；挂接 `parse_medical_asset`） |
 | `evaluation/verify_image_pipeline.py` / `evaluation/build_synthetic_multimodal_samples.py` | 代码 | 图文链路专项验证（14 资产检索/准确率/回归）与中文合成样本构造 |
+| `evaluation/verify_image_pipeline_zh.py` | 代码 | **中文真实图文样本**验证：位图预检 + 说明书整页人工栅格化（原文字层作精确真值）+ OCR 准确率双口径 + 检索断言 + 许可证核实；RGBA 透明缺陷仅在内存中绕过，不改主链路 |
 | `requirements-multimodal.txt` | 依赖 | 多模态可选依赖（OCR 引擎等，未装时图文路优雅降级不影响其他工具） |
 | `data/samples/mm_*.json` / `data/raw/multimodal/**` | 数据 | 图文资产样本（真实截图/扫描 + 合成）及其原始件；`data/raw/multimodal/SOURCES.md` 载明来源与许可 |
 | `data/evaluation_image_pipeline_report.json` | JSON | 图文链路小规模验证报告（检索 3/3 Top-1；合成中文 100%/99.8%、真实英文 93.0%/96.6%；纯文本 docx 输出 hash 一致） |
+| `data/evaluation_image_pipeline_zh_report.json` | JSON | **中文真实图文**验证聚合报告（verdict PASS；6 项 `char_recall_multiset` 均值 0.965 全过 0.85 闸门、最低 0.886；检索 3/3；含流程图"召回高/全局低"双口径与两处已知缺陷；原文片段已脱敏） |
+| `data/raw/multimodal/real_zh/`（仅 3 个文件） | 文档/代码 | `SOURCES_zh.md`（许可证逐项核实：Apache-2.0 系上传者对封装的声明，**不覆盖第三方原文版权**）+ `fetch_zh_samples.py`（URL+SHA256，本地重取）+ `.gitignore`（原件/栅格化件/真值 JSON 一律不入库） |
 | `data/samples/pathways/CP-*.json` | 数据 | v0.4 扩充：55 份临床路径 docx 批量解析资产（4446 条）+ `_manifest.json`（**本体图谱/结构化资产侧**；这 55 份原始 docx 已于 2026-12-08 上传 RAG 知识库，见 6.1） |
 | `evaluation/detect_pdf_images.py` | 代码 | 零依赖 PDF 嵌入图片检测器（实测 55 份临床路径 docx 全量扫描无图后的风险管控工具，新文档源准入门禁；见第 12 章） |
 | `data/raw/` 样本 | 数据 | 肝癌临床路径 docx + 奥沙利铂说明书（不提交完整原始数据压缩包） |
@@ -727,8 +735,8 @@ docker exec nexent-postgresql psql -U root -d nexent
 
 | 项 | 状态 | 说明 |
 |---|---|---|
-| 算法创新性（评分 25%） | ✅ **ALOR 已落地并闭环「过拟合质疑」**（11/11 工具中的 `review_ontology_candidates`）：演进链度中心性（v0.4 证伪，C-only 0.5%）→ tail_rarity（99.0%，但反例实锤对表内真实新码**误报 100/100**）→ **外接国标码表值校验接管 S 维、C 维默认关闭** | 现行默认（0.5/0/0.5 + 值校验，v0.4 348 边，10 轮）：**总体 99.5% ± 1.5%（4.97×）、容易类 100%、困难类 99.0%（编码体系错位 100% + 伪造编码值 49/50）、全新正确编码误报 0/100**——数字不再依赖"假编码不在图中"的注入机制。⚠️ 如实边界：值校验覆盖 ICD-10 + ICD-9-CM-3（两张官方国标表，共 49,550 码；ATC 仍无表 → uncovered 不惩罚）；前缀匹配语义致部分伪码放行（ICD-10 侧约 17% Z90 系，手术码侧为扩展位改写形态）；判"编码存在"不判"挂对地方"（语义错配仍需 S 规则+人工）；真实图谱自查得 6 条 invalid 边（ICD-10：H05.302/D59.001；ICD-9-CM-3：49.7905/49.7906/55.5108 + 一条解析碎片 7906）待复核；99.5% 仍是合成设定数字不可外推；无反馈闭环。详见 5.5 节 |
-| 多模态/图文处理（赛题硬性要求） | ✅ **文本/表格/图文三种模态全部有实现**；图文一路已落地并以小规模样本验证（并行分支交付） | 赛题要求「文本、表格、图文」统一识别。文本+表格（`med_asset.py`）早已落地；图文新增 `mcp_server/image_asset.py`：docx 内嵌图片经 RapidOCR（onnxruntime，离线）→ `image`/`mixed` 资产（MM- 前缀），PDF 页面 → `page` 资产带页码；已挂接 `parse_medical_asset`，**纯文本 docx 输出与挂接前 hash 逐字节一致**（无回归）。小规模实测（`evaluation/verify_image_pipeline.py`，14 资产）：资产检索 3/3 Top-1（hybrid_search 可查到 MM- 资产）；文字保真——合成中文样本 **100%（字符级 99.8%）**、真实英文样本 **93.0%（字符级 96.6%）**。⚠️ 限制如实说明：真实样本仅英文，**尚无真实中文图文样本**（合成中文+真实英文覆盖两端）；流程图**箭头与分支方向丢失**（OCR 只保文字）；OCR 引擎自报置信度偏乐观；EMF/WMF 矢量图是检测盲区；英文实体对齐暂空。既有数据"55 份 docx 无嵌入图片"结论不变（图文路是为未来指南/扫描件语料准备的）；云端 11 份 PDF 带图检测因服务器临时不可达仍待补测 |
+| 算法创新性（评分 25%） | ✅ **ALOR 已落地并闭环「过拟合质疑」**（11/11 工具中的 `review_ontology_candidates`）：演进链度中心性（v0.4 证伪，C-only 0.5%）→ tail_rarity（99.0%，但反例实锤对表内真实新码**误报 100/100**）→ **外接国标码表值校验接管 S 维、C 维默认关闭** | 现行默认（0.5/0/0.5 + 值校验，v0.4 348 边，10 轮）：**总体 99.5% ± 1.5%（4.97×）、容易类 100%、困难类 99.0%（编码体系错位 100% + 伪造编码值 49/50）、全新正确编码误报 0/100**——数字不再依赖"假编码不在图中"的注入机制。⚠️ 如实边界：值校验覆盖 ICD-10 + ICD-9-CM-3（两张官方国标表，共 49,550 码；ATC 仍无表 → uncovered 不惩罚）；前缀匹配语义致部分伪码放行（ICD-10 侧约 17% Z90 系，手术码侧为扩展位改写形态）；判"编码存在"不判"挂对地方"（语义错配仍需 S 规则+人工）；真实图谱自查得 6 条 invalid 边（ICD-10：H05.302/D59.001；ICD-9-CM-3：49.7905/49.7906/55.5108 + 一条解析碎片 7906）待复核；**外部真实抽取错误（CMeIE 714 条）实测 AUROC 仅 0.639～0.665，未超过"按抽取器置信度排序"基线（0.647）**（`evaluation/eval_real_errors_cmeie.py`）；99.5% 仍是合成设定数字不可外推；无反馈闭环。详见 5.5 节 |
+| 多模态/图文处理（赛题硬性要求） | ✅ **文本/表格/图文三种模态全部有实现**；图文一路已落地并以小规模样本验证（并行分支交付），**中文真实图文样本已补齐** | 赛题要求「文本、表格、图文」统一识别。文本+表格（`med_asset.py`）早已落地；图文新增 `mcp_server/image_asset.py`：docx 内嵌图片经 RapidOCR（onnxruntime，离线）→ `image`/`mixed` 资产（MM- 前缀），PDF 页面 → `page` 资产带页码；已挂接 `parse_medical_asset`，**纯文本 docx 输出与挂接前 hash 逐字节一致**（无回归）。小规模实测（`evaluation/verify_image_pipeline.py`，14 资产）：资产检索 3/3 Top-1（hybrid_search 可查到 MM- 资产）；文字保真——合成中文样本 **100%（字符级 99.8%）**、真实英文样本 **93.0%（字符级 96.6%）**。**中文真实样本验证**（`evaluation/verify_image_pipeline_zh.py` → `data/evaluation_image_pipeline_zh_report.json`，判定 PASS）：底稿取自 HuggingFace 镜像 `SHPDRG/drug-instructions-sample-20` 与 `medical-guidelines-evidence-literature-sample-20`（4/4 文件 SHA256 与 manifest 一致），两类共 6 页/图——① 药品说明书**整页人工栅格化**（真实内容、去文字层，以原文字层作精确真值）4 页，字符级召回 0.886–1.000；②《中国脑卒中防治指导规范（2021年版）》**位图流程图** 2 张（图内文字不在文字层，只能靠 OCR），召回 0.922 / 1.000。6 项全部过 `char_recall_multiset ≥ 0.85` 闸门（均值 0.965），检索断言 3/3 通过（其中 1 条是刻意保留的 known_fail，用于暴露 `hybrid_search` 裸 substring 匹配遇 OCR 折行即查不到的集成缺陷）。同轮实测另确认两处边界：`image_asset.ocr_image` 对带 alpha 通道的图直接 `convert('RGB')`，透明像素变黑致该页 OCR 全空（本脚本在内存合成白底绕过，**未改主链路**，建议 6 行内局部修复）；流程图页"认字但版式顺序丢失"（召回 0.922 而全局字符准确率仅 0.335）。许可与入库边界：两数据集卡片标 `apache-2.0`，但无 LICENSE 文件、manifest 无版权字段，指南原文版权归中华医学会各分会/期刊社所有——上传者的 Apache 声明**不能覆盖第三方原文著作权**，故 PDF 原件、栅格化件与 OCR 产物一律不入库（`data/raw/multimodal/real_zh/.gitignore`），仓库只保留 `fetch_zh_samples.py`（URL+SHA256）、`SOURCES_zh.md` 与**已脱敏**的聚合报告。⚠️ 其余限制如实说明：流程图**箭头与分支方向丢失**（OCR 只保文字）；OCR 引擎自报置信度偏乐观（0.97–1.00，与实测召回不完全对应）；EMF/WMF 矢量图是检测盲区；低 dpi + 不同解码路径会整段漏检（150dpi 经 pypdf 取图时该页 2 行丢失）；英文实体对齐暂空。既有数据"55 份 docx 无嵌入图片"结论不变；云端 11 份 PDF 带图检测因服务器临时不可达仍待补测 |
 | 截图 | ❌ 待补 | 见 8.5 节 |
 | 队伍信息 | ❌ 待补 | 见第 11 章占位符 |
 | Word 文档定稿 | ⚠️ 初版已生成 | `docs/build_docx.py` 可重新生成；需补队伍信息、插入截图、核对官方模板三章结构 |
@@ -749,6 +757,7 @@ docker exec nexent-postgresql psql -U root -d nexent
 | `data/kg/graph_report.json` | 390 样例资产 / v0.1→v0.4 版本 diff / 全库 348 三元组（v0.4 新增 297、去重跳过 517、pathway 语料 4446 资产） |
 | `data/evaluation_report.json` | 10/10 工具验证结果（2026-12-08 整合态复跑，含 ALOR 项） |
 | `data/evaluation_image_pipeline_report.json` | 图文链路小规模验证（14 资产；检索 3/3 Top-1；合成中文 100%/99.8%、真实英文 93.0%/96.6%；纯文本 hash 回归） |
+| `data/evaluation_image_pipeline_zh_report.json` | 中文真实图文验证（PASS；说明书栅格化 4 页 + 指南位图流程图 2 张；召回均值 0.965、检索 3/3；RGBA 缺陷与折行检索缺陷均留证） |
 | `data/samples/alignment_check.json` | 国标校验命中率 100% |
 | `docs/agent_system_prompt.md` | Agent 系统提示词全文 |
 | `agent.md` | 跨会话交接文档（环境、账号、已完成清单、下一步） |

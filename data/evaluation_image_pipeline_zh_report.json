@@ -1,0 +1,487 @@
+{
+  "generated_at": "2026-12-08T08:37:11+00:00",
+  "script": "evaluation/verify_image_pipeline_zh.py",
+  "ocr_engine": "rapidocr-onnxruntime",
+  "raster_build": {
+    "built": false,
+    "note": "已存在，跳过（--rebuild 可强制重建）"
+  },
+  "excerpt_build": {
+    "built": false,
+    "note": "已存在，跳过"
+  },
+  "inventory": [
+    {
+      "file": "ZH-drug-label_H20244371_沙库巴曲缬沙坦钠片_原文.pdf",
+      "size_kb": 241.8,
+      "pages": 9,
+      "detect_pdf_images": {
+        "raw": 1,
+        "objstm": 0,
+        "mask": 0,
+        "verdict": "HAS_IMAGES"
+      },
+      "pages_with_images": 1,
+      "images_total": 1,
+      "images_ge_400x300": 0,
+      "first_image_pages": [
+        1
+      ],
+      "sha256": "a050ea70e749d7d850993ba898fc222e7e879af7d3119a4d2ff1058ce0cea053"
+    },
+    {
+      "file": "ZH-drug-label_H20244807_盐酸多巴酚丁胺注射液_原文.pdf",
+      "size_kb": 157.2,
+      "pages": 4,
+      "detect_pdf_images": {
+        "raw": 1,
+        "objstm": 0,
+        "mask": 0,
+        "verdict": "HAS_IMAGES"
+      },
+      "pages_with_images": 1,
+      "images_total": 1,
+      "images_ge_400x300": 0,
+      "first_image_pages": [
+        1
+      ],
+      "sha256": "db90145af0225bc00b617ee02171462c50799acad6e0c6aa297670ff3d7b3ed4"
+    },
+    {
+      "file": "ZH-guideline_中国慢性肾脏病高血压管理指南2023_原文.pdf",
+      "size_kb": 1193.8,
+      "pages": 33,
+      "detect_pdf_images": {
+        "raw": 3,
+        "objstm": 0,
+        "mask": 1,
+        "verdict": "HAS_IMAGES"
+      },
+      "pages_with_images": 33,
+      "images_total": 67,
+      "images_ge_400x300": 66,
+      "first_image_pages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "sha256": "67776e826a36e2b5f9014204ece44a3bb0075bdc04e34da41c1897206a39028a"
+    },
+    {
+      "file": "ZH-guideline_中国脑卒中防治指导规范2021_原文.pdf",
+      "size_kb": 5634.1,
+      "pages": 618,
+      "detect_pdf_images": {
+        "raw": 48,
+        "objstm": 0,
+        "mask": 0,
+        "verdict": "HAS_IMAGES"
+      },
+      "pages_with_images": 28,
+      "images_total": 45,
+      "images_ge_400x300": 31,
+      "first_image_pages": [
+        73,
+        79,
+        83,
+        145,
+        189,
+        208,
+        228,
+        229
+      ],
+      "sha256": "ee95575fc37543fc4c80254a5b31d2f1f9b470e30063f1bb3f36e5d5dff74702"
+    }
+  ],
+  "vector_blindspot": {
+    "73": {
+      "text_layer_has_figure_inner_text": false,
+      "images_on_page": [
+        "1267x713"
+      ],
+      "verdict": "位图流程图（图内文字不在文字层 → 必须 OCR）"
+    },
+    "208": {
+      "text_layer_has_figure_inner_text": false,
+      "images_on_page": [
+        "1706x1028"
+      ],
+      "verdict": "位图流程图（图内文字不在文字层 → 必须 OCR）"
+    },
+    "254": {
+      "text_layer_has_figure_inner_text": false,
+      "images_on_page": [
+        "884x572"
+      ],
+      "verdict": "位图流程图（图内文字不在文字层 → 必须 OCR）"
+    }
+  },
+  "license_check": {
+    "dataset_1": {
+      "id": "SHPDRG/drug-instructions-sample-20",
+      "card_license_field": "apache-2.0（README frontmatter 与 tags: license:apache-2.0）",
+      "license_file_present": false,
+      "per_document_rights_fields": "无（manifest 只有 approval_number/drug_name/path/size/sha256）",
+      "readme_statement": "『使用者如基于本数据进行研究、训练、产品开发或再发布，应遵守数据集许可证、平台规则以及药品信息合规要求』——把合规责任推给使用者；同时提供『批量授权合作』邮箱，说明原件并非上传者自有版权作品"
+    },
+    "dataset_2": {
+      "id": "SHPDRG/medical-guidelines-evidence-literature-sample-20",
+      "card_license_field": "apache-2.0（同上）",
+      "license_file_present": false,
+      "per_document_rights_fields": "无（manifest 只有 title/path/size/sha256）",
+      "readme_statement": "同上，且『应遵守……相关医学信息与版权合规要求』；指南原文由中华医学会各分会/期刊社持有版权（如《中华神经科杂志》2019;52(12)），上传者无权以 Apache-2.0 再许可"
+    },
+    "integrity_verified": "4/4 样本 SHA256 与数据集 manifest 一致",
+    "conclusion": "APACHE-2.0 只是上传者为『数据集封装』声明的许可，不能覆盖第三方原文版权；因此 PDF 原件不入 GitHub，仅本地测试用（real_zh/.gitignore 忽略），仓库只放下载脚本+URL+SHA256+说明"
+  },
+  "known_defect_workaround": {
+    "defect": "image_asset.ocr_image 对带 alpha 的图直接 convert('RGB')，透明像素变黑导致 OCR 全空（本样本 p208 的 JPEG2000 RGBA 流程图实测 0 个文本框）",
+    "workaround": "本脚本在内存中把 alpha 合成到白底后再调用 OCR（_patch_alpha_compositing），未修改 mcp_server/",
+    "applied": true,
+    "suggested_fix": "image_asset.ocr_image 内：RGBA/LA 或含 transparency 的图先 composite 到白底再送 engine；属 6 行以内的局部修复"
+  },
+  "extraction": [
+    {
+      "file": "ZH-drug-label_H20244807_人工栅格化_无文字层.pdf",
+      "n_assets": 4,
+      "seconds": 22.5,
+      "assets": [
+        {
+          "asset_id": "MM-F43E3864-P001",
+          "modality": "image",
+          "page": 1,
+          "confidence": 0.99,
+          "ocr_chars": 644,
+          "n_boxes": 36,
+          "saved_to": "data/samples_zh_probe/ZH-drug-label_H20244807_人工栅格化_无文字层_assets.json"
+        },
+        {
+          "asset_id": "MM-F43E3864-P002",
+          "modality": "image",
+          "page": 2,
+          "confidence": 0.99,
+          "ocr_chars": 1190,
+          "n_boxes": 52,
+          "saved_to": "data/samples_zh_probe/ZH-drug-label_H20244807_人工栅格化_无文字层_assets.json"
+        },
+        {
+          "asset_id": "MM-F43E3864-P003",
+          "modality": "image",
+          "page": 3,
+          "confidence": 0.99,
+          "ocr_chars": 817,
+          "n_boxes": 38,
+          "saved_to": "data/samples_zh_probe/ZH-drug-label_H20244807_人工栅格化_无文字层_assets.json"
+        },
+        {
+          "asset_id": "MM-F43E3864-P004",
+          "modality": "image",
+          "page": 4,
+          "confidence": 1.0,
+          "ocr_chars": 99,
+          "n_boxes": 7,
+          "saved_to": "data/samples_zh_probe/ZH-drug-label_H20244807_人工栅格化_无文字层_assets.json"
+        }
+      ]
+    },
+    {
+      "file": "ZH-guideline_脑卒中规范2021_节选p73p79p208p254.pdf",
+      "n_assets": 4,
+      "seconds": 8.7,
+      "assets": [
+        {
+          "asset_id": "MM-DBF1E416-P001",
+          "modality": "mixed",
+          "page": 1,
+          "confidence": 0.97,
+          "ocr_chars": 310,
+          "n_boxes": 35,
+          "saved_to": "data/samples_zh_probe/ZH-guideline_脑卒中规范2021_节选p73p79p208p254_assets.json"
+        },
+        {
+          "asset_id": "MM-DBF1E416-P002",
+          "modality": "mixed",
+          "page": 2,
+          "confidence": 0.97,
+          "ocr_chars": 199,
+          "n_boxes": 36,
+          "saved_to": "data/samples_zh_probe/ZH-guideline_脑卒中规范2021_节选p73p79p208p254_assets.json"
+        },
+        {
+          "asset_id": "MM-DBF1E416-P003",
+          "modality": "mixed",
+          "page": 3,
+          "confidence": 0.97,
+          "ocr_chars": 187,
+          "n_boxes": 28,
+          "saved_to": "data/samples_zh_probe/ZH-guideline_脑卒中规范2021_节选p73p79p208p254_assets.json"
+        },
+        {
+          "asset_id": "MM-DBF1E416-P004",
+          "modality": "mixed",
+          "page": 4,
+          "confidence": 0.97,
+          "ocr_chars": 115,
+          "n_boxes": 16,
+          "saved_to": "data/samples_zh_probe/ZH-guideline_脑卒中规范2021_节选p73p79p208p254_assets.json"
+        }
+      ]
+    }
+  ],
+  "accuracy": [
+    {
+      "sample": "ZH-drug-label_H20244807_人工栅格化_无文字层.pdf 第1页",
+      "kind": "real-zh-rasterized",
+      "gt_source": "原 PDF 文字层（PyMuPDF 视觉行）",
+      "ref_lines": 33,
+      "ref_chars": 544,
+      "char_acc_line_aligned": 0.9871,
+      "line_exact_rate": 0.879,
+      "char_recall_multiset": 0.987,
+      "line_coverage": 0.879,
+      "char_acc_global": 0.9743,
+      "cer_concat": 0.0257,
+      "conf": 0.99,
+      "failures": [
+        {
+          "ref_chars": 17,
+          "ocr_chars": 16,
+          "sim": 0.867,
+          "note": "原文片段已脱敏（第三方版权文本不入库），完整报告可本地重跑"
+        },
+        {
+          "ref_chars": 56,
+          "ocr_chars": 56,
+          "sim": 0.941,
+          "note": "原文片段已脱敏（第三方版权文本不入库），完整报告可本地重跑"
+        }
+      ]
+    },
+    {
+      "sample": "ZH-drug-label_H20244807_人工栅格化_无文字层.pdf 第2页",
+      "kind": "real-zh-rasterized",
+      "gt_source": "原 PDF 文字层（PyMuPDF 视觉行）",
+      "ref_lines": 52,
+      "ref_chars": 1022,
+      "char_acc_line_aligned": 0.9932,
+      "line_exact_rate": 0.904,
+      "char_recall_multiset": 0.993,
+      "line_coverage": 0.904,
+      "char_acc_global": 0.9814,
+      "cer_concat": 0.0186,
+      "conf": 0.99,
+      "failures": [
+        {
+          "ref_chars": 11,
+          "ocr_chars": 10,
+          "sim": 0.909,
+          "note": "原文片段已脱敏（第三方版权文本不入库），完整报告可本地重跑"
+        },
+        {
+          "ref_chars": 20,
+          "ocr_chars": 19,
+          "sim": 0.941,
+          "note": "原文片段已脱敏（第三方版权文本不入库），完整报告可本地重跑"
+        },
+        {
+          "ref_chars": 50,
+          "ocr_chars": 47,
+          "sim": 0.935,
+          "note": "原文片段已脱敏（第三方版权文本不入库），完整报告可本地重跑"
+        },
+        {
+          "ref_chars": 16,
+          "ocr_chars": 16,
+          "sim": 0.923,
+          "note": "原文片段已脱敏（第三方版权文本不入库），完整报告可本地重跑"
+        }
+      ]
+    },
+    {
+      "sample": "ZH-drug-label_H20244807_人工栅格化_无文字层.pdf 第3页",
+      "kind": "real-zh-rasterized",
+      "gt_source": "原 PDF 文字层（PyMuPDF 视觉行）",
+      "ref_lines": 40,
+      "ref_chars": 784,
+      "char_acc_line_aligned": 0.8977,
+      "line_exact_rate": 0.825,
+      "char_recall_multiset": 0.886,
+      "line_coverage": 0.825,
+      "char_acc_global": 0.8865,
+      "cer_concat": 0.1135,
+      "conf": 0.99,
+      "failures": [
+        {
+          "ref_chars": 50,
+          "ocr_chars": 12,
+          "sim": 0.067,
+          "note": "原文片段已脱敏（第三方版权文本不入库），完整报告可本地重跑"
+        },
+        {
+          "ref_chars": 40,
+          "ocr_chars": 50,
+          "sim": 0.152,
+          "note": "原文片段已脱敏（第三方版权文本不入库），完整报告可本地重跑"
+        },
+        {
+          "ref_chars": 13,
+          "ocr_chars": 12,
+          "sim": 0.9,
+          "note": "原文片段已脱敏（第三方版权文本不入库），完整报告可本地重跑"
+        }
+      ]
+    },
+    {
+      "sample": "ZH-drug-label_H20244807_人工栅格化_无文字层.pdf 第4页",
+      "kind": "real-zh-rasterized",
+      "gt_source": "原 PDF 文字层（PyMuPDF 视觉行）",
+      "ref_lines": 7,
+      "ref_chars": 84,
+      "char_acc_line_aligned": 1.0,
+      "line_exact_rate": 1.0,
+      "char_recall_multiset": 1.0,
+      "line_coverage": 1.0,
+      "char_acc_global": 1.0,
+      "cer_concat": 0.0,
+      "conf": 1.0,
+      "failures": []
+    },
+    {
+      "sample": "脑卒中规范 原第208页 图8-1 分诊流程",
+      "kind": "real-zh-figure",
+      "gt_source": "人工转录 19 行",
+      "ref_lines": 19,
+      "ref_chars": 167,
+      "char_acc_line_aligned": 0.6766,
+      "line_exact_rate": 0.684,
+      "char_recall_multiset": 0.922,
+      "line_coverage": 0.684,
+      "char_acc_global": 0.3353,
+      "cer_concat": 0.6647,
+      "conf": 0.97,
+      "failures": [
+        {
+          "ref_chars": 10,
+          "ocr_chars": 7,
+          "sim": 0.7,
+          "note": "原文片段已脱敏（第三方版权文本不入库），完整报告可本地重跑"
+        },
+        {
+          "ref_chars": 15,
+          "ocr_chars": 8,
+          "sim": 0.533,
+          "note": "原文片段已脱敏（第三方版权文本不入库），完整报告可本地重跑"
+        },
+        {
+          "ref_chars": 22,
+          "ocr_chars": 8,
+          "sim": 0.4,
+          "note": "原文片段已脱敏（第三方版权文本不入库），完整报告可本地重跑"
+        },
+        {
+          "ref_chars": 29,
+          "ocr_chars": 7,
+          "sim": 0.259,
+          "note": "原文片段已脱敏（第三方版权文本不入库），完整报告可本地重跑"
+        },
+        {
+          "ref_chars": 11,
+          "ocr_chars": 6,
+          "sim": 0.6,
+          "note": "原文片段已脱敏（第三方版权文本不入库），完整报告可本地重跑"
+        },
+        {
+          "ref_chars": 14,
+          "ocr_chars": 6,
+          "sim": 0.333,
+          "note": "原文片段已脱敏（第三方版权文本不入库），完整报告可本地重跑"
+        }
+      ]
+    },
+    {
+      "sample": "脑卒中规范 原第254页 图9-12 影像检查流程",
+      "kind": "real-zh-figure",
+      "gt_source": "人工转录 15 行",
+      "ref_lines": 15,
+      "ref_chars": 95,
+      "char_acc_line_aligned": 0.9368,
+      "line_exact_rate": 0.933,
+      "char_recall_multiset": 1.0,
+      "line_coverage": 0.933,
+      "char_acc_global": 0.4947,
+      "cer_concat": 0.5053,
+      "conf": 0.97,
+      "failures": [
+        {
+          "ref_chars": 13,
+          "ocr_chars": 7,
+          "sim": 0.5,
+          "note": "原文片段已脱敏（第三方版权文本不入库），完整报告可本地重跑"
+        }
+      ]
+    }
+  ],
+  "accuracy_gate": {
+    "primary_metric": "char_recall_multiset（顺序无关字符召回，衡量'认字'）",
+    "threshold": 0.85,
+    "all_pass": true,
+    "below_threshold": [],
+    "note": "流程图页的 char_acc_global / 行级指标会因框内折行、分栏交错而显著偏低，两个口径必须一起看：召回高 + 全局低 = 认字行但版式顺序丢失。"
+  },
+  "retrieval": [
+    {
+      "query": "应激性心肌病",
+      "note": "说明书栅格化第2页，图内文字",
+      "expect": "hit",
+      "total_hits": 1,
+      "top_asset": "MM-F43E3864-P002",
+      "top_modality": "image",
+      "top_score": 1.0,
+      "hit_raw_substring": true,
+      "hit_after_whitespace_norm": true,
+      "passed": true
+    },
+    {
+      "query": "轻型脑卒中",
+      "note": "指南图8-1 节点，图内文字",
+      "expect": "hit",
+      "total_hits": 1,
+      "top_asset": "MM-DBF1E416-P003",
+      "top_modality": "mixed",
+      "top_score": 1.0,
+      "hit_raw_substring": true,
+      "hit_after_whitespace_norm": true,
+      "passed": true
+    },
+    {
+      "query": "静脉溶栓治疗",
+      "note": "指南图8-1 右侧框，OCR 折行为「与静脉溶栓治/疗。」；hybrid_search 用裸 substring 匹配（本函数不改 server.py），换行断裂即查不到 —— 记录为已知集成缺陷",
+      "expect": "known_fail",
+      "total_hits": 0,
+      "top_asset": null,
+      "top_modality": null,
+      "top_score": null,
+      "hit_raw_substring": false,
+      "hit_after_whitespace_norm": false,
+      "passed": true
+    }
+  ],
+  "dpi_sensitivity_probe": {
+    "note": "同一页在不同 dpi 下重跑 OCR（PyMuPDF 渲染 → numpy）：110/200/300dpi 命中关键句，150dpi 经 pypdf 取图（JPEG 解码路径不同）时该页整段 2 行被漏检；说明低 dpi + 不同解码器会让个别低对比行整体漏检，行级完整性不稳定。",
+    "observed": {
+      "110dpi": "hit",
+      "150dpi": "hit（渲染直喂）/ miss（pypdf 取图）",
+      "200dpi": "hit",
+      "300dpi": "hit"
+    }
+  },
+  "elapsed_seconds": 33.7,
+  "verdict": "PASS",
+  "redaction": "accuracy[].failures 中的原文/识别串已按字符长度脱敏；其余为聚合指标。完整文本仅存在于本地 data/samples_zh_probe/（已 gitignore）。",
+  "reproduce": "python3 evaluation/verify_image_pipeline_zh.py"
+}

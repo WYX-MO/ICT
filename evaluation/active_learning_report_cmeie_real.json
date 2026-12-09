@@ -1,0 +1,197 @@
+{
+  "dataset": "CMeIE（中文医学信息抽取数据集，CC BY-NC-SA 4.0）",
+  "purpose": "用抽取器真实犯下的错误评测 ALOR 排序，回答'合成错误是否过拟合'",
+  "sample_file_local_only": "/home/iizom/ICT/data/external/cmeie_real_tp_fp.jsonl",
+  "privacy_note": "派生样本含数据集原文，不入库不外传；本报告只记录聚合指标",
+  "n_samples": 714,
+  "n_errors": 653,
+  "n_correct": 61,
+  "error_ratio": 0.9146,
+  "error_subtype": {
+    "spurious_object": 303,
+    "wrong_relation": 24,
+    "surface_variant": 184,
+    "generic_mention": 142
+  },
+  "signal_census": {
+    "带标准编码引用": 0,
+    "置信度取值分布": {
+      "0.75": 84,
+      "0.85": 452,
+      "0.8": 178
+    },
+    "置信度对错的判别力": {
+      "错误": {
+        "0.75": 82,
+        "0.85": 397,
+        "0.8": 174
+      },
+      "正确": {
+        "0.75": 2,
+        "0.85": 55,
+        "0.8": 4
+      }
+    }
+  },
+  "metrics_note": "错误占比 >90%，recall 单独引用无意义；以 AUROC 为主指标，工作点 precision@Top-K 与'误伤正确样本数'为辅助",
+  "configs": {
+    "现行默认 (0.5/0/0.5, C关闭+值校验)": {
+      "weights": [
+        0.5,
+        0.0,
+        0.5
+      ],
+      "centrality_mode": "none",
+      "code_validation": true,
+      "auroc": 0.6391,
+      "top10%": {
+        "k": 71,
+        "precision": 0.9718,
+        "recall": 0.1057,
+        "correct_collateral": 2,
+        "correct_total": 61,
+        "lift_vs_random": 1.063,
+        "by_subtype": {
+          "spurious_object": "46/303",
+          "wrong_relation": "19/24",
+          "surface_variant": "4/184",
+          "generic_mention": "0/142"
+        }
+      },
+      "score_distinct_values": 14
+    },
+    "对照 去值校验": {
+      "weights": [
+        0.5,
+        0.0,
+        0.5
+      ],
+      "centrality_mode": "none",
+      "code_validation": false,
+      "auroc": 0.6391,
+      "top10%": {
+        "k": 71,
+        "precision": 0.9718,
+        "recall": 0.1057,
+        "correct_collateral": 2,
+        "correct_total": 61,
+        "lift_vs_random": 1.063,
+        "by_subtype": {
+          "spurious_object": "46/303",
+          "wrong_relation": "19/24",
+          "surface_variant": "4/184",
+          "generic_mention": "0/142"
+        }
+      },
+      "score_distinct_values": 14
+    },
+    "对照 C=tail_rarity": {
+      "weights": [
+        0.4,
+        0.3,
+        0.3
+      ],
+      "centrality_mode": "tail_rarity",
+      "code_validation": true,
+      "auroc": 0.6654,
+      "top10%": {
+        "k": 71,
+        "precision": 0.9718,
+        "recall": 0.1057,
+        "correct_collateral": 2,
+        "correct_total": 61,
+        "lift_vs_random": 1.063,
+        "by_subtype": {
+          "spurious_object": "48/303",
+          "wrong_relation": "17/24",
+          "surface_variant": "4/184",
+          "generic_mention": "0/142"
+        }
+      },
+      "score_distinct_values": 39
+    },
+    "对照 纯U": {
+      "weights": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "centrality_mode": "none",
+      "code_validation": false,
+      "auroc": 0.6391,
+      "top10%": {
+        "k": 71,
+        "precision": 0.9718,
+        "recall": 0.1057,
+        "correct_collateral": 2,
+        "correct_total": 61,
+        "lift_vs_random": 1.063,
+        "by_subtype": {
+          "spurious_object": "46/303",
+          "wrong_relation": "19/24",
+          "surface_variant": "4/184",
+          "generic_mention": "0/142"
+        }
+      },
+      "score_distinct_values": 14
+    },
+    "对照 纯S": {
+      "weights": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "centrality_mode": "none",
+      "code_validation": true,
+      "auroc": 0.5,
+      "top10%": {
+        "k": 71,
+        "precision": 0.9155,
+        "recall": 0.0995,
+        "correct_collateral": 6,
+        "correct_total": 61,
+        "lift_vs_random": 1.001,
+        "by_subtype": {
+          "spurious_object": "33/303",
+          "wrong_relation": "4/24",
+          "surface_variant": "14/184",
+          "generic_mention": "14/142"
+        }
+      },
+      "score_distinct_values": 1
+    },
+    "基线 抽取器conf升序": {
+      "auroc": 0.6466,
+      "top10%": {
+        "k": 71,
+        "precision": 0.9718,
+        "recall": 0.1057,
+        "correct_collateral": 2,
+        "correct_total": 61,
+        "lift_vs_random": 1.063,
+        "by_subtype": {
+          "spurious_object": "48/303",
+          "wrong_relation": "18/24",
+          "surface_variant": "3/184",
+          "generic_mention": "0/142"
+        }
+      }
+    },
+    "基线 随机排序": {
+      "auroc": 0.5,
+      "top10%": {
+        "precision": 0.9138,
+        "recall": 0.0994,
+        "k": 71
+      }
+    },
+    "参考 全标可疑（平凡上界）": {
+      "auroc": NaN,
+      "top10%": {
+        "precision": 0.9146,
+        "recall": 1.0,
+        "k": 714
+      }
+    }
+  }
+}
