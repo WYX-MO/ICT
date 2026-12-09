@@ -397,11 +397,11 @@ QUERIES = [
     {"q": "应激性心肌病", "expect": "hit", "note": "说明书栅格化第2页，图内文字"},
     {"q": "轻型脑卒中", "expect": "hit", "note": "指南图8-1 节点，图内文字"},
     {"q": "静脉溶栓治疗", "expect": "after_fix",
-     "note": "指南图8-1 右侧框，OCR 折行为「与静脉溶栓治/疗。」。12-09 首轮报告里它是 known_fail"
-             "（`hybrid_search` 裸 substring，换行断裂即查不到）；同日已在主链路落地"
-             " `mcp_server/text_match.py` 的去空白回退，因此**本条期望转为命中**。"
-             "已入库的 zh 报告是修复前快照——本机缺 rapidocr/fitz 无法重跑，需在 Mac/云端复跑刷新，"
-             "复跑前不要把这条当已验证成绩"},
+     "note": "指南图8-1 右侧框，OCR 折行为「与静脉溶栓治/疗。」。12-08 首轮报告里它是 known_fail"
+             "（`hybrid_search` 裸 substring，换行断裂即查不到）；12-09 在主链路落地"
+             " `mcp_server/text_match.py` 的去空白回退后本条期望转为命中，"
+             "同日晚已在 Mac（ict-mm venv）复跑证实：raw 命中=False、归一化命中=True，"
+             "入库报告 `data/evaluation_image_pipeline_zh_report.json` 已是修复后版本"},
 ]
 
 
@@ -498,10 +498,10 @@ def main() -> None:
             "conclusion": "APACHE-2.0 只是上传者为『数据集封装』声明的许可，不能覆盖第三方原文版权；因此 PDF 原件不入 GitHub，仅本地测试用（real_zh/.gitignore 忽略），仓库只放下载脚本+URL+SHA256+说明",
         },
         "known_defect_workaround": {
-            "defect": "image_asset.ocr_image 对带 alpha 的图直接 convert('RGB')，透明像素变黑导致 OCR 全空（本样本 p208 的 JPEG2000 RGBA 流程图实测 0 个文本框）",
-            "workaround": "本脚本在内存中把 alpha 合成到白底后再调用 OCR（_patch_alpha_compositing），未修改 mcp_server/",
+            "defect": "image_asset.ocr_image 曾对带 alpha 的图直接 convert('RGB')，透明像素变黑导致 OCR 全空（修复前实测：p208 的 JPEG2000 RGBA 流程图 0 个文本框）",
+            "status": "已修（2026-12-09）：image_asset.to_rgb_array() 先把 RGBA/LA/含 transparency 的图合成白底再送 engine；evaluation/test_main_chain_fixes.py 第 1–7 项离线断言覆盖",
+            "workaround": "本脚本仍保留内存合成层（_patch_alpha_compositing）：对已修主链路幂等无害，且主链路若回退可立刻比对出差异",
             "applied": _ALPHA_PATCH_APPLIED,
-            "suggested_fix": "image_asset.ocr_image 内：RGBA/LA 或含 transparency 的图先 composite 到白底再送 engine；属 6 行以内的局部修复",
         },
         "extraction": extraction,
         "accuracy": accuracy,
