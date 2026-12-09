@@ -1,6 +1,24 @@
-"""把 docs/design.md 转成官方模板结构的 Word 设计文档，并插入实证附录。
+"""把 docs/design.md 渲染成**官方模板骨架**的 Word 设计文档。
 
-用法：python docs/build_docx.py
+为什么重写（对应 `docs/scoring_analysis.md` 的 F1/F2）：官方模板
+`【赛题3-模板1】创新赛-开发设计文档-…（初赛阶段）.docx` 的骨架只有三章——
+
+    第一章 项目设计思路
+        ├ 智能体设计背景、应用场景、数据来源（必填）
+        ├ agent设计（必填）
+        ├ 相关MCP及Skills设计（必填）
+        └ 其他补充（如有）
+    第二章 代码说明（完整代码文件请作为单独附件（必选），与本文档一并打包上传）
+    第三章 参考资料（如有）
+
+而旧版脚本把设计文档切成了「第一章 / 第二章 相关 MCP 及 Skills 设计 / 第三章 智能体构建与
+落地配置」——章名与模板不符、必填的四个二级标题一个都没有，评委按模板对号入座时直接找不着。
+模板的封面表（队伍基础信息 8 行 + 作品简介 5 行，含 1 张 2M 合照）此前也只有一句段落占位。
+
+本版做法：**内容一律不动，只改归置**。`design.md` 的每个二级章节被显式映射到四个必填
+二级标题之一；映射表漏掉的章节会自动落入「其他补充」并打印告警，所以不可能悄悄丢内容。
+
+用法：python3 docs/build_docx.py
 输出：第十一届华为ICT大赛-开发设计文档（赛题3）.docx
 """
 
@@ -17,23 +35,100 @@ from docx.shared import Pt, RGBColor
 ROOT = Path(__file__).parent.parent
 SRC = ROOT / "docs/design.md"
 OUT = ROOT / "第十一届华为ICT大赛-开发设计文档（赛题3）.docx"
+SOURCES = [ROOT / "data/SOURCES.md",
+           ROOT / "data/raw/multimodal/SOURCES.md",
+           ROOT / "data/raw/multimodal/real_zh/SOURCES_zh.md"]
+
+# 本机绝对路径不进交付物（scoring_analysis F4）
+LOCAL_PATH_RE = re.compile(r"(/(?:mnt|home|Users)/[^\s`，。）)]+)")
+
+# ---------- 官方模板骨架 ----------
+# (模板要求的二级标题, [归入该节的 design.md 二级章节前缀])
+CHAPTER1_H2 = [
+    ("智能体设计背景、应用场景、数据来源（必填）",
+     ["赛题 3", "赛题背景", "任务要求", "1. 作品定位", "2. 场景与数据选型",
+      "10. 数据源与标准清单"]),
+    ("agent设计（必填）",
+     ["3. 总体架构", "4. 核心设计一", "5. 核心设计二", "6. 核心设计三",
+      "9. 在 Nexent 上的落地配置步骤", "12. 实施路线图", "13. 风险与应对"]),
+    ("相关MCP及Skills设计（必填）",
+     ["7. MCP 工具集设计", "8. Skills 工作流模板设计"]),
+    ("其他补充（如有）",
+     ["11. 评分点对照", "14. 开源仓库规划"]),
+]
+# design.md 里归第三章的内容（不是章节号，是标题前缀）
+CHAPTER3_PREFIXES = ["开发资料", "分享要求"]
+
+# 第二章用的人工清单：design.md 里没有对应的章节，必须在这里写明（保持与仓库实际一致）
+CODE_INVENTORY: list[tuple[str, str, str]] = [
+    ("智能体与服务编排", "mcp_server/server.py",
+     "FastMCP + SSE，11 个工具（8 自研 + 2 辅助 + 1 ALOR 集成）；`hybrid_search` 的匹配规则已下沉到 text_match"),
+    ("结构化资产认知", "mcp_server/med_asset.py",
+     "文本/表格 docx → 统一资产 Schema（含 provenance 与 standard_ref）"),
+    ("图文资产认知", "mcp_server/image_asset.py",
+     "docx 内嵌图/PDF 页 → RapidOCR → image/mixed/page 资产；`to_rgb_array()` 先按 alpha 合成白底（修复透明区变黑致 OCR 归零）"),
+    ("本体与图库", "mcp_server/ontology.py",
+     "种子本体（domain/range）、三元组版本化 upsert、多跳查询、v0.1→v0.4 进化记录"),
+    ("标准编码值校验", "mcp_server/std_codebook.py",
+     "纯 stdlib 解析 xlsx：ICD-10 国临版 2.0（35,862）+ ICD-9-CM-3 国临版 3.0（13,688）；双向前缀匹配、`SYSTEM:a/b/c` 逐段判定"),
+    ("审核优先级排序 ALOR", "mcp_server/active_learning_review.py",
+     "`score = α·U + β·C + γ·S`，现行默认 (0.5,0,0.5) + 值校验、C 关闭；tail_rarity/degree/novelty 保留为对照开关"),
+    ("标签→权重再估", "mcp_server/review_feedback.py",
+     "闭环的读取侧：单纯形网格搜索 + 样本量守卫；定位为离线诊断（真实标签上再估选中已被反例证伪的 tail_rarity）"),
+    ("无依赖匹配规则", "mcp_server/text_match.py",
+     "`compact` / `is_cjk_ish` / `token_matches`：中文 token 的去空白回退，修 OCR 折行导致的检索失败"),
+    ("Skill 模板", "skills/*",
+     "可迁移的工作流模板（含 decision-audit 等）"),
+    ("合成评测", "evaluation/eval_active_learning.py",
+     "注入式错误 10 轮 × 20 错误，含消融、体系级定向验证（system_probes）；输出 evaluation/active_learning_report.json"),
+    ("真实抽取错误评测", "evaluation/eval_real_errors_cmeie.py",
+     "外部 CMeIE 714 条真实对错样本；AUROC + Top-5/10/20/30% 阶梯 + 子类召回 + 高危加权 + 逐档 head-to-head"),
+    ("成本-收益换算", "evaluation/cost_benefit_model.py",
+     "队列→工时（全量/仅Top-K/分层三策略），6 条审计 invalid 名次核对与循环性声明、漏检敏感性"),
+    ("反馈闭环 A/B", "evaluation/eval_feedback_loop.py",
+     "生产库/合成/真实三段验证闭环能否跑通与是否有增益"),
+    ("真实图谱审计", "evaluation/audit_std_codes.py",
+     "对已入库边做全量码值判定（非合成），输出 data/standards_audit.json"),
+    ("图文链路验证", "evaluation/verify_image_pipeline.py / verify_image_pipeline_zh.py",
+     "英文/中文真实图文样本的 OCR 准确率双口径 + 检索断言（含 known_fail 的缺陷记录方式）"),
+    ("主链路修复单测", "evaluation/test_main_chain_fixes.py",
+     "18 项离线断言（不需 OCR/网络/mcp），含「旧行为确实失效」的反向断言"),
+    ("数据获取与许可", "data/fetch_data.py, data/SOURCES.md, evaluation/external/",
+     "来源 URL + SHA256 + 许可逐项核实；含原文的派生数据不入库（CC BY-NC-SA / 第三方版权）"),
+]
+
+REPRODUCE_CMDS = [
+    "python3 evaluation/test_main_chain_fixes.py                      # 离线单测，无外部依赖",
+    "PYTHONHASHSEED=0 python3 evaluation/eval_active_learning.py      # 合成注入主评测",
+    "PYTHONHASHSEED=0 python3 evaluation/eval_real_errors_cmeie.py    # CMeIE 真实错误排序（需本地派生样本）",
+    "PYTHONHASHSEED=0 python3 evaluation/cost_benefit_model.py        # 队列→工时换算",
+    "PYTHONHASHSEED=0 python3 evaluation/eval_feedback_loop.py        # 反馈闭环三段验证",
+    "python3 evaluation/audit_std_codes.py --only-current             # 真实图谱全量码值自查",
+    "python3 mcp_server/server.py                                     # MCP 服务（SSE）",
+]
 
 
 def add_md_inline(paragraph, text: str) -> None:
-    """处理行内 **加粗** 与 `代码`。"""
+    """处理行内 **加粗** 与 `代码`。**每个分支都要过 sanitize**——
+    绝对路径最常出现在反引号里，只洗普通文本等于没洗。"""
     parts = re.split(r"(\*\*.*?\*\*|`[^`]+`)", text)
     for part in parts:
         if not part:
             continue
         if part.startswith("**") and part.endswith("**"):
-            r = paragraph.add_run(part[2:-2])
+            r = paragraph.add_run(sanitize(part[2:-2]))
             r.bold = True
         elif part.startswith("`") and part.endswith("`"):
-            r = paragraph.add_run(part[1:-1])
+            r = paragraph.add_run(sanitize(part[1:-1]))
             r.font.name = "Consolas"
             r.font.size = Pt(9)
         else:
-            paragraph.add_run(part)
+            paragraph.add_run(sanitize(part))
+
+
+def sanitize(text: str) -> str:
+    """抹掉本机绝对路径——文档要随附件包发出去，路径里带用户名。"""
+    return LOCAL_PATH_RE.sub("<本地数据目录>", text)
 
 
 def iter_blocks(md: str):
@@ -81,11 +176,107 @@ def iter_blocks(md: str):
         yield ("text", s, 0)
 
 
-def main() -> None:
-    md = SRC.read_text(encoding="utf-8")
-    doc = Document()
+def render_blocks(doc: Document, blocks: list[tuple], base_level: int = 3) -> None:
+    """把一段 design.md 块写进 doc。
 
-    # 封面
+    `base_level`：design.md 的 H2 在模板里落到第几级标题。模板第一章下的必填项是 H2，
+    所以 design.md 的章节标题（H2）在这里降为 H3、小节（H3）降为 H4，最深封在 H5。
+    """
+    i = 0
+    while i < len(blocks):
+        kind, text, level = blocks[i]
+        if kind == "heading":
+            # 原 H2 → base_level，原 H3/H4 依次顺移，超过 5 级的一律用 5
+            doc.add_heading(text, level=min(base_level + max(level - 2, 0), 5))
+            i += 1
+        elif kind == "table_row":
+            rows: list[list[str]] = []
+            while i < len(blocks) and blocks[i][0] == "table_row":
+                raw = blocks[i][1].strip().strip("|")
+                cells = [c.strip() for c in raw.split("|")]
+                if not all(re.fullmatch(r":?-{2,}:?", c.replace(" ", "")) for c in cells if c):
+                    rows.append(cells)
+                i += 1
+            if rows:
+                ncol = max(len(r) for r in rows)
+                tbl = doc.add_table(rows=len(rows), cols=ncol)
+                tbl.style = "Light Grid Accent 1"
+                for ri, row in enumerate(rows):
+                    for ci in range(ncol):
+                        cell = tbl.cell(ri, ci)
+                        cell.text = ""
+                        cp = cell.paragraphs[0]
+                        add_md_inline(cp, row[ci] if ci < len(row) else "")
+                        if ri == 0:
+                            for run in cp.runs:
+                                run.bold = True
+        elif kind == "text":
+            p = doc.add_paragraph()
+            add_md_inline(p, text)
+            i += 1
+        elif kind == "bullet":
+            p = doc.add_paragraph(style="List Bullet")
+            add_md_inline(p, text)
+            if level:
+                p.paragraph_format.left_indent = Pt(18 + level * 12)
+            i += 1
+        elif kind == "code":
+            p = doc.add_paragraph()
+            r = p.add_run(sanitize(text))
+            r.font.name = "Consolas"
+            r.font.size = Pt(8)
+            p.paragraph_format.left_indent = Pt(12)
+            i += 1
+        elif kind == "quote":
+            p = doc.add_paragraph()
+            r = p.add_run(sanitize(text))
+            r.italic = True
+            r.font.color.rgb = RGBColor(0x66, 0x66, 0x66)
+            i += 1
+        else:
+            i += 1
+
+
+def split_sections(blocks: list[tuple]) -> dict[str, list[tuple]]:
+    """按 design.md 的 H2 切成 {标题: 块列表}，H1（如「分析」）之上的段落归入 (前言)。"""
+    sections: dict[str, list[tuple]] = {"(前言)": []}
+    cur = "(前言)"
+    for blk in blocks:
+        if blk[0] == "heading" and blk[2] == 1:
+            continue                      # 「原题」「分析」这类 H1 只是分组，不进正文
+        if blk[0] == "heading" and blk[2] == 2:
+            cur = blk[1]
+            sections[cur] = [blk]
+            continue
+        sections[cur].append(blk)
+    return sections
+
+
+def take(sections: dict, prefixes: list[str],
+         sink: list[str] | None = None) -> list[tuple]:
+    """按前缀取章节，取走的从字典里移除（便于最后检查有没有漏）。"""
+    out: list[tuple] = []
+    for name in list(sections):
+        if any(name.startswith(p) for p in prefixes):
+            if sink is not None:
+                sink.append(name)
+            out += sections.pop(name)
+    return out
+
+
+def _row(table, label: str, value: str, label_span: int = 1) -> None:
+    """往队伍信息表里写一行（col0=标签，col1..4 合并为值区）。"""
+    cells = table.add_row().cells
+    cells[0].text = label
+    for run in cells[0].paragraphs[0].runs:
+        run.bold = True
+    merged = cells[1]
+    for c in cells[2:]:
+        merged = merged.merge(c)
+    merged.text = value
+
+
+def build_cover_and_team(doc: Document) -> None:
     title = doc.add_paragraph()
     title.alignment = WD_ALIGN_PARAGRAPH.CENTER
     r = title.add_run("第十一届华为ICT大赛创新赛")
@@ -101,118 +292,196 @@ def main() -> None:
     r = topic.add_run("赛题 3：基于华为 ModelEngine Nexent 打造可进化决策智能体")
     r.font.size = Pt(13)
     r.font.color.rgb = RGBColor(0x44, 0x44, 0x44)
-    for _ in range(3):
-        doc.add_paragraph()
-    info = doc.add_paragraph()
-    info.alignment = WD_ALIGN_PARAGRAPH.CENTER
-    info.add_run("【队伍信息占位】请填写：学校 / 队名 / 队员（≤3 人）/ 指导老师 / 联系方式 / 团队合照").font.size = Pt(11)
+    doc.add_paragraph()
+
+    # ---- 参赛队伍基础信息（结构与官方模板逐行对齐；留白处由队员填写）----
+    t = doc.add_table(rows=1, cols=5)
+    t.style = "Table Grid"
+    head = t.rows[0].cells[0]
+    for c in t.rows[0].cells[1:]:
+        head = head.merge(c)
+    head.text = "参赛队伍基础信息"
+    for run in head.paragraphs[0].runs:
+        run.bold = True
+    _row(t, "学校名称", "【待填】")
+    _row(t, "队伍名称", "【待填】")
+    # 队伍成员两行：第一行是列头（指导老师 / 队员×3），第二行留白填写
+    mm = t.add_row().cells
+    mm[0].text = "队伍成员"
+    for run in mm[0].paragraphs[0].runs:
+        run.bold = True
+    mm[1].text = "指导老师（1人）"
+    member_head = mm[2]
+    for c in mm[3:]:
+        member_head = member_head.merge(c)
+    member_head.text = "队员姓名（不超过3人）"
+    nm = t.add_row().cells
+    nm[0].text = ""
+    nm[1].text = "【待填】"
+    nm[2].text = "【待填队员1】"
+    nm[3].text = "【待填队员2】"
+    nm[4].text = "【待填队员3】"
+    _row(t, "队长联系电话", "【待填】")
+    _row(t, "队长联系邮箱", "【待填】")
+    _row(t, "团队合照", "【待插入：1 张 2M 左右的团队合照（模板硬性要求，缺失即视为交付物不全）】")
+    _row(t, "团队分工", "【待填，300 字以内：谁负责数据/算法/平台部署/文档】")
+
+    doc.add_paragraph()
+    # ---- 参赛作品简介（同样来自模板首表）----
+    t2 = doc.add_table(rows=1, cols=5)
+    t2.style = "Table Grid"
+    head = t2.rows[0].cells[0]
+    for c in t2.rows[0].cells[1:]:
+        head = head.merge(c)
+    head.text = "参赛作品简介"
+    for run in head.paragraphs[0].runs:
+        run.bold = True
+    _row(t2, "赛题", "赛题 3：基于华为 ModelEngine Nexent 打造可进化决策智能体")
+    _row(t2, "摘要", "面向国家卫健委临床路径这类低资源医疗存量文档，构建"
+                     "「多模态资产认知 + 半自动本体进化 + 检索-推理双驱动溯源」的决策智能体。"
+                     "本体侧以 ALOR 审核优先级排序压缩人工审核量（348 边全量逐条约 17.4 小时，"
+                     "分层处置约 2.57 小时，省 85.2%），并用外接国标码表把「编码是否存在」变成可判定事实；"
+                     "评测同时给出合成设定与外部真实抽取错误两组数字，不互相背书。"
+                     "【500 字以内，可按最终口径微调】")
+    _row(t2, "应用技术", "Nexent / FastMCP(SSE) / RAG 混合检索 / 本体与 ICD-10·ICD-9-CM-3 标准对齐 / "
+                         "弱监督抽取 + ALOR 排序 / RapidOCR 图文链路 / Skills 工作流模板")
+    _row(t2, "智能体展示", "【待插入截图 A–F：Nexent 界面问答、MCP 工具列表、本地决策链 JSON、"
+                          "跨文档多跳路径、本体版本 diff、云端端到端问答；可另附演示视频】")
     doc.add_page_break()
 
-    # 章节标题映射：把原设计文档章节归入官方模板三章
-    chapter_map = {
-        "第一章 项目设计思路": [
-            "1. 作品定位与核心命题", "2. 场景与数据选型", "3. 总体架构",
-            "4. 核心设计一：多模态异构数据资产认知", "5. 核心设计二：低资源本体半自动构建与动态进化",
-            "6. 核心设计三：检索-推理双驱动与可溯源决策",
-        ],
-        "第二章 相关 MCP 及 Skills 设计": [
-            "7. MCP 工具集设计", "8. Skills 工作流模板设计",
-        ],
-        "第三章 智能体构建与落地配置": [
-            "9. 在 Nexent 上的落地配置步骤", "10. 数据源与标准清单",
-            "11. 评分点对照与差异化亮点", "12. 实施路线图", "13. 风险与应对", "14. 开源仓库规划",
-        ],
-    }
 
-    blocks = list(iter_blocks(md))
-    # 取出"分析"之后的正文（跳过原题/分析标题）
-    start = 0
-    for i, (k, t, _) in enumerate(blocks):
-        if k == "heading" and t.startswith("1. 作品定位"):
-            start = i
-            break
-    body = blocks[start:]
+def build_code_chapter(doc: Document) -> None:
+    doc.add_heading(
+        "第二章 代码说明（完整代码文件请作为单独附件（必选），与本文档一并打包上传）", level=1)
+    p = doc.add_paragraph()
+    add_md_inline(p,
+        "完整代码随本文档一并打包（`提交包.zip`，由 `docs/build_submission.py` 生成，"
+        "内含 sha256 清单；已剔除 `__pycache__`、`*.db.bak`、本地绝对路径与密钥占位，"
+        "并按许可排除 CMeIE 派生样本与第三方 PDF 原件）。本章只说明**模块职责与复现方式**，"
+        "不粘贴整段源码，避免与附件不一致。")
 
-    # 按二级标题分块
-    sections: dict[str, list] = {}
-    cur = None
-    for blk in body:
-        if blk[0] == "heading" and blk[2] == 2:
-            cur = blk[1]
-            sections[cur] = [blk]
-        elif cur:
-            sections[cur].append(blk)
+    doc.add_heading("2.1 模块清单", level=2)
+    tbl = doc.add_table(rows=1, cols=3)
+    tbl.style = "Light Grid Accent 1"
+    for i, name in enumerate(["分层", "文件", "职责与关键实现点"]):
+        tbl.rows[0].cells[i].text = name
+        for run in tbl.rows[0].cells[i].paragraphs[0].runs:
+            run.bold = True
+    for layer, files, desc in CODE_INVENTORY:
+        cells = tbl.add_row().cells
+        cells[0].text = layer
+        p = cells[1].paragraphs[0]
+        r = p.add_run(files)
+        r.font.name = "Consolas"
+        r.font.size = Pt(8.5)
+        add_md_inline(cells[2].paragraphs[0], desc)
 
-    def find_section(prefix: str) -> list:
-        for name, content in sections.items():
-            if name.startswith(prefix):
-                return content
-        return []
+    doc.add_heading("2.2 一键复现", level=2)
+    for cmd in REPRODUCE_CMDS:
+        p = doc.add_paragraph()
+        r = p.add_run(sanitize(cmd))
+        r.font.name = "Consolas"
+        r.font.size = Pt(8.5)
+        p.paragraph_format.left_indent = Pt(12)
+    q = doc.add_paragraph()
+    r = q.add_run("评测脚本统一固定 `PYTHONHASHSEED=0`，同一台机器上可逐位复现；"
+                  "涉及外部数据集的脚本在文件缺失时会直接报错退出并提示获取方式，不静默产出空指标。")
+    r.italic = True
+    r.font.color.rgb = RGBColor(0x66, 0x66, 0x66)
 
-    # 写各章
-    for ch_title, prefixes in chapter_map.items():
-        h = doc.add_heading(ch_title, level=1)
-        h.alignment = WD_ALIGN_PARAGRAPH.LEFT
-        for pfx in prefixes:
-            content = find_section(pfx)
-            if not content:
-                continue
-            i = 0
-            while i < len(content):
-                kind, text, level = content[i]
-                if kind == "heading":
-                    doc.add_heading(text, level=min(level + 1, 4))
-                    i += 1
-                elif kind == "table_row":
-                    # 合并连续表格行，生成真正的 Word 表格
-                    rows = []
-                    while i < len(content) and content[i][0] == "table_row":
-                        raw = content[i][1].strip().strip("|")
-                        cells = [c.strip() for c in raw.split("|")]
-                        if not all(re.fullmatch(r":?-{2,}:?", c.replace(" ", "")) for c in cells if c):
-                            rows.append(cells)
-                        i += 1
-                    if rows:
-                        ncol = max(len(r) for r in rows)
-                        tbl = doc.add_table(rows=len(rows), cols=ncol)
-                        tbl.style = "Light Grid Accent 1"
-                        for ri, row in enumerate(rows):
-                            for ci in range(ncol):
-                                cell = tbl.cell(ri, ci)
-                                cell.text = ""
-                                cp = cell.paragraphs[0]
-                                add_md_inline(cp, row[ci] if ci < len(row) else "")
-                                if ri == 0:
-                                    for run in cp.runs:
-                                        run.bold = True
-                elif kind == "text":
-                    p = doc.add_paragraph()
-                    add_md_inline(p, text)
-                    i += 1
-                elif kind == "bullet":
-                    p = doc.add_paragraph(style="List Bullet")
-                    add_md_inline(p, text)
-                    if level:
-                        p.paragraph_format.left_indent = Pt(18 + level * 12)
-                    i += 1
-                elif kind == "code":
-                    p = doc.add_paragraph()
-                    r = p.add_run(text)
-                    r.font.name = "Consolas"
-                    r.font.size = Pt(8)
-                    p.paragraph_format.left_indent = Pt(12)
-                    i += 1
-                elif kind == "quote":
-                    p = doc.add_paragraph()
-                    r = p.add_run(text)
-                    r.italic = True
-                    r.font.color.rgb = RGBColor(0x66, 0x66, 0x66)
-                    i += 1
-                else:
-                    i += 1
+    doc.add_heading("2.3 关键算法（公式级说明）", level=2)
+    add_md_inline(doc.add_paragraph(),
+        "- ALOR：`score = α·U + β·C + γ·S`，现行默认 `α=0.5, β=0, γ=0.5`、"
+        "`centrality_mode=none`、`code_validation=True`；"
+        "`U = (1-conf) + 0.2·[标准锚点缺失] + 0.15·(1-min(support,5)/5)`，"
+        "`S` 含 domain/range 违反（1.0）、体系错位（0.8）、同体系多码（0.7）、"
+        "**值不在国标码表**（`VALUE_NOT_IN_STD=0.9`）。")
+    add_md_inline(doc.add_paragraph(),
+        "- 值校验：`check_ref()` 对 `SYSTEM:a/b/c` 逐段判定，双向前缀匹配容忍"
+        "「国家临床版=WHO 码/核心码扩展」，无表体系返回 `uncovered` 不惩罚。")
+    add_md_inline(doc.add_paragraph(),
+        "- 标签→权重再估：单纯形网格（步长 0.1，66 组）× `mode ∈ {none, tail_rarity}`，"
+        "以标签集 AUROC 择一，总数 <20 或某类 <5 直接拒绝输出。")
 
-    # 附录：实证材料
-    doc.add_heading("附录 A：实证材料", level=1)
+    doc.add_heading("2.4 已知缺陷与处置方式（不静默修补）", level=2)
+    for txt in [
+        "- `ICD-9-CM-3:49.7905/7906` 中的 `7906` 段是解析正则把原文缩写拆成独立编码所致，"
+        "属已确认解析缺陷；修补需重跑建图、影响 v0.4 既有快照，故本轮如实记录而不改。",
+        "- `hybrid_search` 原为裸 substring，OCR 折行即查不到 → 已修（`text_match.token_matches`），"
+        "但**端到端中文复跑受环境限制未完成**，已入库的图文报告仍是修复前快照。",
+        "- `image_asset.ocr_image` 原对带 alpha 图 `convert('RGB')` 致透明区变黑、OCR 归零 → 已修"
+        "（`to_rgb_array` 合成白底），同上，真实扫描件成效待复跑刷新。",
+        "- ATC 无官方可入表来源，`uncovered` 不参与惩罚（不编造码表），药品类实体仍靠体系错位等既有信号。",
+    ]:
+        add_md_inline(doc.add_paragraph(), txt)
+
+
+def build_refs_chapter(doc: Document, sections: dict,
+                       names: list[str]) -> None:
+    doc.add_heading("第三章 参考资料（如有）", level=1)
+    pre = take(sections, CHAPTER3_PREFIXES, names)
+    if pre:
+        # 开发资料 / 分享要求 原有标题（H2）直接落为本章 H2，不丢题、不改名
+        render_blocks(doc, pre, base_level=2)
+
+    doc.add_heading("数据与标准来源（含许可与获取方式）", level=2)
+    add_md_inline(doc.add_paragraph(),
+        "以下逐条来自仓库内的来源清单，含官方出处、许可与交叉校验方式；"
+        "**含原文的派生样本一律不入库**（详见各行许可说明）。")
+    for src in SOURCES:
+        if not src.exists():
+            continue
+        doc.add_heading(src.relative_to(ROOT).as_posix(), level=3)
+        # 整文件一次渲染：逐块调 render_blocks 会把连续表格行拆成一行一张的小表
+        blocks = [b for b in iter_blocks(src.read_text(encoding="utf-8"))
+                  if not (b[0] == "heading" and b[2] == 1)]
+        render_blocks(doc, blocks, base_level=3)
+
+
+def main() -> None:
+    md = SRC.read_text(encoding="utf-8")
+    sections = split_sections(list(iter_blocks(md)))
+    doc = Document()
+    build_cover_and_team(doc)
+
+    doc.add_heading("第一章 项目设计思路", level=1)
+    # 文档头部的版本说明/更新要点（第一个 H2 之前的块）如实保留，落在必填 H2 之前
+    render_blocks(doc, sections.pop("(前言)", []), base_level=2)
+    mapping: list[tuple[str, list[str]]] = []
+    for h2_title, prefixes in CHAPTER1_H2:
+        doc.add_heading(h2_title, level=2)
+        got: list[str] = []
+        picked = take(sections, prefixes, got)
+        mapping.append((h2_title, got))
+        if not picked:
+            p = doc.add_paragraph()
+            r = p.add_run(f"（未匹配到 design.md 中以 {prefixes} 开头的章节，请检查映射表）")
+            r.font.color.rgb = RGBColor(0xB0, 0x30, 0x30)
+            continue
+        # 每个来源章节的 H2 降为 H3、H3/H4 顺移
+        render_blocks(doc, picked, base_level=3)
+
+    # 第三章的章节此刻仍在 sections 里，不能算「未映射」——否则会被兜底逻辑抢进第一章
+    leftover = [k for k in sections if sections[k]
+                and not any(k.startswith(p) for p in CHAPTER3_PREFIXES)]
+    if leftover:
+        doc.add_heading("其他补充（如有）· 未映射章节", level=2)
+        p = doc.add_paragraph()
+        r = p.add_run("以下内容不在映射表里，已自动追加以免丢失；请把它们并入合适的必填小节：")
+        r.bold = True
+        r.font.color.rgb = RGBColor(0xB0, 0x30, 0x30)
+        for name in leftover:
+            doc.add_paragraph(f"（来自 design.md 章节：{name}）")
+            render_blocks(doc, [b for b in sections.pop(name)
+                                if not (b[0] == "heading" and b[2] <= 2)],
+                          base_level=3)
+
+    build_code_chapter(doc)
+    refs_names: list[str] = []
+    build_refs_chapter(doc, sections, refs_names)
+
+    # 附录：实证材料（保留旧版内容，不删）
+    doc.add_heading("附录 A：实证材料（非模板章节）", level=1)
     doc.add_heading("A.1 工具验证报告", level=2)
     report_path = ROOT / "data/evaluation_report.json"
     if report_path.exists():
@@ -227,7 +496,7 @@ def main() -> None:
             cells = tbl.add_row().cells
             cells[0].text = r["tool"]
             cells[1].text = r["status"]
-            cells[2].text = (r["detail"] or r["error"] or "")[:60]
+            cells[2].text = sanitize((r["detail"] or r["error"] or ""))[:60]
 
     doc.add_heading("A.2 知识图谱进化证据", level=2)
     graph_path = ROOT / "data/kg/graph_report.json"
@@ -268,12 +537,28 @@ def main() -> None:
     log_path = ROOT / "data/evidence/mcp_call_log.txt"
     if log_path.exists():
         for line in log_path.read_text(encoding="utf-8").splitlines():
-            doc.add_paragraph(line)
+            doc.add_paragraph(sanitize(line))
         doc.add_paragraph("【此处插入截图 B】Nexent MCP 服务注册成功截图 + 自研工具列表截图。")
 
     doc.save(OUT)
     print(f"Word 文档已生成 → {OUT}")
     print(f"段落数: {len(doc.paragraphs)}, 表格数: {len(doc.tables)}")
+    # 按文档线性顺序切出第一章的 H2（第一章 → 第二章 之间），避免混入第二章的小节
+    paras = doc.paragraphs
+    idx1 = next(i for i, p in enumerate(paras)
+                if p.style.name == "Heading 1" and p.text.startswith("第一章"))
+    idx2 = next(i for i, p in enumerate(paras)
+                if p.style.name == "Heading 1" and p.text.startswith("第二章"))
+    ch1_h2 = [p.text for p in paras[idx1:idx2] if p.style.name == "Heading 2"]
+    h1 = [p.text for p in paras if p.style.name == "Heading 1"]
+    print("H1:", h1)
+    print("第一章下 H2:", ch1_h2)
+    print("章节映射（模板 H2 ← design.md 章节）:")
+    for h2_title, got in mapping:
+        print(f"  {h2_title}\n      ← {got}")
+    print(f"  第三章 参考资料 ← {refs_names}")
+    if leftover:
+        print(f"⚠️ 未映射章节 {len(leftover)} 个：{leftover}")
 
 
 if __name__ == "__main__":
