@@ -75,6 +75,28 @@ def ocr_available() -> bool:
     return _get_engine() is not None
 
 
+def to_rgb_array(img):
+    """PIL 图 → OCR 输入用的 RGB ndarray，**透明像素先合成白底**。
+
+    为什么必须特殊处理：`Image.convert("RGB")` 直接丢掉 alpha 而不做混合，透明区域
+    变成纯黑。中文药品说明书的整页栅格件常见"透明背景 + 深色文字"，喂进去就是黑底
+    黑字 → 整页 0 个文本框（2026-12-09 `verify_image_pipeline_zh.py` 在 p208 实测复现，
+    当时只在内存里合成白底绕过，未改主链路）。白底是文档扫描件的事实背景，
+    不是审美选择：绝大多数图文资产的背景是白的。
+    """
+    import numpy as np
+    from PIL import Image
+
+    if img.mode == "P":
+        # 调色板图只有带 transparency 信息时才可能有透明像素
+        img = img.convert("RGBA") if "transparency" in img.info else img.convert("RGB")
+    if img.mode in ("RGBA", "LA"):
+        base = Image.new("RGB", img.size, (255, 255, 255))
+        base.paste(img, mask=img.split()[-1])   # 用 alpha 通道作遮罩
+        return np.asarray(base)
+    return np.asarray(img.convert("RGB"))
+
+
 def ocr_image(image_bytes: bytes) -> dict[str, Any]:
     """单张图片 OCR → {engine, text, mean_conf, n_boxes, lines} 或带 error 的降级结果。"""
     engine = _get_engine()
@@ -83,10 +105,9 @@ def ocr_image(image_bytes: bytes) -> dict[str, Any]:
                 "lines": [], "error": _ENGINE_ERROR}
     try:
         from PIL import Image
-        import numpy as np
 
-        img = Image.open(io.BytesIO(image_bytes)).convert("RGB")
-        result, _ = engine(np.array(img))
+        img = Image.open(io.BytesIO(image_bytes))
+        result, _ = engine(to_rgb_array(img))
     except Exception as e:  # noqa: BLE001
         return {"engine": ENGINE_NAME, "text": "", "mean_conf": 0.0, "n_boxes": 0,
                 "lines": [], "error": f"{type(e).__name__}: {e}"}

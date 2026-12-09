@@ -34,6 +34,305 @@
     }
   },
   "metrics_note": "错误占比 >90%，recall 单独引用无意义；以 AUROC 为主指标，工作点 precision@Top-K 与'误伤正确样本数'为辅助",
+  "head_to_head_vs_confidence": {
+    "现行默认 (0.5/0/0.5, C关闭+值校验)": {
+      "top5%": {
+        "alor_recall": 0.0536,
+        "conf_recall": 0.0536,
+        "recall_delta": 0.0,
+        "alor_weighted_risk": 0.0747,
+        "conf_weighted_risk": 0.0758,
+        "weighted_risk_delta": -0.0011,
+        "sub_recall_delta": {
+          "spurious_object": -0.007,
+          "wrong_relation": 0.041,
+          "surface_variant": 0.005,
+          "generic_mention": 0.0
+        }
+      },
+      "top10%": {
+        "alor_recall": 0.1057,
+        "conf_recall": 0.1057,
+        "recall_delta": 0.0,
+        "alor_weighted_risk": 0.1451,
+        "conf_weighted_risk": 0.1462,
+        "weighted_risk_delta": -0.0011,
+        "sub_recall_delta": {
+          "spurious_object": -0.006,
+          "wrong_relation": 0.042,
+          "surface_variant": 0.006,
+          "generic_mention": 0.0
+        }
+      },
+      "top20%": {
+        "alor_recall": 0.2098,
+        "conf_recall": 0.2144,
+        "recall_delta": -0.0046,
+        "alor_weighted_risk": 0.2062,
+        "conf_weighted_risk": 0.2169,
+        "weighted_risk_delta": -0.0107,
+        "sub_recall_delta": {
+          "spurious_object": -0.013,
+          "wrong_relation": 0.0,
+          "surface_variant": -0.032,
+          "generic_mention": 0.049
+        }
+      },
+      "top30%": {
+        "alor_recall": 0.3124,
+        "conf_recall": 0.3201,
+        "recall_delta": -0.0077,
+        "alor_weighted_risk": 0.3156,
+        "conf_weighted_risk": 0.2686,
+        "weighted_risk_delta": 0.047,
+        "sub_recall_delta": {
+          "spurious_object": 0.119,
+          "wrong_relation": 0.0,
+          "surface_variant": -0.054,
+          "generic_mention": -0.218
+        }
+      }
+    },
+    "对照 去值校验": {
+      "top5%": {
+        "alor_recall": 0.0536,
+        "conf_recall": 0.0536,
+        "recall_delta": 0.0,
+        "alor_weighted_risk": 0.0747,
+        "conf_weighted_risk": 0.0758,
+        "weighted_risk_delta": -0.0011,
+        "sub_recall_delta": {
+          "spurious_object": -0.007,
+          "wrong_relation": 0.041,
+          "surface_variant": 0.005,
+          "generic_mention": 0.0
+        }
+      },
+      "top10%": {
+        "alor_recall": 0.1057,
+        "conf_recall": 0.1057,
+        "recall_delta": 0.0,
+        "alor_weighted_risk": 0.1451,
+        "conf_weighted_risk": 0.1462,
+        "weighted_risk_delta": -0.0011,
+        "sub_recall_delta": {
+          "spurious_object": -0.006,
+          "wrong_relation": 0.042,
+          "surface_variant": 0.006,
+          "generic_mention": 0.0
+        }
+      },
+      "top20%": {
+        "alor_recall": 0.2098,
+        "conf_recall": 0.2144,
+        "recall_delta": -0.0046,
+        "alor_weighted_risk": 0.2062,
+        "conf_weighted_risk": 0.2169,
+        "weighted_risk_delta": -0.0107,
+        "sub_recall_delta": {
+          "spurious_object": -0.013,
+          "wrong_relation": 0.0,
+          "surface_variant": -0.032,
+          "generic_mention": 0.049
+        }
+      },
+      "top30%": {
+        "alor_recall": 0.3124,
+        "conf_recall": 0.3201,
+        "recall_delta": -0.0077,
+        "alor_weighted_risk": 0.3156,
+        "conf_weighted_risk": 0.2686,
+        "weighted_risk_delta": 0.047,
+        "sub_recall_delta": {
+          "spurious_object": 0.119,
+          "wrong_relation": 0.0,
+          "surface_variant": -0.054,
+          "generic_mention": -0.218
+        }
+      }
+    },
+    "对照 C=tail_rarity": {
+      "top5%": {
+        "alor_recall": 0.0536,
+        "conf_recall": 0.0536,
+        "recall_delta": 0.0,
+        "alor_weighted_risk": 0.0747,
+        "conf_weighted_risk": 0.0758,
+        "weighted_risk_delta": -0.0011,
+        "sub_recall_delta": {
+          "spurious_object": 0.0,
+          "wrong_relation": -0.042,
+          "surface_variant": 0.005,
+          "generic_mention": 0.0
+        }
+      },
+      "top10%": {
+        "alor_recall": 0.1057,
+        "conf_recall": 0.1057,
+        "recall_delta": 0.0,
+        "alor_weighted_risk": 0.1451,
+        "conf_weighted_risk": 0.1462,
+        "weighted_risk_delta": -0.0011,
+        "sub_recall_delta": {
+          "spurious_object": 0.0,
+          "wrong_relation": -0.042,
+          "surface_variant": 0.006,
+          "generic_mention": 0.0
+        }
+      },
+      "top20%": {
+        "alor_recall": 0.2144,
+        "conf_recall": 0.2144,
+        "recall_delta": 0.0,
+        "alor_weighted_risk": 0.2532,
+        "conf_weighted_risk": 0.2169,
+        "weighted_risk_delta": 0.0363,
+        "sub_recall_delta": {
+          "spurious_object": 0.073,
+          "wrong_relation": 0.0,
+          "surface_variant": 0.038,
+          "generic_mention": -0.204
+        }
+      },
+      "top30%": {
+        "alor_recall": 0.3231,
+        "conf_recall": 0.3201,
+        "recall_delta": 0.003,
+        "alor_weighted_risk": 0.3912,
+        "conf_weighted_risk": 0.2686,
+        "weighted_risk_delta": 0.1226,
+        "sub_recall_delta": {
+          "spurious_object": 0.258,
+          "wrong_relation": 0.083,
+          "surface_variant": 0.0,
+          "generic_mention": -0.549
+        }
+      }
+    },
+    "对照 纯U": {
+      "top5%": {
+        "alor_recall": 0.0536,
+        "conf_recall": 0.0536,
+        "recall_delta": 0.0,
+        "alor_weighted_risk": 0.0747,
+        "conf_weighted_risk": 0.0758,
+        "weighted_risk_delta": -0.0011,
+        "sub_recall_delta": {
+          "spurious_object": -0.007,
+          "wrong_relation": 0.041,
+          "surface_variant": 0.005,
+          "generic_mention": 0.0
+        }
+      },
+      "top10%": {
+        "alor_recall": 0.1057,
+        "conf_recall": 0.1057,
+        "recall_delta": 0.0,
+        "alor_weighted_risk": 0.1451,
+        "conf_weighted_risk": 0.1462,
+        "weighted_risk_delta": -0.0011,
+        "sub_recall_delta": {
+          "spurious_object": -0.006,
+          "wrong_relation": 0.042,
+          "surface_variant": 0.006,
+          "generic_mention": 0.0
+        }
+      },
+      "top20%": {
+        "alor_recall": 0.2098,
+        "conf_recall": 0.2144,
+        "recall_delta": -0.0046,
+        "alor_weighted_risk": 0.2062,
+        "conf_weighted_risk": 0.2169,
+        "weighted_risk_delta": -0.0107,
+        "sub_recall_delta": {
+          "spurious_object": -0.013,
+          "wrong_relation": 0.0,
+          "surface_variant": -0.032,
+          "generic_mention": 0.049
+        }
+      },
+      "top30%": {
+        "alor_recall": 0.3124,
+        "conf_recall": 0.3201,
+        "recall_delta": -0.0077,
+        "alor_weighted_risk": 0.3156,
+        "conf_weighted_risk": 0.2686,
+        "weighted_risk_delta": 0.047,
+        "sub_recall_delta": {
+          "spurious_object": 0.119,
+          "wrong_relation": 0.0,
+          "surface_variant": -0.054,
+          "generic_mention": -0.218
+        }
+      }
+    },
+    "对照 纯S": {
+      "top5%": {
+        "alor_recall": 0.0475,
+        "conf_recall": 0.0536,
+        "recall_delta": -0.0061,
+        "alor_weighted_risk": 0.0522,
+        "conf_weighted_risk": 0.0758,
+        "weighted_risk_delta": -0.0236,
+        "sub_recall_delta": {
+          "spurious_object": -0.024,
+          "wrong_relation": -0.334,
+          "surface_variant": 0.022,
+          "generic_mention": 0.049
+        }
+      },
+      "top10%": {
+        "alor_recall": 0.0995,
+        "conf_recall": 0.1057,
+        "recall_delta": -0.0062,
+        "alor_weighted_risk": 0.1044,
+        "conf_weighted_risk": 0.1462,
+        "weighted_risk_delta": -0.0418,
+        "sub_recall_delta": {
+          "spurious_object": -0.049,
+          "wrong_relation": -0.583,
+          "surface_variant": 0.06,
+          "generic_mention": 0.099
+        }
+      },
+      "top20%": {
+        "alor_recall": 0.2006,
+        "conf_recall": 0.2144,
+        "recall_delta": -0.0138,
+        "alor_weighted_risk": 0.2121,
+        "conf_weighted_risk": 0.2169,
+        "weighted_risk_delta": -0.0048,
+        "sub_recall_delta": {
+          "spurious_object": 0.037,
+          "wrong_relation": -0.5,
+          "surface_variant": 0.033,
+          "generic_mention": -0.099
+        }
+      },
+      "top30%": {
+        "alor_recall": 0.294,
+        "conf_recall": 0.3201,
+        "recall_delta": -0.0261,
+        "alor_weighted_risk": 0.3081,
+        "conf_weighted_risk": 0.2686,
+        "weighted_risk_delta": 0.0395,
+        "sub_recall_delta": {
+          "spurious_object": 0.132,
+          "wrong_relation": -0.375,
+          "surface_variant": 0.044,
+          "generic_mention": -0.394
+        }
+      }
+    }
+  },
+  "risk_weight_assumption": {
+    "spurious_object": 1.0,
+    "wrong_relation": 1.0,
+    "surface_variant": 0.5,
+    "generic_mention": 0.3
+  },
+  "reading_guide": "整体 AUROC 未超过'按抽取器置信度升序'基线，因此不引用它当成绩；有意义的结论在 head_to_head：同样审核预算下总召回几乎相同，但错误**构成**不同——ALOR 把必须逐条人工判的结构类错误（spurious_object/wrong_relation）更靠前，把可批量降级的低风险类（generic_mention）排后。代价与收益都写明，高危加权口径的前提是 RISK_WEIGHTS（主观假设，未加权数字同时保留）。",
   "configs": {
     "现行默认 (0.5/0/0.5, C关闭+值校验)": {
       "weights": [
@@ -56,6 +355,64 @@
           "wrong_relation": "19/24",
           "surface_variant": "4/184",
           "generic_mention": "0/142"
+        }
+      },
+      "pr_ladder": {
+        "top5%": {
+          "k": 36,
+          "precision": 0.9722,
+          "recall": 0.0536,
+          "lift": 1.063,
+          "correct_collateral": 1,
+          "sub_recall": {
+            "spurious_object": 0.076,
+            "wrong_relation": 0.458,
+            "surface_variant": 0.005,
+            "generic_mention": 0.0
+          },
+          "weighted_risk_recall": 0.0747
+        },
+        "top10%": {
+          "k": 71,
+          "precision": 0.9718,
+          "recall": 0.1057,
+          "lift": 1.063,
+          "correct_collateral": 2,
+          "sub_recall": {
+            "spurious_object": 0.152,
+            "wrong_relation": 0.792,
+            "surface_variant": 0.022,
+            "generic_mention": 0.0
+          },
+          "weighted_risk_recall": 0.1451
+        },
+        "top20%": {
+          "k": 143,
+          "precision": 0.958,
+          "recall": 0.2098,
+          "lift": 1.048,
+          "correct_collateral": 6,
+          "sub_recall": {
+            "spurious_object": 0.178,
+            "wrong_relation": 0.792,
+            "surface_variant": 0.082,
+            "generic_mention": 0.345
+          },
+          "weighted_risk_recall": 0.2062
+        },
+        "top30%": {
+          "k": 214,
+          "precision": 0.9533,
+          "recall": 0.3124,
+          "lift": 1.042,
+          "correct_collateral": 10,
+          "sub_recall": {
+            "spurious_object": 0.31,
+            "wrong_relation": 0.792,
+            "surface_variant": 0.147,
+            "generic_mention": 0.451
+          },
+          "weighted_risk_recall": 0.3156
         }
       },
       "score_distinct_values": 14
@@ -83,6 +440,64 @@
           "generic_mention": "0/142"
         }
       },
+      "pr_ladder": {
+        "top5%": {
+          "k": 36,
+          "precision": 0.9722,
+          "recall": 0.0536,
+          "lift": 1.063,
+          "correct_collateral": 1,
+          "sub_recall": {
+            "spurious_object": 0.076,
+            "wrong_relation": 0.458,
+            "surface_variant": 0.005,
+            "generic_mention": 0.0
+          },
+          "weighted_risk_recall": 0.0747
+        },
+        "top10%": {
+          "k": 71,
+          "precision": 0.9718,
+          "recall": 0.1057,
+          "lift": 1.063,
+          "correct_collateral": 2,
+          "sub_recall": {
+            "spurious_object": 0.152,
+            "wrong_relation": 0.792,
+            "surface_variant": 0.022,
+            "generic_mention": 0.0
+          },
+          "weighted_risk_recall": 0.1451
+        },
+        "top20%": {
+          "k": 143,
+          "precision": 0.958,
+          "recall": 0.2098,
+          "lift": 1.048,
+          "correct_collateral": 6,
+          "sub_recall": {
+            "spurious_object": 0.178,
+            "wrong_relation": 0.792,
+            "surface_variant": 0.082,
+            "generic_mention": 0.345
+          },
+          "weighted_risk_recall": 0.2062
+        },
+        "top30%": {
+          "k": 214,
+          "precision": 0.9533,
+          "recall": 0.3124,
+          "lift": 1.042,
+          "correct_collateral": 10,
+          "sub_recall": {
+            "spurious_object": 0.31,
+            "wrong_relation": 0.792,
+            "surface_variant": 0.147,
+            "generic_mention": 0.451
+          },
+          "weighted_risk_recall": 0.3156
+        }
+      },
       "score_distinct_values": 14
     },
     "对照 C=tail_rarity": {
@@ -106,6 +521,64 @@
           "wrong_relation": "17/24",
           "surface_variant": "4/184",
           "generic_mention": "0/142"
+        }
+      },
+      "pr_ladder": {
+        "top5%": {
+          "k": 36,
+          "precision": 0.9722,
+          "recall": 0.0536,
+          "lift": 1.063,
+          "correct_collateral": 1,
+          "sub_recall": {
+            "spurious_object": 0.083,
+            "wrong_relation": 0.375,
+            "surface_variant": 0.005,
+            "generic_mention": 0.0
+          },
+          "weighted_risk_recall": 0.0747
+        },
+        "top10%": {
+          "k": 71,
+          "precision": 0.9718,
+          "recall": 0.1057,
+          "lift": 1.063,
+          "correct_collateral": 2,
+          "sub_recall": {
+            "spurious_object": 0.158,
+            "wrong_relation": 0.708,
+            "surface_variant": 0.022,
+            "generic_mention": 0.0
+          },
+          "weighted_risk_recall": 0.1451
+        },
+        "top20%": {
+          "k": 143,
+          "precision": 0.979,
+          "recall": 0.2144,
+          "lift": 1.07,
+          "correct_collateral": 3,
+          "sub_recall": {
+            "spurious_object": 0.264,
+            "wrong_relation": 0.792,
+            "surface_variant": 0.152,
+            "generic_mention": 0.092
+          },
+          "weighted_risk_recall": 0.2532
+        },
+        "top30%": {
+          "k": 214,
+          "precision": 0.986,
+          "recall": 0.3231,
+          "lift": 1.078,
+          "correct_collateral": 3,
+          "sub_recall": {
+            "spurious_object": 0.449,
+            "wrong_relation": 0.875,
+            "surface_variant": 0.201,
+            "generic_mention": 0.12
+          },
+          "weighted_risk_recall": 0.3912
         }
       },
       "score_distinct_values": 39
@@ -133,6 +606,64 @@
           "generic_mention": "0/142"
         }
       },
+      "pr_ladder": {
+        "top5%": {
+          "k": 36,
+          "precision": 0.9722,
+          "recall": 0.0536,
+          "lift": 1.063,
+          "correct_collateral": 1,
+          "sub_recall": {
+            "spurious_object": 0.076,
+            "wrong_relation": 0.458,
+            "surface_variant": 0.005,
+            "generic_mention": 0.0
+          },
+          "weighted_risk_recall": 0.0747
+        },
+        "top10%": {
+          "k": 71,
+          "precision": 0.9718,
+          "recall": 0.1057,
+          "lift": 1.063,
+          "correct_collateral": 2,
+          "sub_recall": {
+            "spurious_object": 0.152,
+            "wrong_relation": 0.792,
+            "surface_variant": 0.022,
+            "generic_mention": 0.0
+          },
+          "weighted_risk_recall": 0.1451
+        },
+        "top20%": {
+          "k": 143,
+          "precision": 0.958,
+          "recall": 0.2098,
+          "lift": 1.048,
+          "correct_collateral": 6,
+          "sub_recall": {
+            "spurious_object": 0.178,
+            "wrong_relation": 0.792,
+            "surface_variant": 0.082,
+            "generic_mention": 0.345
+          },
+          "weighted_risk_recall": 0.2062
+        },
+        "top30%": {
+          "k": 214,
+          "precision": 0.9533,
+          "recall": 0.3124,
+          "lift": 1.042,
+          "correct_collateral": 10,
+          "sub_recall": {
+            "spurious_object": 0.31,
+            "wrong_relation": 0.792,
+            "surface_variant": 0.147,
+            "generic_mention": 0.451
+          },
+          "weighted_risk_recall": 0.3156
+        }
+      },
       "score_distinct_values": 14
     },
     "对照 纯S": {
@@ -158,10 +689,126 @@
           "generic_mention": "14/142"
         }
       },
+      "pr_ladder": {
+        "top5%": {
+          "k": 36,
+          "precision": 0.8611,
+          "recall": 0.0475,
+          "lift": 0.942,
+          "correct_collateral": 5,
+          "sub_recall": {
+            "spurious_object": 0.059,
+            "wrong_relation": 0.083,
+            "surface_variant": 0.022,
+            "generic_mention": 0.049
+          },
+          "weighted_risk_recall": 0.0522
+        },
+        "top10%": {
+          "k": 71,
+          "precision": 0.9155,
+          "recall": 0.0995,
+          "lift": 1.001,
+          "correct_collateral": 6,
+          "sub_recall": {
+            "spurious_object": 0.109,
+            "wrong_relation": 0.167,
+            "surface_variant": 0.076,
+            "generic_mention": 0.099
+          },
+          "weighted_risk_recall": 0.1044
+        },
+        "top20%": {
+          "k": 143,
+          "precision": 0.9161,
+          "recall": 0.2006,
+          "lift": 1.002,
+          "correct_collateral": 12,
+          "sub_recall": {
+            "spurious_object": 0.228,
+            "wrong_relation": 0.292,
+            "surface_variant": 0.147,
+            "generic_mention": 0.197
+          },
+          "weighted_risk_recall": 0.2121
+        },
+        "top30%": {
+          "k": 214,
+          "precision": 0.8972,
+          "recall": 0.294,
+          "lift": 0.981,
+          "correct_collateral": 22,
+          "sub_recall": {
+            "spurious_object": 0.323,
+            "wrong_relation": 0.417,
+            "surface_variant": 0.245,
+            "generic_mention": 0.275
+          },
+          "weighted_risk_recall": 0.3081
+        }
+      },
       "score_distinct_values": 1
     },
     "基线 抽取器conf升序": {
       "auroc": 0.6466,
+      "pr_ladder": {
+        "top5%": {
+          "k": 36,
+          "precision": 0.9722,
+          "recall": 0.0536,
+          "lift": 1.063,
+          "correct_collateral": 1,
+          "sub_recall": {
+            "spurious_object": 0.083,
+            "wrong_relation": 0.417,
+            "surface_variant": 0.0,
+            "generic_mention": 0.0
+          },
+          "weighted_risk_recall": 0.0758
+        },
+        "top10%": {
+          "k": 71,
+          "precision": 0.9718,
+          "recall": 0.1057,
+          "lift": 1.063,
+          "correct_collateral": 2,
+          "sub_recall": {
+            "spurious_object": 0.158,
+            "wrong_relation": 0.75,
+            "surface_variant": 0.016,
+            "generic_mention": 0.0
+          },
+          "weighted_risk_recall": 0.1462
+        },
+        "top20%": {
+          "k": 143,
+          "precision": 0.979,
+          "recall": 0.2144,
+          "lift": 1.07,
+          "correct_collateral": 3,
+          "sub_recall": {
+            "spurious_object": 0.191,
+            "wrong_relation": 0.792,
+            "surface_variant": 0.114,
+            "generic_mention": 0.296
+          },
+          "weighted_risk_recall": 0.2169
+        },
+        "top30%": {
+          "k": 214,
+          "precision": 0.9766,
+          "recall": 0.3201,
+          "lift": 1.068,
+          "correct_collateral": 5,
+          "sub_recall": {
+            "spurious_object": 0.191,
+            "wrong_relation": 0.792,
+            "surface_variant": 0.201,
+            "generic_mention": 0.669
+          },
+          "weighted_risk_recall": 0.2686
+        }
+      },
       "top10%": {
         "k": 71,
         "precision": 0.9718,

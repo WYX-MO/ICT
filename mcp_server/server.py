@@ -26,6 +26,7 @@ from ontology import (
     upsert_triples, version_diff,
 )
 from active_learning_review import score_candidates, select_top_k, review_report
+from text_match import compact, token_matches
 
 mcp = FastMCP("MedAsset MCP Server")
 
@@ -149,7 +150,8 @@ def tool_hybrid_search(query: str, top_k: int = 5, filters: str | None = None) -
         try:
             for a in json.loads(p.read_text(encoding="utf-8")):
                 text = a.get("content", {}).get("text", "")
-                score = sum(1 for t in tokens if t in text)
+                folded = compact(text)   # 折行救回用，见 text_match.py
+                score = sum(1 for t in tokens if token_matches(t, text, folded))
                 std_refs = a.get("provenance", {}).get("standard_ref", [])
                 score += 0.5 * sum(1 for t in tokens if any(t in s for s in std_refs))
                 if score > 0:

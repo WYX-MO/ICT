@@ -1,0 +1,451 @@
+{
+  "purpose": "验证「审核标签→权重再估」闭环能否跑通，以及真实标签上是否有增益",
+  "modules": {
+    "write_side": "server.py: review_candidate → status gold/rejected",
+    "read_side": "mcp_server/review_feedback.py: labels_from_db / reestimate",
+    "search_space": "α+β+γ 单纯形 step0.1 × mode∈{none,tail_rarity}，共 66 组"
+  },
+  "production_state": {
+    "human_reviewed_edges": 0,
+    "reestimate_accepts": false,
+    "refusal_reason": "标签不足：共 0 条（需 ≥20），正类 0 / 负类 0（每类需 ≥5）。样本这么小估出来的权重是噪声，不是反馈。"
+  },
+  "synthetic_mechanism": {
+    "n_fit": 50,
+    "n_hold": 50,
+    "static_default_on_holdout": {
+      "auroc": 0.9568,
+      "top20%": {
+        "k": 10,
+        "precision": 0.6,
+        "recall": 0.8571,
+        "lift": 4.286,
+        "correct_collateral": 4,
+        "sub_recall": {
+          "constraint_violation": 1.0,
+          "spurious_relation": 1.0,
+          "fake_code_value": 1.0,
+          "std_system_mismatch": 0.5
+        },
+        "weighted_risk_recall": 0.8571
+      }
+    },
+    "refit": {
+      "ok": true,
+      "weights": [
+        0.5,
+        0.0,
+        0.5
+      ],
+      "centrality_mode": "none",
+      "code_validation": true,
+      "train_auroc": 1.0,
+      "default_auroc_on_same_labels": 1.0,
+      "train_delta": 0.0,
+      "n_labels": 50,
+      "n_pos": 13,
+      "n_neg": 37,
+      "grid_size": 66,
+      "top_alternatives": [
+        {
+          "weights": [
+            0.5,
+            0.0,
+            0.5
+          ],
+          "centrality_mode": "none",
+          "auroc": 1.0,
+          "gap_to_best": 0.0
+        },
+        {
+          "weights": [
+            0.6,
+            0.0,
+            0.4
+          ],
+          "centrality_mode": "none",
+          "auroc": 1.0,
+          "gap_to_best": 0.0
+        },
+        {
+          "weights": [
+            0.7,
+            0.0,
+            0.3
+          ],
+          "centrality_mode": "none",
+          "auroc": 1.0,
+          "gap_to_best": 0.0
+        },
+        {
+          "weights": [
+            0.4,
+            0.1,
+            0.5
+          ],
+          "centrality_mode": "tail_rarity",
+          "auroc": 1.0,
+          "gap_to_best": 0.0
+        },
+        {
+          "weights": [
+            0.5,
+            0.1,
+            0.4
+          ],
+          "centrality_mode": "tail_rarity",
+          "auroc": 1.0,
+          "gap_to_best": 0.0
+        }
+      ],
+      "note": "train_auroc 是**在同一批标签上拟合又评估**的数字，必然偏高；能否推广必须看留出集（见 evaluation/eval_feedback_loop.py）。"
+    },
+    "refit_on_holdout": {
+      "auroc": 0.9568,
+      "top20%": {
+        "k": 10,
+        "precision": 0.6,
+        "recall": 0.8571,
+        "lift": 4.286,
+        "correct_collateral": 4,
+        "sub_recall": {
+          "constraint_violation": 1.0,
+          "spurious_relation": 1.0,
+          "fake_code_value": 1.0,
+          "std_system_mismatch": 0.5
+        },
+        "weighted_risk_recall": 0.8571
+      },
+      "auroc_delta": 0.0
+    }
+  },
+  "real_cmeie_loop": {
+    "n_fit_pool": 285,
+    "n_holdout": 429,
+    "holdout_pos": 389,
+    "static_default_on_holdout": {
+      "auroc": 0.6452,
+      "pr_ladder": {
+        "top10%": {
+          "k": 43,
+          "precision": 0.9535,
+          "recall": 0.1054,
+          "lift": 1.052,
+          "correct_collateral": 2,
+          "sub_recall": {
+            "spurious_object": 0.141,
+            "wrong_relation": 0.8,
+            "surface_variant": 0.035,
+            "generic_mention": 0.0
+          },
+          "weighted_risk_recall": 0.1423
+        },
+        "top20%": {
+          "k": 86,
+          "precision": 0.9535,
+          "recall": 0.2108,
+          "lift": 1.052,
+          "correct_collateral": 4,
+          "sub_recall": {
+            "spurious_object": 0.164,
+            "wrong_relation": 0.867,
+            "surface_variant": 0.104,
+            "generic_mention": 0.341
+          },
+          "weighted_risk_recall": 0.2058
+        },
+        "top30%": {
+          "k": 129,
+          "precision": 0.9457,
+          "recall": 0.3136,
+          "lift": 1.043,
+          "correct_collateral": 7,
+          "sub_recall": {
+            "spurious_object": 0.22,
+            "wrong_relation": 0.867,
+            "surface_variant": 0.2,
+            "generic_mention": 0.573
+          },
+          "weighted_risk_recall": 0.2831
+        }
+      }
+    },
+    "strategies": {
+      "queue": [
+        {
+          "round": 1,
+          "n_labels": 71,
+          "labels_pos": 70,
+          "batch_error_rate": 0.986,
+          "refit_rejected": "标签不足：共 71 条（需 ≥20），正类 70 / 负类 1（每类需 ≥5）。样本这么小估出来的权重是噪声，不是反馈。"
+        },
+        {
+          "round": 2,
+          "n_labels": 142,
+          "labels_pos": 140,
+          "batch_error_rate": 0.986,
+          "refit_rejected": "标签不足：共 142 条（需 ≥20），正类 140 / 负类 2（每类需 ≥5）。样本这么小估出来的权重是噪声，不是反馈。"
+        },
+        {
+          "round": 3,
+          "n_labels": 213,
+          "labels_pos": 210,
+          "batch_error_rate": 0.986,
+          "refit_rejected": "标签不足：共 213 条（需 ≥20），正类 210 / 负类 3（每类需 ≥5）。样本这么小估出来的权重是噪声，不是反馈。"
+        },
+        {
+          "round": 4,
+          "n_labels": 284,
+          "labels_pos": 280,
+          "batch_error_rate": 0.986,
+          "refit_rejected": "标签不足：共 284 条（需 ≥20），正类 280 / 负类 4（每类需 ≥5）。样本这么小估出来的权重是噪声，不是反馈。"
+        }
+      ],
+      "random": [
+        {
+          "round": 1,
+          "n_labels": 71,
+          "labels_pos": 66,
+          "batch_error_rate": 0.93,
+          "refit": {
+            "weights": [
+              0.7,
+              0.1,
+              0.2
+            ],
+            "centrality_mode": "tail_rarity",
+            "train_auroc": 0.7606,
+            "train_delta_vs_default": 0.0955
+          },
+          "holdout": {
+            "auroc": 0.6949,
+            "auroc_delta_vs_static": 0.0497,
+            "ladder": {
+              "top10%": {
+                "recall": 0.1054,
+                "precision": 0.9535,
+                "weighted_risk_recall": 0.1423
+              },
+              "top20%": {
+                "recall": 0.2134,
+                "precision": 0.9651,
+                "weighted_risk_recall": 0.2623
+              },
+              "top30%": {
+                "recall": 0.3213,
+                "precision": 0.969,
+                "weighted_risk_recall": 0.3521
+              }
+            },
+            "static_ladder": {
+              "top10%": {
+                "recall": 0.1054,
+                "weighted_risk_recall": 0.1423
+              },
+              "top20%": {
+                "recall": 0.2108,
+                "weighted_risk_recall": 0.2058
+              },
+              "top30%": {
+                "recall": 0.3136,
+                "weighted_risk_recall": 0.2831
+              }
+            }
+          }
+        },
+        {
+          "round": 2,
+          "n_labels": 142,
+          "labels_pos": 131,
+          "batch_error_rate": 0.915,
+          "refit": {
+            "weights": [
+              0.2,
+              0.2,
+              0.6
+            ],
+            "centrality_mode": "tail_rarity",
+            "train_auroc": 0.7557,
+            "train_delta_vs_default": 0.1031
+          },
+          "holdout": {
+            "auroc": 0.6667,
+            "auroc_delta_vs_static": 0.0215,
+            "ladder": {
+              "top10%": {
+                "recall": 0.1054,
+                "precision": 0.9535,
+                "weighted_risk_recall": 0.1423
+              },
+              "top20%": {
+                "recall": 0.2134,
+                "precision": 0.9651,
+                "weighted_risk_recall": 0.2415
+              },
+              "top30%": {
+                "recall": 0.3239,
+                "precision": 0.9767,
+                "weighted_risk_recall": 0.3823
+              }
+            },
+            "static_ladder": {
+              "top10%": {
+                "recall": 0.1054,
+                "weighted_risk_recall": 0.1423
+              },
+              "top20%": {
+                "recall": 0.2108,
+                "weighted_risk_recall": 0.2058
+              },
+              "top30%": {
+                "recall": 0.3136,
+                "weighted_risk_recall": 0.2831
+              }
+            }
+          }
+        },
+        {
+          "round": 3,
+          "n_labels": 213,
+          "labels_pos": 201,
+          "batch_error_rate": 0.986,
+          "refit": {
+            "weights": [
+              0.3,
+              0.1,
+              0.6
+            ],
+            "centrality_mode": "tail_rarity",
+            "train_auroc": 0.7355,
+            "train_delta_vs_default": 0.0699
+          },
+          "holdout": {
+            "auroc": 0.6972,
+            "auroc_delta_vs_static": 0.052,
+            "ladder": {
+              "top10%": {
+                "recall": 0.1054,
+                "precision": 0.9535,
+                "weighted_risk_recall": 0.1423
+              },
+              "top20%": {
+                "recall": 0.2134,
+                "precision": 0.9651,
+                "weighted_risk_recall": 0.2433
+              },
+              "top30%": {
+                "recall": 0.3239,
+                "precision": 0.9767,
+                "weighted_risk_recall": 0.3823
+              }
+            },
+            "static_ladder": {
+              "top10%": {
+                "recall": 0.1054,
+                "weighted_risk_recall": 0.1423
+              },
+              "top20%": {
+                "recall": 0.2108,
+                "weighted_risk_recall": 0.2058
+              },
+              "top30%": {
+                "recall": 0.3136,
+                "weighted_risk_recall": 0.2831
+              }
+            }
+          }
+        },
+        {
+          "round": 4,
+          "n_labels": 284,
+          "labels_pos": 263,
+          "batch_error_rate": 0.873,
+          "refit": {
+            "weights": [
+              0.7,
+              0.1,
+              0.2
+            ],
+            "centrality_mode": "tail_rarity",
+            "train_auroc": 0.6983,
+            "train_delta_vs_default": 0.0643
+          },
+          "holdout": {
+            "auroc": 0.6949,
+            "auroc_delta_vs_static": 0.0497,
+            "ladder": {
+              "top10%": {
+                "recall": 0.1054,
+                "precision": 0.9535,
+                "weighted_risk_recall": 0.1423
+              },
+              "top20%": {
+                "recall": 0.2134,
+                "precision": 0.9651,
+                "weighted_risk_recall": 0.2623
+              },
+              "top30%": {
+                "recall": 0.3213,
+                "precision": 0.969,
+                "weighted_risk_recall": 0.3521
+              }
+            },
+            "static_ladder": {
+              "top10%": {
+                "recall": 0.1054,
+                "weighted_risk_recall": 0.1423
+              },
+              "top20%": {
+                "recall": 0.2108,
+                "weighted_risk_recall": 0.2058
+              },
+              "top30%": {
+                "recall": 0.3136,
+                "weighted_risk_recall": 0.2831
+              }
+            }
+          }
+        }
+      ]
+    }
+  },
+  "risk_weight_assumption": {
+    "spurious_object": 1.0,
+    "wrong_relation": 1.0,
+    "surface_variant": 0.5,
+    "generic_mention": 0.3
+  },
+  "verdict": {
+    "production_labels": 0,
+    "mechanism_valid_on_synthetic": true,
+    "synth_holdout_delta": 0.0,
+    "real_best": {
+      "strategy": "random",
+      "n_labels": 213,
+      "holdout_auroc": 0.6972,
+      "delta_vs_static": 0.052,
+      "static_auroc": 0.6452
+    },
+    "real_deltas_by_round": [
+      0.0497,
+      0.0215,
+      0.052,
+      0.0497
+    ],
+    "real_delta_median": 0.0497,
+    "selection_effect_warning": "上表是 4 轮里最好的一轮，带 max-over-rounds 选择效应；同批实验的中位增益为 0.0497，引用时应以中位数为准",
+    "modes_chosen_by_refit": [
+      "tail_rarity",
+      "tail_rarity",
+      "tail_rarity",
+      "tail_rarity"
+    ],
+    "queue_strategy_rejected_rounds": "4/4",
+    "label_bias_finding": "按队列前段审核（queue）采集到的标签几乎全是错例——4 轮共 284 条里只有 4 条正确样本，样本量守卫因此拒绝重估。这不是实现缺陷，而是**自我出题效应**：模型排在前面的正是它已经认为可疑的那批，用它训练权重等于让它确认自己的偏见。想估准权重必须掺随机抽样审核。",
+    "deploy_recommended": false,
+    "counterexample_conflict": "再估在真实标签上稳定选中 centrality_mode=tail_rarity——而 2026-12-08 的受控反例已证明 tail_rarity 会把'国标表内真实存在、图内未出现'的新码 100/100 误报。CMeIE 的错误恰好大量是'图外新实体'形态，于是 tail_rarity 在这批标签上'有用'，但那是把已知会误伤正确码的信号重新请回来。**因此本闭环的诊断价值 > 上线价值**：它暴露了当前信号集对'图外即稀有'的隐性依赖，而不是给出一个可直接投产的新权重。",
+    "real_gain_meaningful": true,
+    "wording_recommendation": "可写：接口已实现且能给出可复核的留出集增益，但按「诊断用途」表述，不写成已上线的自适应调参"
+  },
+  "reading_guide": "三段各自能说明什么：(1) 生产库 0 条人工复核，所以任何“闭环已生效”的说法都不成立，脚本首先把这个事实打出来；(2) 合成标签上再估能把参数推向正确方向，证明接口没写错；(3) 真实 CMeIE 标签上以固定留出集衡量增益——queue 策略的标签来自模型自己的排序（自我出题），random 策略无偏但短期少抓高危。增益不足 0.01 AUROC 即按噪声处理，文档相应降级，不硬凑故事。"
+}

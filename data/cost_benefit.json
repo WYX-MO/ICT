@@ -1,0 +1,641 @@
+{
+  "purpose": "把 ALOR 排序换算成审核工时，并成对给出节省与漏检风险（业务价值口径）",
+  "db": "data/kg/knowledge_graph.db",
+  "n_edges": 348,
+  "status_mix": {
+    "auto": 348
+  },
+  "cost_assumptions": {
+    "minutes_per_manual_review": 3.0,
+    "minutes_per_batch_rule": 0.4,
+    "minutes_per_spot_check": 1.0,
+    "spot_check_rate": 0.1,
+    "workday_hours": 8.0,
+    "disclaimer": "主观前提（需人工复核），不是从仓库数据推出的；改这四个数即可换算到本团队的实际口径"
+  },
+  "prior_error_rates": [
+    0.02,
+    0.05,
+    0.1
+  ],
+  "external_anchors": {
+    "standards_audit": "data/standards_audit.json",
+    "cmeie_report": "evaluation/active_learning_report_cmeie_real.json",
+    "cmeie_top_recall_default_cfg": {
+      "top10%": 0.1057,
+      "top30%": 0.3124
+    }
+  },
+  "configs": {
+    "现行默认 (0.5/0/0.5, C关闭+值校验)": {
+      "weights": [
+        0.5,
+        0.0,
+        0.5
+      ],
+      "centrality_mode": "none",
+      "code_validation": true,
+      "k_at_top_ratio": 34,
+      "audit_invalid_ranks": [
+        {
+          "edge_id": 114,
+          "bad_ref": "ICD-10:H05.302",
+          "rank": 9,
+          "in_top10": true,
+          "in_top20": true
+        },
+        {
+          "edge_id": 119,
+          "bad_ref": "ICD-10:D59.001",
+          "rank": 15,
+          "in_top10": true,
+          "in_top20": true
+        },
+        {
+          "edge_id": 151,
+          "bad_ref": "ICD-9-CM-3:49.7905",
+          "rank": 10,
+          "in_top10": true,
+          "in_top20": true
+        },
+        {
+          "edge_id": 152,
+          "bad_ref": "ICD-9-CM-3:49.7906",
+          "rank": 11,
+          "in_top10": true,
+          "in_top20": true
+        },
+        {
+          "edge_id": 153,
+          "bad_ref": "ICD-9-CM-3:49.7905/7906",
+          "rank": 12,
+          "in_top10": true,
+          "in_top20": true
+        },
+        {
+          "edge_id": 301,
+          "bad_ref": "ICD-9-CM-3:55.5108",
+          "rank": 13,
+          "in_top10": true,
+          "in_top20": true
+        }
+      ],
+      "audit_invalid_in_topk": 6,
+      "audit_invalid_total": 6,
+      "audit_invalid_max_rank": 15,
+      "audit_invalid_min_budget_pct": 4.3,
+      "tie_block_at_cut": {
+        "cut_score": 0.215,
+        "block_size": 10,
+        "block_span": [
+          31,
+          40
+        ]
+      },
+      "score_distinct_values": 21,
+      "hours_by_strategy": {
+        "A_全量逐条": {
+          "edges_manual": 348,
+          "minutes": 1044.0,
+          "hours": 17.4,
+          "workdays": 2.17
+        },
+        "B_仅审TopK": {
+          "edges_manual": 34,
+          "minutes": 102.0,
+          "hours": 1.7,
+          "workdays": 0.21,
+          "unreviewed_edges": 314,
+          "hours_saved_vs_A": 15.7,
+          "time_saved_pct": 90.2
+        },
+        "C_分层处置": {
+          "edges_manual": 34,
+          "edges_batch": 70,
+          "edges_spot_checked_estimate": 24.4,
+          "minutes": 154.4,
+          "hours": 2.57,
+          "workdays": 0.32,
+          "hours_saved_vs_A": 14.83,
+          "time_saved_pct": 85.2,
+          "coverage_note": "Top-10% 逐条 + 10%–30% 批量规则 + 其余按 10% 抽检"
+        }
+      },
+      "missed_estimate": {
+        "top10%": {
+          "错误率2%": {
+            "expected_errors": 7.0,
+            "caught_in_topk": 0.7,
+            "missed": 6.2
+          },
+          "错误率5%": {
+            "expected_errors": 17.4,
+            "caught_in_topk": 1.8,
+            "missed": 15.6
+          },
+          "错误率10%": {
+            "expected_errors": 34.8,
+            "caught_in_topk": 3.7,
+            "missed": 31.1
+          },
+          "recall_source": "CMeIE 真实抽取错误 Top-K 阶梯（取与本报告同名配置的实测召回）",
+          "recall_at_this_budget": 0.1057
+        },
+        "top30%": {
+          "错误率2%": {
+            "expected_errors": 7.0,
+            "caught_in_topk": 2.2,
+            "missed": 4.8
+          },
+          "错误率5%": {
+            "expected_errors": 17.4,
+            "caught_in_topk": 5.4,
+            "missed": 12.0
+          },
+          "错误率10%": {
+            "expected_errors": 34.8,
+            "caught_in_topk": 10.9,
+            "missed": 23.9
+          },
+          "recall_source": "CMeIE 真实抽取错误 Top-K 阶梯（取与本报告同名配置的实测召回）",
+          "recall_at_this_budget": 0.3124
+        }
+      },
+      "top_k_head_preview": [
+        {
+          "edge_id": 47,
+          "head": "奥沙利铂",
+          "pred": "药物类别",
+          "score": 0.565,
+          "conflict": 1.0,
+          "code_check": "uncovered"
+        },
+        {
+          "edge_id": 70,
+          "head": "奥沙利铂",
+          "pred": "药物类别",
+          "score": 0.565,
+          "conflict": 1.0,
+          "code_check": "uncovered"
+        },
+        {
+          "edge_id": 48,
+          "head": "奥沙利铂",
+          "pred": "禁忌人群",
+          "score": 0.55,
+          "conflict": 1.0,
+          "code_check": "not_a_code"
+        },
+        {
+          "edge_id": 49,
+          "head": "奥沙利铂",
+          "pred": "禁忌人群",
+          "score": 0.55,
+          "conflict": 1.0,
+          "code_check": "not_a_code"
+        },
+        {
+          "edge_id": 50,
+          "head": "奥沙利铂",
+          "pred": "禁忌人群",
+          "score": 0.55,
+          "conflict": 1.0,
+          "code_check": "not_a_code"
+        },
+        {
+          "edge_id": 71,
+          "head": "奥沙利铂",
+          "pred": "禁忌人群",
+          "score": 0.55,
+          "conflict": 1.0,
+          "code_check": "not_a_code"
+        },
+        {
+          "edge_id": 72,
+          "head": "奥沙利铂",
+          "pred": "禁忌人群",
+          "score": 0.55,
+          "conflict": 1.0,
+          "code_check": "not_a_code"
+        },
+        {
+          "edge_id": 73,
+          "head": "奥沙利铂",
+          "pred": "禁忌人群",
+          "score": 0.55,
+          "conflict": 1.0,
+          "code_check": "not_a_code"
+        }
+      ]
+    },
+    "对照 去值校验": {
+      "weights": [
+        0.5,
+        0.0,
+        0.5
+      ],
+      "centrality_mode": "none",
+      "code_validation": false,
+      "k_at_top_ratio": 34,
+      "audit_invalid_ranks": [
+        {
+          "edge_id": 114,
+          "bad_ref": "ICD-10:H05.302",
+          "rank": 188,
+          "in_top10": false,
+          "in_top20": false
+        },
+        {
+          "edge_id": 119,
+          "bad_ref": "ICD-10:D59.001",
+          "rank": 329,
+          "in_top10": false,
+          "in_top20": false
+        },
+        {
+          "edge_id": 151,
+          "bad_ref": "ICD-9-CM-3:49.7905",
+          "rank": 200,
+          "in_top10": false,
+          "in_top20": false
+        },
+        {
+          "edge_id": 152,
+          "bad_ref": "ICD-9-CM-3:49.7906",
+          "rank": 201,
+          "in_top10": false,
+          "in_top20": false
+        },
+        {
+          "edge_id": 153,
+          "bad_ref": "ICD-9-CM-3:49.7905/7906",
+          "rank": 202,
+          "in_top10": false,
+          "in_top20": false
+        },
+        {
+          "edge_id": 301,
+          "bad_ref": "ICD-9-CM-3:55.5108",
+          "rank": 256,
+          "in_top10": false,
+          "in_top20": false
+        }
+      ],
+      "audit_invalid_in_topk": 0,
+      "audit_invalid_total": 6,
+      "audit_invalid_max_rank": 329,
+      "audit_invalid_min_budget_pct": 94.5,
+      "tie_block_at_cut": {
+        "cut_score": 0.215,
+        "block_size": 10,
+        "block_span": [
+          25,
+          34
+        ]
+      },
+      "score_distinct_values": 19,
+      "hours_by_strategy": {
+        "A_全量逐条": {
+          "edges_manual": 348,
+          "minutes": 1044.0,
+          "hours": 17.4,
+          "workdays": 2.17
+        },
+        "B_仅审TopK": {
+          "edges_manual": 34,
+          "minutes": 102.0,
+          "hours": 1.7,
+          "workdays": 0.21,
+          "unreviewed_edges": 314,
+          "hours_saved_vs_A": 15.7,
+          "time_saved_pct": 90.2
+        },
+        "C_分层处置": {
+          "edges_manual": 34,
+          "edges_batch": 70,
+          "edges_spot_checked_estimate": 24.4,
+          "minutes": 154.4,
+          "hours": 2.57,
+          "workdays": 0.32,
+          "hours_saved_vs_A": 14.83,
+          "time_saved_pct": 85.2,
+          "coverage_note": "Top-10% 逐条 + 10%–30% 批量规则 + 其余按 10% 抽检"
+        }
+      },
+      "missed_estimate": {
+        "top10%": {
+          "错误率2%": {
+            "expected_errors": 7.0,
+            "caught_in_topk": 0.7,
+            "missed": 6.2
+          },
+          "错误率5%": {
+            "expected_errors": 17.4,
+            "caught_in_topk": 1.8,
+            "missed": 15.6
+          },
+          "错误率10%": {
+            "expected_errors": 34.8,
+            "caught_in_topk": 3.7,
+            "missed": 31.1
+          },
+          "recall_source": "CMeIE 真实抽取错误 Top-K 阶梯（取与本报告同名配置的实测召回）",
+          "recall_at_this_budget": 0.1057
+        },
+        "top30%": {
+          "错误率2%": {
+            "expected_errors": 7.0,
+            "caught_in_topk": 2.2,
+            "missed": 4.8
+          },
+          "错误率5%": {
+            "expected_errors": 17.4,
+            "caught_in_topk": 5.4,
+            "missed": 12.0
+          },
+          "错误率10%": {
+            "expected_errors": 34.8,
+            "caught_in_topk": 10.9,
+            "missed": 23.9
+          },
+          "recall_source": "CMeIE 真实抽取错误 Top-K 阶梯（取与本报告同名配置的实测召回）",
+          "recall_at_this_budget": 0.3124
+        }
+      },
+      "top_k_head_preview": [
+        {
+          "edge_id": 47,
+          "head": "奥沙利铂",
+          "pred": "药物类别",
+          "score": 0.565,
+          "conflict": 1.0,
+          "code_check": null
+        },
+        {
+          "edge_id": 70,
+          "head": "奥沙利铂",
+          "pred": "药物类别",
+          "score": 0.565,
+          "conflict": 1.0,
+          "code_check": null
+        },
+        {
+          "edge_id": 48,
+          "head": "奥沙利铂",
+          "pred": "禁忌人群",
+          "score": 0.55,
+          "conflict": 1.0,
+          "code_check": null
+        },
+        {
+          "edge_id": 49,
+          "head": "奥沙利铂",
+          "pred": "禁忌人群",
+          "score": 0.55,
+          "conflict": 1.0,
+          "code_check": null
+        },
+        {
+          "edge_id": 50,
+          "head": "奥沙利铂",
+          "pred": "禁忌人群",
+          "score": 0.55,
+          "conflict": 1.0,
+          "code_check": null
+        },
+        {
+          "edge_id": 71,
+          "head": "奥沙利铂",
+          "pred": "禁忌人群",
+          "score": 0.55,
+          "conflict": 1.0,
+          "code_check": null
+        },
+        {
+          "edge_id": 72,
+          "head": "奥沙利铂",
+          "pred": "禁忌人群",
+          "score": 0.55,
+          "conflict": 1.0,
+          "code_check": null
+        },
+        {
+          "edge_id": 73,
+          "head": "奥沙利铂",
+          "pred": "禁忌人群",
+          "score": 0.55,
+          "conflict": 1.0,
+          "code_check": null
+        }
+      ]
+    },
+    "对照 C=tail_rarity": {
+      "weights": [
+        0.4,
+        0.3,
+        0.3
+      ],
+      "centrality_mode": "tail_rarity",
+      "code_validation": true,
+      "k_at_top_ratio": 34,
+      "audit_invalid_ranks": [
+        {
+          "edge_id": 114,
+          "bad_ref": "ICD-10:H05.302",
+          "rank": 1,
+          "in_top10": true,
+          "in_top20": true
+        },
+        {
+          "edge_id": 119,
+          "bad_ref": "ICD-10:D59.001",
+          "rank": 8,
+          "in_top10": true,
+          "in_top20": true
+        },
+        {
+          "edge_id": 151,
+          "bad_ref": "ICD-9-CM-3:49.7905",
+          "rank": 2,
+          "in_top10": true,
+          "in_top20": true
+        },
+        {
+          "edge_id": 152,
+          "bad_ref": "ICD-9-CM-3:49.7906",
+          "rank": 3,
+          "in_top10": true,
+          "in_top20": true
+        },
+        {
+          "edge_id": 153,
+          "bad_ref": "ICD-9-CM-3:49.7905/7906",
+          "rank": 4,
+          "in_top10": true,
+          "in_top20": true
+        },
+        {
+          "edge_id": 301,
+          "bad_ref": "ICD-9-CM-3:55.5108",
+          "rank": 5,
+          "in_top10": true,
+          "in_top20": true
+        }
+      ],
+      "audit_invalid_in_topk": 6,
+      "audit_invalid_total": 6,
+      "audit_invalid_max_rank": 8,
+      "audit_invalid_min_budget_pct": 2.3,
+      "tie_block_at_cut": {
+        "cut_score": 0.26,
+        "block_size": 6,
+        "block_span": [
+          31,
+          36
+        ]
+      },
+      "score_distinct_values": 24,
+      "hours_by_strategy": {
+        "A_全量逐条": {
+          "edges_manual": 348,
+          "minutes": 1044.0,
+          "hours": 17.4,
+          "workdays": 2.17
+        },
+        "B_仅审TopK": {
+          "edges_manual": 34,
+          "minutes": 102.0,
+          "hours": 1.7,
+          "workdays": 0.21,
+          "unreviewed_edges": 314,
+          "hours_saved_vs_A": 15.7,
+          "time_saved_pct": 90.2
+        },
+        "C_分层处置": {
+          "edges_manual": 34,
+          "edges_batch": 70,
+          "edges_spot_checked_estimate": 24.4,
+          "minutes": 154.4,
+          "hours": 2.57,
+          "workdays": 0.32,
+          "hours_saved_vs_A": 14.83,
+          "time_saved_pct": 85.2,
+          "coverage_note": "Top-10% 逐条 + 10%–30% 批量规则 + 其余按 10% 抽检"
+        }
+      },
+      "missed_estimate": {
+        "top10%": {
+          "错误率2%": {
+            "expected_errors": 7.0,
+            "caught_in_topk": 0.7,
+            "missed": 6.2
+          },
+          "错误率5%": {
+            "expected_errors": 17.4,
+            "caught_in_topk": 1.8,
+            "missed": 15.6
+          },
+          "错误率10%": {
+            "expected_errors": 34.8,
+            "caught_in_topk": 3.7,
+            "missed": 31.1
+          },
+          "recall_source": "CMeIE 真实抽取错误 Top-K 阶梯（取与本报告同名配置的实测召回）",
+          "recall_at_this_budget": 0.1057
+        },
+        "top30%": {
+          "错误率2%": {
+            "expected_errors": 7.0,
+            "caught_in_topk": 2.2,
+            "missed": 4.7
+          },
+          "错误率5%": {
+            "expected_errors": 17.4,
+            "caught_in_topk": 5.6,
+            "missed": 11.8
+          },
+          "错误率10%": {
+            "expected_errors": 34.8,
+            "caught_in_topk": 11.2,
+            "missed": 23.6
+          },
+          "recall_source": "CMeIE 真实抽取错误 Top-K 阶梯（取与本报告同名配置的实测召回）",
+          "recall_at_this_budget": 0.3231
+        }
+      },
+      "top_k_head_preview": [
+        {
+          "edge_id": 114,
+          "head": "H05.302",
+          "pred": "对应标准编码",
+          "score": 0.566,
+          "conflict": 0.9,
+          "code_check": "invalid"
+        },
+        {
+          "edge_id": 151,
+          "head": "49.7905",
+          "pred": "对应标准编码",
+          "score": 0.566,
+          "conflict": 0.9,
+          "code_check": "invalid"
+        },
+        {
+          "edge_id": 152,
+          "head": "49.7906",
+          "pred": "对应标准编码",
+          "score": 0.566,
+          "conflict": 0.9,
+          "code_check": "invalid"
+        },
+        {
+          "edge_id": 153,
+          "head": "49.7905/7906",
+          "pred": "对应标准编码",
+          "score": 0.566,
+          "conflict": 0.9,
+          "code_check": "invalid"
+        },
+        {
+          "edge_id": 301,
+          "head": "55.5108",
+          "pred": "对应标准编码",
+          "score": 0.566,
+          "conflict": 0.9,
+          "code_check": "invalid"
+        },
+        {
+          "edge_id": 47,
+          "head": "奥沙利铂",
+          "pred": "药物类别",
+          "score": 0.532,
+          "conflict": 1.0,
+          "code_check": "uncovered"
+        },
+        {
+          "edge_id": 70,
+          "head": "奥沙利铂",
+          "pred": "药物类别",
+          "score": 0.532,
+          "conflict": 1.0,
+          "code_check": "uncovered"
+        },
+        {
+          "edge_id": 119,
+          "head": "自身免疫性溶血性贫血",
+          "pred": "对应标准编码",
+          "score": 0.53,
+          "conflict": 0.9,
+          "code_check": "invalid"
+        }
+      ]
+    }
+  },
+  "reading_guide": "可辩护的一句话（用现行默认）：348 条边全量逐条审约 17.4 小时（2.17 人日）；按 ALOR 队列分层处置只需约 2.57 小时，省 85.2%，且审计已发现的 6 条问题编码全部落在 Top-4.3% 以内、审核人员第一眼就能看到。两条必须同时说出的限制：(1) 6/6 命中与值校验同源，属同义反复，只证明链路接上；关掉值校验后这 6 条散落到第 188–329 名（Top-10% 内 0 命中），说明它们完全依赖那一个信号；(2) 在真实抽取错误上 Top-10% 只覆盖约 10.6%、Top-30% 约 31%，所以 ALOR 是**审核队列的排序器**，不是“可以只看 10%”的过滤器——策略 C 的批量层与抽检层正是为这个缺口准备的。",
+  "caveats": [
+    "自评分模式：候选即图库自身，U 维支撑度信号对每条边一致地 +1，不影响相对排序",
+    "分数并列严重（21 档不同分值覆盖 348 条边），Top-K 切点位置有并列块不确定性",
+    "漏检估计依赖外部先验错误率，仓库内没有可测的总体错误率分母，故只给敏感性区间",
+    "值校验只判'编码是否存在'，不判'编码是否挂对了地方'，后者落在未量化的语义层"
+  ]
+}

@@ -57,9 +57,11 @@ import image_asset  # noqa: E402
 import server as mcp  # noqa: E402
 from detect_pdf_images import detect as detect_pdf  # noqa: E402
 
-# ⚠ 已知缺陷（本轮不改 mcp_server/）：image_asset.ocr_image 直接 convert("RGB")，
-# 带 alpha 的图（PDF 里的 /SMask、JPEG2000 RGBA）透明像素会变黑，黑底黑字 → OCR 全空。
-# 这里在**脚本内**包一层：先按 alpha 合成到白底再送 OCR。正式修复需改 image_asset.py（见报告 note）。
+# 已知缺陷的**现状**（2026-12-09 更新）：`image_asset.ocr_image` 原先直接 convert("RGB")，
+# 带 alpha 的图（PDF 里的 /SMask、JPEG2000 RGBA）透明像素变黑 → 黑底黑字 → OCR 全空（p208 实测）。
+# 同日已在主链路修复：`image_asset.to_rgb_array()` 先按 alpha 合成白底（`evaluation/test_main_chain_fixes.py`
+# 第 1–7 项离线断言覆盖 RGBA/LA/P 与无回归）。本脚本仍保留下面这层内存合成，作用只剩两个：
+# ① 对旧快照/旧依赖环境幂等无害；② 万一主链路回退，这里能立刻比对出差异。
 _ALPHA_PATCH_APPLIED = False
 
 
@@ -394,9 +396,12 @@ def run_accuracy(by_file: dict[str, list[dict]]) -> list[dict]:
 QUERIES = [
     {"q": "应激性心肌病", "expect": "hit", "note": "说明书栅格化第2页，图内文字"},
     {"q": "轻型脑卒中", "expect": "hit", "note": "指南图8-1 节点，图内文字"},
-    {"q": "静脉溶栓治疗", "expect": "known_fail",
-     "note": "指南图8-1 右侧框，OCR 折行为「与静脉溶栓治/疗。」；hybrid_search 用裸 substring "
-             "匹配（本函数不改 server.py），换行断裂即查不到 —— 记录为已知集成缺陷"},
+    {"q": "静脉溶栓治疗", "expect": "after_fix",
+     "note": "指南图8-1 右侧框，OCR 折行为「与静脉溶栓治/疗。」。12-09 首轮报告里它是 known_fail"
+             "（`hybrid_search` 裸 substring，换行断裂即查不到）；同日已在主链路落地"
+             " `mcp_server/text_match.py` 的去空白回退，因此**本条期望转为命中**。"
+             "已入库的 zh 报告是修复前快照——本机缺 rapidocr/fitz 无法重跑，需在 Mac/云端复跑刷新，"
+             "复跑前不要把这条当已验证成绩"},
 ]
 
 
@@ -424,8 +429,9 @@ def run_retrieval(by_file: dict[str, list[dict]]) -> list[dict]:
                 "hit_raw_substring": bool(top) and q in text,
                 "hit_after_whitespace_norm": bool(top) and norm(q) in norm(text),
             }
-            row["passed"] = (row["total_hits"] or 0) > 0 if case["expect"] == "hit" else \
-                (row["total_hits"] or 0) == 0
+            # after_fix：主链路已修折行匹配，此条现在要求**命中**（修复前是 known_fail=要求 0 命中）
+            want_hit = case["expect"] in ("hit", "after_fix")
+            row["passed"] = ((row["total_hits"] or 0) > 0) == want_hit
             rows.append(row)
             print(f"[检索] {'PASS' if row['passed'] else 'FAIL'} {q!r} expect={case['expect']} "
                   f"→ {row['top_asset']} hits={row['total_hits']} "
