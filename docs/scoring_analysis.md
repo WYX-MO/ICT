@@ -145,7 +145,7 @@ RGBA 转 RGB 致 OCR 归零、`hybrid_search` 裸 substring 遇折行失配、`7
 
 ### P2｜能修就修，修完有数字（每项 1–2 小时）
 
-9. **`image_asset.ocr_image` 的 RGBA 白底合成**（≤6 行）✅ **主链路已修（12-09）**：新增 `image_asset.to_rgb_array()`（RGBA/LA/带 transparency 的 P 图先按 alpha 合成白底，无 alpha 路径逐像素无回归），`ocr_image` 改用它。离线单测 `evaluation/test_main_chain_fixes.py` 第 1–7 项覆盖（含"旧行为把透明压成黑、均值 5.6"的反向断言）。⚠️ **"把 p208 从 0 个文本框变成有结果"这句话现在还不能用**：本机缺 `rapidocr_onnxruntime`/`fitz`，端到端中文复跑必须在 Mac/云端做，已入库的 zh 报告仍是修复前快照。缺陷变战果的**前提是复跑刷新**，否则只能说"缺陷已修 + 规则已单测"。
+9. **`image_asset.ocr_image` 的 RGBA 白底合成**（≤6 行）✅ **主链路已修（12-09）**：新增 `image_asset.to_rgb_array()`（RGBA/LA/带 transparency 的 P 图先按 alpha 合成白底，无 alpha 路径逐像素无回归），`ocr_image` 改用它。离线单测 `evaluation/test_main_chain_fixes.py` 第 1–7 项覆盖（含"旧行为把透明压成黑、均值 5.6"的反向断言）。✅ **端到端复跑已完成（12-09 晚，Mac `ict-mm` venv）**：入库 zh 报告已刷新为修复后版本，总判定 PASS，`静脉溶栓治疗` 由 known_fail（0 命中）转为 `after_fix` 真实命中（裸 substring 不中、去空白回退命中）；6 项 OCR 召回与修复前逐项一致（alpha 缺陷当时已由脚本内存补丁覆盖，前后只差检索断言）。注意口径：p208「0 个文本框」是修复前**实测**，复跑刷新的是**检索集成断言**（该页 OCR 在两轮里都靠脚本内存补丁工作，数字不变），两条别混着邀功。
 10. **`hybrid_search` 归一化匹配（去换行/空白后再 substring）** ✅ **已修（12-09）**：规则下沉为无依赖模块 `mcp_server/text_match.py`（`token_matches`），`server.py` 调用它——这么做不是洁癖，是因为 `server.py` 导入需要 `fastmcp`，本机没装就没法测生产代码；抽出来测的是**同一份代码**而非副本。设计取舍：只对**汉字占比 ≥1/2** 的 token 走去空白回退，英文不走去空白，否则会引入 `edit` 命中 "record it" 这类跨词误报（已写成反向断言固定住）。`verify_image_pipeline_zh.py` 的对应查询由 `known_fail` 改为 `expect="after_fix"`，同样待复跑刷新。
 11. **`7906` 解析缺陷拍板**：要么修并重出 v0.5（快照链完整），要么在文档里把它明确写成"值校验真实价值的证据"而不是遗留问题。当前是半吊子状态，最容易被追问。
 12. **ATC**：找到官方目录就接；找不到就把"不编造码表 + 药品类靠体系错位信号"讲成设计取舍，并在 `coverage_summary()` 里输出 `uncovered_systems`（已有）。

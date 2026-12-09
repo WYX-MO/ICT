@@ -412,9 +412,10 @@ def build_code_chapter(doc: Document) -> None:
         "- `ICD-9-CM-3:49.7905/7906` 中的 `7906` 段是解析正则把原文缩写拆成独立编码所致，"
         "属已确认解析缺陷；修补需重跑建图、影响 v0.4 既有快照，故本轮如实记录而不改。",
         "- `hybrid_search` 原为裸 substring，OCR 折行即查不到 → 已修（`text_match.token_matches`），"
-        "但**端到端中文复跑受环境限制未完成**，已入库的图文报告仍是修复前快照。",
+        "并已于 2026-12-09 晚在 Mac 端以真实中文图文**复跑证实**（`after_fix` 断言命中，"
+        "入库 zh 报告已刷新为修复后版本）。",
         "- `image_asset.ocr_image` 原对带 alpha 图 `convert('RGB')` 致透明区变黑、OCR 归零 → 已修"
-        "（`to_rgb_array` 合成白底），同上，真实扫描件成效待复跑刷新。",
+        "（`to_rgb_array` 合成白底，复跑同批样本证实）；真实扫描件语料仍缺公开来源。",
         "- ATC 无官方可入表来源，`uncovered` 不参与惩罚（不编造码表），药品类实体仍靠体系错位等既有信号。",
     ]:
         add_md_inline(doc.add_paragraph(), txt)

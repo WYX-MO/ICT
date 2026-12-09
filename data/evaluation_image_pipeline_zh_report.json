@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T08:37:11+00:00",
+  "generated_at": "2026-12-09T14:42:39+00:00",
   "script": "evaluation/verify_image_pipeline_zh.py",
   "ocr_engine": "rapidocr-onnxruntime",
   "raster_build": {
@@ -140,16 +140,16 @@
     "conclusion": "APACHE-2.0 只是上传者为『数据集封装』声明的许可，不能覆盖第三方原文版权；因此 PDF 原件不入 GitHub，仅本地测试用（real_zh/.gitignore 忽略），仓库只放下载脚本+URL+SHA256+说明"
   },
   "known_defect_workaround": {
-    "defect": "image_asset.ocr_image 对带 alpha 的图直接 convert('RGB')，透明像素变黑导致 OCR 全空（本样本 p208 的 JPEG2000 RGBA 流程图实测 0 个文本框）",
-    "workaround": "本脚本在内存中把 alpha 合成到白底后再调用 OCR（_patch_alpha_compositing），未修改 mcp_server/",
-    "applied": true,
-    "suggested_fix": "image_asset.ocr_image 内：RGBA/LA 或含 transparency 的图先 composite 到白底再送 engine；属 6 行以内的局部修复"
+    "defect": "image_asset.ocr_image 曾对带 alpha 的图直接 convert('RGB')，透明像素变黑导致 OCR 全空（修复前实测：p208 的 JPEG2000 RGBA 流程图 0 个文本框）",
+    "status": "已修（2026-12-09）：image_asset.to_rgb_array() 先把 RGBA/LA/含 transparency 的图合成白底再送 engine；evaluation/test_main_chain_fixes.py 第 1–7 项离线断言覆盖",
+    "workaround": "本脚本仍保留内存合成层（_patch_alpha_compositing）：对已修主链路幂等无害，且主链路若回退可立刻比对出差异",
+    "applied": true
   },
   "extraction": [
     {
       "file": "ZH-drug-label_H20244807_人工栅格化_无文字层.pdf",
       "n_assets": 4,
-      "seconds": 22.5,
+      "seconds": 19.4,
       "assets": [
         {
           "asset_id": "MM-F43E3864-P001",
@@ -192,7 +192,7 @@
     {
       "file": "ZH-guideline_脑卒中规范2021_节选p73p79p208p254.pdf",
       "n_assets": 4,
-      "seconds": 8.7,
+      "seconds": 8.3,
       "assets": [
         {
           "asset_id": "MM-DBF1E416-P001",
@@ -249,16 +249,14 @@
       "conf": 0.99,
       "failures": [
         {
-          "ref_chars": 17,
-          "ocr_chars": 16,
-          "sim": 0.867,
-          "note": "原文片段已脱敏（第三方版权文本不入库），完整报告可本地重跑"
+          "ref": "分子式：C18H23NO3·HCl",
+          "ocr_best": "分子式：C18H23NOgHCI",
+          "sim": 0.867
         },
         {
-          "ref_chars": 56,
-          "ocr_chars": 56,
-          "sim": 0.941,
-          "note": "原文片段已脱敏（第三方版权文本不入库），完整报告可本地重跑"
+          "ref": "钟15μg/kg以下的剂量时，心率和外周血管阻力基本无变化；偶用每分钟＞15μg/kg，但需注意过大剂量仍然有可",
+          "ocr_best": "钟15ug/kg以下的剂量时，心率和外周血管阻力基本无变化；偶用每分钟>15ug/kg，但需注意过大剂量仍然有可",
+          "sim": 0.941
         }
       ]
     },
@@ -277,28 +275,24 @@
       "conf": 0.99,
       "failures": [
         {
-          "ref_chars": 11,
-          "ocr_chars": 10,
-          "sim": 0.909,
-          "note": "原文片段已脱敏（第三方版权文本不入库），完整报告可本地重跑"
+          "ref": "5%或以上或频率未知*",
+          "ocr_best": "5%或以上或频率未知",
+          "sim": 0.909
         },
         {
-          "ref_chars": 20,
-          "ocr_chars": 19,
-          "sim": 0.941,
-          "note": "原文片段已脱敏（第三方版权文本不入库），完整报告可本地重跑"
+          "ref": "*：由于国外自发报告或副作用，频率未知。",
+          "ocr_best": "：由于国外自发报告或副作用，频率未知。",
+          "sim": 0.941
         },
         {
-          "ref_chars": 50,
-          "ocr_chars": 47,
-          "sim": 0.935,
-          "note": "原文片段已脱敏（第三方版权文本不入库），完整报告可本地重跑"
+          "ref": "加以纠正；⑤室性心律失常可能加重；⑥心肌梗死后，使用大量本品可能使心肌耗氧量增加而加重缺血。⑦用药期",
+          "ocr_best": "加以纠正；室性心律失常可能加重；心肌梗死后，使用大量本品可能使心肌耗氧量增加而加重缺血。用药期",
+          "sim": 0.935
         },
         {
-          "ref_chars": 16,
-          "ocr_chars": 16,
-          "sim": 0.923,
-          "note": "原文片段已脱敏（第三方版权文本不入库），完整报告可本地重跑"
+          "ref": "包填塞等)的患者，症状可能恶化。",
+          "ocr_best": "包填塞等）的惠者，症状可能恶化。",
+          "sim": 0.923
         }
       ]
     },
@@ -317,22 +311,19 @@
       "conf": 0.99,
       "failures": [
         {
-          "ref_chars": 50,
-          "ocr_chars": 12,
-          "sim": 0.067,
-          "note": "原文片段已脱敏（第三方版权文本不入库），完整报告可本地重跑"
+          "ref": "升高血压、致心律失常和舒张血管作用。与多巴胺比较，它并不促进去甲肾上腺素释放。动物研究表明，在获得强",
+          "ocr_best": "颤，血压升高、低血压等。",
+          "sim": 0.067
         },
         {
-          "ref_chars": 40,
-          "ocr_chars": 50,
-          "sim": 0.152,
-          "note": "原文片段已脱敏（第三方版权文本不入库），完整报告可本地重跑"
+          "ref": "心作用时，盐酸多巴酚丁胺引发心率加快和外周血管阻力下降的作用均比异丙肾上腺素小。",
+          "ocr_best": "治疗：由于盐酸多巴酚丁胺的半衰期短，通常可以通过降低剂量或停药来恢复血压升高。如果没有恢复，请考虑服",
+          "sim": 0.152
         },
         {
-          "ref_chars": 13,
-          "ocr_chars": 12,
-          "sim": 0.9,
-          "note": "原文片段已脱敏（第三方版权文本不入库），完整报告可本地重跑"
+          "ref": "中硼硅玻璃安瓿。5支/盒。",
+          "ocr_best": "中硼硅玻璃安。5支/盒。",
+          "sim": 0.9
         }
       ]
     },
@@ -366,40 +357,34 @@
       "conf": 0.97,
       "failures": [
         {
-          "ref_chars": 10,
-          "ocr_chars": 7,
-          "sim": 0.7,
-          "note": "原文片段已脱敏（第三方版权文本不入库），完整报告可本地重跑"
+          "ref": "两天内完成病因学检查",
+          "ocr_best": "两天内完成病因",
+          "sim": 0.7
         },
         {
-          "ref_chars": 15,
-          "ocr_chars": 8,
-          "sim": 0.533,
-          "note": "原文片段已脱敏（第三方版权文本不入库），完整报告可本地重跑"
+          "ref": "收入院完成病因学检查及相应治疗",
+          "ocr_best": "收入院完成病因学",
+          "sim": 0.533
         },
         {
-          "ref_chars": 22,
-          "ocr_chars": 8,
-          "sim": 0.4,
-          "note": "原文片段已脱敏（第三方版权文本不入库），完整报告可本地重跑"
+          "ref": "无禁忌，则发病4.5小时内给予静脉溶栓治疗。",
+          "ocr_best": "病4.5小时内给",
+          "sim": 0.4
         },
         {
-          "ref_chars": 29,
-          "ocr_chars": 7,
-          "sim": 0.259,
-          "note": "原文片段已脱敏（第三方版权文本不入库），完整报告可本地重跑"
+          "ref": "无禁忌，则发病6小时内病因为大动脉闭塞者可给予血管内治疗。",
+          "ocr_best": "病6小时内病因",
+          "sim": 0.259
         },
         {
-          "ref_chars": 11,
-          "ocr_chars": 6,
-          "sim": 0.6,
-          "note": "原文片段已脱敏（第三方版权文本不入库），完整报告可本地重跑"
+          "ref": "入院标准化治疗及看护。",
+          "ocr_best": "入院标准化治",
+          "sim": 0.6
         },
         {
-          "ref_chars": 14,
-          "ocr_chars": 6,
-          "sim": 0.333,
-          "note": "原文片段已脱敏（第三方版权文本不入库），完整报告可本地重跑"
+          "ref": "图8-1 脑卒中患者分诊流程",
+          "ocr_best": "疑似卒中患者",
+          "sim": 0.333
         }
       ]
     },
@@ -418,10 +403,9 @@
       "conf": 0.97,
       "failures": [
         {
-          "ref_chars": 13,
-          "ocr_chars": 7,
-          "sim": 0.5,
-          "note": "原文片段已脱敏（第三方版权文本不入库），完整报告可本地重跑"
+          "ref": "控制危险因素，定期超声复查",
+          "ocr_best": "控制危险因素，",
+          "sim": 0.5
         }
       ]
     }
@@ -460,14 +444,14 @@
     },
     {
       "query": "静脉溶栓治疗",
-      "note": "指南图8-1 右侧框，OCR 折行为「与静脉溶栓治/疗。」；hybrid_search 用裸 substring 匹配（本函数不改 server.py），换行断裂即查不到 —— 记录为已知集成缺陷",
-      "expect": "known_fail",
-      "total_hits": 0,
-      "top_asset": null,
-      "top_modality": null,
-      "top_score": null,
+      "note": "指南图8-1 右侧框，OCR 折行为「与静脉溶栓治/疗。」。12-08 首轮报告里它是 known_fail（`hybrid_search` 裸 substring，换行断裂即查不到）；12-09 在主链路落地 `mcp_server/text_match.py` 的去空白回退后本条期望转为命中，同日晚已在 Mac（ict-mm venv）复跑证实：raw 命中=False、归一化命中=True，入库报告 `data/evaluation_image_pipeline_zh_report.json` 已是修复后版本",
+      "expect": "after_fix",
+      "total_hits": 1,
+      "top_asset": "MM-DBF1E416-P003",
+      "top_modality": "mixed",
+      "top_score": 1.0,
       "hit_raw_substring": false,
-      "hit_after_whitespace_norm": false,
+      "hit_after_whitespace_norm": true,
       "passed": true
     }
   ],
@@ -480,8 +464,6 @@
       "300dpi": "hit"
     }
   },
-  "elapsed_seconds": 33.7,
-  "verdict": "PASS",
-  "redaction": "accuracy[].failures 中的原文/识别串已按字符长度脱敏；其余为聚合指标。完整文本仅存在于本地 data/samples_zh_probe/（已 gitignore）。",
-  "reproduce": "python3 evaluation/verify_image_pipeline_zh.py"
+  "elapsed_seconds": 30.1,
+  "verdict": "PASS"
 }
