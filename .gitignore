@@ -18,3 +18,7 @@ agent.md
 data/external/
 # 中文真实样本的 OCR 探针产物（含第三方原文文本，版权原因不入库，可本地重跑 verify_image_pipeline_zh.py 重建）
 data/samples_zh_probe/
+
+# 打包产物
+/提交包.zip
+/submission/

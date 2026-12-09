@@ -24,9 +24,13 @@
 
 from __future__ import annotations
 
+import io
 import json
 import re
+import zipfile
 from pathlib import Path
+
+from datetime import datetime, timezone
 
 from docx import Document
 from docx.enum.text import WD_ALIGN_PARAGRAPH
@@ -438,6 +442,23 @@ def build_refs_chapter(doc: Document, sections: dict,
         render_blocks(doc, blocks, base_level=3)
 
 
+def _pin_docx_entry_timestamps(path: Path) -> None:
+    """docx 本身是个 zip；python-docx 给每个内部条目写当前时间，
+    导致同样内容每次 save 出不同字节。重压一遍，条目时间统一成 1980-01-01，
+    内容字节不变——这样 build_docx → build_submission 整条链可复现。"""
+    with zipfile.ZipFile(path) as src:
+        parts = [(i.filename, src.read(i.filename), i.compress_type, i.external_attr)
+                 for i in src.infolist()]
+    buf = io.BytesIO()
+    with zipfile.ZipFile(buf, "w", zipfile.ZIP_DEFLATED) as dst:
+        for name, data, ctype, attr in parts:
+            info = zipfile.ZipInfo(name, date_time=(1980, 1, 1, 0, 0, 0))
+            info.compress_type = ctype
+            info.external_attr = attr
+            dst.writestr(info, data)
+    path.write_bytes(buf.getvalue())
+
+
 def main() -> None:
     md = SRC.read_text(encoding="utf-8")
     sections = split_sections(list(iter_blocks(md)))
@@ -540,7 +561,17 @@ def main() -> None:
             doc.add_paragraph(sanitize(line))
         doc.add_paragraph("【此处插入截图 B】Nexent MCP 服务注册成功截图 + 自研工具列表截图。")
 
+    # 固定元数据时间戳：否则 python-docx 每次写入 datetime.now()，
+    # 导致「重新生成的 Word」逐轮不同，破坏 build_submission 的可复现校验
+    cp = doc.core_properties
+    stamp = datetime(2026, 1, 1, tzinfo=timezone.utc)
+    cp.created = cp.modified = cp.last_printed = stamp
+    cp.title = "第十一届华为ICT大赛创新赛 · 开发设计文档（赛题3）"
+    cp.author = "ICT 赛题3 参赛队"
+    cp.last_modified_by = "build_docx.py"
+    cp.revision = 1
     doc.save(OUT)
+    _pin_docx_entry_timestamps(OUT)
     print(f"Word 文档已生成 → {OUT}")
     print(f"段落数: {len(doc.paragraphs)}, 表格数: {len(doc.tables)}")
     # 按文档线性顺序切出第一章的 H2（第一章 → 第二章 之间），避免混入第二章的小节
