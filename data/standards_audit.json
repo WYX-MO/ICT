@@ -1,0 +1,114 @@
+{
+  "purpose": "对已入库图谱做全量标准码值校验（真实数据自查，非合成注入）",
+  "db": "/home/iizom/ICT/data/kg/knowledge_graph.db",
+  "scope": "仅 v0.4 边",
+  "codebook": {
+    "path": "/home/iizom/ICT/data/standards/ICD-10-国家临床版2.0.xlsx",
+    "icd9_path": "/home/iizom/ICT/data/standards/ICD-9-CM-3-国家临床版3.0.xlsx",
+    "available": true,
+    "covered_systems": [
+      "ICD-10",
+      "ICD-9-CM-3"
+    ],
+    "uncovered_systems": [
+      "ATC"
+    ],
+    "icd10_entries": 35862,
+    "icd9_entries": 13688
+  },
+  "edges_scanned": 297,
+  "distinct_refs": 141,
+  "by_verdict": {
+    "valid": 134,
+    "uncovered": 1,
+    "invalid": 6
+  },
+  "by_system": {
+    "ICD-10": {
+      "valid": 90,
+      "invalid": 2
+    },
+    "ICD-9-CM-3": {
+      "valid": 44,
+      "invalid": 4
+    },
+    "ATC": {
+      "uncovered": 1
+    }
+  },
+  "invalid_refs": [
+    {
+      "ref": "ICD-10:D59.001",
+      "invalid_parts": [
+        "D59.001"
+      ],
+      "edges": 1,
+      "system": "ICD-10",
+      "sample_head": "自身免疫性溶血性贫血",
+      "sample_asset": "CP-2D3AC16A-S005",
+      "sample_quote": "第一诊断为药物性自身免疫性溶血性贫血（ICD-10:D59.001），自身免疫性溶血性贫血（ICD-10:D59.102）、冷凝集综合征（ICD-10:D59.101）。",
+      "note": "官方码表查无此码（原文照抄，需复核来源版本）"
+    },
+    {
+      "ref": "ICD-10:H05.302",
+      "invalid_parts": [
+        "H05.302"
+      ],
+      "edges": 1,
+      "system": "ICD-10",
+      "sample_head": "H05.302",
+      "sample_asset": "CP-1ED7D443-S016",
+      "sample_quote": "1.第一诊断符合ICD-10：H05.302角膜全层裂伤疾病编码。",
+      "note": "官方码表查无此码（原文照抄，需复核来源版本）"
+    },
+    {
+      "ref": "ICD-9-CM-3:49.7905",
+      "invalid_parts": [
+        "49.7905"
+      ],
+      "edges": 1,
+      "system": "ICD-9-CM-3",
+      "sample_head": "49.7905",
+      "sample_asset": "CP-3F745B81-S006",
+      "sample_quote": "行经会阴肛门成形术（ICD-9-CM-3：49.7905）、经骶会阴肛门成形术（ICD-9-CM-3：49.7906）。",
+      "note": "官方码表查无此码（原文照抄，需复核来源版本）"
+    },
+    {
+      "ref": "ICD-9-CM-3:49.7905/7906",
+      "invalid_parts": [
+        "49.7905",
+        "7906"
+      ],
+      "edges": 1,
+      "system": "ICD-9-CM-3",
+      "sample_head": "49.7905/7906",
+      "sample_asset": "CP-3F745B81-S047",
+      "sample_quote": "行经会阴肛门成形术、经骶会阴肛门成形术（ICD-9-CM-3：49.7905/7906）",
+      "note": "多码并列中的某段不存在"
+    },
+    {
+      "ref": "ICD-9-CM-3:49.7906",
+      "invalid_parts": [
+        "49.7906"
+      ],
+      "edges": 1,
+      "system": "ICD-9-CM-3",
+      "sample_head": "49.7906",
+      "sample_asset": "CP-3F745B81-S006",
+      "sample_quote": "行经会阴肛门成形术（ICD-9-CM-3：49.7905）、经骶会阴肛门成形术（ICD-9-CM-3：49.7906）。",
+      "note": "官方码表查无此码（原文照抄，需复核来源版本）"
+    },
+    {
+      "ref": "ICD-9-CM-3:55.5108",
+      "invalid_parts": [
+        "55.5108"
+      ],
+      "edges": 1,
+      "system": "ICD-9-CM-3",
+      "sample_head": "55.5108",
+      "sample_asset": "CP-DB5FCCD1-S055",
+      "sample_quote": "行腹腔镜肾、输尿管全长及膀胱部分切除术（ICD-9-CM-3：55.5108 伴57.6）",
+      "note": "官方码表查无此码（原文照抄，需复核来源版本）"
+    }
+  ]
+}

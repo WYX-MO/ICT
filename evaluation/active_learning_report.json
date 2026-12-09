@@ -1,6 +1,6 @@
 {
   "algorithm": "ALOR (Assessment of Learned Ontology Reliability)",
-  "description": "U×S 加权审核优先级排序（2026-12-08 起默认 C 关闭）。演进链：C=degree 消融证伪 → C=tail_rarity 对合成错误有效但反例测试证实'图外正确新码 100% 误报' → 外接 ICD-10 国家临床版 2.0 码表做 S 值校验（std_codebook，35,862 条，纯 stdlib 解析；表内不存在 → S=max(S,0.9)；ICD-9-CM-3/ATC 无表 → uncovered 不惩罚），伪造码检测不再依赖图结构代理，去 C 配置成为最优（default_0.5_0.0_0.5）。tail_rarity/degree/novelty 保留为对照模式（legacy_*、valon_* 配置）；val=False 对照组完整复现旧行为。probe 指标='表内真实新码'反例被 Top-K 误报比率。当前版本为静态规则排序，无反馈闭环。",
+  "description": "U×S 加权审核优先级排序（2026-12-08 起默认 C 关闭）。演进链：C=degree 消融证伪 → C=tail_rarity 对合成错误有效但反例测试证实'图外正确新码 100% 误报' → 外接官方码表做 S 值校验（std_codebook，纯 stdlib 解析：ICD-10 国家临床版 2.0 共 35,862 条 + ICD-9-CM-3 国家临床版 3.0 共 13,688 条；表内不存在 → S=max(S,0.9)；ATC 仍无官方表 → uncovered 不惩罚），伪造码检测不再依赖图结构代理，去 C 配置成为最优（default_0.5_0.0_0.5）。tail_rarity/degree/novelty 保留为对照模式（legacy_*、valon_* 配置）；val=False 对照组完整复现旧行为。probe 指标='表内真实新码'反例被 Top-K 误报比率。两套体系另有 system_probes 定向验证（判出率/排序有效性/真实新码误伤各算各的）。当前版本为静态规则排序，无反馈闭环。",
   "history_snapshots": {
     "v0.3 (51边, C=degree)": "57.0%/困难16%（数字存档于 agent.md 与交付文档历史版本，报告文件已被 v0.4 重跑覆盖）",
     "v0.4 改进前 (348边, C=degree)": "evaluation/active_learning_report_v04_preC_baseline.json",
@@ -32,16 +32,18 @@
     },
     "code_validation": {
       "covered_systems": [
-        "ICD-10"
+        "ICD-10",
+        "ICD-9-CM-3"
       ],
       "uncovered_systems": [
-        "ICD-9-CM-3",
         "ATC"
       ],
       "icd10_entries": 35862,
+      "icd9cm3_entries": 13688,
+      "slash_multi_code": "`SYSTEM:a/b/c` 逐段判定，任一段表外即 invalid",
       "s_penalty_value_not_in_std": 0.9,
       "c_tail_confirmed_cap": 0.2,
-      "matching": "精确 + 前缀双向（WHO 首发码 ⊂ 国家临床扩展码）",
+      "matching": "精确 + 前缀双向（WHO 首发码 ⊂ 国家临床扩展码；手术码 4 位核心码 ⊂ 国临版 6 位主码）",
       "n_probes_per_trial": 10,
       "probe_pool_size": 35826,
       "fake_space_detectable": "注入伪码空间 Z90-99.10-99 中 83% 被判 invalid（17% 因前缀匹配合法截断形式而漏判）"
@@ -8773,22 +8775,22 @@
       "centrality_mode": "tail_rarity",
       "code_validation": true,
       "summary": {
-        "recall_all": "99.0% ± 2.0%",
-        "recall_all_mean": 0.99,
-        "recall_easy": "99.0% ± 3.0%",
-        "recall_easy_mean": 0.99,
+        "recall_all": "99.5% ± 1.5%",
+        "recall_all_mean": 0.995,
+        "recall_easy": "100.0% ± 0.0%",
+        "recall_easy_mean": 1.0,
         "recall_hard": "99.0% ± 3.0%",
         "recall_hard_mean": 0.99,
-        "improvement_all": 4.95,
+        "improvement_all": 4.97,
         "improvement_hard": 5.1,
         "by_type": {
-          "spurious_relation": {
+          "constraint_violation": {
             "total": 50,
-            "caught": 49,
-            "recall": 0.98,
+            "caught": 50,
+            "recall": 1.0,
             "difficulty": "easy"
           },
-          "constraint_violation": {
+          "spurious_relation": {
             "total": 50,
             "caught": 50,
             "recall": 1.0,
@@ -8807,9 +8809,9 @@
             "difficulty": "hard"
           }
         },
-        "probe_fp_rate": "0.0% ± 0.0%",
-        "probe_fp_rate_mean": 0.0,
-        "probe_caught": "0/100"
+        "probe_fp_rate": "15.0% ± 9.2%",
+        "probe_fp_rate_mean": 0.15,
+        "probe_caught": "15/100"
       },
       "per_trial": [
         {
@@ -8825,12 +8827,12 @@
           "n_errors": 20,
           "review_k": 75,
           "review_ratio": 0.2,
-          "recall_all": 0.95,
-          "precision_all": 0.2533,
-          "caught_all": 19,
-          "recall_easy": 0.9,
+          "recall_all": 1.0,
+          "precision_all": 0.2667,
+          "caught_all": 20,
+          "recall_easy": 1.0,
           "recall_hard": 1.0,
-          "caught_easy": 9,
+          "caught_easy": 10,
           "total_easy": 10,
           "caught_hard": 10,
           "total_hard": 10,
@@ -8840,15 +8842,15 @@
           "random_std_easy": 0.1281,
           "random_recall_hard": 0.19,
           "random_std_hard": 0.1082,
-          "improvement_all": 4.703,
-          "improvement_easy": 4.2056,
+          "improvement_all": 4.9505,
+          "improvement_easy": 4.6729,
           "improvement_hard": 5.2632,
           "by_type": {
-            "spurious_relation": {
-              "caught": 4,
+            "constraint_violation": {
+              "caught": 5,
               "total": 5
             },
-            "constraint_violation": {
+            "spurious_relation": {
               "caught": 5,
               "total": 5
             },
@@ -8862,8 +8864,8 @@
             }
           },
           "probe_total": 10,
-          "probe_flagged": 0,
-          "probe_fp_rate": 0.0
+          "probe_flagged": 1,
+          "probe_fp_rate": 0.1
         },
         {
           "seed": 20,
@@ -8915,8 +8917,8 @@
             }
           },
           "probe_total": 10,
-          "probe_flagged": 0,
-          "probe_fp_rate": 0.0
+          "probe_flagged": 2,
+          "probe_fp_rate": 0.2
         },
         {
           "seed": 27,
@@ -8968,8 +8970,8 @@
             }
           },
           "probe_total": 10,
-          "probe_flagged": 0,
-          "probe_fp_rate": 0.0
+          "probe_flagged": 1,
+          "probe_fp_rate": 0.1
         },
         {
           "seed": 34,
@@ -9021,8 +9023,8 @@
             }
           },
           "probe_total": 10,
-          "probe_flagged": 0,
-          "probe_fp_rate": 0.0
+          "probe_flagged": 1,
+          "probe_fp_rate": 0.1
         },
         {
           "seed": 41,
@@ -9074,8 +9076,8 @@
             }
           },
           "probe_total": 10,
-          "probe_flagged": 0,
-          "probe_fp_rate": 0.0
+          "probe_flagged": 2,
+          "probe_fp_rate": 0.2
         },
         {
           "seed": 48,
@@ -9127,8 +9129,8 @@
             }
           },
           "probe_total": 10,
-          "probe_flagged": 0,
-          "probe_fp_rate": 0.0
+          "probe_flagged": 1,
+          "probe_fp_rate": 0.1
         },
         {
           "seed": 55,
@@ -9215,10 +9217,6 @@
           "improvement_easy": 5.0505,
           "improvement_hard": 4.717,
           "by_type": {
-            "spurious_relation": {
-              "caught": 5,
-              "total": 5
-            },
             "constraint_violation": {
               "caught": 5,
               "total": 5
@@ -9230,11 +9228,15 @@
             "fake_code_value": {
               "caught": 5,
               "total": 5
+            },
+            "spurious_relation": {
+              "caught": 5,
+              "total": 5
             }
           },
           "probe_total": 10,
-          "probe_flagged": 0,
-          "probe_fp_rate": 0.0
+          "probe_flagged": 3,
+          "probe_fp_rate": 0.3
         },
         {
           "seed": 69,
@@ -9286,8 +9288,8 @@
             }
           },
           "probe_total": 10,
-          "probe_flagged": 0,
-          "probe_fp_rate": 0.0
+          "probe_flagged": 3,
+          "probe_fp_rate": 0.3
         },
         {
           "seed": 76,
@@ -9339,8 +9341,8 @@
             }
           },
           "probe_total": 10,
-          "probe_flagged": 0,
-          "probe_fp_rate": 0.0
+          "probe_flagged": 1,
+          "probe_fp_rate": 0.1
         }
       ]
     },
@@ -11086,6 +11088,56 @@
           "probe_fp_rate": 0.0
         }
       ]
+    }
+  },
+  "system_probes": {
+    "ICD-10": {
+      "system": "ICD-10",
+      "table_entries": 35862,
+      "in_graph_codes": 92,
+      "n_real_new_probes": 25,
+      "n_fake_probes": 24,
+      "fake_detected_by_codebook": 23,
+      "fake_collided_with_real": 1,
+      "fake_prefix_slippage": 0,
+      "ranking": {
+        "val_off_tailrarity": {
+          "fake_ranked_into_topk": "24/24",
+          "real_new_flagged_into_topk": "25/25"
+        },
+        "val_on_tailrarity": {
+          "fake_ranked_into_topk": "23/24",
+          "real_new_flagged_into_topk": "0/25"
+        },
+        "val_on_noC_default": {
+          "fake_ranked_into_topk": "23/24",
+          "real_new_flagged_into_topk": "0/25"
+        }
+      }
+    },
+    "ICD-9-CM-3": {
+      "system": "ICD-9-CM-3",
+      "table_entries": 13688,
+      "in_graph_codes": 57,
+      "n_real_new_probes": 25,
+      "n_fake_probes": 23,
+      "fake_detected_by_codebook": 12,
+      "fake_collided_with_real": 11,
+      "fake_prefix_slippage": 0,
+      "ranking": {
+        "val_off_tailrarity": {
+          "fake_ranked_into_topk": "23/23",
+          "real_new_flagged_into_topk": "25/25"
+        },
+        "val_on_tailrarity": {
+          "fake_ranked_into_topk": "12/23",
+          "real_new_flagged_into_topk": "0/25"
+        },
+        "val_on_noC_default": {
+          "fake_ranked_into_topk": "12/23",
+          "real_new_flagged_into_topk": "0/25"
+        }
+      }
     }
   }
 }

@@ -17,9 +17,11 @@ C 分量演进（2026-12-07/08）：
   过拟合的风险（全新正确实体同样 unseen tail）。
 
 值校验实验（2026-12-08）：
-- S 维接入外部标准码表（ICD-10 国家临床版 2.0，见 mcp_server/std_codebook.py）：
+- S 维接入外部标准码表（ICD-10 国家临床版 2.0 + ICD-9-CM-3 国家临床版 3.0，
+  见 mcp_server/std_codebook.py）：
   "格式合法但表内不存在" → S=0.9；表内确认存在的 tail → tail_rarity C 封顶 0.2。
-  ICD-9-CM-3/ATC 无表 → uncovered 不惩罚（不编造码表）。
+  ATC 无表 → uncovered 不惩罚（不编造码表）。
+  斜杠并列多码（`ICD-9-CM-3:50.22/50.3`）逐段判定，任一段表外即 invalid。
 - 新增"表内真实新码"反例探针（probe）：图里没出现过、但官方码表里真实存在的正确编码。
   这是对 tail_rarity 过拟合质疑最直接的检验：val=OFF 应大量误报、val=ON 应降回正常水平；
   并验证 fake_code 在有值校验后能否不依赖 tail_rarity（noC / s_only 配置）被抓到。
@@ -363,6 +365,126 @@ def _aggregate_trials(trials: list[dict]) -> dict:
     }
 
 
+# ============================================================
+# 单体系定向验证（ICD-9-CM-3 手术码表接入后补的证据）
+# ============================================================
+
+def _rank_split(candidates: list[dict], weights, c_mode: str, val: bool,
+                ratio: float = 0.2) -> tuple[int, int, int, int]:
+    """跑一次排序，返回 (伪造码排进TopK, 真实新码排进TopK, 伪造码总数, 真实新码总数)。"""
+    scored = score_candidates(candidates, db_path=DEFAULT_DB, weights=weights,
+                              centrality_mode=c_mode, code_validation=val)
+    top_k = select_top_k(scored, ratio=ratio)
+    flagged_fake = sum(1 for c in top_k if c.get("error_type") == "fake_std_code")
+    flagged_real = sum(1 for c in top_k if c.get("probe"))
+    n_fake = sum(1 for c in candidates if c.get("error_type") == "fake_std_code")
+    n_real = sum(1 for c in candidates if c.get("probe"))
+    return flagged_fake, flagged_real, n_fake, n_real
+
+
+def _std_system_probe(bk, system: str, base_triples: list[dict],
+                      n_each: int = 25, seed: int = 42) -> dict | None:
+    """对单一标准体系做定向验证：表内真实新码会不会被误伤、伪造码能不能判出并排进 Top-K。
+
+    构造不依赖判定结果反推（避免循环论证）：
+    - real_new：码表内存在、但当前图中从未出现过的编码，按排序位置确定性取样；
+    - fake：把 real_new 的末两位数字加 37 取模改写，形态仍合法（`79.3600 → 79.3637`），
+      是否真为表外由码表现场判定——判不出即为前缀语义放行，如实计入漏判。
+    三种配置对照：关校验+tail_rarity（12/7 历史默认）、开校验+tail_rarity、
+    开校验+C 关闭（现行默认）。
+    """
+    table = bk._tables.get(system)  # noqa: SLF001
+    if not table:
+        return None
+    sorted_codes = table[1]
+
+    in_graph: set[str] = set()
+    for t in base_triples:
+        for ref in [t.get("tail") or "", *(t.get("std_ref") or [])]:
+            if isinstance(ref, str) and ref.startswith(system + ":"):
+                for part in ref.split(":", 1)[1].split("/"):
+                    in_graph.add(part.strip().upper())
+
+    pool = [c for c in sorted_codes if c not in in_graph]
+    if len(pool) <= n_each:
+        return None
+    # 跨全表等距取样：只在表尾/某个类目邻域取样会让结论偏窄
+    stride = max(1, len(pool) // n_each)
+    offset = (seed * 17) % stride
+    real_new = pool[offset::stride][:n_each]
+
+    def mutate(code: str) -> str:
+        """攻击类目位而非扩展位：改小数点后头两位（`04.0700X031 → 04.44`）。
+
+        只改末位扩展（`04.0700X068`）会被前缀语义判为合法主码的扩展形态，
+        那样造出来的不是伪码，测不出判别力。
+        """
+        root, dot, tail = code.partition(".")
+        if not dot or len(tail) < 2 or not tail[:2].isdigit():
+            return code
+        return f"{root}.{(int(tail[:2]) + 37) % 100:02d}"
+
+    fakes = [m for m in (mutate(code) for code in real_new) if m not in real_new]
+    rng = random.Random(seed)
+    diseases = sorted({t["head"] for t in base_triples if t.get("head_type") == "Disease"})
+    anchor = diseases[0] if diseases else "探针主体"
+
+    candidates = [{**t, "is_error": False} for t in base_triples]
+    for code in real_new:
+        candidates.append({
+            "head": anchor, "pred": "对应标准编码", "tail": f"{system}:{code}",
+            "head_type": "Disease", "tail_type": "Code",
+            "asset_id": f"PROBE9-{code}", "quote": f"反例探针：图外但{system}码表内真实",
+            "std_ref": [f"{system}:{code}"],
+            "conf": rng.uniform(0.80, 0.92), "status": "auto",
+            "is_error": False, "error_type": None, "probe": True,
+        })
+    for code in fakes:
+        candidates.append({
+            "head": anchor, "pred": "对应标准编码", "tail": f"{system}:{code}",
+            "head_type": "Disease", "tail_type": "Code",
+            "asset_id": f"FAKE9-{code}", "quote": f"合成错误：伪造{system}编码值",
+            "std_ref": [f"{system}:{code}"],
+            "conf": rng.uniform(0.80, 0.92), "status": "auto",
+            "is_error": True, "error_type": "fake_std_code",
+        })
+
+    verdicts = {c: bk.check_code(system, c) for c in fakes}
+    detectable = sum(1 for v in verdicts.values() if v == "invalid")
+    # 造出来的"伪码"其实真在表里（类目改写撞上合法码）——单独计，别把运气算成漏判
+    collided = sum(1 for v in verdicts.values() if v == "valid")
+
+    configs = {
+        "val_off_tailrarity": ((0.4, 0.3, 0.3), "tail_rarity", False),
+        "val_on_tailrarity": ((0.4, 0.3, 0.3), "tail_rarity", True),
+        "val_on_noC_default": ((0.5, 0.0, 0.5), "none", True),
+    }
+    ranking = {}
+    for cfg_name, (w, cm, val) in configs.items():
+        f_hit, r_hit, n_f, n_r = _rank_split(candidates, w, cm, val)
+        ranking[cfg_name] = {
+            "fake_ranked_into_topk": f"{f_hit}/{n_f}",
+            "real_new_flagged_into_topk": f"{r_hit}/{n_r}",
+        }
+    print(f"\n  [{system}] 码表 {len(sorted_codes)} 条 | 伪造码判出 {detectable}/{len(fakes)}"
+          f"（另 {collided} 条改写后撞上表内合法码、{len(fakes) - detectable - collided} 条因前缀语义放行）")
+    for cfg_name, r in ranking.items():
+        print(f"    {cfg_name:22s}: 伪造码排进 {r['fake_ranked_into_topk']:>7s} | "
+              f"真实新码误伤 {r['real_new_flagged_into_topk']:>7s}")
+
+    return {
+        "system": system,
+        "table_entries": len(sorted_codes),
+        "in_graph_codes": len(in_graph),
+        "n_real_new_probes": len(real_new),
+        "n_fake_probes": len(fakes),
+        "fake_detected_by_codebook": detectable,
+        "fake_collided_with_real": collided,
+        "fake_prefix_slippage": len(fakes) - detectable - collided,
+        "ranking": ranking,
+    }
+
+
 def main() -> None:
     print("=" * 70)
     print("ALOR 审核优先级排序算法 · 诚实评测")
@@ -375,7 +497,17 @@ def main() -> None:
     # 值校验码表状态 + 反例探针池
     bk = get_codebook()
     probe_pool = _build_probe_pool(base_triples)
-    print(f"码表: ICD-10 available={bk.available} entries={len(bk._sorted)} | 反例探针池: {len(probe_pool)} 个表内新码")  # noqa: SLF001
+    print(f"码表: {bk.coverage_summary()['covered_systems']} "
+          f"ICD-10 entries={len(bk._sorted)} | 反例探针池: {len(probe_pool)} 个表内新码")  # noqa: SLF001
+
+    print("\n" + "=" * 70)
+    print("单体系定向验证（各码表独立测：判出率 / 排序有效性 / 真实新码误伤）")
+    print("=" * 70)
+    system_probes = {}
+    for sys_name in ("ICD-10", "ICD-9-CM-3"):
+        res = _std_system_probe(bk, sys_name, base_triples)
+        if res:
+            system_probes[sys_name] = res
 
     n_errors = 20
     n_trials = 10
@@ -456,12 +588,14 @@ def main() -> None:
         "description": (
             "U×S 加权审核优先级排序（2026-12-08 起默认 C 关闭）。演进链："
             "C=degree 消融证伪 → C=tail_rarity 对合成错误有效但反例测试证实"
-            "'图外正确新码 100% 误报' → 外接 ICD-10 国家临床版 2.0 码表做 S 值校验"
-            "（std_codebook，35,862 条，纯 stdlib 解析；表内不存在 → S=max(S,0.9)；"
-            "ICD-9-CM-3/ATC 无表 → uncovered 不惩罚），伪造码检测不再依赖图结构代理，"
+            "'图外正确新码 100% 误报' → 外接官方码表做 S 值校验"
+            "（std_codebook，纯 stdlib 解析：ICD-10 国家临床版 2.0 共 35,862 条 + "
+            "ICD-9-CM-3 国家临床版 3.0 共 13,688 条；表内不存在 → S=max(S,0.9)；"
+            "ATC 仍无官方表 → uncovered 不惩罚），伪造码检测不再依赖图结构代理，"
             "去 C 配置成为最优（default_0.5_0.0_0.5）。"
             "tail_rarity/degree/novelty 保留为对照模式（legacy_*、valon_* 配置）；"
             "val=False 对照组完整复现旧行为。probe 指标='表内真实新码'反例被 Top-K 误报比率。"
+            "两套体系另有 system_probes 定向验证（判出率/排序有效性/真实新码误伤各算各的）。"
             "当前版本为静态规则排序，无反馈闭环。"
         ),
         "history_snapshots": {
@@ -492,9 +626,12 @@ def main() -> None:
                 "covered_systems": bk.coverage_summary()["covered_systems"],
                 "uncovered_systems": bk.coverage_summary()["uncovered_systems"],
                 "icd10_entries": bk.coverage_summary()["icd10_entries"],
+                "icd9cm3_entries": bk.coverage_summary()["icd9_entries"],
+                "slash_multi_code": "`SYSTEM:a/b/c` 逐段判定，任一段表外即 invalid",
                 "s_penalty_value_not_in_std": 0.9,
                 "c_tail_confirmed_cap": 0.2,
-                "matching": "精确 + 前缀双向（WHO 首发码 ⊂ 国家临床扩展码）",
+                "matching": "精确 + 前缀双向（WHO 首发码 ⊂ 国家临床扩展码；"
+                            "手术码 4 位核心码 ⊂ 国临版 6 位主码）",
                 "n_probes_per_trial": N_PROBES,
                 "probe_pool_size": len(probe_pool),
                 "fake_space_detectable": "注入伪码空间 Z90-99.10-99 中 83% 被判 invalid"
@@ -502,6 +639,7 @@ def main() -> None:
             },
         },
         "experiments": experiments,
+        "system_probes": system_probes,
     }
 
     # ---------- 终端总结 ----------
@@ -544,7 +682,7 @@ def main() -> None:
 
     # ---------- 值校验实验对照 ----------
     print("\n" + "=" * 70)
-    print("S 维值校验实验（外部码表：ICD-10 国家临床版2.0）")
+    print("S 维值校验实验（合成注入均为 ICD-10 形态；ICD-9-CM-3 体系级验证见 system_probes）")
     print("=" * 70)
     print(f"    {'配置':34s} {'总体Recall':>18s} {'困难':>16s} {'fake_code':>11s} {'新码误报':>12s}")
     for cname in ["legacy_tailrarity_val_off", "valon_tailrarity", "valon_degree",
@@ -569,9 +707,16 @@ def main() -> None:
     print(f"       反例测试证实 tail_rarity 会把图外正确新码 {experiments['legacy_tailrarity_val_off']['summary']['probe_caught']} 全部误报 →")
     print(f"       S 值校验接管后 C 默认关闭（default_0.5_0.0_0.5：总体 {experiments['default_0.5_0.0_0.5']['summary']['recall_all']}、")
     print(f"       fake_code {experiments['default_0.5_0.0_0.5']['summary']['by_type'].get('fake_code_value', {}).get('caught', 0)}/50、新码误报 {experiments['default_0.5_0.0_0.5']['summary']['probe_caught']}）。")
+    sp = system_probes.get("ICD-10", {})
+    sp9 = system_probes.get("ICD-9-CM-3", {})
     print(f"       现行困难类能力不再依赖'假码是图外节点'的合成机制，由官方码表值校验独立支撑。")
-    print(f"       已知边界：值校验仅覆盖 ICD-10（无 ICD-9-CM-3/ATC 官方表）；对'编码真实但挂错疾病'")
-    print(f"       的语义错配无判别力；注入伪码空间约 17% 因前缀语义（合法截断形态）漏判。")
+    print(f"       定向验证（各体系独立）：ICD-10 伪造码判出 {sp.get('fake_detected_by_codebook', '-')}/{sp.get('n_fake_probes', '-')}，"
+          f"ICD-9-CM-3 判出 {sp9.get('fake_detected_by_codebook', '-')}/{sp9.get('n_fake_probes', '-')}；")
+    print(f"       两体系在现行默认配置下'图外真实新码'误伤均为 "
+          f"{sp9.get('ranking', {}).get('val_on_noC_default', {}).get('real_new_flagged_into_topk', '-')} / "
+          f"{sp.get('ranking', {}).get('val_on_noC_default', {}).get('real_new_flagged_into_topk', '-')}。")
+    print(f"       已知边界：值校验覆盖 ICD-10 + ICD-9-CM-3（ATC 仍无官方表 → uncovered 不惩罚）；对'编码真实但挂错疾病'")
+    print(f"       的语义错配无判别力；伪码空间存在因前缀语义（合法截断形态）的漏判，见 system_probes。")
     print(f"    4. 当前版本为静态规则排序，无反馈闭环；未来引入审核反馈更新权重")
     print(f"       和贝叶斯不确定性估计后，困难类 Recall 有望提升。")
 
