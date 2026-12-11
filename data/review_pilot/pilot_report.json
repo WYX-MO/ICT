@@ -1,0 +1,63 @@
+{
+  "date": "2026-12-11",
+  "reviewer": "队内人工确认（AI 预审 + 人工通过）",
+  "pool": {
+    "logical_edges": 297,
+    "rows": 348
+  },
+  "sampled": 40,
+  "high_group": {
+    "n": 20,
+    "factual_reject_rate": 0.65,
+    "rejected_rows": [
+      71,
+      143,
+      307,
+      329,
+      330,
+      331,
+      276,
+      97,
+      200,
+      204,
+      227,
+      251,
+      120
+    ]
+  },
+  "control_group": {
+    "n": 20,
+    "factual_reject_rate": 0.053,
+    "uncertain_rows": [
+      184
+    ],
+    "rejected_rows": [
+      121
+    ]
+  },
+  "enrichment_x_random_control": 12.4,
+  "error_taxonomy": {
+    "虚假药物实体_线胸等正则切片": 5,
+    "码表invalid自指边": 5,
+    "编码语义错位(禁忌vs慎用/D59归属)": 2,
+    "术式名当head": 2
+  },
+  "modeling_debt": {
+    "self_ref_rows": 113,
+    "self_ref_logical": 95,
+    "gold_self_ref_rows": 21,
+    "note": "试点按事实口径判过；严格口径对照组错误率80%。自指边列入清理待办"
+  },
+  "db_after_rows": {
+    "auto": 295,
+    "gold": 38,
+    "rejected": 15
+  },
+  "db_after_logical": {
+    "auto": 258,
+    "gold": 25,
+    "rejected": 14
+  },
+  "backup": "data/kg/knowledge_graph.db.bak-pilot-1211",
+  "protocol": "row-level review_candidate 语义 + (head,pred,tail) 快照行同步（同步为试点流程一部分）"
+}

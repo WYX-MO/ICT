@@ -31,7 +31,7 @@
 ```bash
 python3 evaluation/verify_standards.py         # 国标码表校验 → data/samples/alignment_check.json
 python3 evaluation/eval_active_learning.py     # ALOR 合成评测（10 轮 × 20 错误）→ evaluation/active_learning_report.json
-python3 evaluation/audit_std_codes.py          # 真实图谱 348 边全量审计 → data/standards_audit.json
+python3 evaluation/audit_std_codes.py          # 真实图谱 344 行全量审计 → data/standards_audit.json
 python3 evaluation/cost_benefit_model.py       # 排序→审核工时换算 → data/cost_benefit.json
 python3 evaluation/test_main_chain_fixes.py    # 主链路 RGBA/折行两处修复回归
 python3 evaluation/verify_mcp_tools.py         # 11 个 MCP 工具协议 smoke（stdlib stub，无需装 fastmcp）
@@ -47,13 +47,14 @@ python3 docs/build_submission.py               # 生成 提交包.zip + MANIFEST
 
 | 数字 / 结论 | 出处文件 |
 |---|---|
-| 图谱 348 边（v0.1 10 / v0.2 +18 / v0.3 +23 / v0.4 +297）、4446 条解析资产 | `data/kg/knowledge_graph.db`、`data/kg/graph_report.json` |
+| 图谱 344 行 / 296 条唯一边（v0.1 9 / v0.2 +8 / v0.3 +5 / v0.4 +274）、4446 条解析资产 | `data/kg/knowledge_graph.db`、`data/kg/graph_report.json` |
 | 国标审计 134 valid / 6 invalid / 1 uncovered（141 引用、297 边扫描） | `data/standards_audit.json` |
-| ALOR 合成 99.5% ± 1.5%（4.97×）、容易 100%、困难 99.0%、fake_code 49/50、探针误报 0/100、去C+关值校验 75.0% | `evaluation/active_learning_report.json` |
+| ALOR 合成 99.5% ± 1.5%（5.0×）、容易 100%、困难 99.0%、fake_code 49/50、探针误报 0/100、去C+关值校验 75.0% | `evaluation/active_learning_report.json` |
 | 演进快照：C=degree 71.5%、tail_rarity 99.0% 但新码反例误报 100/100 | `evaluation/active_learning_report_v04_*.json` |
 | CMeIE 真实错误：AUROC 0.639/0.665 vs 置信度基线 0.647；30% 预算高危加权 +4.7pp（如实含"≤20% 无收益"段） | `evaluation/active_learning_report_cmeie_real.json` |
-| 工时换算：全量 17.4h → 分层 2.57h（省 85.2%）；Top-10% 漏检敏感性 6.2/15.6/31.1 | `data/cost_benefit.json` |
-| 反馈闭环：生产库 0 条复核故拒绝出结论、留出集中位 Δ+0.0497、`deploy_recommended=False` | `evaluation/active_learning_report_feedback_loop.json` |
+| 工时换算：全量 17.2h → 分层 2.56h（省 85.1%）；Top-10% 漏检敏感性 6.2/15.6/31.1 | `data/cost_benefit.json` |
+| 反馈闭环：留出集中位 Δ+0.0497、`deploy_recommended=False`（12-09 时点生产库 0 标签；12-11 试点后 53 行） | `evaluation/active_learning_report_feedback_loop.json` |
+| **人在回路试点（12-11）**：40 条工作表、39 条人工确认回写（gold 38 / rejected 15 行）；高危组错误率 65% vs 对照 5% = **12.4× 富集**；95 条 code→code 自指边清理（348→344 行、297→296 边，残余 0） | `data/review_pilot/pilot_report.json`、`data/kg/graph_report.json` |
 | 中文真实图文：6 项 OCR 召回均值 0.965、verdict PASS（2026-12-09 Mac 复跑） | `data/evaluation_image_pipeline_zh_report.json` |
 | 码表底座：ICD-10 国临版 35,862 码 + ICD-9-CM-3 国临版 13,688 码 | `data/standards/*.xlsx`、`data/SOURCES.md` |
 

@@ -16,7 +16,7 @@
     "icd10_entries": 35862,
     "icd9_entries": 13688
   },
-  "edges_scanned": 348,
+  "edges_scanned": 344,
   "distinct_refs": 141,
   "by_verdict": {
     "valid": 134,
@@ -56,7 +56,7 @@
       ],
       "edges": 1,
       "system": "ICD-10",
-      "sample_head": "H05.302",
+      "sample_head": "角膜全层裂伤",
       "sample_asset": "CP-508FCFAF-S016",
       "sample_quote": "1.第一诊断符合ICD-10：H05.302角膜全层裂伤疾病编码。",
       "note": "官方码表查无此码（原文照抄，需复核来源版本）"
@@ -68,7 +68,7 @@
       ],
       "edges": 1,
       "system": "ICD-9-CM-3",
-      "sample_head": "49.7905",
+      "sample_head": "经骶会阴肛门成形术",
       "sample_asset": "CP-D74A75E4-S006",
       "sample_quote": "行经会阴肛门成形术（ICD-9-CM-3：49.7905）、经骶会阴肛门成形术（ICD-9-CM-3：49.7906）。",
       "note": "官方码表查无此码（原文照抄，需复核来源版本）"
@@ -81,7 +81,7 @@
       ],
       "edges": 1,
       "system": "ICD-9-CM-3",
-      "sample_head": "49.7905/7906",
+      "sample_head": "先天性肛门直肠畸形",
       "sample_asset": "CP-D74A75E4-S047",
       "sample_quote": "行经会阴肛门成形术、经骶会阴肛门成形术（ICD-9-CM-3：49.7905/7906）",
       "note": "多码并列中的某段不存在"
@@ -93,7 +93,7 @@
       ],
       "edges": 1,
       "system": "ICD-9-CM-3",
-      "sample_head": "49.7906",
+      "sample_head": "先天性肛门直肠畸形",
       "sample_asset": "CP-D74A75E4-S006",
       "sample_quote": "行经会阴肛门成形术（ICD-9-CM-3：49.7905）、经骶会阴肛门成形术（ICD-9-CM-3：49.7906）。",
       "note": "官方码表查无此码（原文照抄，需复核来源版本）"
@@ -105,7 +105,7 @@
       ],
       "edges": 1,
       "system": "ICD-9-CM-3",
-      "sample_head": "55.5108",
+      "sample_head": "肾盂癌",
       "sample_asset": "CP-CF54B9EA-S055",
       "sample_quote": "行腹腔镜肾、输尿管全长及膀胱部分切除术（ICD-9-CM-3：55.5108 伴57.6）",
       "note": "官方码表查无此码（原文照抄，需复核来源版本）"

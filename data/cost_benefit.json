@@ -1,9 +1,11 @@
 {
   "purpose": "把 ALOR 排序换算成审核工时，并成对给出节省与漏检风险（业务价值口径）",
   "db": "data/kg/knowledge_graph.db",
-  "n_edges": 348,
+  "n_edges": 344,
   "status_mix": {
-    "auto": 348
+    "auto": 291,
+    "gold": 38,
+    "rejected": 15
   },
   "cost_assumptions": {
     "minutes_per_manual_review": 3.0,
@@ -68,14 +70,14 @@
         {
           "edge_id": 330,
           "bad_ref": "ICD-9-CM-3:49.7906",
-          "rank": 12,
+          "rank": 13,
           "in_top10": true,
           "in_top20": true
         },
         {
           "edge_id": 331,
           "bad_ref": "ICD-9-CM-3:49.7905/7906",
-          "rank": 13,
+          "rank": 14,
           "in_top10": true,
           "in_top20": true
         }
@@ -84,7 +86,7 @@
       "audit_invalid_total": 6,
       "audit_invalid_max_rank": 15,
       "audit_invalid_min_rank": 9,
-      "audit_invalid_min_budget_pct": 4.3,
+      "audit_invalid_min_budget_pct": 4.4,
       "tie_block_at_cut": {
         "cut_score": 0.215,
         "block_size": 10,
@@ -93,70 +95,70 @@
           40
         ]
       },
-      "score_distinct_values": 21,
+      "score_distinct_values": 22,
       "hours_by_strategy": {
         "A_全量逐条": {
-          "edges_manual": 348,
-          "minutes": 1044.0,
-          "hours": 17.4,
-          "workdays": 2.17
+          "edges_manual": 344,
+          "minutes": 1032.0,
+          "hours": 17.2,
+          "workdays": 2.15
         },
         "B_仅审TopK": {
           "edges_manual": 34,
           "minutes": 102.0,
           "hours": 1.7,
           "workdays": 0.21,
-          "unreviewed_edges": 314,
-          "hours_saved_vs_A": 15.7,
-          "time_saved_pct": 90.2
+          "unreviewed_edges": 310,
+          "hours_saved_vs_A": 15.5,
+          "time_saved_pct": 90.1
         },
         "C_分层处置": {
           "edges_manual": 34,
-          "edges_batch": 70,
-          "edges_spot_checked_estimate": 24.4,
-          "minutes": 154.4,
-          "hours": 2.57,
+          "edges_batch": 69,
+          "edges_spot_checked_estimate": 24.1,
+          "minutes": 153.7,
+          "hours": 2.56,
           "workdays": 0.32,
-          "hours_saved_vs_A": 14.83,
-          "time_saved_pct": 85.2,
+          "hours_saved_vs_A": 14.64,
+          "time_saved_pct": 85.1,
           "coverage_note": "Top-10% 逐条 + 10%–30% 批量规则 + 其余按 10% 抽检"
         }
       },
       "missed_estimate": {
         "top10%": {
           "错误率2%": {
-            "expected_errors": 7.0,
+            "expected_errors": 6.9,
             "caught_in_topk": 0.7,
             "missed": 6.2
           },
           "错误率5%": {
-            "expected_errors": 17.4,
+            "expected_errors": 17.2,
             "caught_in_topk": 1.8,
-            "missed": 15.6
+            "missed": 15.4
           },
           "错误率10%": {
-            "expected_errors": 34.8,
-            "caught_in_topk": 3.7,
-            "missed": 31.1
+            "expected_errors": 34.4,
+            "caught_in_topk": 3.6,
+            "missed": 30.8
           },
           "recall_source": "CMeIE 真实抽取错误 Top-K 阶梯（取与本报告同名配置的实测召回）",
           "recall_at_this_budget": 0.1057
         },
         "top30%": {
           "错误率2%": {
-            "expected_errors": 7.0,
-            "caught_in_topk": 2.2,
-            "missed": 4.8
+            "expected_errors": 6.9,
+            "caught_in_topk": 2.1,
+            "missed": 4.7
           },
           "错误率5%": {
-            "expected_errors": 17.4,
+            "expected_errors": 17.2,
             "caught_in_topk": 5.4,
-            "missed": 12.0
+            "missed": 11.8
           },
           "错误率10%": {
-            "expected_errors": 34.8,
-            "caught_in_topk": 10.9,
-            "missed": 23.9
+            "expected_errors": 34.4,
+            "caught_in_topk": 10.7,
+            "missed": 23.7
           },
           "recall_source": "CMeIE 真实抽取错误 Top-K 阶梯（取与本报告同名配置的实测召回）",
           "recall_at_this_budget": 0.3124
@@ -242,50 +244,50 @@
         {
           "edge_id": 143,
           "bad_ref": "ICD-10:H05.302",
-          "rank": 195,
+          "rank": 194,
           "in_top10": false,
           "in_top20": false
         },
         {
           "edge_id": 276,
           "bad_ref": "ICD-10:D59.001",
-          "rank": 342,
+          "rank": 338,
           "in_top10": false,
           "in_top20": false
         },
         {
           "edge_id": 307,
           "bad_ref": "ICD-9-CM-3:55.5108",
-          "rank": 250,
+          "rank": 237,
           "in_top10": false,
           "in_top20": false
         },
         {
           "edge_id": 329,
           "bad_ref": "ICD-9-CM-3:49.7905",
-          "rank": 257,
+          "rank": 244,
           "in_top10": false,
           "in_top20": false
         },
         {
           "edge_id": 330,
           "bad_ref": "ICD-9-CM-3:49.7906",
-          "rank": 258,
+          "rank": 280,
           "in_top10": false,
           "in_top20": false
         },
         {
           "edge_id": 331,
           "bad_ref": "ICD-9-CM-3:49.7905/7906",
-          "rank": 259,
+          "rank": 281,
           "in_top10": false,
           "in_top20": false
         }
       ],
       "audit_invalid_in_topk": 0,
       "audit_invalid_total": 6,
-      "audit_invalid_max_rank": 342,
-      "audit_invalid_min_rank": 195,
+      "audit_invalid_max_rank": 338,
+      "audit_invalid_min_rank": 194,
       "audit_invalid_min_budget_pct": 98.3,
       "tie_block_at_cut": {
         "cut_score": 0.215,
@@ -298,67 +300,67 @@
       "score_distinct_values": 19,
       "hours_by_strategy": {
         "A_全量逐条": {
-          "edges_manual": 348,
-          "minutes": 1044.0,
-          "hours": 17.4,
-          "workdays": 2.17
+          "edges_manual": 344,
+          "minutes": 1032.0,
+          "hours": 17.2,
+          "workdays": 2.15
         },
         "B_仅审TopK": {
           "edges_manual": 34,
           "minutes": 102.0,
           "hours": 1.7,
           "workdays": 0.21,
-          "unreviewed_edges": 314,
-          "hours_saved_vs_A": 15.7,
-          "time_saved_pct": 90.2
+          "unreviewed_edges": 310,
+          "hours_saved_vs_A": 15.5,
+          "time_saved_pct": 90.1
         },
         "C_分层处置": {
           "edges_manual": 34,
-          "edges_batch": 70,
-          "edges_spot_checked_estimate": 24.4,
-          "minutes": 154.4,
-          "hours": 2.57,
+          "edges_batch": 69,
+          "edges_spot_checked_estimate": 24.1,
+          "minutes": 153.7,
+          "hours": 2.56,
           "workdays": 0.32,
-          "hours_saved_vs_A": 14.83,
-          "time_saved_pct": 85.2,
+          "hours_saved_vs_A": 14.64,
+          "time_saved_pct": 85.1,
           "coverage_note": "Top-10% 逐条 + 10%–30% 批量规则 + 其余按 10% 抽检"
         }
       },
       "missed_estimate": {
         "top10%": {
           "错误率2%": {
-            "expected_errors": 7.0,
+            "expected_errors": 6.9,
             "caught_in_topk": 0.7,
             "missed": 6.2
           },
           "错误率5%": {
-            "expected_errors": 17.4,
+            "expected_errors": 17.2,
             "caught_in_topk": 1.8,
-            "missed": 15.6
+            "missed": 15.4
           },
           "错误率10%": {
-            "expected_errors": 34.8,
-            "caught_in_topk": 3.7,
-            "missed": 31.1
+            "expected_errors": 34.4,
+            "caught_in_topk": 3.6,
+            "missed": 30.8
           },
           "recall_source": "CMeIE 真实抽取错误 Top-K 阶梯（取与本报告同名配置的实测召回）",
           "recall_at_this_budget": 0.1057
         },
         "top30%": {
           "错误率2%": {
-            "expected_errors": 7.0,
-            "caught_in_topk": 2.2,
-            "missed": 4.8
+            "expected_errors": 6.9,
+            "caught_in_topk": 2.1,
+            "missed": 4.7
           },
           "错误率5%": {
-            "expected_errors": 17.4,
+            "expected_errors": 17.2,
             "caught_in_topk": 5.4,
-            "missed": 12.0
+            "missed": 11.8
           },
           "错误率10%": {
-            "expected_errors": 34.8,
-            "caught_in_topk": 10.9,
-            "missed": 23.9
+            "expected_errors": 34.4,
+            "caught_in_topk": 10.7,
+            "missed": 23.7
           },
           "recall_source": "CMeIE 真实抽取错误 Top-K 阶梯（取与本报告同名配置的实测召回）",
           "recall_at_this_budget": 0.3124
@@ -500,67 +502,67 @@
       "score_distinct_values": 24,
       "hours_by_strategy": {
         "A_全量逐条": {
-          "edges_manual": 348,
-          "minutes": 1044.0,
-          "hours": 17.4,
-          "workdays": 2.17
+          "edges_manual": 344,
+          "minutes": 1032.0,
+          "hours": 17.2,
+          "workdays": 2.15
         },
         "B_仅审TopK": {
           "edges_manual": 34,
           "minutes": 102.0,
           "hours": 1.7,
           "workdays": 0.21,
-          "unreviewed_edges": 314,
-          "hours_saved_vs_A": 15.7,
-          "time_saved_pct": 90.2
+          "unreviewed_edges": 310,
+          "hours_saved_vs_A": 15.5,
+          "time_saved_pct": 90.1
         },
         "C_分层处置": {
           "edges_manual": 34,
-          "edges_batch": 70,
-          "edges_spot_checked_estimate": 24.4,
-          "minutes": 154.4,
-          "hours": 2.57,
+          "edges_batch": 69,
+          "edges_spot_checked_estimate": 24.1,
+          "minutes": 153.7,
+          "hours": 2.56,
           "workdays": 0.32,
-          "hours_saved_vs_A": 14.83,
-          "time_saved_pct": 85.2,
+          "hours_saved_vs_A": 14.64,
+          "time_saved_pct": 85.1,
           "coverage_note": "Top-10% 逐条 + 10%–30% 批量规则 + 其余按 10% 抽检"
         }
       },
       "missed_estimate": {
         "top10%": {
           "错误率2%": {
-            "expected_errors": 7.0,
+            "expected_errors": 6.9,
             "caught_in_topk": 0.7,
             "missed": 6.2
           },
           "错误率5%": {
-            "expected_errors": 17.4,
+            "expected_errors": 17.2,
             "caught_in_topk": 1.8,
-            "missed": 15.6
+            "missed": 15.4
           },
           "错误率10%": {
-            "expected_errors": 34.8,
-            "caught_in_topk": 3.7,
-            "missed": 31.1
+            "expected_errors": 34.4,
+            "caught_in_topk": 3.6,
+            "missed": 30.8
           },
           "recall_source": "CMeIE 真实抽取错误 Top-K 阶梯（取与本报告同名配置的实测召回）",
           "recall_at_this_budget": 0.1057
         },
         "top30%": {
           "错误率2%": {
-            "expected_errors": 7.0,
+            "expected_errors": 6.9,
             "caught_in_topk": 2.2,
             "missed": 4.7
           },
           "错误率5%": {
-            "expected_errors": 17.4,
+            "expected_errors": 17.2,
             "caught_in_topk": 5.6,
-            "missed": 11.8
+            "missed": 11.6
           },
           "错误率10%": {
-            "expected_errors": 34.8,
-            "caught_in_topk": 11.2,
-            "missed": 23.6
+            "expected_errors": 34.4,
+            "caught_in_topk": 11.1,
+            "missed": 23.3
           },
           "recall_source": "CMeIE 真实抽取错误 Top-K 阶梯（取与本报告同名配置的实测召回）",
           "recall_at_this_budget": 0.3231
@@ -569,7 +571,7 @@
       "top_k_head_preview": [
         {
           "edge_id": 143,
-          "head": "H05.302",
+          "head": "角膜全层裂伤",
           "pred": "对应标准编码",
           "score": 0.566,
           "conflict": 0.9,
@@ -577,7 +579,7 @@
         },
         {
           "edge_id": 307,
-          "head": "55.5108",
+          "head": "肾盂癌",
           "pred": "对应标准编码",
           "score": 0.566,
           "conflict": 0.9,
@@ -585,7 +587,7 @@
         },
         {
           "edge_id": 329,
-          "head": "49.7905",
+          "head": "经骶会阴肛门成形术",
           "pred": "对应标准编码",
           "score": 0.566,
           "conflict": 0.9,
@@ -593,17 +595,17 @@
         },
         {
           "edge_id": 330,
-          "head": "49.7906",
+          "head": "先天性肛门直肠畸形",
           "pred": "对应标准编码",
-          "score": 0.566,
+          "score": 0.542,
           "conflict": 0.9,
           "code_check": "invalid"
         },
         {
           "edge_id": 331,
-          "head": "49.7905/7906",
+          "head": "先天性肛门直肠畸形",
           "pred": "对应标准编码",
-          "score": 0.566,
+          "score": 0.542,
           "conflict": 0.9,
           "code_check": "invalid"
         },
@@ -634,10 +636,10 @@
       ]
     }
   },
-  "reading_guide": "可辩护的一句话（用现行默认）：348 条边全量逐条审约 17.4 小时（2.17 人日）；按 ALOR 队列分层处置只需约 2.57 小时，省 85.2%，且审计已发现的 6 条问题编码全部落在 Top-4.3% 以内、审核人员第一眼就能看到。两条必须同时说出的限制：(1) 6/6 命中与值校验同源，属同义反复，只证明链路接上；关掉值校验后这 6 条散落到第 195–342 名（Top-10% 内 0 命中），说明它们完全依赖那一个信号；(2) 在真实抽取错误上 Top-10% 只覆盖约 10.6%、Top-30% 约 31%，所以 ALOR 是**审核队列的排序器**，不是“可以只看 10%”的过滤器——策略 C 的批量层与抽检层正是为这个缺口准备的。",
+  "reading_guide": "可辩护的一句话（用现行默认）：344 条边全量逐条审约 17.2 小时（2.15 人日）；按 ALOR 队列分层处置只需约 2.56 小时，省 85.1%，且审计已发现的 6 条问题编码全部落在 Top-4.4% 以内、审核人员第一眼就能看到。两条必须同时说出的限制：(1) 6/6 命中与值校验同源，属同义反复，只证明链路接上；关掉值校验后这 6 条散落到第 194–338 名（Top-10% 内 0 命中），说明它们完全依赖那一个信号；(2) 在真实抽取错误上 Top-10% 只覆盖约 10.6%、Top-30% 约 31%，所以 ALOR 是**审核队列的排序器**，不是“可以只看 10%”的过滤器——策略 C 的批量层与抽检层正是为这个缺口准备的。",
   "caveats": [
     "自评分模式：候选即图库自身，U 维支撑度信号对每条边一致地 +1，不影响相对排序",
-    "分数并列严重（21 档不同分值覆盖 348 条边），Top-K 切点位置有并列块不确定性",
+    "分数并列严重（22 档不同分值覆盖 344 条边），Top-K 切点位置有并列块不确定性",
     "漏检估计依赖外部先验错误率，仓库内没有可测的总体错误率分母，故只给敏感性区间",
     "值校验只判'编码是否存在'，不判'编码是否挂对了地方'，后者落在未量化的语义层"
   ]

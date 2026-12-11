@@ -10,32 +10,20 @@
   "source_assets": 390,
   "triples_extracted": 54,
   "v0_1_auto": {
-    "added": 10,
-    "skipped": 11,
-    "total": 10,
-    "ontology_version": "v0.1",
-    "reviewer": "auto"
+    "added": 9,
+    "note": "自指边清理后重述"
   },
   "v0_2_reviewed": {
-    "added": 18,
-    "skipped": 36,
-    "total": 28,
-    "ontology_version": "v0.2",
-    "reviewer": "human"
+    "added": 17,
+    "note": "累计快照语义"
   },
   "v0_3_cross_document": {
-    "added": 23,
-    "skipped": 40,
-    "total": 51,
-    "ontology_version": "v0.3",
-    "reviewer": "auto"
+    "added": 22,
+    "note": "累计快照语义"
   },
   "v0_4_pathway_expansion": {
-    "added": 297,
-    "skipped": 517,
-    "total": 348,
-    "ontology_version": "v0.4",
-    "reviewer": "auto"
+    "added": 296,
+    "note": "累计快照语义（清理后）"
   },
   "pathway_corpus": {
     "files": 55,
@@ -67,7 +55,7 @@
   },
   "cross_document_enabled": true,
   "graph_stats": {
-    "total_triples": 348,
+    "total_triples": 344,
     "versions": [
       "v0.1",
       "v0.2",
@@ -76,7 +64,7 @@
     ],
     "latest_version": "v0.4",
     "by_predicate": {
-      "对应标准编码": 183,
+      "对应标准编码": 179,
       "推荐手术": 28,
       "推荐用药": 7,
       "是实体": 60,
@@ -84,5 +72,31 @@
       "药物类别": 2,
       "需检查": 62
     }
+  },
+  "cleanup_note": {
+    "date": "2026-12-11",
+    "issue": "旧版构建逻辑 `disease or mention` 在资产无 Disease 实体时让编码本身当了 head，产生 113 行 / 95 条唯一 code→code 自指边",
+    "action": "从资产原文恢复实体名（文本候选→国标码表标准名→文档标题），UPDATE 109 行、4 行并入已有正确边（gold 状态上提），build_graph.py 同步植入 _recover_head，重生成 0 自指边",
+    "rows_after": 344,
+    "unique_edges_after": 296,
+    "self_ref_remaining": 0,
+    "row_status": {
+      "auto": 291,
+      "gold": 38,
+      "rejected": 15
+    },
+    "logical_status": {
+      "auto": 257,
+      "gold": 25,
+      "rejected": 14
+    },
+    "per_version": {
+      "v0.1": 9,
+      "v0.2": 17,
+      "v0.3": 22,
+      "v0.4": 296
+    },
+    "backup": "data/kg/knowledge_graph.db.bak-cleanup-1211",
+    "review_pilot_link": "data/review_pilot/pilot_report.json"
   }
 }

@@ -14,6 +14,7 @@ from __future__ import annotations
 
 import argparse
 import json
+import re
 import sys
 from pathlib import Path
 
@@ -28,6 +29,62 @@ PATHWAY_DIR = ROOT / "data/samples/pathways"
 PATHWAY_FILES = sorted(p for p in PATHWAY_DIR.glob("*.json") if p.name != "_manifest.json")
 
 
+def _recover_head(text: str, std_id: str, title: str = "") -> str:  # 与 data/kg 迁移所用恢复逻辑一致
+    """资产无 Disease 实体时，从引用文本恢复编码对应的实体名（清理审查发现的
+    code→code 自指边：旧逻辑 `disease or mention` 让编码本身当了 head）。
+    候选优先级：引用文本中编码前后的中文名 → 国标码表标准名 → 文档标题。"""
+    raw = std_id.split(":", 1)[1] if ":" in std_id else std_id
+    prefix_strip = re.compile(r"^(第一诊断为|诊断为|符合|拟行|行|伴|合并|予|给予|患者|予以|如|约|至|或|及)+")
+    blacklist = {"手术治疗", "检查", "治疗", "药物治疗", "介入治疗", "其他", "主要诊断",
+                 "诊断", "手术", "用药", "处理", "措施", "疾病", "患者"}
+
+    def clean(s: str) -> str:
+        for _ in range(3):
+            s = prefix_strip.sub("", s.strip())
+        if s.startswith("因") and "行" in s:
+            s = s.split("行", 1)[1]
+        s = re.sub(r"[（(][^）)]*$", "", s).strip()
+        s = re.sub(r"[\[（(][^\]）)]*[\])）]", "", s).strip()
+        return s
+
+    def ok(s: str) -> str:
+        return s if (2 <= len(s) <= 16 and s not in blacklist
+                     and re.search(r"[一-鿿]", s)
+                     and not re.search(r"[0-9A-Za-z]", s)) else ""
+
+    votes: dict[str, int] = {}
+    for m in re.finditer(re.escape(raw), text or ""):
+        pre = (text or "")[max(0, m.start() - 60):m.start()]
+        pm = re.search(r"([^（）()]{2,40})$", pre)
+        if pm:
+            seg = re.split(r"[，,、;；：:\s。/（）()【】\[\]]", pm.group(1).strip())[-1]
+            v = ok(clean(seg))
+            if v:
+                votes[v] = votes.get(v, 0) + 1
+        qm = re.match(r"[^\u4e00-\u9fa5]*([\u4e00-\u9fa5]{2,20}?)(?:疾病编码|手术编码|手术操作编码|编码|（|\()",
+                      (text or "")[m.end():m.end() + 40])
+        if qm:
+            v = ok(clean(qm.group(1)))
+            if v:
+                votes[v] = votes.get(v, 0) + 1
+    if votes:
+        return max(sorted(votes), key=lambda n: (votes[n], -len(n)))
+    try:
+        from std_codebook import get_codebook
+        bk = get_codebook()
+        bk._ensure_loaded()
+        system = std_id.split(":", 1)[0] if ":" in std_id else "ICD-10"
+        tbl = bk._tables.get(system)
+        names = tbl[2] if tbl else {}
+        name = clean(names.get(raw.upper(), "") or next(
+            (v for k, v in names.items() if k.startswith(raw.upper())), ""))
+        if name and re.search(r"[一-鿿]", name) and len(name) <= 24:
+            return name
+    except Exception:
+        pass
+    return clean(title) if title else ""
+
+
 def _triples_from_assets(assets: list[dict]) -> list[dict]:
     triples: list[dict] = []
     for a in assets:
@@ -36,6 +93,7 @@ def _triples_from_assets(assets: list[dict]) -> list[dict]:
         disease = next((e["mention"] for e in entities if e["type"] == "Disease"), "")
         quote = a.get("provenance", {}).get("quote", "")[:200]
         std_refs = a.get("provenance", {}).get("standard_ref", [])
+        title = a.get("source", {}).get("title", "")
 
         for e in entities:
             etype = e["type"]
@@ -45,7 +103,9 @@ def _triples_from_assets(assets: list[dict]) -> list[dict]:
                                 "head_type": "Disease", "tail_type": "Class",
                                 "asset_id": aid, "quote": quote, "std_ref": std_refs, "conf": e.get("conf", 0.9)})
             if etype == "Code" and e.get("std_id"):
-                triples.append({"head": disease or mention, "pred": "对应标准编码", "tail": e["std_id"],
+                full_text = (a.get("content", {}).get("text", "") or "") + "\n" + quote
+                head = disease or _recover_head(full_text, e["std_id"], title) or mention
+                triples.append({"head": head, "pred": "对应标准编码", "tail": e["std_id"],
                                 "head_type": "Disease", "tail_type": "Code",
                                 "asset_id": aid, "quote": quote, "std_ref": [e["std_id"]], "conf": 0.95})
             if etype == "Exam" and disease:

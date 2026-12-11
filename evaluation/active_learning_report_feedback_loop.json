@@ -6,28 +6,28 @@
     "search_space": "α+β+γ 单纯形 step0.1 × mode∈{none,tail_rarity}，共 66 组"
   },
   "production_state": {
-    "human_reviewed_edges": 0,
-    "reestimate_accepts": false,
-    "refusal_reason": "标签不足：共 0 条（需 ≥20），正类 0 / 负类 0（每类需 ≥5）。样本这么小估出来的权重是噪声，不是反馈。"
+    "human_reviewed_edges": 53,
+    "reestimate_accepts": true,
+    "refusal_reason": null
   },
   "synthetic_mechanism": {
     "n_fit": 50,
     "n_hold": 50,
     "static_default_on_holdout": {
-      "auroc": 0.9568,
+      "auroc": 0.99,
       "top20%": {
         "k": 10,
-        "precision": 0.6,
-        "recall": 0.8571,
-        "lift": 4.286,
-        "correct_collateral": 4,
+        "precision": 0.7,
+        "recall": 1.0,
+        "lift": 5.0,
+        "correct_collateral": 3,
         "sub_recall": {
           "constraint_violation": 1.0,
           "spurious_relation": 1.0,
           "fake_code_value": 1.0,
-          "std_system_mismatch": 0.5
+          "std_system_mismatch": 1.0
         },
-        "weighted_risk_recall": 0.8571
+        "weighted_risk_recall": 1.0
       }
     },
     "refit": {
@@ -59,9 +59,29 @@
         },
         {
           "weights": [
+            0.4,
+            0.0,
+            0.6
+          ],
+          "centrality_mode": "none",
+          "auroc": 1.0,
+          "gap_to_best": 0.0
+        },
+        {
+          "weights": [
             0.6,
             0.0,
             0.4
+          ],
+          "centrality_mode": "none",
+          "auroc": 1.0,
+          "gap_to_best": 0.0
+        },
+        {
+          "weights": [
+            0.3,
+            0.0,
+            0.7
           ],
           "centrality_mode": "none",
           "auroc": 1.0,
@@ -76,45 +96,25 @@
           "centrality_mode": "none",
           "auroc": 1.0,
           "gap_to_best": 0.0
-        },
-        {
-          "weights": [
-            0.4,
-            0.1,
-            0.5
-          ],
-          "centrality_mode": "tail_rarity",
-          "auroc": 1.0,
-          "gap_to_best": 0.0
-        },
-        {
-          "weights": [
-            0.5,
-            0.1,
-            0.4
-          ],
-          "centrality_mode": "tail_rarity",
-          "auroc": 1.0,
-          "gap_to_best": 0.0
         }
       ],
       "note": "train_auroc 是**在同一批标签上拟合又评估**的数字，必然偏高；能否推广必须看留出集（见 evaluation/eval_feedback_loop.py）。"
     },
     "refit_on_holdout": {
-      "auroc": 0.9568,
+      "auroc": 0.99,
       "top20%": {
         "k": 10,
-        "precision": 0.6,
-        "recall": 0.8571,
-        "lift": 4.286,
-        "correct_collateral": 4,
+        "precision": 0.7,
+        "recall": 1.0,
+        "lift": 5.0,
+        "correct_collateral": 3,
         "sub_recall": {
           "constraint_violation": 1.0,
           "spurious_relation": 1.0,
           "fake_code_value": 1.0,
-          "std_system_mismatch": 0.5
+          "std_system_mismatch": 1.0
         },
-        "weighted_risk_recall": 0.8571
+        "weighted_risk_recall": 1.0
       },
       "auroc_delta": 0.0
     }
@@ -416,7 +416,7 @@
     "generic_mention": 0.3
   },
   "verdict": {
-    "production_labels": 0,
+    "production_labels": 53,
     "mechanism_valid_on_synthetic": true,
     "synth_holdout_delta": 0.0,
     "real_best": {
