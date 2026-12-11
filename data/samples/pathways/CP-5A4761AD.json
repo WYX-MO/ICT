@@ -1,0 +1,2164 @@
+[
+  {
+    "asset_id": "CP-5A4761AD-S001",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-5A4761AD",
+      "title": "急性化脓性阑尾炎",
+      "version": "2019",
+      "section": "文档开头",
+      "locator": "段落1",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "急性化脓性阑尾炎临床路径"
+    },
+    "entities": [
+      {
+        "mention": "急性化脓性阑尾炎",
+        "type": "Disease",
+        "std_id": null,
+        "role": "第一诊断",
+        "conf": 0.95
+      }
+    ],
+    "relations": [],
+    "provenance": {
+      "quote": "急性化脓性阑尾炎临床路径",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:340749ac1871f6e9"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-5A4761AD-S002",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-5A4761AD",
+      "title": "急性化脓性阑尾炎",
+      "version": "2019",
+      "section": "文档开头",
+      "locator": "段落2",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（2019年版）"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（2019年版）",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:cfef7e8e7ea5a19b"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-5A4761AD-S003",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-5A4761AD",
+      "title": "急性化脓性阑尾炎",
+      "version": "2019",
+      "section": "一、急性化脓性阑尾炎临床路径标准住院流程",
+      "locator": "段落4",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "一、急性化脓性阑尾炎临床路径标准住院流程"
+    },
+    "entities": [
+      {
+        "mention": "急性化脓性阑尾炎",
+        "type": "Disease",
+        "std_id": null,
+        "role": "第一诊断",
+        "conf": 0.95
+      }
+    ],
+    "relations": [],
+    "provenance": {
+      "quote": "一、急性化脓性阑尾炎临床路径标准住院流程",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:dd7dc015eacf2e29"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-5A4761AD-S004",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-5A4761AD",
+      "title": "急性化脓性阑尾炎",
+      "version": "2019",
+      "section": "（一）适用对象",
+      "locator": "段落5",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（一）适用对象"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（一）适用对象",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:1fa4c1576625704d"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-5A4761AD-S005",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-5A4761AD",
+      "title": "急性化脓性阑尾炎",
+      "version": "2019",
+      "section": "（一）适用对象",
+      "locator": "段落6",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "第一诊断为急性化脓性阑尾炎（ICD-10：K35.901）。"
+    },
+    "entities": [
+      {
+        "mention": "急性化脓性阑尾炎",
+        "type": "Disease",
+        "std_id": "ICD-10:K35.901",
+        "role": "第一诊断",
+        "conf": 0.95
+      },
+      {
+        "mention": "K35.901",
+        "type": "Code",
+        "std_id": "ICD-10:K35.901",
+        "role": "标准编码",
+        "conf": 0.99
+      }
+    ],
+    "relations": [
+      {
+        "head": "急性化脓性阑尾炎",
+        "pred": "对应标准编码",
+        "tail": "ICD-10:K35.901",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "第一诊断为急性化脓性阑尾炎（ICD-10：K35.901）。",
+      "page": null,
+      "standard_ref": [
+        "ICD-10:K35.901"
+      ],
+      "source_hash": "sha256:5a28614b406756d2"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.79,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-5A4761AD-S006",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-5A4761AD",
+      "title": "急性化脓性阑尾炎",
+      "version": "2019",
+      "section": "（一）适用对象",
+      "locator": "段落7",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "行腹腔镜阑尾切除术（ICD-9-CM-3：47.01）。"
+    },
+    "entities": [
+      {
+        "mention": "47.01",
+        "type": "Code",
+        "std_id": "ICD-9-CM-3:47.01",
+        "role": "手术操作编码",
+        "conf": 0.99
+      },
+      {
+        "mention": "切除术",
+        "type": "Operation",
+        "std_id": null,
+        "role": "治疗操作",
+        "conf": 0.8
+      }
+    ],
+    "relations": [
+      {
+        "head": "急性化脓性阑尾炎",
+        "pred": "推荐治疗",
+        "tail": "治疗/用药集合",
+        "evidence_based": true
+      },
+      {
+        "head": "急性化脓性阑尾炎",
+        "pred": "对应标准编码",
+        "tail": "ICD-9-CM-3:47.01",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "行腹腔镜阑尾切除术（ICD-9-CM-3：47.01）。",
+      "page": null,
+      "standard_ref": [
+        "ICD-9-CM-3:47.01"
+      ],
+      "source_hash": "sha256:ace18cf2aa4f2c94"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.79,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-5A4761AD-S007",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-5A4761AD",
+      "title": "急性化脓性阑尾炎",
+      "version": "2019",
+      "section": "（二）诊断依据",
+      "locator": "段落8",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（二）诊断依据"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（二）诊断依据",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:db8c88524d1ecbff"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-5A4761AD-S008",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-5A4761AD",
+      "title": "急性化脓性阑尾炎",
+      "version": "2019",
+      "section": "（二）诊断依据",
+      "locator": "段落9",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "根据《张金哲小儿外科学》（张金哲主编，人民卫生出版社，2013年），《临床诊疗指南·小儿外科学分册》（中华医学会编著，人民卫生出版社，2005年），《临床技术操作规范·小儿外科学分册》（中华医学会编著，人民军医出版社，2005年），《小儿外科学》（施诚仁等主编，人民卫生出版社，2010年）。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "根据《张金哲小儿外科学》（张金哲主编，人民卫生出版社，2013年），《临床诊疗指南·小儿外科学分册》（中华医学会编著，人民卫生出版社，2005年），《临床技术操作规范·小儿外科学分册》（中华医学会编著，人民军医出版社，2005年），《小儿外科学》（施诚仁等主编，人民卫生出版社，2010年）。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:8d1e7d1a3142b6d8"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-5A4761AD-S009",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-5A4761AD",
+      "title": "急性化脓性阑尾炎",
+      "version": "2019",
+      "section": "1.临床表现：持续性右下腹痛，伴食欲减退、恶心或呕吐，可有发热。",
+      "locator": "段落10",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "1.临床表现：持续性右下腹痛，伴食欲减退、恶心或呕吐，可有发热。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "1.临床表现：持续性右下腹痛，伴食欲减退、恶心或呕吐，可有发热。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:371a0084e9bd756e"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-5A4761AD-S010",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-5A4761AD",
+      "title": "急性化脓性阑尾炎",
+      "version": "2019",
+      "section": "2.腹部体检：右下腹有固定压痛，反跳痛。",
+      "locator": "段落11",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "2.腹部体检：右下腹有固定压痛，反跳痛。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "2.腹部体检：右下腹有固定压痛，反跳痛。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:19a7f46e566e3ced"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-5A4761AD-S011",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-5A4761AD",
+      "title": "急性化脓性阑尾炎",
+      "version": "2019",
+      "section": "3.实验室检查：血白细胞总数和中性粒细胞增多，尿常规、便常规一般无异常，Ｃ反应蛋白可升高。",
+      "locator": "段落12",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "3.实验室检查：血白细胞总数和中性粒细胞增多，尿常规、便常规一般无异常，Ｃ反应蛋白可升高。"
+    },
+    "entities": [
+      {
+        "mention": "尿常规",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      }
+    ],
+    "relations": [
+      {
+        "head": "急性化脓性阑尾炎",
+        "pred": "需检查",
+        "tail": "检查项目集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "3.实验室检查：血白细胞总数和中性粒细胞增多，尿常规、便常规一般无异常，Ｃ反应蛋白可升高。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:f842d7ad1cb2ae4f"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-5A4761AD-S012",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-5A4761AD",
+      "title": "急性化脓性阑尾炎",
+      "version": "2019",
+      "section": "4.影像学检查：超声可显示阑尾肿胀，阑尾周围有渗出液积聚。必要时CT亦可用于检查。",
+      "locator": "段落13",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "4.影像学检查：超声可显示阑尾肿胀，阑尾周围有渗出液积聚。必要时CT亦可用于检查。"
+    },
+    "entities": [
+      {
+        "mention": "超声",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "CT",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      }
+    ],
+    "relations": [
+      {
+        "head": "急性化脓性阑尾炎",
+        "pred": "需检查",
+        "tail": "检查项目集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "4.影像学检查：超声可显示阑尾肿胀，阑尾周围有渗出液积聚。必要时CT亦可用于检查。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:0f8dc1222ac45335"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.74,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-5A4761AD-S013",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-5A4761AD",
+      "title": "急性化脓性阑尾炎",
+      "version": "2019",
+      "section": "（三）选择治疗方案的依据",
+      "locator": "段落14",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（三）选择治疗方案的依据"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（三）选择治疗方案的依据",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:e037e4a77018a0a2"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-5A4761AD-S014",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-5A4761AD",
+      "title": "急性化脓性阑尾炎",
+      "version": "2019",
+      "section": "（三）选择治疗方案的依据",
+      "locator": "段落15",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "根据《张金哲小儿外科学》（张金哲主编，人民卫生出版社，2013年），《临床诊疗指南·小儿外科学分册》（中华医学会编著，人民卫生出版社，2005年），《临床技术操作规范·小儿外科学分册》（中华医学会编著，人民军医出版社，2005年），《小儿外科学》（施诚仁等主编，人民卫生出版社，2010年）。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "根据《张金哲小儿外科学》（张金哲主编，人民卫生出版社，2013年），《临床诊疗指南·小儿外科学分册》（中华医学会编著，人民卫生出版社，2005年），《临床技术操作规范·小儿外科学分册》（中华医学会编著，人民军医出版社，2005年），《小儿外科学》（施诚仁等主编，人民卫生出版社，2010年）。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:8d1e7d1a3142b6d8"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-5A4761AD-S015",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-5A4761AD",
+      "title": "急性化脓性阑尾炎",
+      "version": "2019",
+      "section": "（三）选择治疗方案的依据",
+      "locator": "段落16",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "行腹腔镜阑尾切除术（ICD-9-CM-3：47.01）。"
+    },
+    "entities": [
+      {
+        "mention": "47.01",
+        "type": "Code",
+        "std_id": "ICD-9-CM-3:47.01",
+        "role": "手术操作编码",
+        "conf": 0.99
+      },
+      {
+        "mention": "切除术",
+        "type": "Operation",
+        "std_id": null,
+        "role": "治疗操作",
+        "conf": 0.8
+      }
+    ],
+    "relations": [
+      {
+        "head": "急性化脓性阑尾炎",
+        "pred": "推荐治疗",
+        "tail": "治疗/用药集合",
+        "evidence_based": true
+      },
+      {
+        "head": "急性化脓性阑尾炎",
+        "pred": "对应标准编码",
+        "tail": "ICD-9-CM-3:47.01",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "行腹腔镜阑尾切除术（ICD-9-CM-3：47.01）。",
+      "page": null,
+      "standard_ref": [
+        "ICD-9-CM-3:47.01"
+      ],
+      "source_hash": "sha256:ace18cf2aa4f2c94"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.79,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-5A4761AD-S016",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-5A4761AD",
+      "title": "急性化脓性阑尾炎",
+      "version": "2019",
+      "section": "（四）标准住院日为5～7天",
+      "locator": "段落17",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（四）标准住院日为5～7天"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（四）标准住院日为5～7天",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:52a03f3e97ce0895"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-5A4761AD-S017",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-5A4761AD",
+      "title": "急性化脓性阑尾炎",
+      "version": "2019",
+      "section": "（五）进入路径标准",
+      "locator": "段落18",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（五）进入路径标准"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（五）进入路径标准",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:41b9c9c005d257f9"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-5A4761AD-S018",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-5A4761AD",
+      "title": "急性化脓性阑尾炎",
+      "version": "2019",
+      "section": "1.第一诊断必须符合ICD-10:K35.901急性化脓性阑尾炎疾病编码。",
+      "locator": "段落19",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "1.第一诊断必须符合ICD-10:K35.901急性化脓性阑尾炎疾病编码。"
+    },
+    "entities": [
+      {
+        "mention": "急性化脓性阑尾炎",
+        "type": "Disease",
+        "std_id": "ICD-10:K35.901",
+        "role": "第一诊断",
+        "conf": 0.95
+      },
+      {
+        "mention": "K35.901",
+        "type": "Code",
+        "std_id": "ICD-10:K35.901",
+        "role": "标准编码",
+        "conf": 0.99
+      }
+    ],
+    "relations": [
+      {
+        "head": "急性化脓性阑尾炎",
+        "pred": "对应标准编码",
+        "tail": "ICD-10:K35.901",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "1.第一诊断必须符合ICD-10:K35.901急性化脓性阑尾炎疾病编码。",
+      "page": null,
+      "standard_ref": [
+        "ICD-10:K35.901"
+      ],
+      "source_hash": "sha256:8a7fb9cd6a59cf3e"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.79,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-5A4761AD-S019",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-5A4761AD",
+      "title": "急性化脓性阑尾炎",
+      "version": "2019",
+      "section": "2.当患儿合并其他疾病，但住院期间不需特殊处理，也不影响第一诊断的临床路径实施时，可以进入路径。",
+      "locator": "段落20",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "2.当患儿合并其他疾病，但住院期间不需特殊处理，也不影响第一诊断的临床路径实施时，可以进入路径。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "2.当患儿合并其他疾病，但住院期间不需特殊处理，也不影响第一诊断的临床路径实施时，可以进入路径。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:108c4ce3af06e831"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-5A4761AD-S020",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-5A4761AD",
+      "title": "急性化脓性阑尾炎",
+      "version": "2019",
+      "section": "3.如诊断为穿孔性阑尾炎，坏疽性阑尾炎，不进入本路径。",
+      "locator": "段落21",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "3.如诊断为穿孔性阑尾炎，坏疽性阑尾炎，不进入本路径。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "3.如诊断为穿孔性阑尾炎，坏疽性阑尾炎，不进入本路径。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:812f5276a51bf8b2"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-5A4761AD-S021",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-5A4761AD",
+      "title": "急性化脓性阑尾炎",
+      "version": "2019",
+      "section": "（六）术前准备2～4小时",
+      "locator": "段落22",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（六）术前准备2～4小时"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（六）术前准备2～4小时",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:99bae75fd2c961cf"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-5A4761AD-S022",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-5A4761AD",
+      "title": "急性化脓性阑尾炎",
+      "version": "2019",
+      "section": "（六）术前准备2～4小时",
+      "locator": "段落23",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "必需的检查项目："
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "必需的检查项目：",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:274662e630a94151"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-5A4761AD-S023",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-5A4761AD",
+      "title": "急性化脓性阑尾炎",
+      "version": "2019",
+      "section": "1.实验室检查：血常规、血型、Ｃ反应蛋白（必要时）、凝血常规、尿常规、便常规（必要时）、血生化、感染性疾病筛查；",
+      "locator": "段落24",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "1.实验室检查：血常规、血型、Ｃ反应蛋白（必要时）、凝血常规、尿常规、便常规（必要时）、血生化、感染性疾病筛查；"
+    },
+    "entities": [
+      {
+        "mention": "血常规",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "尿常规",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      }
+    ],
+    "relations": [
+      {
+        "head": "急性化脓性阑尾炎",
+        "pred": "需检查",
+        "tail": "检查项目集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "1.实验室检查：血常规、血型、Ｃ反应蛋白（必要时）、凝血常规、尿常规、便常规（必要时）、血生化、感染性疾病筛查；",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:6dc34063fc9618d1"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.74,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-5A4761AD-S024",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-5A4761AD",
+      "title": "急性化脓性阑尾炎",
+      "version": "2019",
+      "section": "2.X线胸片（必要时）。",
+      "locator": "段落25",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "2.X线胸片（必要时）。"
+    },
+    "entities": [
+      {
+        "mention": "胸片",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "线胸",
+        "type": "Drug",
+        "std_id": null,
+        "role": "用药",
+        "conf": 0.75
+      }
+    ],
+    "relations": [
+      {
+        "head": "急性化脓性阑尾炎",
+        "pred": "需检查",
+        "tail": "检查项目集合",
+        "evidence_based": true
+      },
+      {
+        "head": "急性化脓性阑尾炎",
+        "pred": "推荐治疗",
+        "tail": "治疗/用药集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "2.X线胸片（必要时）。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:c4725ca9afae0240"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.74,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-5A4761AD-S025",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-5A4761AD",
+      "title": "急性化脓性阑尾炎",
+      "version": "2019",
+      "section": "（七）预防性抗菌药物选择与使用时机",
+      "locator": "段落26",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（七）预防性抗菌药物选择与使用时机"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（七）预防性抗菌药物选择与使用时机",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:c7d260db347bd3c3"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-5A4761AD-S026",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-5A4761AD",
+      "title": "急性化脓性阑尾炎",
+      "version": "2019",
+      "section": "1.按照《抗菌药物临床应用指导原则》（卫医发〔2015〕43号），并结合患儿病情决定选择。",
+      "locator": "段落27",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "1.按照《抗菌药物临床应用指导原则》（卫医发〔2015〕43号），并结合患儿病情决定选择。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "1.按照《抗菌药物临床应用指导原则》（卫医发〔2015〕43号），并结合患儿病情决定选择。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:e2c1c0739acf185d"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-5A4761AD-S027",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-5A4761AD",
+      "title": "急性化脓性阑尾炎",
+      "version": "2019",
+      "section": "2.推荐药物治疗方案（使用《国家基本药物》的药物）。",
+      "locator": "段落28",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "2.推荐药物治疗方案（使用《国家基本药物》的药物）。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "2.推荐药物治疗方案（使用《国家基本药物》的药物）。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:7d6ab41b67869a79"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-5A4761AD-S028",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-5A4761AD",
+      "title": "急性化脓性阑尾炎",
+      "version": "2019",
+      "section": "（八）手术日为入院第1天",
+      "locator": "段落29",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（八）手术日为入院第1天"
+    },
+    "entities": [
+      {
+        "mention": "手术",
+        "type": "Operation",
+        "std_id": null,
+        "role": "治疗操作",
+        "conf": 0.8
+      }
+    ],
+    "relations": [
+      {
+        "head": "急性化脓性阑尾炎",
+        "pred": "推荐治疗",
+        "tail": "治疗/用药集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "（八）手术日为入院第1天",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:981adbb4cf3c8bc4"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-5A4761AD-S029",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-5A4761AD",
+      "title": "急性化脓性阑尾炎",
+      "version": "2019",
+      "section": "1.麻醉方式：气管插管全身麻醉，或基础+椎管内麻醉。",
+      "locator": "段落30",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "1.麻醉方式：气管插管全身麻醉，或基础+椎管内麻醉。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "1.麻醉方式：气管插管全身麻醉，或基础+椎管内麻醉。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:71042fc5fa5b8106"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-5A4761AD-S030",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-5A4761AD",
+      "title": "急性化脓性阑尾炎",
+      "version": "2019",
+      "section": "2.手术方式：阑尾切除术。",
+      "locator": "段落31",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "2.手术方式：阑尾切除术。"
+    },
+    "entities": [
+      {
+        "mention": "切除术",
+        "type": "Operation",
+        "std_id": null,
+        "role": "治疗操作",
+        "conf": 0.8
+      },
+      {
+        "mention": "手术",
+        "type": "Operation",
+        "std_id": null,
+        "role": "治疗操作",
+        "conf": 0.8
+      }
+    ],
+    "relations": [
+      {
+        "head": "急性化脓性阑尾炎",
+        "pred": "推荐治疗",
+        "tail": "治疗/用药集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "2.手术方式：阑尾切除术。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:c39e843300f220ab"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.74,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-5A4761AD-S031",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-5A4761AD",
+      "title": "急性化脓性阑尾炎",
+      "version": "2019",
+      "section": "（九）术后住院恢复4～6天",
+      "locator": "段落32",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（九）术后住院恢复4～6天"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（九）术后住院恢复4～6天",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:b41b60658aa755a8"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-5A4761AD-S032",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-5A4761AD",
+      "title": "急性化脓性阑尾炎",
+      "version": "2019",
+      "section": "1.根据当时病情而定，可选择血常规、C反应蛋白、血电解质、肝肾功能、超声等。",
+      "locator": "段落33",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "1.根据当时病情而定，可选择血常规、C反应蛋白、血电解质、肝肾功能、超声等。"
+    },
+    "entities": [
+      {
+        "mention": "超声",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "血常规",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "肾功能",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      }
+    ],
+    "relations": [
+      {
+        "head": "急性化脓性阑尾炎",
+        "pred": "需检查",
+        "tail": "检查项目集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "1.根据当时病情而定，可选择血常规、C反应蛋白、血电解质、肝肾功能、超声等。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:b5078cd6f4fde7b5"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.76,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-5A4761AD-S033",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-5A4761AD",
+      "title": "急性化脓性阑尾炎",
+      "version": "2019",
+      "section": "1.根据当时病情而定，可选择血常规、C反应蛋白、血电解质、肝肾功能、超声等。",
+      "locator": "段落34",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "2.术后抗菌药物：根据病情及术前已用药物，可选择二代头孢类（如头孢呋辛）+甲硝唑或三代头孢类（如头孢噻肟）+甲硝唑，用药时间一般不超过3～5天。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "2.术后抗菌药物：根据病情及术前已用药物，可选择二代头孢类（如头孢呋辛）+甲硝唑或三代头孢类（如头孢噻肟）+甲硝唑，用药时间一般不超过3～5天。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:b847c85dac359435"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-5A4761AD-S034",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-5A4761AD",
+      "title": "急性化脓性阑尾炎",
+      "version": "2019",
+      "section": "（十）出院标准",
+      "locator": "段落35",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（十）出院标准"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（十）出院标准",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:9b379c2a4e6cd8c8"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-5A4761AD-S035",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-5A4761AD",
+      "title": "急性化脓性阑尾炎",
+      "version": "2019",
+      "section": "1.一般情况好。",
+      "locator": "段落36",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "1.一般情况好。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "1.一般情况好。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:bb81fe7b8a9c188c"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-5A4761AD-S036",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-5A4761AD",
+      "title": "急性化脓性阑尾炎",
+      "version": "2019",
+      "section": "2.体温正常",
+      "locator": "段落37",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "2.体温正常"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "2.体温正常",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:ba6394252727aee9"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-5A4761AD-S037",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-5A4761AD",
+      "title": "急性化脓性阑尾炎",
+      "version": "2019",
+      "section": "3.切口愈合良好。",
+      "locator": "段落38",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "3.切口愈合良好。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "3.切口愈合良好。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:bea4847777a6a886"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-5A4761AD-S038",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-5A4761AD",
+      "title": "急性化脓性阑尾炎",
+      "version": "2019",
+      "section": "3.腹部查体无异常。",
+      "locator": "段落39",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "3.腹部查体无异常。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "3.腹部查体无异常。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:2186925a33434d27"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-5A4761AD-S039",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-5A4761AD",
+      "title": "急性化脓性阑尾炎",
+      "version": "2019",
+      "section": "（十一）变异及原因分析",
+      "locator": "段落40",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（十一）变异及原因分析"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（十一）变异及原因分析",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:1bb680a537f58388"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-5A4761AD-S040",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-5A4761AD",
+      "title": "急性化脓性阑尾炎",
+      "version": "2019",
+      "section": "（十一）变异及原因分析",
+      "locator": "段落41",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "视病变程度，如腹膜炎、腹腔残余感染、切口感染、肠粘连等，处理及病程则有所变动。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "视病变程度，如腹膜炎、腹腔残余感染、切口感染、肠粘连等，处理及病程则有所变动。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:30bf3b3e1a3361a5"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-5A4761AD-S041",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-5A4761AD",
+      "title": "急性化脓性阑尾炎",
+      "version": "2019",
+      "section": "二、急性化脓性阑尾炎临床路径表单",
+      "locator": "段落42",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "二、急性化脓性阑尾炎临床路径表单"
+    },
+    "entities": [
+      {
+        "mention": "急性化脓性阑尾炎",
+        "type": "Disease",
+        "std_id": null,
+        "role": "第一诊断",
+        "conf": 0.95
+      }
+    ],
+    "relations": [],
+    "provenance": {
+      "quote": "二、急性化脓性阑尾炎临床路径表单",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:cfdc50d712dfd209"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-5A4761AD-S042",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-5A4761AD",
+      "title": "急性化脓性阑尾炎",
+      "version": "2019",
+      "section": "二、急性化脓性阑尾炎临床路径表单",
+      "locator": "段落43",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "适用对象：第一诊断为急性化脓性阑尾炎（ICD-10:K35.901）"
+    },
+    "entities": [
+      {
+        "mention": "急性化脓性阑尾炎",
+        "type": "Disease",
+        "std_id": "ICD-10:K35.901",
+        "role": "第一诊断",
+        "conf": 0.95
+      },
+      {
+        "mention": "K35.901",
+        "type": "Code",
+        "std_id": "ICD-10:K35.901",
+        "role": "标准编码",
+        "conf": 0.99
+      }
+    ],
+    "relations": [
+      {
+        "head": "急性化脓性阑尾炎",
+        "pred": "对应标准编码",
+        "tail": "ICD-10:K35.901",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "适用对象：第一诊断为急性化脓性阑尾炎（ICD-10:K35.901）",
+      "page": null,
+      "standard_ref": [
+        "ICD-10:K35.901"
+      ],
+      "source_hash": "sha256:efb96c092058471e"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.79,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-5A4761AD-S043",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-5A4761AD",
+      "title": "急性化脓性阑尾炎",
+      "version": "2019",
+      "section": "二、急性化脓性阑尾炎临床路径表单",
+      "locator": "段落44",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "行腹腔镜阑尾切除术（ICD-9-CM-3：47.01）"
+    },
+    "entities": [
+      {
+        "mention": "47.01",
+        "type": "Code",
+        "std_id": "ICD-9-CM-3:47.01",
+        "role": "手术操作编码",
+        "conf": 0.99
+      },
+      {
+        "mention": "切除术",
+        "type": "Operation",
+        "std_id": null,
+        "role": "治疗操作",
+        "conf": 0.8
+      }
+    ],
+    "relations": [
+      {
+        "head": "急性化脓性阑尾炎",
+        "pred": "推荐治疗",
+        "tail": "治疗/用药集合",
+        "evidence_based": true
+      },
+      {
+        "head": "急性化脓性阑尾炎",
+        "pred": "对应标准编码",
+        "tail": "ICD-9-CM-3:47.01",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "行腹腔镜阑尾切除术（ICD-9-CM-3：47.01）",
+      "page": null,
+      "standard_ref": [
+        "ICD-9-CM-3:47.01"
+      ],
+      "source_hash": "sha256:8e1b3f671ed224e8"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.79,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-5A4761AD-S044",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-5A4761AD",
+      "title": "急性化脓性阑尾炎",
+      "version": "2019",
+      "section": "二、急性化脓性阑尾炎临床路径表单",
+      "locator": "段落45",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "患者姓名：             性别：     年龄：     门诊号：      住院号："
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "患者姓名：             性别：     年龄：     门诊号：      住院号：",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:07cbfd6b34158db5"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-5A4761AD-S045",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-5A4761AD",
+      "title": "急性化脓性阑尾炎",
+      "version": "2019",
+      "section": "二、急性化脓性阑尾炎临床路径表单",
+      "locator": "段落46",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "住院日期：____年____月____日  出院日期：____年____月____日  标准住院日：5～7天"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "住院日期：____年____月____日  出院日期：____年____月____日  标准住院日：5～7天",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:138767873474903b"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-5A4761AD-S046",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-5A4761AD",
+      "title": "急性化脓性阑尾炎",
+      "version": "2019",
+      "section": "路径表单1",
+      "locator": "表1 行2（表头: 日期 | 住院第1天 （手术前） | 住院第1天 （手术后））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "主 要 诊 疗 工 作 | 询问病史与体格检查 完成病历 完成上级医师查房记录 完成首次病程记录 开常规及特殊检查单 确定手术时间 向患儿监护人交代病情，签署手术相关知情同意书 | 完成手术记录 完成术后记录 完成术后医嘱 向家长展示切除组织 向家长交代手术情况"
+    },
+    "entities": [
+      {
+        "mention": "手术",
+        "type": "Operation",
+        "std_id": null,
+        "role": "治疗操作",
+        "conf": 0.8
+      }
+    ],
+    "relations": [
+      {
+        "head": "急性化脓性阑尾炎",
+        "pred": "推荐治疗",
+        "tail": "治疗/用药集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "主 要 诊 疗 工 作 | 询问病史与体格检查 完成病历 完成上级医师查房记录 完成首次病程记录 开常规及特殊检查单 确定手术时间 向患儿监护人交代病情，签署手术相关知情同意书 | 完成手术记录 完成术后记录 完成术后医嘱 向家长展示切除组织 向家长交代手术情况",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:a1169b89bcb1b54d"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-5A4761AD-S047",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-5A4761AD",
+      "title": "急性化脓性阑尾炎",
+      "version": "2019",
+      "section": "路径表单1",
+      "locator": "表1 行3（表头: 日期 | 住院第1天 （手术前） | 住院第1天 （手术后））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "重 点 医 嘱 | 长期医嘱 一级护理 禁食、禁水 临时医嘱 血常规+血型 尿常规 生化 凝血 传染病学检查（乙型肝炎、丙型肝炎、梅毒、艾滋） X线胸片、腹立位片（必要时） 心电图（必要时） 补液 抗菌药物应用 今日在全身麻醉下行（腹腔镜）阑尾切除术 备皮 | 长期医嘱 术后医嘱 一级护理 禁食、禁水 吸氧 保留导尿（必要时） 会阴冲洗（必要时） 临时医嘱 术后医嘱 心电监护 补充水电解质 抗菌药物 止血药物（必要时） 病理检查 腹腔液体培养+药敏（必要时）"
+    },
+    "entities": [
+      {
+        "mention": "病理",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "血常规",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "尿常规",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "心电图",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "胸片",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "线胸",
+        "type": "Drug",
+        "std_id": null,
+        "role": "用药",
+        "conf": 0.75
+      },
+      {
+        "mention": "腹立位",
+        "type": "Drug",
+        "std_id": null,
+        "role": "用药",
+        "conf": 0.75
+      },
+      {
+        "mention": "切除术",
+        "type": "Operation",
+        "std_id": null,
+        "role": "治疗操作",
+        "conf": 0.8
+      }
+    ],
+    "relations": [
+      {
+        "head": "急性化脓性阑尾炎",
+        "pred": "需检查",
+        "tail": "检查项目集合",
+        "evidence_based": true
+      },
+      {
+        "head": "急性化脓性阑尾炎",
+        "pred": "推荐治疗",
+        "tail": "治疗/用药集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "重 点 医 嘱 | 长期医嘱 一级护理 禁食、禁水 临时医嘱 血常规+血型 尿常规 生化 凝血 传染病学检查（乙型肝炎、丙型肝炎、梅毒、艾滋） X线胸片、腹立位片（必要时） 心电图（必要时） 补液 抗菌药物应用 今日在全身麻醉下行（腹腔镜）阑尾切除术 备皮 | 长期医嘱 术后医嘱 一级护理 禁食、禁水 吸氧 保留导尿（必要时） 会阴冲洗（必要时） 临时医嘱 术后医嘱 心电监护 补充水电解质 抗菌药物 止血药物（必要时） 病理检查 腹腔液体培养+药敏（必要时）",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:624e755263ccb7cb"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.86,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-5A4761AD-S048",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-5A4761AD",
+      "title": "急性化脓性阑尾炎",
+      "version": "2019",
+      "section": "路径表单1",
+      "locator": "表1 行4（表头: 日期 | 住院第1天 （手术前） | 住院第1天 （手术后））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "主要 护理 工作 | 介绍主诊医师和医院有关规定 卫生护理 生命体征监测 执行各项医嘱 | 观察生命体征 执行各项医嘱 观察补液速度 观察记录引流物 记录尿便情况 疼痛护理指导"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "主要 护理 工作 | 介绍主诊医师和医院有关规定 卫生护理 生命体征监测 执行各项医嘱 | 观察生命体征 执行各项医嘱 观察补液速度 观察记录引流物 记录尿便情况 疼痛护理指导",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:5dfe926877552d8d"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-5A4761AD-S049",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-5A4761AD",
+      "title": "急性化脓性阑尾炎",
+      "version": "2019",
+      "section": "路径表单1",
+      "locator": "表1 行5（表头: 日期 | 住院第1天 （手术前） | 住院第1天 （手术后））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "病情 变异 记录 | □无  □有，原因： 1. 2. | □无  □有，原因： 1. 2."
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "病情 变异 记录 | □无  □有，原因： 1. 2. | □无  □有，原因： 1. 2.",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:049e972035debc49"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-5A4761AD-S050",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-5A4761AD",
+      "title": "急性化脓性阑尾炎",
+      "version": "2019",
+      "section": "路径表单1",
+      "locator": "表1 行6（表头: 日期 | 住院第1天 （手术前） | 住院第1天 （手术后））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "护士 签名 |  | "
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "护士 签名 |  | ",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:ba2f2c2b33aeb858"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-5A4761AD-S051",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-5A4761AD",
+      "title": "急性化脓性阑尾炎",
+      "version": "2019",
+      "section": "路径表单1",
+      "locator": "表1 行7（表头: 日期 | 住院第1天 （手术前） | 住院第1天 （手术后））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "医师 签名 |  | "
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "医师 签名 |  | ",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:090375de01b650b7"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-5A4761AD-S052",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-5A4761AD",
+      "title": "急性化脓性阑尾炎",
+      "version": "2019",
+      "section": "路径表单2",
+      "locator": "表2 行2（表头: 日期 | 住院第2天 （术后第1天） | 住院第3天 （术后第2天））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "主 要 诊 疗 工 作 | 检查患儿的全身情况及腹部情况 了解肠功能恢复情况 检查伤口敷料情况 评估辅助检查结果 上级医师查房 | 了解患儿的出入量 检查患儿的一般情况及腹部情况 检查伤口敷料 评估实验室检查结果 医师查房"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "主 要 诊 疗 工 作 | 检查患儿的全身情况及腹部情况 了解肠功能恢复情况 检查伤口敷料情况 评估辅助检查结果 上级医师查房 | 了解患儿的出入量 检查患儿的一般情况及腹部情况 检查伤口敷料 评估实验室检查结果 医师查房",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:1ad3975cb0673b2c"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-5A4761AD-S053",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-5A4761AD",
+      "title": "急性化脓性阑尾炎",
+      "version": "2019",
+      "section": "路径表单2",
+      "locator": "表2 行3（表头: 日期 | 住院第2天 （术后第1天） | 住院第3天 （术后第2天））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "重 点 医 嘱 | 长期医嘱 一级护理 饮水 抗菌药物 生理维持液 静脉营养（必要时） 保心肌（必要时） 保肝（必要时） 停保留导尿（必要时） 停会阴冲洗（必要时） 临时医嘱 血常规（必要时） 补充液体及电解质 纠正酸中毒（必要时） 止血药（必要时） | 长期医嘱 一级护理 流质饮食或半流质饮食 抗菌药物 生理维持液 静脉营养（必要时） 保心肌（必要时） 保肝（必要时） 临时医嘱 补充液体及电解质"
+    },
+    "entities": [
+      {
+        "mention": "血常规",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      }
+    ],
+    "relations": [
+      {
+        "head": "急性化脓性阑尾炎",
+        "pred": "需检查",
+        "tail": "检查项目集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "重 点 医 嘱 | 长期医嘱 一级护理 饮水 抗菌药物 生理维持液 静脉营养（必要时） 保心肌（必要时） 保肝（必要时） 停保留导尿（必要时） 停会阴冲洗（必要时） 临时医嘱 血常规（必要时） 补充液体及电解质 纠正酸中毒（必要时） 止血药（必要时） | 长期医嘱 一级护理 流质饮食或半流质饮食 抗菌药物 生理维持液 静脉营养（必要时） 保心肌（必要时） 保肝（必要时） 临时医嘱 补充液体及电解质",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:4d3daf004c1864d1"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-5A4761AD-S054",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-5A4761AD",
+      "title": "急性化脓性阑尾炎",
+      "version": "2019",
+      "section": "路径表单2",
+      "locator": "表2 行4（表头: 日期 | 住院第2天 （术后第1天） | 住院第3天 （术后第2天））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "主要 护理 工作 | 观察生命体征 执行各项医嘱 观察补液速度 观察记录引流物 记录尿便情况 疼痛护理指导 | 观察生命体征 执行各项医嘱 观察补液速度 观察记录引流物 记录尿便情况 疼痛护理指导"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "主要 护理 工作 | 观察生命体征 执行各项医嘱 观察补液速度 观察记录引流物 记录尿便情况 疼痛护理指导 | 观察生命体征 执行各项医嘱 观察补液速度 观察记录引流物 记录尿便情况 疼痛护理指导",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:86f06845cd6f944d"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-5A4761AD-S055",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-5A4761AD",
+      "title": "急性化脓性阑尾炎",
+      "version": "2019",
+      "section": "路径表单2",
+      "locator": "表2 行5（表头: 日期 | 住院第2天 （术后第1天） | 住院第3天 （术后第2天））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "病情 变异 记录 | □无  □有，原因： 1. 2. | □无  □有，原因： 1. 2."
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "病情 变异 记录 | □无  □有，原因： 1. 2. | □无  □有，原因： 1. 2.",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:049e972035debc49"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-5A4761AD-S056",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-5A4761AD",
+      "title": "急性化脓性阑尾炎",
+      "version": "2019",
+      "section": "路径表单2",
+      "locator": "表2 行6（表头: 日期 | 住院第2天 （术后第1天） | 住院第3天 （术后第2天））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "护士 签名 |  | "
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "护士 签名 |  | ",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:ba2f2c2b33aeb858"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-5A4761AD-S057",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-5A4761AD",
+      "title": "急性化脓性阑尾炎",
+      "version": "2019",
+      "section": "路径表单2",
+      "locator": "表2 行7（表头: 日期 | 住院第2天 （术后第1天） | 住院第3天 （术后第2天））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "医师 签名 |  | "
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "医师 签名 |  | ",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:090375de01b650b7"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-5A4761AD-S058",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-5A4761AD",
+      "title": "急性化脓性阑尾炎",
+      "version": "2019",
+      "section": "路径表单3",
+      "locator": "表3 行2（表头: 日期 | 住院第4天 （术后第3天） | 住院第5～7天 （术后第4～6天，出院日））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "主 要 诊 疗 工 作 | 了解患儿的出入量 检查患儿的一般情况及腹部情况 检查伤口换敷料 | 检查患儿的一般情况及腹部情况 检查伤口换敷料 完成出院小结 交代患儿家长注意事项"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "主 要 诊 疗 工 作 | 了解患儿的出入量 检查患儿的一般情况及腹部情况 检查伤口换敷料 | 检查患儿的一般情况及腹部情况 检查伤口换敷料 完成出院小结 交代患儿家长注意事项",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:288b1d9652609e08"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-5A4761AD-S059",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-5A4761AD",
+      "title": "急性化脓性阑尾炎",
+      "version": "2019",
+      "section": "路径表单3",
+      "locator": "表3 行3（表头: 日期 | 住院第4天 （术后第3天） | 住院第5～7天 （术后第4～6天，出院日））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "重 点 医 嘱 | 长期医嘱 一级护理 半流质饮食或普通饮食 抗菌药物 生理维持液 保心肌（必要时） 保肝（必要时） 伤口理疗 临时医嘱 补充液体及电解质 血常规 换药 | 长期医嘱 二级护理 半流质饮食 停输液支持 停抗菌药物 临时医嘱 今日出院 带药 换药 超声检查（必要时） 血常规（必要时）"
+    },
+    "entities": [
+      {
+        "mention": "超声",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "血常规",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      }
+    ],
+    "relations": [
+      {
+        "head": "急性化脓性阑尾炎",
+        "pred": "需检查",
+        "tail": "检查项目集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "重 点 医 嘱 | 长期医嘱 一级护理 半流质饮食或普通饮食 抗菌药物 生理维持液 保心肌（必要时） 保肝（必要时） 伤口理疗 临时医嘱 补充液体及电解质 血常规 换药 | 长期医嘱 二级护理 半流质饮食 停输液支持 停抗菌药物 临时医嘱 今日出院 带药 换药 超声检查（必要时） 血常规（必要时）",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:7585cc83badc3988"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.74,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-5A4761AD-S060",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-5A4761AD",
+      "title": "急性化脓性阑尾炎",
+      "version": "2019",
+      "section": "路径表单3",
+      "locator": "表3 行4（表头: 日期 | 住院第4天 （术后第3天） | 住院第5～7天 （术后第4～6天，出院日））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "主要 护理 工作 | 饮食护理 观察生命体征 执行各项医嘱 观察补液速度 观察记录引流物 记录尿便情况 | 观察生命体征 执行各项医嘱 观察记录引流物 记录尿便情况"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "主要 护理 工作 | 饮食护理 观察生命体征 执行各项医嘱 观察补液速度 观察记录引流物 记录尿便情况 | 观察生命体征 执行各项医嘱 观察记录引流物 记录尿便情况",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:44ee84aaae30efe4"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-5A4761AD-S061",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-5A4761AD",
+      "title": "急性化脓性阑尾炎",
+      "version": "2019",
+      "section": "路径表单3",
+      "locator": "表3 行5（表头: 日期 | 住院第4天 （术后第3天） | 住院第5～7天 （术后第4～6天，出院日））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "病情 变异 记录 | □无  □有，原因： 1. 2. | □无  □有，原因： 1. 2."
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "病情 变异 记录 | □无  □有，原因： 1. 2. | □无  □有，原因： 1. 2.",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:049e972035debc49"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-5A4761AD-S062",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-5A4761AD",
+      "title": "急性化脓性阑尾炎",
+      "version": "2019",
+      "section": "路径表单3",
+      "locator": "表3 行6（表头: 日期 | 住院第4天 （术后第3天） | 住院第5～7天 （术后第4～6天，出院日））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "护士 签名 |  | "
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "护士 签名 |  | ",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:ba2f2c2b33aeb858"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-5A4761AD-S063",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-5A4761AD",
+      "title": "急性化脓性阑尾炎",
+      "version": "2019",
+      "section": "路径表单3",
+      "locator": "表3 行7（表头: 日期 | 住院第4天 （术后第3天） | 住院第5～7天 （术后第4～6天，出院日））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "医师 签名 |  | "
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "医师 签名 |  | ",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:090375de01b650b7"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  }
+]

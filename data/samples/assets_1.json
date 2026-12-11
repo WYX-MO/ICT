@@ -1,10 +1,10 @@
 [
   {
-    "asset_id": "CP-4B080BD9-S001",
+    "asset_id": "CP-ABA95E12-S001",
     "modality": "text",
     "asset_type": "guideline_text",
     "source": {
-      "doc_id": "CP-4B080BD9",
+      "doc_id": "CP-ABA95E12",
       "title": "原发性肝细胞癌",
       "version": "2019",
       "section": "文档开头",
@@ -35,11 +35,11 @@
     "created_at": "2026-11-30T12:56:34+00:00"
   },
   {
-    "asset_id": "CP-4B080BD9-S002",
+    "asset_id": "CP-ABA95E12-S002",
     "modality": "text",
     "asset_type": "guideline_text",
     "source": {
-      "doc_id": "CP-4B080BD9",
+      "doc_id": "CP-ABA95E12",
       "title": "原发性肝细胞癌",
       "version": "2019",
       "section": "文档开头",
@@ -62,11 +62,11 @@
     "created_at": "2026-11-30T12:56:34+00:00"
   },
   {
-    "asset_id": "CP-4B080BD9-S003",
+    "asset_id": "CP-ABA95E12-S003",
     "modality": "text",
     "asset_type": "guideline_text",
     "source": {
-      "doc_id": "CP-4B080BD9",
+      "doc_id": "CP-ABA95E12",
       "title": "原发性肝细胞癌",
       "version": "2019",
       "section": "一、原发性肝细胞癌临床路径标准住院流程",
@@ -97,11 +97,11 @@
     "created_at": "2026-11-30T12:56:34+00:00"
   },
   {
-    "asset_id": "CP-4B080BD9-S004",
+    "asset_id": "CP-ABA95E12-S004",
     "modality": "text",
     "asset_type": "guideline_text",
     "source": {
-      "doc_id": "CP-4B080BD9",
+      "doc_id": "CP-ABA95E12",
       "title": "原发性肝细胞癌",
       "version": "2019",
       "section": "（一）适用对象",
@@ -124,11 +124,11 @@
     "created_at": "2026-11-30T12:56:34+00:00"
   },
   {
-    "asset_id": "CP-4B080BD9-S005",
+    "asset_id": "CP-ABA95E12-S005",
     "modality": "text",
     "asset_type": "guideline_text",
     "source": {
-      "doc_id": "CP-4B080BD9",
+      "doc_id": "CP-ABA95E12",
       "title": "原发性肝细胞癌",
       "version": "2019",
       "section": "（一）适用对象",
@@ -196,11 +196,11 @@
     "created_at": "2026-11-30T12:56:34+00:00"
   },
   {
-    "asset_id": "CP-4B080BD9-S006",
+    "asset_id": "CP-ABA95E12-S006",
     "modality": "text",
     "asset_type": "guideline_text",
     "source": {
-      "doc_id": "CP-4B080BD9",
+      "doc_id": "CP-ABA95E12",
       "title": "原发性肝细胞癌",
       "version": "2019",
       "section": "（二）诊断依据",
@@ -223,11 +223,11 @@
     "created_at": "2026-11-30T12:56:34+00:00"
   },
   {
-    "asset_id": "CP-4B080BD9-S007",
+    "asset_id": "CP-ABA95E12-S007",
     "modality": "text",
     "asset_type": "guideline_text",
     "source": {
-      "doc_id": "CP-4B080BD9",
+      "doc_id": "CP-ABA95E12",
       "title": "原发性肝细胞癌",
       "version": "2019",
       "section": "（二）诊断依据",
@@ -250,11 +250,11 @@
     "created_at": "2026-11-30T12:56:34+00:00"
   },
   {
-    "asset_id": "CP-4B080BD9-S008",
+    "asset_id": "CP-ABA95E12-S008",
     "modality": "text",
     "asset_type": "guideline_text",
     "source": {
-      "doc_id": "CP-4B080BD9",
+      "doc_id": "CP-ABA95E12",
       "title": "原发性肝细胞癌",
       "version": "2019",
       "section": "（二）诊断依据",
@@ -277,11 +277,11 @@
     "created_at": "2026-11-30T12:56:34+00:00"
   },
   {
-    "asset_id": "CP-4B080BD9-S009",
+    "asset_id": "CP-ABA95E12-S009",
     "modality": "text",
     "asset_type": "guideline_text",
     "source": {
-      "doc_id": "CP-4B080BD9",
+      "doc_id": "CP-ABA95E12",
       "title": "原发性肝细胞癌",
       "version": "2019",
       "section": "2.体征：肝脏肿大，可触及肝脏肿块以及肝硬化的体征。",
@@ -304,11 +304,11 @@
     "created_at": "2026-11-30T12:56:34+00:00"
   },
   {
-    "asset_id": "CP-4B080BD9-S010",
+    "asset_id": "CP-ABA95E12-S010",
     "modality": "text",
     "asset_type": "guideline_text",
     "source": {
-      "doc_id": "CP-4B080BD9",
+      "doc_id": "CP-ABA95E12",
       "title": "原发性肝细胞癌",
       "version": "2019",
       "section": "3.影像学检查：超声、超声造影、动态螺旋CT、MRI、肝动脉造影或超声引导下诊断性穿刺。",
@@ -381,11 +381,11 @@
     "created_at": "2026-11-30T12:56:34+00:00"
   },
   {
-    "asset_id": "CP-4B080BD9-S011",
+    "asset_id": "CP-ABA95E12-S011",
     "modality": "text",
     "asset_type": "guideline_text",
     "source": {
-      "doc_id": "CP-4B080BD9",
+      "doc_id": "CP-ABA95E12",
       "title": "原发性肝细胞癌",
       "version": "2019",
       "section": "3.影像学检查：超声、超声造影、动态螺旋CT、MRI、肝动脉造影或超声引导下诊断性穿刺。",
@@ -430,11 +430,11 @@
     "created_at": "2026-11-30T12:56:34+00:00"
   },
   {
-    "asset_id": "CP-4B080BD9-S012",
+    "asset_id": "CP-ABA95E12-S012",
     "modality": "text",
     "asset_type": "guideline_text",
     "source": {
-      "doc_id": "CP-4B080BD9",
+      "doc_id": "CP-ABA95E12",
       "title": "原发性肝细胞癌",
       "version": "2019",
       "section": "5.结合病史：乙型肝炎、丙型肝炎肝炎病史或酗酒史等",
@@ -457,11 +457,11 @@
     "created_at": "2026-11-30T12:56:34+00:00"
   },
   {
-    "asset_id": "CP-4B080BD9-S013",
+    "asset_id": "CP-ABA95E12-S013",
     "modality": "text",
     "asset_type": "guideline_text",
     "source": {
-      "doc_id": "CP-4B080BD9",
+      "doc_id": "CP-ABA95E12",
       "title": "原发性肝细胞癌",
       "version": "2019",
       "section": "（三）选择治疗方案的依据",
@@ -484,11 +484,11 @@
     "created_at": "2026-11-30T12:56:34+00:00"
   },
   {
-    "asset_id": "CP-4B080BD9-S014",
+    "asset_id": "CP-ABA95E12-S014",
     "modality": "text",
     "asset_type": "guideline_text",
     "source": {
-      "doc_id": "CP-4B080BD9",
+      "doc_id": "CP-ABA95E12",
       "title": "原发性肝细胞癌",
       "version": "2019",
       "section": "（三）选择治疗方案的依据",
@@ -511,11 +511,11 @@
     "created_at": "2026-11-30T12:56:34+00:00"
   },
   {
-    "asset_id": "CP-4B080BD9-S015",
+    "asset_id": "CP-ABA95E12-S015",
     "modality": "text",
     "asset_type": "guideline_text",
     "source": {
-      "doc_id": "CP-4B080BD9",
+      "doc_id": "CP-ABA95E12",
       "title": "原发性肝细胞癌",
       "version": "2019",
       "section": "1.根据术前检查所获得的资料，多学科评估结果。",
@@ -538,11 +538,11 @@
     "created_at": "2026-11-30T12:56:34+00:00"
   },
   {
-    "asset_id": "CP-4B080BD9-S016",
+    "asset_id": "CP-ABA95E12-S016",
     "modality": "text",
     "asset_type": "guideline_text",
     "source": {
-      "doc_id": "CP-4B080BD9",
+      "doc_id": "CP-ABA95E12",
       "title": "原发性肝细胞癌",
       "version": "2019",
       "section": "2.根据肿瘤分期选择治疗方法。",
@@ -565,11 +565,11 @@
     "created_at": "2026-11-30T12:56:34+00:00"
   },
   {
-    "asset_id": "CP-4B080BD9-S017",
+    "asset_id": "CP-ABA95E12-S017",
     "modality": "text",
     "asset_type": "guideline_text",
     "source": {
-      "doc_id": "CP-4B080BD9",
+      "doc_id": "CP-ABA95E12",
       "title": "原发性肝细胞癌",
       "version": "2019",
       "section": "3.患者满足肝切除术的条件：",
@@ -607,11 +607,11 @@
     "created_at": "2026-11-30T12:56:34+00:00"
   },
   {
-    "asset_id": "CP-4B080BD9-S018",
+    "asset_id": "CP-ABA95E12-S018",
     "modality": "text",
     "asset_type": "guideline_text",
     "source": {
-      "doc_id": "CP-4B080BD9",
+      "doc_id": "CP-ABA95E12",
       "title": "原发性肝细胞癌",
       "version": "2019",
       "section": "3.患者满足肝切除术的条件：",
@@ -662,11 +662,11 @@
     "created_at": "2026-11-30T12:56:34+00:00"
   },
   {
-    "asset_id": "CP-4B080BD9-S019",
+    "asset_id": "CP-ABA95E12-S019",
     "modality": "text",
     "asset_type": "guideline_text",
     "source": {
-      "doc_id": "CP-4B080BD9",
+      "doc_id": "CP-ABA95E12",
       "title": "原发性肝细胞癌",
       "version": "2019",
       "section": "3.患者满足肝切除术的条件：",
@@ -689,11 +689,11 @@
     "created_at": "2026-11-30T12:56:34+00:00"
   },
   {
-    "asset_id": "CP-4B080BD9-S020",
+    "asset_id": "CP-ABA95E12-S020",
     "modality": "text",
     "asset_type": "guideline_text",
     "source": {
-      "doc_id": "CP-4B080BD9",
+      "doc_id": "CP-ABA95E12",
       "title": "原发性肝细胞癌",
       "version": "2019",
       "section": "（四）标准住院日为12～18天",
@@ -716,11 +716,11 @@
     "created_at": "2026-11-30T12:56:34+00:00"
   },
   {
-    "asset_id": "CP-4B080BD9-S021",
+    "asset_id": "CP-ABA95E12-S021",
     "modality": "text",
     "asset_type": "guideline_text",
     "source": {
-      "doc_id": "CP-4B080BD9",
+      "doc_id": "CP-ABA95E12",
       "title": "原发性肝细胞癌",
       "version": "2019",
       "section": "（五）进入路径标准",
@@ -743,11 +743,11 @@
     "created_at": "2026-11-30T12:56:34+00:00"
   },
   {
-    "asset_id": "CP-4B080BD9-S022",
+    "asset_id": "CP-ABA95E12-S022",
     "modality": "text",
     "asset_type": "guideline_text",
     "source": {
-      "doc_id": "CP-4B080BD9",
+      "doc_id": "CP-ABA95E12",
       "title": "原发性肝细胞癌",
       "version": "2019",
       "section": "1.第一诊断必须符合ICD-10：C22.0原发性肝细胞癌疾病编码。",
@@ -794,11 +794,11 @@
     "created_at": "2026-11-30T12:56:34+00:00"
   },
   {
-    "asset_id": "CP-4B080BD9-S023",
+    "asset_id": "CP-ABA95E12-S023",
     "modality": "text",
     "asset_type": "guideline_text",
     "source": {
-      "doc_id": "CP-4B080BD9",
+      "doc_id": "CP-ABA95E12",
       "title": "原发性肝细胞癌",
       "version": "2019",
       "section": "2.符合行部分肝切除或肝叶切除术标准（ICD-9-CM-3：50.22/50.3）且患者本人有手术治疗意愿。",
@@ -858,11 +858,11 @@
     "created_at": "2026-11-30T12:56:34+00:00"
   },
   {
-    "asset_id": "CP-4B080BD9-S024",
+    "asset_id": "CP-ABA95E12-S024",
     "modality": "text",
     "asset_type": "guideline_text",
     "source": {
-      "doc_id": "CP-4B080BD9",
+      "doc_id": "CP-ABA95E12",
       "title": "原发性肝细胞癌",
       "version": "2019",
       "section": "3.当患者合并其他疾病，但住院期间不需要特殊处理也不影响第一诊断的临床路径流程实施时，可以进入路径。",
@@ -885,11 +885,11 @@
     "created_at": "2026-11-30T12:56:34+00:00"
   },
   {
-    "asset_id": "CP-4B080BD9-S025",
+    "asset_id": "CP-ABA95E12-S025",
     "modality": "text",
     "asset_type": "guideline_text",
     "source": {
-      "doc_id": "CP-4B080BD9",
+      "doc_id": "CP-ABA95E12",
       "title": "原发性肝细胞癌",
       "version": "2019",
       "section": "（六）术前准备2～5天",
@@ -912,11 +912,11 @@
     "created_at": "2026-11-30T12:56:34+00:00"
   },
   {
-    "asset_id": "CP-4B080BD9-S026",
+    "asset_id": "CP-ABA95E12-S026",
     "modality": "text",
     "asset_type": "guideline_text",
     "source": {
-      "doc_id": "CP-4B080BD9",
+      "doc_id": "CP-ABA95E12",
       "title": "原发性肝细胞癌",
       "version": "2019",
       "section": "1.必需的检查项目：",
@@ -939,11 +939,11 @@
     "created_at": "2026-11-30T12:56:34+00:00"
   },
   {
-    "asset_id": "CP-4B080BD9-S027",
+    "asset_id": "CP-ABA95E12-S027",
     "modality": "text",
     "asset_type": "guideline_text",
     "source": {
-      "doc_id": "CP-4B080BD9",
+      "doc_id": "CP-ABA95E12",
       "title": "原发性肝细胞癌",
       "version": "2019",
       "section": "1.必需的检查项目：",
@@ -988,11 +988,11 @@
     "created_at": "2026-11-30T12:56:34+00:00"
   },
   {
-    "asset_id": "CP-4B080BD9-S028",
+    "asset_id": "CP-ABA95E12-S028",
     "modality": "text",
     "asset_type": "guideline_text",
     "source": {
-      "doc_id": "CP-4B080BD9",
+      "doc_id": "CP-ABA95E12",
       "title": "原发性肝细胞癌",
       "version": "2019",
       "section": "1.必需的检查项目：",
@@ -1051,11 +1051,11 @@
     "created_at": "2026-11-30T12:56:34+00:00"
   },
   {
-    "asset_id": "CP-4B080BD9-S029",
+    "asset_id": "CP-ABA95E12-S029",
     "modality": "text",
     "asset_type": "guideline_text",
     "source": {
-      "doc_id": "CP-4B080BD9",
+      "doc_id": "CP-ABA95E12",
       "title": "原发性肝细胞癌",
       "version": "2019",
       "section": "1.必需的检查项目：",
@@ -1113,11 +1113,11 @@
     "created_at": "2026-11-30T12:56:34+00:00"
   },
   {
-    "asset_id": "CP-4B080BD9-S030",
+    "asset_id": "CP-ABA95E12-S030",
     "modality": "text",
     "asset_type": "guideline_text",
     "source": {
-      "doc_id": "CP-4B080BD9",
+      "doc_id": "CP-ABA95E12",
       "title": "原发性肝细胞癌",
       "version": "2019",
       "section": "1.必需的检查项目：",
@@ -1176,11 +1176,11 @@
     "created_at": "2026-11-30T12:56:34+00:00"
   },
   {
-    "asset_id": "CP-4B080BD9-S031",
+    "asset_id": "CP-ABA95E12-S031",
     "modality": "text",
     "asset_type": "guideline_text",
     "source": {
-      "doc_id": "CP-4B080BD9",
+      "doc_id": "CP-ABA95E12",
       "title": "原发性肝细胞癌",
       "version": "2019",
       "section": "2.根据病情，可考虑进一步检查：",
@@ -1203,11 +1203,11 @@
     "created_at": "2026-11-30T12:56:34+00:00"
   },
   {
-    "asset_id": "CP-4B080BD9-S032",
+    "asset_id": "CP-ABA95E12-S032",
     "modality": "text",
     "asset_type": "guideline_text",
     "source": {
-      "doc_id": "CP-4B080BD9",
+      "doc_id": "CP-ABA95E12",
       "title": "原发性肝细胞癌",
       "version": "2019",
       "section": "2.根据病情，可考虑进一步检查：",
@@ -1230,11 +1230,11 @@
     "created_at": "2026-11-30T12:56:34+00:00"
   },
   {
-    "asset_id": "CP-4B080BD9-S033",
+    "asset_id": "CP-ABA95E12-S033",
     "modality": "text",
     "asset_type": "guideline_text",
     "source": {
-      "doc_id": "CP-4B080BD9",
+      "doc_id": "CP-ABA95E12",
       "title": "原发性肝细胞癌",
       "version": "2019",
       "section": "2.根据病情，可考虑进一步检查：",
@@ -1257,11 +1257,11 @@
     "created_at": "2026-11-30T12:56:34+00:00"
   },
   {
-    "asset_id": "CP-4B080BD9-S034",
+    "asset_id": "CP-ABA95E12-S034",
     "modality": "text",
     "asset_type": "guideline_text",
     "source": {
-      "doc_id": "CP-4B080BD9",
+      "doc_id": "CP-ABA95E12",
       "title": "原发性肝细胞癌",
       "version": "2019",
       "section": "2.根据病情，可考虑进一步检查：",
@@ -1299,11 +1299,11 @@
     "created_at": "2026-11-30T12:56:34+00:00"
   },
   {
-    "asset_id": "CP-4B080BD9-S035",
+    "asset_id": "CP-ABA95E12-S035",
     "modality": "text",
     "asset_type": "guideline_text",
     "source": {
-      "doc_id": "CP-4B080BD9",
+      "doc_id": "CP-ABA95E12",
       "title": "原发性肝细胞癌",
       "version": "2019",
       "section": "2.根据病情，可考虑进一步检查：",
@@ -1326,11 +1326,11 @@
     "created_at": "2026-11-30T12:56:34+00:00"
   },
   {
-    "asset_id": "CP-4B080BD9-S036",
+    "asset_id": "CP-ABA95E12-S036",
     "modality": "text",
     "asset_type": "guideline_text",
     "source": {
-      "doc_id": "CP-4B080BD9",
+      "doc_id": "CP-ABA95E12",
       "title": "原发性肝细胞癌",
       "version": "2019",
       "section": "2.根据病情，可考虑进一步检查：",
@@ -1368,11 +1368,11 @@
     "created_at": "2026-11-30T12:56:34+00:00"
   },
   {
-    "asset_id": "CP-4B080BD9-S037",
+    "asset_id": "CP-ABA95E12-S037",
     "modality": "text",
     "asset_type": "guideline_text",
     "source": {
-      "doc_id": "CP-4B080BD9",
+      "doc_id": "CP-ABA95E12",
       "title": "原发性肝细胞癌",
       "version": "2019",
       "section": "2.根据病情，可考虑进一步检查：",
@@ -1410,11 +1410,11 @@
     "created_at": "2026-11-30T12:56:34+00:00"
   },
   {
-    "asset_id": "CP-4B080BD9-S038",
+    "asset_id": "CP-ABA95E12-S038",
     "modality": "text",
     "asset_type": "guideline_text",
     "source": {
-      "doc_id": "CP-4B080BD9",
+      "doc_id": "CP-ABA95E12",
       "title": "原发性肝细胞癌",
       "version": "2019",
       "section": "（七）选择用药",
@@ -1437,11 +1437,11 @@
     "created_at": "2026-11-30T12:56:34+00:00"
   },
   {
-    "asset_id": "CP-4B080BD9-S039",
+    "asset_id": "CP-ABA95E12-S039",
     "modality": "text",
     "asset_type": "guideline_text",
     "source": {
-      "doc_id": "CP-4B080BD9",
+      "doc_id": "CP-ABA95E12",
       "title": "原发性肝细胞癌",
       "version": "2019",
       "section": "（七）选择用药",
@@ -1464,11 +1464,11 @@
     "created_at": "2026-11-30T12:56:34+00:00"
   },
   {
-    "asset_id": "CP-4B080BD9-S040",
+    "asset_id": "CP-ABA95E12-S040",
     "modality": "text",
     "asset_type": "guideline_text",
     "source": {
-      "doc_id": "CP-4B080BD9",
+      "doc_id": "CP-ABA95E12",
       "title": "原发性肝细胞癌",
       "version": "2019",
       "section": "2.如有继发感染征象，尽早开始抗菌药物的经验治疗，并进行细菌培养指导用药。",
@@ -1491,11 +1491,11 @@
     "created_at": "2026-11-30T12:56:34+00:00"
   },
   {
-    "asset_id": "CP-4B080BD9-S041",
+    "asset_id": "CP-ABA95E12-S041",
     "modality": "text",
     "asset_type": "guideline_text",
     "source": {
-      "doc_id": "CP-4B080BD9",
+      "doc_id": "CP-ABA95E12",
       "title": "原发性肝细胞癌",
       "version": "2019",
       "section": "2.如有继发感染征象，尽早开始抗菌药物的经验治疗，并进行细菌培养指导用药。",
@@ -1533,11 +1533,11 @@
     "created_at": "2026-11-30T12:56:34+00:00"
   },
   {
-    "asset_id": "CP-4B080BD9-S042",
+    "asset_id": "CP-ABA95E12-S042",
     "modality": "text",
     "asset_type": "guideline_text",
     "source": {
-      "doc_id": "CP-4B080BD9",
+      "doc_id": "CP-ABA95E12",
       "title": "原发性肝细胞癌",
       "version": "2019",
       "section": "4.依据病情，必要时应用保肝、改善凝血功能等药物。",
@@ -1575,11 +1575,11 @@
     "created_at": "2026-11-30T12:56:34+00:00"
   },
   {
-    "asset_id": "CP-4B080BD9-S043",
+    "asset_id": "CP-ABA95E12-S043",
     "modality": "text",
     "asset_type": "guideline_text",
     "source": {
-      "doc_id": "CP-4B080BD9",
+      "doc_id": "CP-ABA95E12",
       "title": "原发性肝细胞癌",
       "version": "2019",
       "section": "（八）手术日为入院后第4～7天",
@@ -1617,11 +1617,11 @@
     "created_at": "2026-11-30T12:56:34+00:00"
   },
   {
-    "asset_id": "CP-4B080BD9-S044",
+    "asset_id": "CP-ABA95E12-S044",
     "modality": "text",
     "asset_type": "guideline_text",
     "source": {
-      "doc_id": "CP-4B080BD9",
+      "doc_id": "CP-ABA95E12",
       "title": "原发性肝细胞癌",
       "version": "2019",
       "section": "1.麻醉方式：静吸复合麻醉。",
@@ -1644,11 +1644,11 @@
     "created_at": "2026-11-30T12:56:34+00:00"
   },
   {
-    "asset_id": "CP-4B080BD9-S045",
+    "asset_id": "CP-ABA95E12-S045",
     "modality": "text",
     "asset_type": "guideline_text",
     "source": {
-      "doc_id": "CP-4B080BD9",
+      "doc_id": "CP-ABA95E12",
       "title": "原发性肝细胞癌",
       "version": "2019",
       "section": "2.手术方式：",
@@ -1686,11 +1686,11 @@
     "created_at": "2026-11-30T12:56:34+00:00"
   },
   {
-    "asset_id": "CP-4B080BD9-S046",
+    "asset_id": "CP-ABA95E12-S046",
     "modality": "text",
     "asset_type": "guideline_text",
     "source": {
-      "doc_id": "CP-4B080BD9",
+      "doc_id": "CP-ABA95E12",
       "title": "原发性肝细胞癌",
       "version": "2019",
       "section": "2.手术方式：",
@@ -1713,11 +1713,11 @@
     "created_at": "2026-11-30T12:56:34+00:00"
   },
   {
-    "asset_id": "CP-4B080BD9-S047",
+    "asset_id": "CP-ABA95E12-S047",
     "modality": "text",
     "asset_type": "guideline_text",
     "source": {
-      "doc_id": "CP-4B080BD9",
+      "doc_id": "CP-ABA95E12",
       "title": "原发性肝细胞癌",
       "version": "2019",
       "section": "2.手术方式：",
@@ -1755,11 +1755,11 @@
     "created_at": "2026-11-30T12:56:34+00:00"
   },
   {
-    "asset_id": "CP-4B080BD9-S048",
+    "asset_id": "CP-ABA95E12-S048",
     "modality": "text",
     "asset_type": "guideline_text",
     "source": {
-      "doc_id": "CP-4B080BD9",
+      "doc_id": "CP-ABA95E12",
       "title": "原发性肝细胞癌",
       "version": "2019",
       "section": "3.术中用药：麻醉常规用药，补充血容量药物（晶体、胶体）。",
@@ -1782,11 +1782,11 @@
     "created_at": "2026-11-30T12:56:34+00:00"
   },
   {
-    "asset_id": "CP-4B080BD9-S049",
+    "asset_id": "CP-ABA95E12-S049",
     "modality": "text",
     "asset_type": "guideline_text",
     "source": {
-      "doc_id": "CP-4B080BD9",
+      "doc_id": "CP-ABA95E12",
       "title": "原发性肝细胞癌",
       "version": "2019",
       "section": "4.输血：根据术前血红蛋白状况及术中出血情况而定。",
@@ -1809,11 +1809,11 @@
     "created_at": "2026-11-30T12:56:34+00:00"
   },
   {
-    "asset_id": "CP-4B080BD9-S050",
+    "asset_id": "CP-ABA95E12-S050",
     "modality": "text",
     "asset_type": "guideline_text",
     "source": {
-      "doc_id": "CP-4B080BD9",
+      "doc_id": "CP-ABA95E12",
       "title": "原发性肝细胞癌",
       "version": "2019",
       "section": "5.病理学检查：切除标本解剖后作病理学检查，必要时行术中冰冻病理学检查。",
@@ -1851,11 +1851,11 @@
     "created_at": "2026-11-30T12:56:34+00:00"
   },
   {
-    "asset_id": "CP-4B080BD9-S051",
+    "asset_id": "CP-ABA95E12-S051",
     "modality": "text",
     "asset_type": "guideline_text",
     "source": {
-      "doc_id": "CP-4B080BD9",
+      "doc_id": "CP-ABA95E12",
       "title": "原发性肝细胞癌",
       "version": "2019",
       "section": "（九）术后住院恢复6～11天",
@@ -1878,11 +1878,11 @@
     "created_at": "2026-11-30T12:56:34+00:00"
   },
   {
-    "asset_id": "CP-4B080BD9-S052",
+    "asset_id": "CP-ABA95E12-S052",
     "modality": "text",
     "asset_type": "guideline_text",
     "source": {
-      "doc_id": "CP-4B080BD9",
+      "doc_id": "CP-ABA95E12",
       "title": "原发性肝细胞癌",
       "version": "2019",
       "section": "1.必须复查的检查项目：血常规、血电解质、肝功能、肾功能、凝血功能、肿瘤标志物。",
@@ -1941,11 +1941,11 @@
     "created_at": "2026-11-30T12:56:34+00:00"
   },
   {
-    "asset_id": "CP-4B080BD9-S053",
+    "asset_id": "CP-ABA95E12-S053",
     "modality": "text",
     "asset_type": "guideline_text",
     "source": {
-      "doc_id": "CP-4B080BD9",
+      "doc_id": "CP-ABA95E12",
       "title": "原发性肝细胞癌",
       "version": "2019",
       "section": "2.根据情况，选择检查项目：腹部超声、CT检查、X线胸片等。",
@@ -2010,11 +2010,11 @@
     "created_at": "2026-11-30T12:56:34+00:00"
   },
   {
-    "asset_id": "CP-4B080BD9-S054",
+    "asset_id": "CP-ABA95E12-S054",
     "modality": "text",
     "asset_type": "guideline_text",
     "source": {
-      "doc_id": "CP-4B080BD9",
+      "doc_id": "CP-ABA95E12",
       "title": "原发性肝细胞癌",
       "version": "2019",
       "section": "3.术后用药：",
@@ -2037,11 +2037,11 @@
     "created_at": "2026-11-30T12:56:34+00:00"
   },
   {
-    "asset_id": "CP-4B080BD9-S055",
+    "asset_id": "CP-ABA95E12-S055",
     "modality": "text",
     "asset_type": "guideline_text",
     "source": {
-      "doc_id": "CP-4B080BD9",
+      "doc_id": "CP-ABA95E12",
       "title": "原发性肝细胞癌",
       "version": "2019",
       "section": "3.术后用药：",
@@ -2064,11 +2064,11 @@
     "created_at": "2026-11-30T12:56:34+00:00"
   },
   {
-    "asset_id": "CP-4B080BD9-S056",
+    "asset_id": "CP-ABA95E12-S056",
     "modality": "text",
     "asset_type": "guideline_text",
     "source": {
-      "doc_id": "CP-4B080BD9",
+      "doc_id": "CP-ABA95E12",
       "title": "原发性肝细胞癌",
       "version": "2019",
       "section": "3.术后用药：",
@@ -2091,11 +2091,11 @@
     "created_at": "2026-11-30T12:56:34+00:00"
   },
   {
-    "asset_id": "CP-4B080BD9-S057",
+    "asset_id": "CP-ABA95E12-S057",
     "modality": "text",
     "asset_type": "guideline_text",
     "source": {
-      "doc_id": "CP-4B080BD9",
+      "doc_id": "CP-ABA95E12",
       "title": "原发性肝细胞癌",
       "version": "2019",
       "section": "4.各种管道处理：根据患者病情，尽早拔除胃管、尿管、引流管、深静脉穿刺管。",
@@ -2133,11 +2133,11 @@
     "created_at": "2026-11-30T12:56:34+00:00"
   },
   {
-    "asset_id": "CP-4B080BD9-S058",
+    "asset_id": "CP-ABA95E12-S058",
     "modality": "text",
     "asset_type": "guideline_text",
     "source": {
-      "doc_id": "CP-4B080BD9",
+      "doc_id": "CP-ABA95E12",
       "title": "原发性肝细胞癌",
       "version": "2019",
       "section": "5.康复情况监测：监测生命体征、有无并发症发生、胃肠道功能恢复情况、指导患者术后饮食。",
@@ -2160,11 +2160,11 @@
     "created_at": "2026-11-30T12:56:34+00:00"
   },
   {
-    "asset_id": "CP-4B080BD9-S059",
+    "asset_id": "CP-ABA95E12-S059",
     "modality": "text",
     "asset_type": "guideline_text",
     "source": {
-      "doc_id": "CP-4B080BD9",
+      "doc_id": "CP-ABA95E12",
       "title": "原发性肝细胞癌",
       "version": "2019",
       "section": "6.伤口护理。",
@@ -2187,11 +2187,11 @@
     "created_at": "2026-11-30T12:56:34+00:00"
   },
   {
-    "asset_id": "CP-4B080BD9-S060",
+    "asset_id": "CP-ABA95E12-S060",
     "modality": "text",
     "asset_type": "guideline_text",
     "source": {
-      "doc_id": "CP-4B080BD9",
+      "doc_id": "CP-ABA95E12",
       "title": "原发性肝细胞癌",
       "version": "2019",
       "section": "（十）出院标准",
@@ -2214,11 +2214,11 @@
     "created_at": "2026-11-30T12:56:34+00:00"
   },
   {
-    "asset_id": "CP-4B080BD9-S061",
+    "asset_id": "CP-ABA95E12-S061",
     "modality": "text",
     "asset_type": "guideline_text",
     "source": {
-      "doc_id": "CP-4B080BD9",
+      "doc_id": "CP-ABA95E12",
       "title": "原发性肝细胞癌",
       "version": "2019",
       "section": "1.伤口愈合好，无感染征象。",
@@ -2241,11 +2241,11 @@
     "created_at": "2026-11-30T12:56:34+00:00"
   },
   {
-    "asset_id": "CP-4B080BD9-S062",
+    "asset_id": "CP-ABA95E12-S062",
     "modality": "text",
     "asset_type": "guideline_text",
     "source": {
-      "doc_id": "CP-4B080BD9",
+      "doc_id": "CP-ABA95E12",
       "title": "原发性肝细胞癌",
       "version": "2019",
       "section": "2.肠道功能基本恢复。",
@@ -2268,11 +2268,11 @@
     "created_at": "2026-11-30T12:56:34+00:00"
   },
   {
-    "asset_id": "CP-4B080BD9-S063",
+    "asset_id": "CP-ABA95E12-S063",
     "modality": "text",
     "asset_type": "guideline_text",
     "source": {
-      "doc_id": "CP-4B080BD9",
+      "doc_id": "CP-ABA95E12",
       "title": "原发性肝细胞癌",
       "version": "2019",
       "section": "3.常规实验室检查指标复查无明显异常，影像学复查（根据患者病情进行）无明显异常。",
@@ -2295,11 +2295,11 @@
     "created_at": "2026-11-30T12:56:34+00:00"
   },
   {
-    "asset_id": "CP-4B080BD9-S064",
+    "asset_id": "CP-ABA95E12-S064",
     "modality": "text",
     "asset_type": "guideline_text",
     "source": {
-      "doc_id": "CP-4B080BD9",
+      "doc_id": "CP-ABA95E12",
       "title": "原发性肝细胞癌",
       "version": "2019",
       "section": "4.没有需要住院处理的并发症和（或）合并症等。",
@@ -2322,11 +2322,11 @@
     "created_at": "2026-11-30T12:56:34+00:00"
   },
   {
-    "asset_id": "CP-4B080BD9-S065",
+    "asset_id": "CP-ABA95E12-S065",
     "modality": "text",
     "asset_type": "guideline_text",
     "source": {
-      "doc_id": "CP-4B080BD9",
+      "doc_id": "CP-ABA95E12",
       "title": "原发性肝细胞癌",
       "version": "2019",
       "section": "（十一）变异及原因分析",
@@ -2349,11 +2349,11 @@
     "created_at": "2026-11-30T12:56:34+00:00"
   },
   {
-    "asset_id": "CP-4B080BD9-S066",
+    "asset_id": "CP-ABA95E12-S066",
     "modality": "text",
     "asset_type": "guideline_text",
     "source": {
-      "doc_id": "CP-4B080BD9",
+      "doc_id": "CP-ABA95E12",
       "title": "原发性肝细胞癌",
       "version": "2019",
       "section": "1.合并症及并发症如全身重要器官功能不全，影响手术安全性者，需要进行相关的诊断和治疗。",
@@ -2391,11 +2391,11 @@
     "created_at": "2026-11-30T12:56:34+00:00"
   },
   {
-    "asset_id": "CP-4B080BD9-S067",
+    "asset_id": "CP-ABA95E12-S067",
     "modality": "text",
     "asset_type": "guideline_text",
     "source": {
-      "doc_id": "CP-4B080BD9",
+      "doc_id": "CP-ABA95E12",
       "title": "原发性肝细胞癌",
       "version": "2019",
       "section": "2.肝癌术前存在严重合并症，手术风险高，住院时间延长，费用增加：",
@@ -2433,11 +2433,11 @@
     "created_at": "2026-11-30T12:56:34+00:00"
   },
   {
-    "asset_id": "CP-4B080BD9-S068",
+    "asset_id": "CP-ABA95E12-S068",
     "modality": "text",
     "asset_type": "guideline_text",
     "source": {
-      "doc_id": "CP-4B080BD9",
+      "doc_id": "CP-ABA95E12",
       "title": "原发性肝细胞癌",
       "version": "2019",
       "section": "2.肝癌术前存在严重合并症，手术风险高，住院时间延长，费用增加：",
@@ -2460,11 +2460,11 @@
     "created_at": "2026-11-30T12:56:34+00:00"
   },
   {
-    "asset_id": "CP-4B080BD9-S069",
+    "asset_id": "CP-ABA95E12-S069",
     "modality": "text",
     "asset_type": "guideline_text",
     "source": {
-      "doc_id": "CP-4B080BD9",
+      "doc_id": "CP-ABA95E12",
       "title": "原发性肝细胞癌",
       "version": "2019",
       "section": "2.肝癌术前存在严重合并症，手术风险高，住院时间延长，费用增加：",
@@ -2487,11 +2487,11 @@
     "created_at": "2026-11-30T12:56:34+00:00"
   },
   {
-    "asset_id": "CP-4B080BD9-S070",
+    "asset_id": "CP-ABA95E12-S070",
     "modality": "text",
     "asset_type": "guideline_text",
     "source": {
-      "doc_id": "CP-4B080BD9",
+      "doc_id": "CP-ABA95E12",
       "title": "原发性肝细胞癌",
       "version": "2019",
       "section": "2.肝癌术前存在严重合并症，手术风险高，住院时间延长，费用增加：",
@@ -2536,11 +2536,11 @@
     "created_at": "2026-11-30T12:56:34+00:00"
   },
   {
-    "asset_id": "CP-4B080BD9-S071",
+    "asset_id": "CP-ABA95E12-S071",
     "modality": "text",
     "asset_type": "guideline_text",
     "source": {
-      "doc_id": "CP-4B080BD9",
+      "doc_id": "CP-ABA95E12",
       "title": "原发性肝细胞癌",
       "version": "2019",
       "section": "2.肝癌术前存在严重合并症，手术风险高，住院时间延长，费用增加：",
@@ -2563,11 +2563,11 @@
     "created_at": "2026-11-30T12:56:34+00:00"
   },
   {
-    "asset_id": "CP-4B080BD9-S072",
+    "asset_id": "CP-ABA95E12-S072",
     "modality": "text",
     "asset_type": "guideline_text",
     "source": {
-      "doc_id": "CP-4B080BD9",
+      "doc_id": "CP-ABA95E12",
       "title": "原发性肝细胞癌",
       "version": "2019",
       "section": "3.术前明确符合二期切除适应证者。",
@@ -2590,11 +2590,11 @@
     "created_at": "2026-11-30T12:56:34+00:00"
   },
   {
-    "asset_id": "CP-4B080BD9-S073",
+    "asset_id": "CP-ABA95E12-S073",
     "modality": "text",
     "asset_type": "guideline_text",
     "source": {
-      "doc_id": "CP-4B080BD9",
+      "doc_id": "CP-ABA95E12",
       "title": "原发性肝细胞癌",
       "version": "2019",
       "section": "4.不同意手术者，退出本路径。",
@@ -2632,11 +2632,11 @@
     "created_at": "2026-11-30T12:56:34+00:00"
   },
   {
-    "asset_id": "CP-4B080BD9-S074",
+    "asset_id": "CP-ABA95E12-S074",
     "modality": "text",
     "asset_type": "guideline_text",
     "source": {
-      "doc_id": "CP-4B080BD9",
+      "doc_id": "CP-ABA95E12",
       "title": "原发性肝细胞癌",
       "version": "2019",
       "section": "5.肝周脏器侵袭、肝外广泛转移。",
@@ -2659,11 +2659,11 @@
     "created_at": "2026-11-30T12:56:34+00:00"
   },
   {
-    "asset_id": "CP-4B080BD9-S075",
+    "asset_id": "CP-ABA95E12-S075",
     "modality": "text",
     "asset_type": "guideline_text",
     "source": {
-      "doc_id": "CP-4B080BD9",
+      "doc_id": "CP-ABA95E12",
       "title": "原发性肝细胞癌",
       "version": "2019",
       "section": "二、原发性肝细胞癌临床路径表单",
@@ -2694,11 +2694,11 @@
     "created_at": "2026-11-30T12:56:34+00:00"
   },
   {
-    "asset_id": "CP-4B080BD9-S076",
+    "asset_id": "CP-ABA95E12-S076",
     "modality": "text",
     "asset_type": "guideline_text",
     "source": {
-      "doc_id": "CP-4B080BD9",
+      "doc_id": "CP-ABA95E12",
       "title": "原发性肝细胞癌",
       "version": "2019",
       "section": "二、原发性肝细胞癌临床路径表单",
@@ -2745,11 +2745,11 @@
     "created_at": "2026-11-30T12:56:34+00:00"
   },
   {
-    "asset_id": "CP-4B080BD9-S077",
+    "asset_id": "CP-ABA95E12-S077",
     "modality": "text",
     "asset_type": "guideline_text",
     "source": {
-      "doc_id": "CP-4B080BD9",
+      "doc_id": "CP-ABA95E12",
       "title": "原发性肝细胞癌",
       "version": "2019",
       "section": "二、原发性肝细胞癌临床路径表单",
@@ -2802,11 +2802,11 @@
     "created_at": "2026-11-30T12:56:34+00:00"
   },
   {
-    "asset_id": "CP-4B080BD9-S078",
+    "asset_id": "CP-ABA95E12-S078",
     "modality": "text",
     "asset_type": "guideline_text",
     "source": {
-      "doc_id": "CP-4B080BD9",
+      "doc_id": "CP-ABA95E12",
       "title": "原发性肝细胞癌",
       "version": "2019",
       "section": "二、原发性肝细胞癌临床路径表单",
@@ -2829,11 +2829,11 @@
     "created_at": "2026-11-30T12:56:34+00:00"
   },
   {
-    "asset_id": "CP-4B080BD9-S079",
+    "asset_id": "CP-ABA95E12-S079",
     "modality": "text",
     "asset_type": "guideline_text",
     "source": {
-      "doc_id": "CP-4B080BD9",
+      "doc_id": "CP-ABA95E12",
       "title": "原发性肝细胞癌",
       "version": "2019",
       "section": "二、原发性肝细胞癌临床路径表单",
@@ -2856,11 +2856,11 @@
     "created_at": "2026-11-30T12:56:34+00:00"
   },
   {
-    "asset_id": "CP-4B080BD9-S080",
+    "asset_id": "CP-ABA95E12-S080",
     "modality": "table",
     "asset_type": "pathway_table",
     "source": {
-      "doc_id": "CP-4B080BD9",
+      "doc_id": "CP-ABA95E12",
       "title": "原发性肝细胞癌",
       "version": "2019",
       "section": "路径表单1",
@@ -2898,11 +2898,11 @@
     "created_at": "2026-11-30T12:56:34+00:00"
   },
   {
-    "asset_id": "CP-4B080BD9-S081",
+    "asset_id": "CP-ABA95E12-S081",
     "modality": "table",
     "asset_type": "pathway_table",
     "source": {
-      "doc_id": "CP-4B080BD9",
+      "doc_id": "CP-ABA95E12",
       "title": "原发性肝细胞癌",
       "version": "2019",
       "section": "路径表单1",
@@ -3037,11 +3037,11 @@
     "created_at": "2026-11-30T12:56:34+00:00"
   },
   {
-    "asset_id": "CP-4B080BD9-S082",
+    "asset_id": "CP-ABA95E12-S082",
     "modality": "table",
     "asset_type": "pathway_table",
     "source": {
-      "doc_id": "CP-4B080BD9",
+      "doc_id": "CP-ABA95E12",
       "title": "原发性肝细胞癌",
       "version": "2019",
       "section": "路径表单1",
@@ -3064,11 +3064,11 @@
     "created_at": "2026-11-30T12:56:34+00:00"
   },
   {
-    "asset_id": "CP-4B080BD9-S083",
+    "asset_id": "CP-ABA95E12-S083",
     "modality": "table",
     "asset_type": "pathway_table",
     "source": {
-      "doc_id": "CP-4B080BD9",
+      "doc_id": "CP-ABA95E12",
       "title": "原发性肝细胞癌",
       "version": "2019",
       "section": "路径表单1",
@@ -3091,11 +3091,11 @@
     "created_at": "2026-11-30T12:56:34+00:00"
   },
   {
-    "asset_id": "CP-4B080BD9-S084",
+    "asset_id": "CP-ABA95E12-S084",
     "modality": "table",
     "asset_type": "pathway_table",
     "source": {
-      "doc_id": "CP-4B080BD9",
+      "doc_id": "CP-ABA95E12",
       "title": "原发性肝细胞癌",
       "version": "2019",
       "section": "路径表单1",
@@ -3118,11 +3118,11 @@
     "created_at": "2026-11-30T12:56:34+00:00"
   },
   {
-    "asset_id": "CP-4B080BD9-S085",
+    "asset_id": "CP-ABA95E12-S085",
     "modality": "table",
     "asset_type": "pathway_table",
     "source": {
-      "doc_id": "CP-4B080BD9",
+      "doc_id": "CP-ABA95E12",
       "title": "原发性肝细胞癌",
       "version": "2019",
       "section": "路径表单1",
@@ -3145,11 +3145,11 @@
     "created_at": "2026-11-30T12:56:34+00:00"
   },
   {
-    "asset_id": "CP-4B080BD9-S086",
+    "asset_id": "CP-ABA95E12-S086",
     "modality": "table",
     "asset_type": "pathway_table",
     "source": {
-      "doc_id": "CP-4B080BD9",
+      "doc_id": "CP-ABA95E12",
       "title": "原发性肝细胞癌",
       "version": "2019",
       "section": "路径表单2",
@@ -3172,11 +3172,11 @@
     "created_at": "2026-11-30T12:56:34+00:00"
   },
   {
-    "asset_id": "CP-4B080BD9-S087",
+    "asset_id": "CP-ABA95E12-S087",
     "modality": "table",
     "asset_type": "pathway_table",
     "source": {
-      "doc_id": "CP-4B080BD9",
+      "doc_id": "CP-ABA95E12",
       "title": "原发性肝细胞癌",
       "version": "2019",
       "section": "路径表单2",
@@ -3227,11 +3227,11 @@
     "created_at": "2026-11-30T12:56:34+00:00"
   },
   {
-    "asset_id": "CP-4B080BD9-S088",
+    "asset_id": "CP-ABA95E12-S088",
     "modality": "table",
     "asset_type": "pathway_table",
     "source": {
-      "doc_id": "CP-4B080BD9",
+      "doc_id": "CP-ABA95E12",
       "title": "原发性肝细胞癌",
       "version": "2019",
       "section": "路径表单2",
@@ -3296,11 +3296,11 @@
     "created_at": "2026-11-30T12:56:34+00:00"
   },
   {
-    "asset_id": "CP-4B080BD9-S089",
+    "asset_id": "CP-ABA95E12-S089",
     "modality": "table",
     "asset_type": "pathway_table",
     "source": {
-      "doc_id": "CP-4B080BD9",
+      "doc_id": "CP-ABA95E12",
       "title": "原发性肝细胞癌",
       "version": "2019",
       "section": "路径表单2",
@@ -3338,11 +3338,11 @@
     "created_at": "2026-11-30T12:56:34+00:00"
   },
   {
-    "asset_id": "CP-4B080BD9-S090",
+    "asset_id": "CP-ABA95E12-S090",
     "modality": "table",
     "asset_type": "pathway_table",
     "source": {
-      "doc_id": "CP-4B080BD9",
+      "doc_id": "CP-ABA95E12",
       "title": "原发性肝细胞癌",
       "version": "2019",
       "section": "路径表单2",
@@ -3365,11 +3365,11 @@
     "created_at": "2026-11-30T12:56:34+00:00"
   },
   {
-    "asset_id": "CP-4B080BD9-S091",
+    "asset_id": "CP-ABA95E12-S091",
     "modality": "table",
     "asset_type": "pathway_table",
     "source": {
-      "doc_id": "CP-4B080BD9",
+      "doc_id": "CP-ABA95E12",
       "title": "原发性肝细胞癌",
       "version": "2019",
       "section": "路径表单2",
@@ -3392,11 +3392,11 @@
     "created_at": "2026-11-30T12:56:34+00:00"
   },
   {
-    "asset_id": "CP-4B080BD9-S092",
+    "asset_id": "CP-ABA95E12-S092",
     "modality": "table",
     "asset_type": "pathway_table",
     "source": {
-      "doc_id": "CP-4B080BD9",
+      "doc_id": "CP-ABA95E12",
       "title": "原发性肝细胞癌",
       "version": "2019",
       "section": "路径表单2",
@@ -3419,11 +3419,11 @@
     "created_at": "2026-11-30T12:56:34+00:00"
   },
   {
-    "asset_id": "CP-4B080BD9-S093",
+    "asset_id": "CP-ABA95E12-S093",
     "modality": "table",
     "asset_type": "pathway_table",
     "source": {
-      "doc_id": "CP-4B080BD9",
+      "doc_id": "CP-ABA95E12",
       "title": "原发性肝细胞癌",
       "version": "2019",
       "section": "路径表单3",
@@ -3474,11 +3474,11 @@
     "created_at": "2026-11-30T12:56:34+00:00"
   },
   {
-    "asset_id": "CP-4B080BD9-S094",
+    "asset_id": "CP-ABA95E12-S094",
     "modality": "table",
     "asset_type": "pathway_table",
     "source": {
-      "doc_id": "CP-4B080BD9",
+      "doc_id": "CP-ABA95E12",
       "title": "原发性肝细胞癌",
       "version": "2019",
       "section": "路径表单3",
@@ -3564,11 +3564,11 @@
     "created_at": "2026-11-30T12:56:34+00:00"
   },
   {
-    "asset_id": "CP-4B080BD9-S095",
+    "asset_id": "CP-ABA95E12-S095",
     "modality": "table",
     "asset_type": "pathway_table",
     "source": {
-      "doc_id": "CP-4B080BD9",
+      "doc_id": "CP-ABA95E12",
       "title": "原发性肝细胞癌",
       "version": "2019",
       "section": "路径表单3",
@@ -3591,11 +3591,11 @@
     "created_at": "2026-11-30T12:56:34+00:00"
   },
   {
-    "asset_id": "CP-4B080BD9-S096",
+    "asset_id": "CP-ABA95E12-S096",
     "modality": "table",
     "asset_type": "pathway_table",
     "source": {
-      "doc_id": "CP-4B080BD9",
+      "doc_id": "CP-ABA95E12",
       "title": "原发性肝细胞癌",
       "version": "2019",
       "section": "路径表单3",
@@ -3618,11 +3618,11 @@
     "created_at": "2026-11-30T12:56:34+00:00"
   },
   {
-    "asset_id": "CP-4B080BD9-S097",
+    "asset_id": "CP-ABA95E12-S097",
     "modality": "table",
     "asset_type": "pathway_table",
     "source": {
-      "doc_id": "CP-4B080BD9",
+      "doc_id": "CP-ABA95E12",
       "title": "原发性肝细胞癌",
       "version": "2019",
       "section": "路径表单3",
@@ -3645,11 +3645,11 @@
     "created_at": "2026-11-30T12:56:34+00:00"
   },
   {
-    "asset_id": "CP-4B080BD9-S098",
+    "asset_id": "CP-ABA95E12-S098",
     "modality": "table",
     "asset_type": "pathway_table",
     "source": {
-      "doc_id": "CP-4B080BD9",
+      "doc_id": "CP-ABA95E12",
       "title": "原发性肝细胞癌",
       "version": "2019",
       "section": "路径表单3",

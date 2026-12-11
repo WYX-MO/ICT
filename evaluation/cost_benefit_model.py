@@ -17,8 +17,9 @@
     在 ALOR 队列里的**名次**，验证"审计发现的问题是否会被排到审核人员眼前"。
     ⚠️ 循环性必须写明：这 6 条是被 S 维的码表值校验发现的，而值校验本身就是 ALOR 的
     打分信号之一，因此"6/6 进 Top-5%"是同义反复，只能证明**链路接上了**，
-    不能当"排序准确"的独立证据。对照配置关掉值校验后同 6 条落到 188～329 名，
-    恰好说明它们完全依赖该信号——这条对照比命中率本身更有信息量。
+    不能当"排序准确"的独立证据。对照配置关掉值校验后同 6 条落到队列中后段（本轮实测
+    第 195–342 名，Top-10% 内 0 命中），恰好说明它们完全依赖该信号——这条对照比命中率
+    本身更有信息量。并列切点对行序敏感，精确名次以 `data/cost_benefit.json` 为准。
   - 真实错误覆盖：`evaluation/active_learning_report_cmeie_real.json` 的 CMeIE 阶梯
     （Top-10/20/30% 总召回 0.106/0.210/0.312）。B/C 策略的漏检估计用这组数字，
     而不是用合成评测的 99.5%——后者衡量的是"规则能否识别它被设计来抓的错误"。
@@ -215,6 +216,7 @@ def main() -> None:
             "audit_invalid_in_topk": sum(1 for r in hit_rows if r["rank"] and r["rank"] <= k),
             "audit_invalid_total": len(hit_rows),
             "audit_invalid_max_rank": max((r["rank"] or 0) for r in hit_rows),
+            "audit_invalid_min_rank": min((r["rank"] or n) for r in hit_rows),
             "audit_invalid_min_budget_pct": round(
                 100 * max((r["rank"] or 0) for r in hit_rows) / n, 1),
             "tie_block_at_cut": tie_block_at(scored, k),
@@ -280,7 +282,8 @@ def main() -> None:
             f"{configs_out[default_name]['audit_invalid_min_budget_pct']}% "
             "以内、审核人员第一眼就能看到。"
             "两条必须同时说出的限制：(1) 6/6 命中与值校验同源，属同义反复，只证明链路接上；"
-            f"关掉值校验后这 6 条散落到第 188–"
+            f"关掉值校验后这 6 条散落到第 "
+            f"{configs_out[CONFIGS[1][0]]['audit_invalid_min_rank']}–"
             f"{configs_out[CONFIGS[1][0]]['audit_invalid_max_rank']} 名（Top-10% 内 0 命中），"
             "说明它们完全依赖那一个信号；"
             "(2) 在真实抽取错误上 Top-10% 只覆盖约 10.6%、Top-30% 约 31%，"

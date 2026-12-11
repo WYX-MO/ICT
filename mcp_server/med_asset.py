@@ -38,8 +38,13 @@ def _sha256(text: str) -> str:
 
 
 def _doc_id(path: Path) -> str:
-    title = path.stem.replace("（2019年版）", "").strip()
-    return "CP-" + hashlib.sha1(title.encode("utf-8")).hexdigest()[:8].upper()
+    """内容哈希而非文件名哈希（审查 X-02）：同内容改名重传不再重复建资产。
+
+    取 docx 原始字节 sha256——改名不动字节，覆盖审查用例的场景；
+    文件名只进 _title() 供展示。若日后要容忍"重新另存"级别的字节漂移，
+    再升级为解析后正文的哈希（代价是解析两遍）。
+    """
+    return "CP-" + hashlib.sha256(path.read_bytes()).hexdigest()[:8].upper()
 
 
 def _title(path: Path) -> str:

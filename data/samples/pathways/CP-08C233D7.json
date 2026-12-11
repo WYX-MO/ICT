@@ -1,0 +1,2446 @@
+[
+  {
+    "asset_id": "CP-08C233D7-S001",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-08C233D7",
+      "title": "先天性巨结肠",
+      "version": "2019",
+      "section": "文档开头",
+      "locator": "段落1",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "先天性巨结肠临床路径"
+    },
+    "entities": [
+      {
+        "mention": "先天性巨结肠",
+        "type": "Disease",
+        "std_id": null,
+        "role": "第一诊断",
+        "conf": 0.95
+      }
+    ],
+    "relations": [],
+    "provenance": {
+      "quote": "先天性巨结肠临床路径",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:dbfc697caef97361"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-08C233D7-S002",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-08C233D7",
+      "title": "先天性巨结肠",
+      "version": "2019",
+      "section": "文档开头",
+      "locator": "段落2",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（2019年版）"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（2019年版）",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:cfef7e8e7ea5a19b"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-08C233D7-S003",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-08C233D7",
+      "title": "先天性巨结肠",
+      "version": "2019",
+      "section": "一、先天性巨结肠临床路径标准住院流程",
+      "locator": "段落4",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "一、先天性巨结肠临床路径标准住院流程"
+    },
+    "entities": [
+      {
+        "mention": "先天性巨结肠",
+        "type": "Disease",
+        "std_id": null,
+        "role": "第一诊断",
+        "conf": 0.95
+      }
+    ],
+    "relations": [],
+    "provenance": {
+      "quote": "一、先天性巨结肠临床路径标准住院流程",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:820aede58decb628"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-08C233D7-S004",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-08C233D7",
+      "title": "先天性巨结肠",
+      "version": "2019",
+      "section": "（一）适用对象",
+      "locator": "段落5",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（一）适用对象"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（一）适用对象",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:1fa4c1576625704d"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-08C233D7-S005",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-08C233D7",
+      "title": "先天性巨结肠",
+      "version": "2019",
+      "section": "（一）适用对象",
+      "locator": "段落6",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "第一诊断为先天性巨结肠（ICD-10：Q43.1）。"
+    },
+    "entities": [
+      {
+        "mention": "先天性巨结肠",
+        "type": "Disease",
+        "std_id": "ICD-10:Q43.1",
+        "role": "第一诊断",
+        "conf": 0.95
+      },
+      {
+        "mention": "Q43.1",
+        "type": "Code",
+        "std_id": "ICD-10:Q43.1",
+        "role": "标准编码",
+        "conf": 0.99
+      }
+    ],
+    "relations": [
+      {
+        "head": "先天性巨结肠",
+        "pred": "对应标准编码",
+        "tail": "ICD-10:Q43.1",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "第一诊断为先天性巨结肠（ICD-10：Q43.1）。",
+      "page": null,
+      "standard_ref": [
+        "ICD-10:Q43.1"
+      ],
+      "source_hash": "sha256:cf7562a198b3be23"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.79,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-08C233D7-S006",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-08C233D7",
+      "title": "先天性巨结肠",
+      "version": "2019",
+      "section": "（一）适用对象",
+      "locator": "段落7",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "行手术治疗(ICD-9-CM-3:48.4101-48.4103)。"
+    },
+    "entities": [
+      {
+        "mention": "48.4101",
+        "type": "Code",
+        "std_id": "ICD-9-CM-3:48.4101",
+        "role": "手术操作编码",
+        "conf": 0.99
+      },
+      {
+        "mention": "手术",
+        "type": "Operation",
+        "std_id": null,
+        "role": "治疗操作",
+        "conf": 0.8
+      }
+    ],
+    "relations": [
+      {
+        "head": "先天性巨结肠",
+        "pred": "推荐治疗",
+        "tail": "治疗/用药集合",
+        "evidence_based": true
+      },
+      {
+        "head": "先天性巨结肠",
+        "pred": "对应标准编码",
+        "tail": "ICD-9-CM-3:48.4101",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "行手术治疗(ICD-9-CM-3:48.4101-48.4103)。",
+      "page": null,
+      "standard_ref": [
+        "ICD-9-CM-3:48.4101"
+      ],
+      "source_hash": "sha256:ecc1c08a52d0ecf7"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.79,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-08C233D7-S007",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-08C233D7",
+      "title": "先天性巨结肠",
+      "version": "2019",
+      "section": "（二）诊断依据",
+      "locator": "段落8",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（二）诊断依据"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（二）诊断依据",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:db8c88524d1ecbff"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-08C233D7-S008",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-08C233D7",
+      "title": "先天性巨结肠",
+      "version": "2019",
+      "section": "（二）诊断依据",
+      "locator": "段落9",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "根据《张金哲小儿外科学》（张金哲主编，人民卫生出版社，2013年）,《临床诊疗指南·小儿外科学分册》（中华医学会编著，人民卫生出版社，2005年）,《临床技术操作规范·小儿外科学分册》（中华医学会编著，人民军医出版社，2005年）。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "根据《张金哲小儿外科学》（张金哲主编，人民卫生出版社，2013年）,《临床诊疗指南·小儿外科学分册》（中华医学会编著，人民卫生出版社，2005年）,《临床技术操作规范·小儿外科学分册》（中华医学会编著，人民军医出版社，2005年）。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:2e82cb848940ebf9"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-08C233D7-S009",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-08C233D7",
+      "title": "先天性巨结肠",
+      "version": "2019",
+      "section": "1.出生后出现便秘症状且日益加重。",
+      "locator": "段落10",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "1.出生后出现便秘症状且日益加重。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "1.出生后出现便秘症状且日益加重。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:83c727e14166d869"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-08C233D7-S010",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-08C233D7",
+      "title": "先天性巨结肠",
+      "version": "2019",
+      "section": "2.钡灌肠显示有肠管狭窄、移行和扩张的表现。",
+      "locator": "段落11",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "2.钡灌肠显示有肠管狭窄、移行和扩张的表现。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "2.钡灌肠显示有肠管狭窄、移行和扩张的表现。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:c2f5da5463b743f1"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-08C233D7-S011",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-08C233D7",
+      "title": "先天性巨结肠",
+      "version": "2019",
+      "section": "3.肛直肠测压无内括约肌松弛反射。",
+      "locator": "段落12",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "3.肛直肠测压无内括约肌松弛反射。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "3.肛直肠测压无内括约肌松弛反射。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:fdd56c6c4afab44a"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-08C233D7-S012",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-08C233D7",
+      "title": "先天性巨结肠",
+      "version": "2019",
+      "section": "4.直肠活检提示先天性巨结肠病理改变。",
+      "locator": "段落13",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "4.直肠活检提示先天性巨结肠病理改变。"
+    },
+    "entities": [
+      {
+        "mention": "先天性巨结肠",
+        "type": "Disease",
+        "std_id": null,
+        "role": "第一诊断",
+        "conf": 0.95
+      },
+      {
+        "mention": "病理",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      }
+    ],
+    "relations": [
+      {
+        "head": "先天性巨结肠",
+        "pred": "需检查",
+        "tail": "检查项目集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "4.直肠活检提示先天性巨结肠病理改变。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:39f21a38b9b8fcc6"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.74,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-08C233D7-S013",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-08C233D7",
+      "title": "先天性巨结肠",
+      "version": "2019",
+      "section": "4.直肠活检提示先天性巨结肠病理改变。",
+      "locator": "段落14",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "其中1为必备，2、3、4具备两项可确诊。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "其中1为必备，2、3、4具备两项可确诊。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:8dcd532d63811f20"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-08C233D7-S014",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-08C233D7",
+      "title": "先天性巨结肠",
+      "version": "2019",
+      "section": "（三）治疗方案的选择",
+      "locator": "段落15",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（三）治疗方案的选择"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（三）治疗方案的选择",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:9ee35b0b6b85048b"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-08C233D7-S015",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-08C233D7",
+      "title": "先天性巨结肠",
+      "version": "2019",
+      "section": "（三）治疗方案的选择",
+      "locator": "段落16",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "根据《张金哲小儿外科学》（张金哲主编，人民卫生出版社，2013年）,《临床诊疗指南·小儿外科学分册》（中华医学会编著，人民卫生出版社，2005年）,《临床技术操作规范·小儿外科学分册》（中华医学会编著，人民军医出版社，2005年）。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "根据《张金哲小儿外科学》（张金哲主编，人民卫生出版社，2013年）,《临床诊疗指南·小儿外科学分册》（中华医学会编著，人民卫生出版社，2005年）,《临床技术操作规范·小儿外科学分册》（中华医学会编著，人民军医出版社，2005年）。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:2e82cb848940ebf9"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-08C233D7-S016",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-08C233D7",
+      "title": "先天性巨结肠",
+      "version": "2019",
+      "section": "1.经肛门结肠拖出术。",
+      "locator": "段落17",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "1.经肛门结肠拖出术。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "1.经肛门结肠拖出术。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:a34e137473372757"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-08C233D7-S017",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-08C233D7",
+      "title": "先天性巨结肠",
+      "version": "2019",
+      "section": "2.腹腔镜辅助或开腹经肛门结肠拖出术。",
+      "locator": "段落18",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "2.腹腔镜辅助或开腹经肛门结肠拖出术。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "2.腹腔镜辅助或开腹经肛门结肠拖出术。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:7eaab561e1beb231"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-08C233D7-S018",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-08C233D7",
+      "title": "先天性巨结肠",
+      "version": "2019",
+      "section": "3.开腹巨结肠根治术。",
+      "locator": "段落19",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "3.开腹巨结肠根治术。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "3.开腹巨结肠根治术。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:35a27ec5faae37a8"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-08C233D7-S019",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-08C233D7",
+      "title": "先天性巨结肠",
+      "version": "2019",
+      "section": "（四）标准住院日为14～21天",
+      "locator": "段落20",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（四）标准住院日为14～21天"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（四）标准住院日为14～21天",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:dca480bfcb69b068"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-08C233D7-S020",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-08C233D7",
+      "title": "先天性巨结肠",
+      "version": "2019",
+      "section": "（四）标准住院日为14～21天",
+      "locator": "段落21",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "若住院前已完成部分术前准备，住院日可适当缩短。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "若住院前已完成部分术前准备，住院日可适当缩短。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:be270e2207ae8225"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-08C233D7-S021",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-08C233D7",
+      "title": "先天性巨结肠",
+      "version": "2019",
+      "section": "（五）进入路径标准",
+      "locator": "段落22",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（五）进入路径标准"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（五）进入路径标准",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:41b9c9c005d257f9"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-08C233D7-S022",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-08C233D7",
+      "title": "先天性巨结肠",
+      "version": "2019",
+      "section": "1.第一诊断必须符合ICD-10：Q43.1先天性巨结肠疾病编码。",
+      "locator": "段落23",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "1.第一诊断必须符合ICD-10：Q43.1先天性巨结肠疾病编码。"
+    },
+    "entities": [
+      {
+        "mention": "先天性巨结肠",
+        "type": "Disease",
+        "std_id": "ICD-10:Q43.1",
+        "role": "第一诊断",
+        "conf": 0.95
+      },
+      {
+        "mention": "Q43.1",
+        "type": "Code",
+        "std_id": "ICD-10:Q43.1",
+        "role": "标准编码",
+        "conf": 0.99
+      }
+    ],
+    "relations": [
+      {
+        "head": "先天性巨结肠",
+        "pred": "对应标准编码",
+        "tail": "ICD-10:Q43.1",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "1.第一诊断必须符合ICD-10：Q43.1先天性巨结肠疾病编码。",
+      "page": null,
+      "standard_ref": [
+        "ICD-10:Q43.1"
+      ],
+      "source_hash": "sha256:2cdf7f634f6d9425"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.79,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-08C233D7-S023",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-08C233D7",
+      "title": "先天性巨结肠",
+      "version": "2019",
+      "section": "2.符合短段型、普通型、长段型巨结肠诊断的病例，进入临床路径。",
+      "locator": "段落24",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "2.符合短段型、普通型、长段型巨结肠诊断的病例，进入临床路径。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "2.符合短段型、普通型、长段型巨结肠诊断的病例，进入临床路径。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:55273065eb85c742"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-08C233D7-S024",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-08C233D7",
+      "title": "先天性巨结肠",
+      "version": "2019",
+      "section": "3.当患儿同时具有其他疾病诊断，但在住院期间不需要特殊处理也不影响第一诊断的临床路径实施时，可以进入路径。",
+      "locator": "段落25",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "3.当患儿同时具有其他疾病诊断，但在住院期间不需要特殊处理也不影响第一诊断的临床路径实施时，可以进入路径。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "3.当患儿同时具有其他疾病诊断，但在住院期间不需要特殊处理也不影响第一诊断的临床路径实施时，可以进入路径。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:821cd88715a629b7"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-08C233D7-S025",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-08C233D7",
+      "title": "先天性巨结肠",
+      "version": "2019",
+      "section": "（六）术前准备7～14天",
+      "locator": "段落26",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（六）术前准备7～14天"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（六）术前准备7～14天",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:7e413e1d29cadffb"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-08C233D7-S026",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-08C233D7",
+      "title": "先天性巨结肠",
+      "version": "2019",
+      "section": "1.必需的检查项目：",
+      "locator": "段落27",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "1.必需的检查项目："
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "1.必需的检查项目：",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:ee80bc2ecf9dc1fd"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-08C233D7-S027",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-08C233D7",
+      "title": "先天性巨结肠",
+      "version": "2019",
+      "section": "1.必需的检查项目：",
+      "locator": "段落28",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（1）实验室检查：血常规、尿常规、便常规＋隐血＋培养、血型、C反应蛋白（必要时）、肝肾功能、电解质、血气分析（必要时）、凝血功能、感染性疾病筛查（乙型肝炎、丙型肝炎、梅毒、艾滋病等）；"
+    },
+    "entities": [
+      {
+        "mention": "血常规",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "尿常规",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "肾功能",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "凝血功能",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      }
+    ],
+    "relations": [
+      {
+        "head": "先天性巨结肠",
+        "pred": "需检查",
+        "tail": "检查项目集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "（1）实验室检查：血常规、尿常规、便常规＋隐血＋培养、血型、C反应蛋白（必要时）、肝肾功能、电解质、血气分析（必要时）、凝血功能、感染性疾病筛查（乙型肝炎、丙型肝炎、梅毒、艾滋病等）；",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:51e23c0858d383b6"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.78,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-08C233D7-S028",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-08C233D7",
+      "title": "先天性巨结肠",
+      "version": "2019",
+      "section": "1.必需的检查项目：",
+      "locator": "段落29",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（2）心电图、X线胸片(正位)。"
+    },
+    "entities": [
+      {
+        "mention": "心电图",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "胸片",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "线胸",
+        "type": "Drug",
+        "std_id": null,
+        "role": "用药",
+        "conf": 0.75
+      }
+    ],
+    "relations": [
+      {
+        "head": "先天性巨结肠",
+        "pred": "需检查",
+        "tail": "检查项目集合",
+        "evidence_based": true
+      },
+      {
+        "head": "先天性巨结肠",
+        "pred": "推荐治疗",
+        "tail": "治疗/用药集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "（2）心电图、X线胸片(正位)。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:3a86a1d70c296c06"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.76,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-08C233D7-S029",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-08C233D7",
+      "title": "先天性巨结肠",
+      "version": "2019",
+      "section": "2.根据患儿病情可选择：超声心动图等。",
+      "locator": "段落30",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "2.根据患儿病情可选择：超声心动图等。"
+    },
+    "entities": [
+      {
+        "mention": "超声",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      }
+    ],
+    "relations": [
+      {
+        "head": "先天性巨结肠",
+        "pred": "需检查",
+        "tail": "检查项目集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "2.根据患儿病情可选择：超声心动图等。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:10d55c564c8f66e3"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-08C233D7-S030",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-08C233D7",
+      "title": "先天性巨结肠",
+      "version": "2019",
+      "section": "3.术前进行充分肠道准备。",
+      "locator": "段落31",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "3.术前进行充分肠道准备。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "3.术前进行充分肠道准备。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:87f1e6abc3bd3c14"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-08C233D7-S031",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-08C233D7",
+      "title": "先天性巨结肠",
+      "version": "2019",
+      "section": "（七）预防性抗菌药物选择与使用时机",
+      "locator": "段落32",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（七）预防性抗菌药物选择与使用时机"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（七）预防性抗菌药物选择与使用时机",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:c7d260db347bd3c3"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-08C233D7-S032",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-08C233D7",
+      "title": "先天性巨结肠",
+      "version": "2019",
+      "section": "（七）预防性抗菌药物选择与使用时机",
+      "locator": "段落33",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "抗菌药物使用：按照《抗菌药物临床应用指导原则》（卫医发〔2015〕43号）执行，并结合患儿的病情决定抗菌药物的选择与使用时间。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "抗菌药物使用：按照《抗菌药物临床应用指导原则》（卫医发〔2015〕43号）执行，并结合患儿的病情决定抗菌药物的选择与使用时间。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:d6d783f66c7a1e49"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-08C233D7-S033",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-08C233D7",
+      "title": "先天性巨结肠",
+      "version": "2019",
+      "section": "（八）手术日为入院第8～15天",
+      "locator": "段落34",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（八）手术日为入院第8～15天"
+    },
+    "entities": [
+      {
+        "mention": "手术",
+        "type": "Operation",
+        "std_id": null,
+        "role": "治疗操作",
+        "conf": 0.8
+      }
+    ],
+    "relations": [
+      {
+        "head": "先天性巨结肠",
+        "pred": "推荐治疗",
+        "tail": "治疗/用药集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "（八）手术日为入院第8～15天",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:401717011a4d920c"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-08C233D7-S034",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-08C233D7",
+      "title": "先天性巨结肠",
+      "version": "2019",
+      "section": "1.麻醉方式：气管插管全身麻醉，可加骶管麻醉。",
+      "locator": "段落35",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "1.麻醉方式：气管插管全身麻醉，可加骶管麻醉。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "1.麻醉方式：气管插管全身麻醉，可加骶管麻醉。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:29fd07141e2f9ced"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-08C233D7-S035",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-08C233D7",
+      "title": "先天性巨结肠",
+      "version": "2019",
+      "section": "2.手术方式：短段型及普通型巨结肠行经肛门结肠拖出术；长段型行腹腔镜辅助或开腹经肛门结肠拖出术。",
+      "locator": "段落36",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "2.手术方式：短段型及普通型巨结肠行经肛门结肠拖出术；长段型行腹腔镜辅助或开腹经肛门结肠拖出术。"
+    },
+    "entities": [
+      {
+        "mention": "手术",
+        "type": "Operation",
+        "std_id": null,
+        "role": "治疗操作",
+        "conf": 0.8
+      }
+    ],
+    "relations": [
+      {
+        "head": "先天性巨结肠",
+        "pred": "推荐治疗",
+        "tail": "治疗/用药集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "2.手术方式：短段型及普通型巨结肠行经肛门结肠拖出术；长段型行腹腔镜辅助或开腹经肛门结肠拖出术。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:317a265f535b70af"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-08C233D7-S036",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-08C233D7",
+      "title": "先天性巨结肠",
+      "version": "2019",
+      "section": "3.输血：视术中和术后情况而定。",
+      "locator": "段落37",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "3.输血：视术中和术后情况而定。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "3.输血：视术中和术后情况而定。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:ad2867823a042430"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-08C233D7-S037",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-08C233D7",
+      "title": "先天性巨结肠",
+      "version": "2019",
+      "section": "（九）术后住院恢复6～8天",
+      "locator": "段落38",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（九）术后住院恢复6～8天"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（九）术后住院恢复6～8天",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:b051bd7ab317baf7"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-08C233D7-S038",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-08C233D7",
+      "title": "先天性巨结肠",
+      "version": "2019",
+      "section": "1.术后必须复查的检查项目：血常规、C反应蛋白、血气分析（必要时）、肝肾功能、电解质。",
+      "locator": "段落39",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "1.术后必须复查的检查项目：血常规、C反应蛋白、血气分析（必要时）、肝肾功能、电解质。"
+    },
+    "entities": [
+      {
+        "mention": "血常规",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "肾功能",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      }
+    ],
+    "relations": [
+      {
+        "head": "先天性巨结肠",
+        "pred": "需检查",
+        "tail": "检查项目集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "1.术后必须复查的检查项目：血常规、C反应蛋白、血气分析（必要时）、肝肾功能、电解质。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:3111ee3c7c594dea"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.74,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-08C233D7-S039",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-08C233D7",
+      "title": "先天性巨结肠",
+      "version": "2019",
+      "section": "2.术后用药：抗菌药物使用按照《抗菌药物临床应用指导原则》（卫医发〔2015〕43号）执行。",
+      "locator": "段落40",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "2.术后用药：抗菌药物使用按照《抗菌药物临床应用指导原则》（卫医发〔2015〕43号）执行。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "2.术后用药：抗菌药物使用按照《抗菌药物临床应用指导原则》（卫医发〔2015〕43号）执行。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:8135bcca78b9198a"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-08C233D7-S040",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-08C233D7",
+      "title": "先天性巨结肠",
+      "version": "2019",
+      "section": "（十）出院标准",
+      "locator": "段落41",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（十）出院标准"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（十）出院标准",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:9b379c2a4e6cd8c8"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-08C233D7-S041",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-08C233D7",
+      "title": "先天性巨结肠",
+      "version": "2019",
+      "section": "1.一般情况良好。",
+      "locator": "段落42",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "1.一般情况良好。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "1.一般情况良好。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:0ed3492f6f53102d"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-08C233D7-S042",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-08C233D7",
+      "title": "先天性巨结肠",
+      "version": "2019",
+      "section": "2.便秘症状消失。",
+      "locator": "段落43",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "2.便秘症状消失。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "2.便秘症状消失。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:af71e208426d3505"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-08C233D7-S043",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-08C233D7",
+      "title": "先天性巨结肠",
+      "version": "2019",
+      "section": "3.伤口愈合良好，无出血、感染、瘘等。",
+      "locator": "段落44",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "3.伤口愈合良好，无出血、感染、瘘等。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "3.伤口愈合良好，无出血、感染、瘘等。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:b2e9e58e6d71d689"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-08C233D7-S044",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-08C233D7",
+      "title": "先天性巨结肠",
+      "version": "2019",
+      "section": "4.无其他需要住院处理的并发症。",
+      "locator": "段落45",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "4.无其他需要住院处理的并发症。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "4.无其他需要住院处理的并发症。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:4fffa11176ad82e1"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-08C233D7-S045",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-08C233D7",
+      "title": "先天性巨结肠",
+      "version": "2019",
+      "section": "（十一）变异及原因分析",
+      "locator": "段落46",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（十一）变异及原因分析"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（十一）变异及原因分析",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:1bb680a537f58388"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-08C233D7-S046",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-08C233D7",
+      "title": "先天性巨结肠",
+      "version": "2019",
+      "section": "1.经手术证实为特殊类型先天性巨结肠（全结肠型、超短段型等），手术困难，术后恢复慢，导致住院时间延长和费用增加。",
+      "locator": "段落47",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "1.经手术证实为特殊类型先天性巨结肠（全结肠型、超短段型等），手术困难，术后恢复慢，导致住院时间延长和费用增加。"
+    },
+    "entities": [
+      {
+        "mention": "先天性巨结肠",
+        "type": "Disease",
+        "std_id": null,
+        "role": "第一诊断",
+        "conf": 0.95
+      },
+      {
+        "mention": "手术",
+        "type": "Operation",
+        "std_id": null,
+        "role": "治疗操作",
+        "conf": 0.8
+      }
+    ],
+    "relations": [
+      {
+        "head": "先天性巨结肠",
+        "pred": "推荐治疗",
+        "tail": "治疗/用药集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "1.经手术证实为特殊类型先天性巨结肠（全结肠型、超短段型等），手术困难，术后恢复慢，导致住院时间延长和费用增加。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:a6b4cda91341d5cb"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.74,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-08C233D7-S047",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-08C233D7",
+      "title": "先天性巨结肠",
+      "version": "2019",
+      "section": "2.围术期并发症等造成住院时间延长和费用增加。",
+      "locator": "段落48",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "2.围术期并发症等造成住院时间延长和费用增加。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "2.围术期并发症等造成住院时间延长和费用增加。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:ce694f220b739724"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-08C233D7-S048",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-08C233D7",
+      "title": "先天性巨结肠",
+      "version": "2019",
+      "section": "二、先天性巨结肠临床路径表单",
+      "locator": "段落51",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "二、先天性巨结肠临床路径表单"
+    },
+    "entities": [
+      {
+        "mention": "先天性巨结肠",
+        "type": "Disease",
+        "std_id": null,
+        "role": "第一诊断",
+        "conf": 0.95
+      }
+    ],
+    "relations": [],
+    "provenance": {
+      "quote": "二、先天性巨结肠临床路径表单",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:9599eee53fab1658"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-08C233D7-S049",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-08C233D7",
+      "title": "先天性巨结肠",
+      "version": "2019",
+      "section": "二、先天性巨结肠临床路径表单",
+      "locator": "段落52",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "适用对象：第一诊断为先天性巨结肠（ICD-10：Q43.1）"
+    },
+    "entities": [
+      {
+        "mention": "先天性巨结肠",
+        "type": "Disease",
+        "std_id": "ICD-10:Q43.1",
+        "role": "第一诊断",
+        "conf": 0.95
+      },
+      {
+        "mention": "Q43.1",
+        "type": "Code",
+        "std_id": "ICD-10:Q43.1",
+        "role": "标准编码",
+        "conf": 0.99
+      }
+    ],
+    "relations": [
+      {
+        "head": "先天性巨结肠",
+        "pred": "对应标准编码",
+        "tail": "ICD-10:Q43.1",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "适用对象：第一诊断为先天性巨结肠（ICD-10：Q43.1）",
+      "page": null,
+      "standard_ref": [
+        "ICD-10:Q43.1"
+      ],
+      "source_hash": "sha256:4ea5edae4669516d"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.79,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-08C233D7-S050",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-08C233D7",
+      "title": "先天性巨结肠",
+      "version": "2019",
+      "section": "二、先天性巨结肠临床路径表单",
+      "locator": "段落53",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "行手术治疗（ICD-9-CM-3：48. 4101-48.4103）"
+    },
+    "entities": [
+      {
+        "mention": "48.",
+        "type": "Code",
+        "std_id": "ICD-9-CM-3:48.",
+        "role": "手术操作编码",
+        "conf": 0.99
+      },
+      {
+        "mention": "手术",
+        "type": "Operation",
+        "std_id": null,
+        "role": "治疗操作",
+        "conf": 0.8
+      }
+    ],
+    "relations": [
+      {
+        "head": "先天性巨结肠",
+        "pred": "推荐治疗",
+        "tail": "治疗/用药集合",
+        "evidence_based": true
+      },
+      {
+        "head": "先天性巨结肠",
+        "pred": "对应标准编码",
+        "tail": "ICD-9-CM-3:48.",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "行手术治疗（ICD-9-CM-3：48. 4101-48.4103）",
+      "page": null,
+      "standard_ref": [
+        "ICD-9-CM-3:48."
+      ],
+      "source_hash": "sha256:702222dee7bf99b8"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.79,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-08C233D7-S051",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-08C233D7",
+      "title": "先天性巨结肠",
+      "version": "2019",
+      "section": "二、先天性巨结肠临床路径表单",
+      "locator": "段落54",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "患者姓名：           性别：    年龄：    门诊号：       住院号："
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "患者姓名：           性别：    年龄：    门诊号：       住院号：",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:4229c8b257bca191"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-08C233D7-S052",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-08C233D7",
+      "title": "先天性巨结肠",
+      "version": "2019",
+      "section": "二、先天性巨结肠临床路径表单",
+      "locator": "段落55",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "住院日期：   年  月  日 出院日期：   年  月   日  标准住院日：14～21天"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "住院日期：   年  月  日 出院日期：   年  月   日  标准住院日：14～21天",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:ec87fb1d4bef33d8"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-08C233D7-S053",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-08C233D7",
+      "title": "先天性巨结肠",
+      "version": "2019",
+      "section": "路径表单1",
+      "locator": "表1 行2（表头: 时间 | 住院第1天 | 住院第2～7天（肠道准备阶段，可延长至14天） | 住院第8天 （术前第3天） | 住院第10天 （术前第1天））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "主 要 诊 疗 工 作 | 询问病史与体格检查 上级医师查房与术前评估 确定诊断、术前准备和手术日期 与患儿家长沟通病情并予以指导 | 上级医师查房与术前评估 评估检查结果是否符合诊断和手术条件 分析异常结果，处理后复查 | 上级医师查房与术前评估 评估检查结果是否符合诊断和手术条件 异常者分析处理后复查 签署输血知情同意书 | 向患儿监护人交代病情，签署“手术知情同意书” 麻醉科医师探望患儿并完成麻醉前书面评估 完成手术准备"
+    },
+    "entities": [
+      {
+        "mention": "手术",
+        "type": "Operation",
+        "std_id": null,
+        "role": "治疗操作",
+        "conf": 0.8
+      }
+    ],
+    "relations": [
+      {
+        "head": "先天性巨结肠",
+        "pred": "推荐治疗",
+        "tail": "治疗/用药集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "主 要 诊 疗 工 作 | 询问病史与体格检查 上级医师查房与术前评估 确定诊断、术前准备和手术日期 与患儿家长沟通病情并予以指导 | 上级医师查房与术前评估 评估检查结果是否符合诊断和手术条件 分析异常结果，处理后复查 | 上级医师查房与术前评估 评估检查结果是否符合诊断和手术条件 异常者分析处理后复查 签署输血知情同意书 | 向患儿监护人交代病情，签署“手术知情同意书” 麻醉科医师探望患儿并完成麻醉前书面评估 完成手术准备",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:90c2993d78ecab3d"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-08C233D7-S054",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-08C233D7",
+      "title": "先天性巨结肠",
+      "version": "2019",
+      "section": "路径表单1",
+      "locator": "表1 行3（表头: 时间 | 住院第1天 | 住院第2～7天（肠道准备阶段，可延长至14天） | 住院第8天 （术前第3天） | 住院第10天 （术前第1天））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "重 点 医 嘱 | 长期医嘱：  小儿外科护理常规 二级护理 无渣普通饮食 巨结肠清洁灌肠Qd×10天 临时医嘱： 血常规、尿常规、便常规＋隐血＋培养 肝肾功能、血气分析（必要时）、C反应蛋白（必要时）、电解质、凝血功能 感染性疾病筛查 心电图、X线胸片 超声心动图（必要时） 告知清洁灌肠风险 | 长期医嘱： 小儿外科护理常规 二级护理 无渣普通饮食 巨结肠清洁灌肠Qd | 长期医嘱： 小儿外科护理常规 二级护理 无渣普通饮食 巨结肠清洁灌肠Qd 抗菌药物 临时医嘱： 复查钡剂灌肠造影（必要时） | 临时医嘱： 明晨禁食 拟明日全身麻醉下行先天性巨结肠手术 今晚、明晨洗肠净止 备胃管、导尿管 备血"
+    },
+    "entities": [
+      {
+        "mention": "先天性巨结肠",
+        "type": "Disease",
+        "std_id": null,
+        "role": "第一诊断",
+        "conf": 0.95
+      },
+      {
+        "mention": "超声",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "血常规",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "尿常规",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "肾功能",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "凝血功能",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "心电图",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "胸片",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "线胸",
+        "type": "Drug",
+        "std_id": null,
+        "role": "用药",
+        "conf": 0.75
+      },
+      {
+        "mention": "手术",
+        "type": "Operation",
+        "std_id": null,
+        "role": "治疗操作",
+        "conf": 0.8
+      }
+    ],
+    "relations": [
+      {
+        "head": "先天性巨结肠",
+        "pred": "需检查",
+        "tail": "检查项目集合",
+        "evidence_based": true
+      },
+      {
+        "head": "先天性巨结肠",
+        "pred": "推荐治疗",
+        "tail": "治疗/用药集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "重 点 医 嘱 | 长期医嘱：  小儿外科护理常规 二级护理 无渣普通饮食 巨结肠清洁灌肠Qd×10天 临时医嘱： 血常规、尿常规、便常规＋隐血＋培养 肝肾功能、血气分析（必要时）、C反应蛋白（必要时）、电解质、凝血功能 感染性疾病筛查 心电图、X线胸片 超声心动图（必要时） 告知清洁灌肠风险 | 长期医嘱： 小儿外科护理常规 二级护理 无渣普通饮食 巨结肠清洁灌肠Qd | 长期医嘱： 小儿外科护理常规 二级护理 无渣普通饮食 巨结肠清洁灌肠Qd 抗菌药物 临时医嘱： 复查钡剂灌肠造影（必要时） | 临时医嘱： 明晨禁食 拟明日全身麻醉下行先天性巨结肠手术 今晚、明晨洗肠净止 备胃管、导尿管 ",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:84a32107a02a5244"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.9,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-08C233D7-S055",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-08C233D7",
+      "title": "先天性巨结肠",
+      "version": "2019",
+      "section": "路径表单1",
+      "locator": "表1 行4（表头: 时间 | 住院第1天 | 住院第2～7天（肠道准备阶段，可延长至14天） | 住院第8天 （术前第3天） | 住院第10天 （术前第1天））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "主要护理 工作 | 入院宣教：介绍医护人员、病房环境、设施和设备 入院护理评估 动静脉取血（明晨取血） 引导患儿到相关科室完成辅助检查 | 饮食护理 灌肠护理 观察腹部体征、大便性状 保暖 | 饮食护理 灌肠护理 观察腹部体征、大便性状 保暖 | 会阴部准备 手术前沐浴、更衣 手术前肠道准备 手术前物品准备 手术前心理护理 明晨禁食、禁水"
+    },
+    "entities": [
+      {
+        "mention": "手术",
+        "type": "Operation",
+        "std_id": null,
+        "role": "治疗操作",
+        "conf": 0.8
+      }
+    ],
+    "relations": [
+      {
+        "head": "先天性巨结肠",
+        "pred": "推荐治疗",
+        "tail": "治疗/用药集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "主要护理 工作 | 入院宣教：介绍医护人员、病房环境、设施和设备 入院护理评估 动静脉取血（明晨取血） 引导患儿到相关科室完成辅助检查 | 饮食护理 灌肠护理 观察腹部体征、大便性状 保暖 | 饮食护理 灌肠护理 观察腹部体征、大便性状 保暖 | 会阴部准备 手术前沐浴、更衣 手术前肠道准备 手术前物品准备 手术前心理护理 明晨禁食、禁水",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:4d84b8902a594b92"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-08C233D7-S056",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-08C233D7",
+      "title": "先天性巨结肠",
+      "version": "2019",
+      "section": "路径表单1",
+      "locator": "表1 行5（表头: 时间 | 住院第1天 | 住院第2～7天（肠道准备阶段，可延长至14天） | 住院第8天 （术前第3天） | 住院第10天 （术前第1天））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "病情变异记录 | □无  □有，原因： 1. 2. | □无  □有，原因： 1. 2. | □无  □有，原因： 1. 2. | □无  □有，原因： 1. 2."
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "病情变异记录 | □无  □有，原因： 1. 2. | □无  □有，原因： 1. 2. | □无  □有，原因： 1. 2. | □无  □有，原因： 1. 2.",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:43bb9a33a0166dc1"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-08C233D7-S057",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-08C233D7",
+      "title": "先天性巨结肠",
+      "version": "2019",
+      "section": "路径表单1",
+      "locator": "表1 行6（表头: 时间 | 住院第1天 | 住院第2～7天（肠道准备阶段，可延长至14天） | 住院第8天 （术前第3天） | 住院第10天 （术前第1天））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "护士 签名 |  |  |  | "
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "护士 签名 |  |  |  | ",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:72f08a0e04834b58"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-08C233D7-S058",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-08C233D7",
+      "title": "先天性巨结肠",
+      "version": "2019",
+      "section": "路径表单1",
+      "locator": "表1 行7（表头: 时间 | 住院第1天 | 住院第2～7天（肠道准备阶段，可延长至14天） | 住院第8天 （术前第3天） | 住院第10天 （术前第1天））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "医师签名 |  |  |  | "
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "医师签名 |  |  |  | ",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:2ae487bcf08ad632"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-08C233D7-S059",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-08C233D7",
+      "title": "先天性巨结肠",
+      "version": "2019",
+      "section": "路径表单2",
+      "locator": "表2 行2（表头: 时间 | 住院第11天 （手术日） | 住院第12天 （术后第1天） | 住院第13～14天 （术后第2～4天））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "主 要 诊 疗 工 作 | 手术 完成术后医嘱和检查 上级医师查房 向患儿家长交代手术中情况和术后注意事项 确定有无手术和麻醉并发症 麻醉科医师随访和书面评价 | 上级医师查房 仔细观察患儿腹部体征变化，腹腔引流情况 对手术进行评估 | 上级医师查房 仔细观察患儿腹部体征变化，腹腔引流情况 对手术进行评估仔细观察患儿腹部体征变化，腹腔引流情况（如有），肛门有无出血等等，对手术进行评估 确定有无手术并发症"
+    },
+    "entities": [
+      {
+        "mention": "手术",
+        "type": "Operation",
+        "std_id": null,
+        "role": "治疗操作",
+        "conf": 0.8
+      }
+    ],
+    "relations": [
+      {
+        "head": "先天性巨结肠",
+        "pred": "推荐治疗",
+        "tail": "治疗/用药集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "主 要 诊 疗 工 作 | 手术 完成术后医嘱和检查 上级医师查房 向患儿家长交代手术中情况和术后注意事项 确定有无手术和麻醉并发症 麻醉科医师随访和书面评价 | 上级医师查房 仔细观察患儿腹部体征变化，腹腔引流情况 对手术进行评估 | 上级医师查房 仔细观察患儿腹部体征变化，腹腔引流情况 对手术进行评估仔细观察患儿腹部体征变化，腹腔引流情况（如有），肛门有无出血等等，对手术进行评估 确定有无手术并发症",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:f658df6c2a952de6"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-08C233D7-S060",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-08C233D7",
+      "title": "先天性巨结肠",
+      "version": "2019",
+      "section": "路径表单2",
+      "locator": "表2 行3（表头: 时间 | 住院第11天 （手术日） | 住院第12天 （术后第1天） | 住院第13～14天 （术后第2～4天））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "重 点 医 嘱 | 长期医嘱： 今日在全身麻醉下行先天性巨结肠手术 小儿外科护理常规 置监护病房（必要时） 一级护理 禁食 留置肛管（必要时） 持续心电监护 胃肠减压接负压吸引，记量 留置导尿，记量 如有腹腔引流，接袋，记量 肛周护理 甲硝唑静脉滴注 广谱抗菌药物 临时医嘱： 按体重和出入量补充液体和电解质 必要时按需输血 | 长期医嘱： 小儿外科护理常规 转入普通病房 一级护理 流质饮食 甲硝唑静脉滴注 广谱抗菌药物 肛周护理 如为经腹（腹腔镜或开放）手术，除上述外，则： 一级护理 持续心电、血压、SaO2监测 胃肠减压接负压吸引，记量 留置导尿，记量 如有腹腔引流，接袋，记量 临时医嘱： 复查血常规、C反应蛋白、电解质、血气分析（必要时） 按体重和出入量补充液体和电解质 | 长期医嘱： 小儿外科护理常规 一级或二级护理 半流质饮食或流质饮食 甲硝唑静脉滴注 广谱抗菌药物 肛周护理 去除胃肠减压 拔除导尿管 拔除腹腔引流 如为经腹（腹腔镜或开放）手术： 流质饮食 转入普通病房 一或二级护理 临时医嘱： 复查血常规、C反应蛋白、电解质（必要时）、血气分析（必要时）、肝肾功能（必要时） 按体重和出入量补充液体和电解质"
+    },
+    "entities": [
+      {
+        "mention": "先天性巨结肠",
+        "type": "Disease",
+        "std_id": null,
+        "role": "第一诊断",
+        "conf": 0.95
+      },
+      {
+        "mention": "血常规",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "肾功能",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "手术",
+        "type": "Operation",
+        "std_id": null,
+        "role": "治疗操作",
+        "conf": 0.8
+      }
+    ],
+    "relations": [
+      {
+        "head": "先天性巨结肠",
+        "pred": "需检查",
+        "tail": "检查项目集合",
+        "evidence_based": true
+      },
+      {
+        "head": "先天性巨结肠",
+        "pred": "推荐治疗",
+        "tail": "治疗/用药集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "重 点 医 嘱 | 长期医嘱： 今日在全身麻醉下行先天性巨结肠手术 小儿外科护理常规 置监护病房（必要时） 一级护理 禁食 留置肛管（必要时） 持续心电监护 胃肠减压接负压吸引，记量 留置导尿，记量 如有腹腔引流，接袋，记量 肛周护理 甲硝唑静脉滴注 广谱抗菌药物 临时医嘱： 按体重和出入量补充液体和电解质 必要时按需输血 | 长期医嘱： 小儿外科护理常规 转入普通病房 一级护理 流质饮食 甲硝唑静脉滴注 广谱抗菌药物 肛周护理 如为经腹（腹腔镜或开放）手术，除上述外，则： 一级护理 持续心电、血压、SaO2监测 胃肠减压接负压吸引，记量 留置导尿，记量 如有腹腔引流，接袋，记量 临时医嘱： ",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:211b920cc403faac"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.78,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-08C233D7-S061",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-08C233D7",
+      "title": "先天性巨结肠",
+      "version": "2019",
+      "section": "路径表单2",
+      "locator": "表2 行4（表头: 时间 | 住院第11天 （手术日） | 住院第12天 （术后第1天） | 住院第13～14天 （术后第2～4天））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "主要 护理 工作 | 观察患儿生命体征、腹部体征 手术后心理与生活护理 完成“患者疼痛程度评分” 会阴部护理、引流管护理 禁用肛表 | 观察患儿生命和腹部体征 手术后心理与生活护理 会阴部护理、引流管护理 药物不良反应观察和护理 禁用肛表 | 观察患儿生命和腹部体征 手术后心理与生活护理 会阴部护理、引流管护理 观察大便性状 伤口护理"
+    },
+    "entities": [
+      {
+        "mention": "手术",
+        "type": "Operation",
+        "std_id": null,
+        "role": "治疗操作",
+        "conf": 0.8
+      }
+    ],
+    "relations": [
+      {
+        "head": "先天性巨结肠",
+        "pred": "推荐治疗",
+        "tail": "治疗/用药集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "主要 护理 工作 | 观察患儿生命体征、腹部体征 手术后心理与生活护理 完成“患者疼痛程度评分” 会阴部护理、引流管护理 禁用肛表 | 观察患儿生命和腹部体征 手术后心理与生活护理 会阴部护理、引流管护理 药物不良反应观察和护理 禁用肛表 | 观察患儿生命和腹部体征 手术后心理与生活护理 会阴部护理、引流管护理 观察大便性状 伤口护理",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:b9e8e4fddbc40780"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-08C233D7-S062",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-08C233D7",
+      "title": "先天性巨结肠",
+      "version": "2019",
+      "section": "路径表单2",
+      "locator": "表2 行5（表头: 时间 | 住院第11天 （手术日） | 住院第12天 （术后第1天） | 住院第13～14天 （术后第2～4天））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "病情变异记录 | □无  □有，原因： 1. 2. | □无  □有，原因： 1. 2. | □无  □有，原因： 1. 2."
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "病情变异记录 | □无  □有，原因： 1. 2. | □无  □有，原因： 1. 2. | □无  □有，原因： 1. 2.",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:ed2ebe590c663f78"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-08C233D7-S063",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-08C233D7",
+      "title": "先天性巨结肠",
+      "version": "2019",
+      "section": "路径表单2",
+      "locator": "表2 行6（表头: 时间 | 住院第11天 （手术日） | 住院第12天 （术后第1天） | 住院第13～14天 （术后第2～4天））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "护士 签名 |  |  | "
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "护士 签名 |  |  | ",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:71444dc46c840a87"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-08C233D7-S064",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-08C233D7",
+      "title": "先天性巨结肠",
+      "version": "2019",
+      "section": "路径表单2",
+      "locator": "表2 行7（表头: 时间 | 住院第11天 （手术日） | 住院第12天 （术后第1天） | 住院第13～14天 （术后第2～4天））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "医师 签名 |  |  | "
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "医师 签名 |  |  | ",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:0eb37740e19a1c96"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-08C233D7-S065",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-08C233D7",
+      "title": "先天性巨结肠",
+      "version": "2019",
+      "section": "路径表单3",
+      "locator": "表3 行2（表头: 时间 | 住院第15天 （术后第5天） | 住院第16-19天 （术后第6-9天） | 住院第20天 （出院日））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "主要 诊疗 工作 | 上级医师查房，确定有无手术并发症和手术切口感染 | 上级医师查房，确定有无手术并发症和手术切口感染 | 上级医师查房，确定有无手术并发症和手术切口感染 如果该患儿可以出院： 通知患儿家长出院 交代出院后注意事项及术后随访事宜，预约复诊日期及拆线日期"
+    },
+    "entities": [
+      {
+        "mention": "手术",
+        "type": "Operation",
+        "std_id": null,
+        "role": "治疗操作",
+        "conf": 0.8
+      }
+    ],
+    "relations": [
+      {
+        "head": "先天性巨结肠",
+        "pred": "推荐治疗",
+        "tail": "治疗/用药集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "主要 诊疗 工作 | 上级医师查房，确定有无手术并发症和手术切口感染 | 上级医师查房，确定有无手术并发症和手术切口感染 | 上级医师查房，确定有无手术并发症和手术切口感染 如果该患儿可以出院： 通知患儿家长出院 交代出院后注意事项及术后随访事宜，预约复诊日期及拆线日期",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:167565c0a9fd3006"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-08C233D7-S066",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-08C233D7",
+      "title": "先天性巨结肠",
+      "version": "2019",
+      "section": "路径表单3",
+      "locator": "表3 行3（表头: 时间 | 住院第15天 （术后第5天） | 住院第16-19天 （术后第6-9天） | 住院第20天 （出院日））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "重 点 医 嘱 | 长期医嘱： 小儿外科护理常规 二级护理 普通饮食 肛周护理 | 长期医嘱： 小儿外科护理常规 二级护理 普通饮食 肛周护理 临时医嘱： 拆线（如腹部有小切口缝线） | 长期医嘱： 出院带药"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "重 点 医 嘱 | 长期医嘱： 小儿外科护理常规 二级护理 普通饮食 肛周护理 | 长期医嘱： 小儿外科护理常规 二级护理 普通饮食 肛周护理 临时医嘱： 拆线（如腹部有小切口缝线） | 长期医嘱： 出院带药",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:5f4b5cc6420b3ad3"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-08C233D7-S067",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-08C233D7",
+      "title": "先天性巨结肠",
+      "version": "2019",
+      "section": "路径表单3",
+      "locator": "表3 行4（表头: 时间 | 住院第15天 （术后第5天） | 住院第16-19天 （术后第6-9天） | 住院第20天 （出院日））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "主要护理 工作 | 观察患儿情况 手术后心理与生活护理 会阴部护理 饮食护理 | 观察患儿情况 手术后心理与生活护理 会阴部护理 指导并监督患儿术后活动 | 对患儿家长进行出院准备指导和出院宣教 帮助患儿家长办理出院手续"
+    },
+    "entities": [
+      {
+        "mention": "手术",
+        "type": "Operation",
+        "std_id": null,
+        "role": "治疗操作",
+        "conf": 0.8
+      }
+    ],
+    "relations": [
+      {
+        "head": "先天性巨结肠",
+        "pred": "推荐治疗",
+        "tail": "治疗/用药集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "主要护理 工作 | 观察患儿情况 手术后心理与生活护理 会阴部护理 饮食护理 | 观察患儿情况 手术后心理与生活护理 会阴部护理 指导并监督患儿术后活动 | 对患儿家长进行出院准备指导和出院宣教 帮助患儿家长办理出院手续",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:fe85b99817bd9e94"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-08C233D7-S068",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-08C233D7",
+      "title": "先天性巨结肠",
+      "version": "2019",
+      "section": "路径表单3",
+      "locator": "表3 行5（表头: 时间 | 住院第15天 （术后第5天） | 住院第16-19天 （术后第6-9天） | 住院第20天 （出院日））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "病情变异记录 | □无  □有，原因： 1. 2. | □无  □有，原因： 1. 2. | □无  □有，原因： 1. 2."
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "病情变异记录 | □无  □有，原因： 1. 2. | □无  □有，原因： 1. 2. | □无  □有，原因： 1. 2.",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:ed2ebe590c663f78"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-08C233D7-S069",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-08C233D7",
+      "title": "先天性巨结肠",
+      "version": "2019",
+      "section": "路径表单3",
+      "locator": "表3 行6（表头: 时间 | 住院第15天 （术后第5天） | 住院第16-19天 （术后第6-9天） | 住院第20天 （出院日））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "护士 签名 |  |  | "
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "护士 签名 |  |  | ",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:71444dc46c840a87"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-08C233D7-S070",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-08C233D7",
+      "title": "先天性巨结肠",
+      "version": "2019",
+      "section": "路径表单3",
+      "locator": "表3 行7（表头: 时间 | 住院第15天 （术后第5天） | 住院第16-19天 （术后第6-9天） | 住院第20天 （出院日））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "医师 签名 |  |  | "
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "医师 签名 |  |  | ",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:0eb37740e19a1c96"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  }
+]

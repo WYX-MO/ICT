@@ -231,17 +231,17 @@ sequenceDiagram
 |---|---|---|---|
 | `parse_medical_asset` | `file_uri`, `asset_type="auto"` | 资产 JSON 数组 | 段落按语义切分、表格逐行成资产；`asset_id=doc_id-S序号`，`confidence` 随标准编码/实体数提升 |
 | `extract_ontology_candidates` | `asset_id`, `ontology_version="v0.1"` | 候选实体/关系 + `quote` + `conf` + `status` | 从 `data/samples/*.json` 读资产；每个实体产出「是实体」候选，关系按原资产 relations 产出 |
-| `align_to_standard` | `mention`, `entity_type`, `top_k=3` | `std_id` + `system` + `similarity` + `source` | 三路融合：资产精确命中 → 国标表中文包含匹配（35,862 行）→ 实体类型到标准体系的约束映射 |
-| `kg_upsert` | `triples_json`, `ontology_version`, `reviewer` | `added/skipped/total` + version | 以 `(head,pred,tail,version)` 去重；每条绑定 `asset_id/quote/std_ref/conf/status` |
-| `kg_multi_hop_query` | `start_entity`, `max_hops=3`, `relation_filter` | `paths_found` + 每跳 `head/pred/tail/asset_id/quote/std_ref/conf/hop` | BFS 展开，路径按平均置信度降序，最多返回 10 条 |
-| `hybrid_search` | `query`, `top_k=5`, `filters` | 带 `asset_id` 的证据片段 + `standard_ref` + `source` | 按 token 命中正文与标准编码加权打分（编码命中权重 0.5） |
-| `trace_decision_chain` | `question`, `reasoning_trace_json` | `chain` / `num_hops` / `overall_conf` / `traceable` | 逐跳绑定 `evidence_ref/std_ref/quote/conf`；`traceable = 所有跳均有 evidence_ref` |
-| `review_candidate` | `candidate_id`, `decision`, `note` | `status` / `new_ontology_version` / `version_bump_triggered` | 通过 → `status=gold` 且 `new_ontology_version=v0.2`；拒绝 → `status=rejected` |
+| `align_to_standard` | `mention`, `entity_type`, `top_k=3` | `std_id` + `system` + `similarity` + `source` + `matched`/`scanned_rows`/`codebook` | 三路融合：资产精确命中 → 国标表中文包含匹配（全表 35,862 行、进程内索引缓存；`scanned_rows` 让"码表没有"与"没扫到"可区分）→ 实体类型到标准体系的约束映射 |
+| `kg_upsert` | `triples_json`, `ontology_version=None`, `reviewer` | `added/skipped/total` + version | 以 `(head,pred,tail,version)` 去重；每条绑定 `asset_id/quote/std_ref/conf/status`；版本留空自动落**最新版+0.1**（不再默认污染种子版）；`subject/relation/object/evidence/confidence` 别名自动归一，缺 `head/pred/tail` 显式报错；无 `asset_id` 的边落 `unverified` 不自称可信 |
+| `kg_multi_hop_query` | `start_entity`, `max_hops=3`, `relation_filter` | `paths_found` + 每跳 `head/pred/tail/asset_id/quote/std_ref/conf/hop` | BFS 展开（DISTINCT 防跨版本重复挤占），路径按平均置信度降序，最多返回 10 条 |
+| `hybrid_search` | `query`, `top_k=5`, `filters` | 带 `asset_id` 的证据片段 + `standard_ref` + `source` | 按 token 命中正文与标准编码加权打分（编码命中权重 0.5）；覆盖顶层样例与 `pathways/` 子目录；折行 token 有去空白回退 |
+| `trace_decision_chain` | `question`, `reasoning_trace_json` | `chain` / `num_hops` / `overall_conf` / `traceable` | 逐跳绑定 `evidence_ref/std_ref/quote/conf/unverified_ref`；`traceable = 链非空 ∧ 所有跳均有 evidence_ref ∧ 引用的 asset_id 全部存在于资产库`（空链与伪造引用都不再算可溯源） |
+| `review_candidate` | `candidate_id`（数字行 id）, `decision`, `note` | `status` / `rows_updated` / `new_ontology_version=None` / `version_bump_triggered=False` | 只认 triples 表行 id、单条回写（通过 → `gold`，拒绝 → `rejected`，`reviewer=human`）；不做整资产批量改状态，也不伪造版本升级——本体版本增长由 `kg_upsert` 的批量入库触发 |
 
 ### 4.3 两个辅助工具
 
 - `ontology_status()`：返回种子本体类/关系/标准体系字典，以及图库统计（三元组数、版本列表、按关系分布）。
-- `ontology_version_diff(old_version="v0.1", new_version="v0.2")`：返回 `added` / `removed` / `unchanged_count`，是「本体可进化」的直接证据。
+- `ontology_version_diff(old_version="v0.1", new_version="v0.2")`：返回 `added` / `removed` / `unchanged_count`，**累积语义**（一个版本的集合 = 版本号 ≤ 它的全部行之并集，兼容"全量快照"与"增量写入"两种入库来源；版本不存在显式报错），是「本体可进化」的直接证据。
 
 ### 4.4 工具与 Skill 绑定关系
 
@@ -254,7 +254,7 @@ sequenceDiagram
 
 ### 4.5 离线验证
 
-`evaluation/verify_mcp_tools.py` 不依赖 Nexent，直接调用工具实现函数，输出 `data/evaluation_report.json`：**10/10 PASS**（2026-12-08 整合态复跑）。
+`evaluation/verify_mcp_tools.py` 不依赖 Nexent，直接调用工具实现函数，输出 `data/evaluation_report.json`：**15/15 PASS**（正向验证 + 契约反向断言：伪造引用不可溯源、asset_id 拒绝批量改状态、缺字段报错、不存在版本报错；2026-12-11 复跑）。
 
 | 检查项 | 结果摘要 |
 |---|---|
@@ -327,6 +327,8 @@ flowchart LR
   - `U` 不确定性：`1 - conf` + 标准锚点缺失惩罚 + 支撑稀疏惩罚；
   - `C` 结构信号：**默认关闭**（`centrality_mode="none"`）。历史模式保留为对照开关：`tail_rarity`（尾部稀有度 `1 - min(deg(tail),5)/5`）与 `degree`（head/tail 度中心性均值，最早版本）。MCP 输出中关闭状态以 `centrality_status="disabled"` 显式标注（`centrality` 字段为 `null`），避免误读为"计算出 0"；
   - `S` 标准冲突度：本体 domain/range 违反、标准编码体系错位、同体系多编码冲突，以及**值校验**——"编码格式合法但官方标准库中不存在"直接命中 `VALUE_NOT_IN_STD=0.9`。数据底座 `mcp_server/std_codebook.py`：纯 stdlib 解析仓库内置两张国标 xlsx——《ICD-10-国家临床版2.0》（35,862 条）与《ICD-9-CM-3-国家临床版3.0》（国卫办医函〔2020〕438 号，取 3.0/增加/修改 三表并集 13,688 条，"停用"不作 valid 依据），双向前缀匹配（国家临床版是 WHO 首发码扩展，`C22.0 ⊂ C22.000`；手术核心码是主码缩写，`79.36 ⊂ 79.3600` 均判 valid）；原文用斜杠并列多码时（`ICD-9-CM-3:50.22/50.3`）逐段判定，任一段表外才判 invalid，避免把合法并列码误伤；ATC 仓库内**无官方码表 → 如实返回 uncovered、不惩罚、不编造**；表缺失/损坏时静默降级为不校验。
+    - 裸编码兜底（对"ZZZ.999"这类不带体系前缀的尾实体）：仅当 `pred=对应标准编码` 时按 ICD-10/ICD-9-CM-3 形态分别送码表判定；形态合法但表外 → `VALUE_NOT_IN_STD`；**明显是编码尝试但形态非法**（如位数越界、混入非法字符）→ `CODE_FORMAT_INVALID=0.95` 且该候选**置顶钉死**（`hard_invalid=true`，排序键第一位、不参与加权竞争），报告中以 `pinned_hard_invalid` 计数——此前裸尾实体因缺冒号被当作"非编码"整体跳过校验，U 一压就让明显坏码沉底；
+  - 预算边界：`review_ratio≤0` 时返回**空队列**而非保底 1 条（选不出"值得审"就不该硬凑）；
 
 **评测演进（诚实呈现全过程，各阶段快照均保留于 `evaluation/`）**：
 
@@ -337,7 +339,7 @@ flowchart LR
 5. **值校验扩展到手术操作体系（2026-12-09）**：接入《ICD-9-CM-3 手术操作分类代码国家临床版 3.0》（13,688 码，官方来源与交叉校验见 `data/SOURCES.md` 2b 节），手术编码由"无表可判、`uncovered` 不惩罚"进入可判定范围。**合成指标保持不变**（总体仍 99.5% ± 1.5%、`fake_code_value` 49/50、探针误报 0/100）——因为既有注入伪码全是 ICD-10 形态，这一不变本身就是"新增覆盖没有拿既有指标换数字"的证据。增量证据见下方"真实数据副产品"与"体系级定向验证"两条。
 6. **用真实抽取错误重排（2026-12-09，外部数据集 CMeIE）**：把评测对象从合成注入换成抽取器在 CMeIE 上真实犯下的错误——714 条（错 653 / 对 61，错误占 91.5%），脚本 `evaluation/eval_real_errors_cmeie.py`，报告 `evaluation/active_learning_report_cmeie_real.json`。因类极不平衡，主指标定为与阈值无关的 AUROC，并取 Top-5/10/20/30% 预算阶梯、按错误子类拆召回。结果如实记录：现行默认 AUROC **0.639**、`C=tail_rarity` **0.665**，与抽取器自身置信度升序基线 **0.647** 同档；**≤20% 小预算下两者总召回差 ≤0.5pp，即 ALOR 没赢**。分化出现在 30% 预算与错误构成上：`spurious_object` 召回 0.310 vs 0.191、`wrong_relation` 0.792 并列高位，代价是 `generic_mention` 0.451 vs 0.669 被排后；按人工处置成本加权（高危 1.0 / 可归一 0.5 / 低风险泛指 0.3，权重是明示假设，未加权数字同时保留）后 **30% 预算高危加权召回 0.316 vs 0.269（+4.7pp）**，tail_rarity 配置 0.391（+12.3pp）。可辩护的结论因此是「**ALOR 重排了审核队列的错误构成，把必须逐条人工判的结构类错误集中提前**」，而非「排序更准」。信号普查同时界定上限：这批样本**零条带编码引用**（值校验无从触发，「纯 S」仅 1 档分值、AUROC 恰好 0.5）、`conf` 只有三档且对错分布重合。
 
-7. **排序→工时换算（2026-12-09）**：`evaluation/cost_benefit_model.py` 以真实图库 348 条边（状态**全为 `auto`，0 条已人工复核**）跑现行默认 ALOR，按声明的成本假设（逐条 3 分钟 / 批量规则 0.4 分钟 / 长尾抽检 10%×1 分钟，**主观前提需人工复核**）比较三种策略：A 全量逐条 **17.4 小时（2.17 人日）**；B 只审 Top-10%（34 条）1.7 小时但 314 条**未经检验**；C 分层处置（Top-10% 逐条 + 10–30% 批量 + 其余抽检）**2.57 小时、省 85.2%**。队列有效性：`data/standards_audit.json` 的 6 条 invalid 编码边在现行默认队列中名次为第 **9/10/11/12/13/15**，全命中最小预算 **Top-4.3%**——⚠️ 同段必须写明的循环性：这 6 条本就是 S 维值校验查出的，"排在前面"只证明审计结论流进了审核队列，不是独立排序证据；关掉值校验后同 6 条散落至第 188–329 名（Top-10% 内 0 命中）。漏检与节省成对给出：以 CMeIE 真实错误阶梯为覆盖率锚（Top-10%=0.106 / Top-30%=0.312），2%/5%/10% 先验错误率下 Top-10% 预算预计漏检 6.2/15.6/31.1 条。**结论口径：ALOR 是审核队列的排序器，不是"把 348 条压成 34 条"的过滤器**；348 边仅 21 档不同分值、切点落在第 31–40 名的 10 条并列块内，故 Top-K 具体位置不具唯一性。报告 `data/cost_benefit.json`。
+7. **排序→工时换算（2026-12-09）**：`evaluation/cost_benefit_model.py` 以真实图库 348 条边（状态**全为 `auto`，0 条已人工复核**）跑现行默认 ALOR，按声明的成本假设（逐条 3 分钟 / 批量规则 0.4 分钟 / 长尾抽检 10%×1 分钟，**主观前提需人工复核**）比较三种策略：A 全量逐条 **17.4 小时（2.17 人日）**；B 只审 Top-10%（34 条）1.7 小时但 314 条**未经检验**；C 分层处置（Top-10% 逐条 + 10–30% 批量 + 其余抽检）**2.57 小时、省 85.2%**。队列有效性：`data/standards_audit.json` 的 6 条 invalid 编码边在现行默认队列中名次为第 **9/10/11/12/13/15**，全命中最小预算 **Top-4.3%**——⚠️ 同段必须写明的循环性：这 6 条本就是 S 维值校验查出的，"排在前面"只证明审计结论流进了审核队列，不是独立排序证据；关掉值校验后同 6 条散落至第 195–342 名（Top-10% 内 0 命中）。漏检与节省成对给出：以 CMeIE 真实错误阶梯为覆盖率锚（Top-10%=0.106 / Top-30%=0.312），2%/5%/10% 先验错误率下 Top-10% 预算预计漏检 6.2/15.6/31.1 条。**结论口径：ALOR 是审核队列的排序器，不是"把 348 条压成 34 条"的过滤器**；348 边仅 21 档不同分值、切点落在第 31–40 名的 10 条并列块内，故 Top-K 具体位置不具唯一性。报告 `data/cost_benefit.json`。
 
 8. **最小反馈闭环（2026-12-09）**：写入侧 `review_candidate`（通过→`status='gold'`、拒绝→`'rejected'`、`reviewer='human'`）本就存在，缺的是读取侧，故新增 `mcp_server/review_feedback.py`（`labels_from_db` + 单纯形网格 `reestimate`：66 组权重 × {none, tail_rarity}，以标签集 AUROC 择优，**样本量守卫** 总数 ≥20 且每类 ≥5）。`evaluation/eval_feedback_loop.py` 三段验证：① 生产库 **0 条**人工复核 → 重估直接拒绝（不给假结论）；② 合成标签（20 错+80 对，拟合/留出各半）再估**收回原默认 (0.5,0,0.5)**、留出集 AUROC Δ **0.0**——只证明接口可用；③ CMeIE 真实标签、固定 40% 拟合池 / 60% 留出集，随机抽样审核 4 轮 → 留出集 AUROC **0.645→0.697（中位增益 +0.0497）**、Top-20% 高危加权召回 0.206→0.243。**判定 `deploy_recommended=False`**：再估 4/4 轮选中 `tail_rarity`，而 2026-12-08 受控反例已证它对新码 100/100 误报——闭环在这里是**诊断工具**（暴露信号集对"图外即稀有"的隐性依赖），不是可投产的自适应调参。附带发现（对生产流程有直接含义）：只审队列前段的 `queue` 策略 284 条标签里仅 4 条正确样本，负类不足使重估 **4/4 轮被守卫拒绝**，即"**自我出题效应**"——估权重必须留随机抽审配额。文档统一口径：**静态规则排序 + 已实现的权重再估接口（诊断用途，未接入在线路径）**，不写"自适应学习已上线"。
 
@@ -346,7 +348,7 @@ flowchart LR
 - **覆盖边界（2026-12-09 更新）**：值校验覆盖 ICD-10 + ICD-9-CM-3（国家临床版 3.0，13,688 码）；**ATC 仍无官方表可入**，`uncovered` 不参与惩罚（不编造码表），药品类实体仍靠体系错位等既有 S 信号。接入手术码表的同时修正了一个反向风险：`check_ref` 原把 `ICD-9-CM-3:50.22/50.3` 整串当单码判，会把图谱中 6 条并列多码全部误判 invalid；现逐段判定。
 - **匹配语义代价**：双向前缀匹配是"国家临床版=WHO 码/核心码扩展"的必要妥协。ICD-10 侧约 **17%** 的 Z90 系合成伪造码被判 valid 放行；手术码侧体现为扩展位改写（如 `04.0700X068` 因主码 `04.0700` 存在而放行）。设计上宁可漏判也不误伤正确码。
 - **判存在、不判搭配**：值校验回答"编码是否真实存在"，**不能回答"编码是否挂对了地方"**（语义错配仍需 S 维 domain/range 规则与人工审核）。
-- **真实数据副产品（已从"偶发发现"升级为固定审计）**：`evaluation/audit_std_codes.py` 对 v0.4 图谱 297 条边的 141 个编码引用做全量判定 → **134 valid / 6 invalid / 1 uncovered**（分体系 ICD-10 90/2、ICD-9-CM-3 44/4）。6 条 invalid 全部列入待人工复核：`H05.302`、`D59.001`（ICD-10 侧）；`49.7905`、`49.7906`、`55.5108` 逐字照抄自临床路径原文，但经全工作簿检索（3.0/增加/修改/停用/2.0 五表）确认不在国临版 3.0 内，疑为医保版编码或原文错码；`ICD-9-CM-3:49.7905/7906` 的 `7906` 段则是解析正则把原文缩写拆成独立编码所致，**属已确认的解析缺陷，本轮如实记录而不静默修补**（修补需重跑建图，影响 v0.4 既有快照）。
+- **真实数据副产品（已从"偶发发现"升级为固定审计）**：`evaluation/audit_std_codes.py` 对图库 348 条边（全版本；去重后 141 个编码引用，v0.4 快照 297 边口径结论相同）做全量判定 → **134 valid / 6 invalid / 1 uncovered**（分体系 ICD-10 90/2、ICD-9-CM-3 44/4）。6 条 invalid 全部列入待人工复核：`H05.302`、`D59.001`（ICD-10 侧）；`49.7905`、`49.7906`、`55.5108` 逐字照抄自临床路径原文，但经全工作簿检索（3.0/增加/修改/停用/2.0 五表）确认不在国临版 3.0 内，疑为医保版编码或原文错码；`ICD-9-CM-3:49.7905/7906` 的 `7906` 段则是解析正则把原文缩写拆成独立编码所致，**属已确认的解析缺陷，本轮如实记录而不静默修补**（修补需重跑建图，影响 v0.4 既有快照）。
 - **体系级定向验证（`evaluation/active_learning_report.json` → `system_probes`）**：两张表各造 25 条"图外表内真实新码" + 类目改写伪码独立测试。现行默认下两体系真实新码误伤均 **0/25**；关值校验 + tail_rarity 则 **25/25** 全误伤——证明手术码表同样能替代结构代理。伪码判出 ICD-10 **23/24**、ICD-9-CM-3 **12/23**；后者 11 条为"改写后撞上表内合法码"（手术码 00–99 类目空间稠密，随机改位极易造出真码），该分母含义须这样标注，不能直接读作"手术码判出率仅 52%"。
 - **真实错误上的实测能力（新增，边界与收益都写）**：CMeIE 真实错误样本上 AUROC 0.639（现行默认）～0.665（tail_rarity），与"按抽取器置信度升序"这一无需 ALOR 的基线 **0.647 同档**；**≤20% 小预算下总召回与基线差 ≤0.5pp——这一段没有可宣称的收益，如实写**。收益在另一层：30% 预算下现行默认 **高危加权召回 0.316 vs 基线 0.269（+4.7pp）**、tail_rarity 0.391（+12.3pp），`spurious_object` 子类召回 0.310 vs 0.191，代价是 `generic_mention` 0.451 vs 0.669 被排后。即 ALOR 的真实作用是**重排审核队列的错误构成**（把必须逐条人工判的结构类错误集中提前），不是"排序更准"。信号普查同时界定上限：这批样本零标准编码引用、置信度仅三档且对错同分布，ALOR 依赖的 U/S 信号在这两类信息上都无输入——`generic_mention` 排不出是**特征缺口**（需通用术语词典/提及信息量阈值），非排序引擎缺陷。本轮不改抽取器、不粉饰数字。
 - 99.5% 仍是**合成错误设定下**的数字，不可外推真实场景（真实错误实测 AUROC 0.639 见上条）；容易类 Recall 高但仅靠"低置信度 + domain/range 规则"即可识别，三维融合对容易类增量有限；**反馈闭环只到"接口 + 诊断"这一层**——权重再估接口已实现并给出可复核的留出集增益，但因再估结果与 tail_rarity 反例冲突、且生产库无人工复核标签，**未接入在线路径**，不称"自适应学习已上线"。
@@ -385,10 +387,10 @@ flowchart LR
 
 ```json
 {
-  "asset_id": "CP-4B080BD9-S001",
+  "asset_id": "CP-ABA95E12-S001",
   "modality": "text | table | image | mixed",
   "asset_type": "guideline_text | pathway_table | drug_label | code_system",
-  "source": {"doc_id": "CP-4B080BD9", "title": "原发性肝细胞癌临床路径",
+  "source": {"doc_id": "CP-ABA95E12", "title": "原发性肝细胞癌临床路径",
              "version": "2019", "section": "…", "locator": "段落1",
              "effective_date": "2019-12-29"},
   "content": {"text": "……"},
@@ -567,7 +569,7 @@ flowchart LR
 
 **链路**（`data/evidence/cross_document_decision_chain.json`）：
 
-1. `原发性肝细胞癌 --推荐用药--> 奥沙利铂`，证据 `CP-4B080BD9-S020`「FOLFOX4方案：奥沙利铂85mg/m² 每2周重复一次」，编码 `ICD-10:C22.0` / `ATC:L01XA03`，conf 0.9。
+1. `原发性肝细胞癌 --推荐用药--> 奥沙利铂`，证据 `CP-ABA95E12-S020`「FOLFOX4方案：奥沙利铂85mg/m² 每2周重复一次」，编码 `ICD-10:C22.0` / `ATC:L01XA03`，conf 0.9。
 2. `奥沙利铂 --药物类别--> ATC:L01XA03`，证据 `DRUG-OXALI-S001`（说明书药品标识），conf 0.9。
 
 `num_hops=2`，`overall_conf=0.9`，`cross_document=true`，跨两份文档：`原发性肝细胞癌临床路径（2019）` + `注射用奥沙利铂说明书（2022）`。
@@ -669,7 +671,7 @@ docker exec nexent-postgresql psql -U root -d nexent
 
 ## 10. 调试迭代经验
 
-1. **先跑离线验证再上平台**：`evaluation/verify_mcp_tools.py` 直接调实现函数，能在没有 Nexent 的情况下定位工具层问题；10/10 通过后再做平台挂载。
+1. **先跑离线验证再上平台**：`evaluation/verify_mcp_tools.py` 直接调实现函数，能在没有 Nexent 的情况下定位工具层问题；15/15 通过后再做平台挂载。
 2. **知识库与自研工具的数据边界**：这是云端第一次端到端失败的根因——自研工具读本地 JSON，不含 PDF 切片。修复方式是把 `knowledge_base_search` 写进提示词并被强制首选（提交 `383827f`）。
 3. **v2.9.0 Agent 不能写库创建**：新字段 NOT NULL 导致前端加载失败，必须界面新建（见 9.4）。
 4. **改库必重启**：`nexent-config` 缓存配置，SQL 修改后不重启不生效。
@@ -703,11 +705,11 @@ docker exec nexent-postgresql psql -U root -d nexent
 | `data/kg/graph_report.json` | JSON | 图库构建与版本 diff 报告（含 v0.4 扩充：新增 297 / 去重跳过 517） |
 | `data/samples/*.json` | JSON | 7 份资产样本 + 标准对齐校验结果 |
 | `data/evidence/*.json` / `*.txt` | 证据 | 云端问答成功案例、决策链、MCP 调用日志 |
-| `data/evaluation_report.json` | JSON | 工具验证 10/10 报告（含 `review_ontology_candidates` 项，2026-12-08 整合态复跑） |
+| `data/evaluation_report.json` | JSON | 工具验证 15/15 报告（含 `review_ontology_candidates` 项与契约反向断言，2026-12-11 复跑） |
 | `evaluation/verify_mcp_tools.py` / `verify_standards.py` | 代码 | 离线验证脚本 |
 | `mcp_server/active_learning_review.py` | 代码 | ALOR 审核优先级排序算法（现行默认权重 0.5/0/0.5，C 维默认 disabled + S 维外接码表值校验；tail_rarity/degree/novelty 保留为对照模式；见 5.5 节） |
 | `mcp_server/std_codebook.py` | 代码 | 外接标准码表查询模块（纯 stdlib 解析国标 ICD-10 表 35,862 条 + ICD-9-CM-3 国家临床版3.0 表 13,688 条，双向前缀匹配、斜杠并列多码逐段判定；ATC 无官方表 → uncovered 不惩罚；值校验数据底座） |
-| `evaluation/audit_std_codes.py` | 代码 | 真实图谱全量标准码审计（非合成注入，输出 `data/standards_audit.json`；v0.4 自查 134 valid/6 invalid/1 uncovered） |
+| `evaluation/audit_std_codes.py` | 代码 | 真实图谱全量标准码审计（非合成注入，输出 `data/standards_audit.json`；全库 348 边自查 134 valid/6 invalid/1 uncovered，与 v0.4 快照口径结论一致） |
 | `evaluation/eval_active_learning.py` | 代码 | ALOR 评测脚本（合成错误注入 + **表内真实新码反例探针** + 分层/消融/权重敏感性/值校验开关对照 + Top-20% 对比随机基线，`PYTHONHASHSEED=0` 可复现） |
 | `evaluation/analyze_c_component.py` | 代码 | C 分量失效根因分析（错误/正常三元组度数分布对比） |
 | `evaluation/active_learning_report.json` | JSON | ALOR 现行主报告（默认 0.5/0/0.5 + 值校验：总体 99.5% / fake_code 49/50 / 全新正确码误报 0/100；含 tail_rarity、degree 等对照配置与值校验开关对照） |
@@ -767,7 +769,7 @@ docker exec nexent-postgresql psql -U root -d nexent
 | `data/evidence/cross_document_decision_chain.json` | 跨文档 2 跳决策链（conf 0.9） |
 | `data/evidence/mcp_call_log.txt` | MCP 服务端/SSE 调用实证 |
 | `data/kg/graph_report.json` | 390 样例资产 / v0.1→v0.4 版本 diff / 全库 348 三元组（v0.4 新增 297、去重跳过 517、pathway 语料 4446 资产） |
-| `data/evaluation_report.json` | 10/10 工具验证结果（2026-12-08 整合态复跑，含 ALOR 项） |
+| `data/evaluation_report.json` | 15/15 工具验证结果（2026-12-11 复跑，含 ALOR 项与契约反向断言） |
 | `data/evaluation_image_pipeline_report.json` | 图文链路小规模验证（14 资产；检索 3/3 Top-1；合成中文 100%/99.8%、真实英文 93.0%/96.6%；纯文本 hash 回归） |
 | `data/evaluation_image_pipeline_zh_report.json` | 中文真实图文验证（PASS；说明书栅格化 4 页 + 指南位图流程图 2 张；召回均值 0.965、检索 3/3；RGBA 缺陷与折行检索缺陷均留证） |
 | `data/samples/alignment_check.json` | 国标校验命中率 100% |

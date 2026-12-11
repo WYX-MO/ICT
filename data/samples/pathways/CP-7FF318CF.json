@@ -1,0 +1,2241 @@
+[
+  {
+    "asset_id": "CP-7FF318CF-S001",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-7FF318CF",
+      "title": "甲状舌管囊肿或鳃源性囊肿",
+      "version": "2019",
+      "section": "文档开头",
+      "locator": "段落1",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "甲状舌管囊肿或鳃源性囊肿临床路径"
+    },
+    "entities": [
+      {
+        "mention": "甲状舌管囊肿或鳃源性囊肿",
+        "type": "Disease",
+        "std_id": null,
+        "role": "第一诊断",
+        "conf": 0.95
+      }
+    ],
+    "relations": [],
+    "provenance": {
+      "quote": "甲状舌管囊肿或鳃源性囊肿临床路径",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:7629df7c1d24e685"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-7FF318CF-S002",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-7FF318CF",
+      "title": "甲状舌管囊肿或鳃源性囊肿",
+      "version": "2019",
+      "section": "文档开头",
+      "locator": "段落2",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（2019年版）"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（2019年版）",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:cfef7e8e7ea5a19b"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-7FF318CF-S003",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-7FF318CF",
+      "title": "甲状舌管囊肿或鳃源性囊肿",
+      "version": "2019",
+      "section": "一、甲状舌管囊肿或鳃源性囊肿临床路径标准住院流程",
+      "locator": "段落4",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "一、甲状舌管囊肿或鳃源性囊肿临床路径标准住院流程"
+    },
+    "entities": [
+      {
+        "mention": "甲状舌管囊肿或鳃源性囊肿",
+        "type": "Disease",
+        "std_id": null,
+        "role": "第一诊断",
+        "conf": 0.95
+      }
+    ],
+    "relations": [],
+    "provenance": {
+      "quote": "一、甲状舌管囊肿或鳃源性囊肿临床路径标准住院流程",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:2395a60060adc126"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-7FF318CF-S004",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-7FF318CF",
+      "title": "甲状舌管囊肿或鳃源性囊肿",
+      "version": "2019",
+      "section": "（一）适用对象",
+      "locator": "段落5",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（一）适用对象"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（一）适用对象",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:1fa4c1576625704d"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-7FF318CF-S005",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-7FF318CF",
+      "title": "甲状舌管囊肿或鳃源性囊肿",
+      "version": "2019",
+      "section": "（一）适用对象",
+      "locator": "段落6",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "第一诊断为甲状舌管囊肿（ICD-10：Q89.202）或甲状舌管癌（ICD-10：Q89.206）或鳃源性囊肿(ICD-10：Q18.0）。"
+    },
+    "entities": [
+      {
+        "mention": "Q89.202",
+        "type": "Code",
+        "std_id": "ICD-10:Q89.202",
+        "role": "标准编码",
+        "conf": 0.99
+      },
+      {
+        "mention": "Q89.206",
+        "type": "Code",
+        "std_id": "ICD-10:Q89.206",
+        "role": "标准编码",
+        "conf": 0.99
+      },
+      {
+        "mention": "Q18.0",
+        "type": "Code",
+        "std_id": "ICD-10:Q18.0",
+        "role": "标准编码",
+        "conf": 0.99
+      }
+    ],
+    "relations": [
+      {
+        "head": "甲状舌管囊肿或鳃源性囊肿",
+        "pred": "对应标准编码",
+        "tail": "ICD-10:Q89.202",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "第一诊断为甲状舌管囊肿（ICD-10：Q89.202）或甲状舌管癌（ICD-10：Q89.206）或鳃源性囊肿(ICD-10：Q18.0）。",
+      "page": null,
+      "standard_ref": [
+        "ICD-10:Q89.202",
+        "ICD-10:Q89.206",
+        "ICD-10:Q18.0"
+      ],
+      "source_hash": "sha256:f156746720b11dff"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.91,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-7FF318CF-S006",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-7FF318CF",
+      "title": "甲状舌管囊肿或鳃源性囊肿",
+      "version": "2019",
+      "section": "（一）适用对象",
+      "locator": "段落7",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "行甲状舌管囊肿切除术（ICD-9-CM-3：06.7）或鳃源性囊肿切除术(ICD-9-CM-3：29.2）。"
+    },
+    "entities": [
+      {
+        "mention": "06.7",
+        "type": "Code",
+        "std_id": "ICD-9-CM-3:06.7",
+        "role": "手术操作编码",
+        "conf": 0.99
+      },
+      {
+        "mention": "29.2",
+        "type": "Code",
+        "std_id": "ICD-9-CM-3:29.2",
+        "role": "手术操作编码",
+        "conf": 0.99
+      },
+      {
+        "mention": "切除术",
+        "type": "Operation",
+        "std_id": null,
+        "role": "治疗操作",
+        "conf": 0.8
+      }
+    ],
+    "relations": [
+      {
+        "head": "甲状舌管囊肿或鳃源性囊肿",
+        "pred": "推荐治疗",
+        "tail": "治疗/用药集合",
+        "evidence_based": true
+      },
+      {
+        "head": "甲状舌管囊肿或鳃源性囊肿",
+        "pred": "对应标准编码",
+        "tail": "ICD-9-CM-3:06.7",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "行甲状舌管囊肿切除术（ICD-9-CM-3：06.7）或鳃源性囊肿切除术(ICD-9-CM-3：29.2）。",
+      "page": null,
+      "standard_ref": [
+        "ICD-9-CM-3:06.7",
+        "ICD-9-CM-3:29.2"
+      ],
+      "source_hash": "sha256:dab4d59d8fc889bd"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.86,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-7FF318CF-S007",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-7FF318CF",
+      "title": "甲状舌管囊肿或鳃源性囊肿",
+      "version": "2019",
+      "section": "（二）诊断依据",
+      "locator": "段落8",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（二）诊断依据"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（二）诊断依据",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:db8c88524d1ecbff"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-7FF318CF-S008",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-7FF318CF",
+      "title": "甲状舌管囊肿或鳃源性囊肿",
+      "version": "2019",
+      "section": "（二）诊断依据",
+      "locator": "段落9",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "根据《张金哲小儿外科学》（张金哲主编，人民卫生出版社，2013年）,《临床诊疗指南·小儿外科学分册》（中华医学会编著，人民卫生出版社，2005年）,《临床技术操作规范·小儿外科学分册》（中华医学会编著，人民军医出版社，2005年）,《小儿外科学》（施诚仁等主编，人民卫生出版社，2010年）。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "根据《张金哲小儿外科学》（张金哲主编，人民卫生出版社，2013年）,《临床诊疗指南·小儿外科学分册》（中华医学会编著，人民卫生出版社，2005年）,《临床技术操作规范·小儿外科学分册》（中华医学会编著，人民军医出版社，2005年）,《小儿外科学》（施诚仁等主编，人民卫生出版社，2010年）。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:7eba331d52ad99a7"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-7FF318CF-S009",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-7FF318CF",
+      "title": "甲状舌管囊肿或鳃源性囊肿",
+      "version": "2019",
+      "section": "1.临床表现：颈中线或侧部囊性肿块；如囊肿继发感染可自发破溃或被切开引流，可反复发作，形成瘘管。",
+      "locator": "段落10",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "1.临床表现：颈中线或侧部囊性肿块；如囊肿继发感染可自发破溃或被切开引流，可反复发作，形成瘘管。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "1.临床表现：颈中线或侧部囊性肿块；如囊肿继发感染可自发破溃或被切开引流，可反复发作，形成瘘管。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:2f5816f89c058090"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-7FF318CF-S010",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-7FF318CF",
+      "title": "甲状舌管囊肿或鳃源性囊肿",
+      "version": "2019",
+      "section": "1.临床表现：颈中线或侧部囊性肿块；如囊肿继发感染可自发破溃或被切开引流，可反复发作，形成瘘管。",
+      "locator": "段落11",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "2.体格检查：为圆形囊性肿块，边缘清楚，光滑，较固定，无压痛，可有大小变化；如形成瘘管则在颈中线或侧部见瘘管开口，时有分泌物或脓液溢出。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "2.体格检查：为圆形囊性肿块，边缘清楚，光滑，较固定，无压痛，可有大小变化；如形成瘘管则在颈中线或侧部见瘘管开口，时有分泌物或脓液溢出。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:390c830761cbd6be"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-7FF318CF-S011",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-7FF318CF",
+      "title": "甲状舌管囊肿或鳃源性囊肿",
+      "version": "2019",
+      "section": "3.辅助检查：超声、CT（必要时），了解肿块与甲状腺的关系。",
+      "locator": "段落12",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "3.辅助检查：超声、CT（必要时），了解肿块与甲状腺的关系。"
+    },
+    "entities": [
+      {
+        "mention": "超声",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "CT",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      }
+    ],
+    "relations": [
+      {
+        "head": "甲状舌管囊肿或鳃源性囊肿",
+        "pred": "需检查",
+        "tail": "检查项目集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "3.辅助检查：超声、CT（必要时），了解肿块与甲状腺的关系。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:74d96485a987ef80"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.74,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-7FF318CF-S012",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-7FF318CF",
+      "title": "甲状舌管囊肿或鳃源性囊肿",
+      "version": "2019",
+      "section": "4.当肿块不能与甲状腺特别是异位甲状腺鉴别时，应当进行甲状腺核素扫描和T3、T4等检查。",
+      "locator": "段落13",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "4.当肿块不能与甲状腺特别是异位甲状腺鉴别时，应当进行甲状腺核素扫描和T3、T4等检查。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "4.当肿块不能与甲状腺特别是异位甲状腺鉴别时，应当进行甲状腺核素扫描和T3、T4等检查。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:9bcf9f0db7c8831f"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-7FF318CF-S013",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-7FF318CF",
+      "title": "甲状舌管囊肿或鳃源性囊肿",
+      "version": "2019",
+      "section": "（三）选择治疗方案的依据",
+      "locator": "段落14",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（三）选择治疗方案的依据"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（三）选择治疗方案的依据",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:e037e4a77018a0a2"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-7FF318CF-S014",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-7FF318CF",
+      "title": "甲状舌管囊肿或鳃源性囊肿",
+      "version": "2019",
+      "section": "（三）选择治疗方案的依据",
+      "locator": "段落15",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "根据《张金哲小儿外科学》（张金哲主编，人民卫生出版社，2013年）,《临床诊疗指南·小儿外科学分册》（中华医学会编著，人民卫生出版社，2005年）,《临床技术操作规范·小儿外科学分册》（中华医学会编著，人民军医出版社，2005年）,《小儿外科学》（施诚仁等主编，人民卫生出版社，2010年）。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "根据《张金哲小儿外科学》（张金哲主编，人民卫生出版社，2013年）,《临床诊疗指南·小儿外科学分册》（中华医学会编著，人民卫生出版社，2005年）,《临床技术操作规范·小儿外科学分册》（中华医学会编著，人民军医出版社，2005年）,《小儿外科学》（施诚仁等主编，人民卫生出版社，2010年）。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:7eba331d52ad99a7"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-7FF318CF-S015",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-7FF318CF",
+      "title": "甲状舌管囊肿或鳃源性囊肿",
+      "version": "2019",
+      "section": "（三）选择治疗方案的依据",
+      "locator": "段落16",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "行甲状舌管囊肿切除术（ICD-9-CM-3：06.7）或鳃源性囊肿切除术(ICD-9-CM-3：29.2）。"
+    },
+    "entities": [
+      {
+        "mention": "06.7",
+        "type": "Code",
+        "std_id": "ICD-9-CM-3:06.7",
+        "role": "手术操作编码",
+        "conf": 0.99
+      },
+      {
+        "mention": "29.2",
+        "type": "Code",
+        "std_id": "ICD-9-CM-3:29.2",
+        "role": "手术操作编码",
+        "conf": 0.99
+      },
+      {
+        "mention": "切除术",
+        "type": "Operation",
+        "std_id": null,
+        "role": "治疗操作",
+        "conf": 0.8
+      }
+    ],
+    "relations": [
+      {
+        "head": "甲状舌管囊肿或鳃源性囊肿",
+        "pred": "推荐治疗",
+        "tail": "治疗/用药集合",
+        "evidence_based": true
+      },
+      {
+        "head": "甲状舌管囊肿或鳃源性囊肿",
+        "pred": "对应标准编码",
+        "tail": "ICD-9-CM-3:06.7",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "行甲状舌管囊肿切除术（ICD-9-CM-3：06.7）或鳃源性囊肿切除术(ICD-9-CM-3：29.2）。",
+      "page": null,
+      "standard_ref": [
+        "ICD-9-CM-3:06.7",
+        "ICD-9-CM-3:29.2"
+      ],
+      "source_hash": "sha256:dab4d59d8fc889bd"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.86,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-7FF318CF-S016",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-7FF318CF",
+      "title": "甲状舌管囊肿或鳃源性囊肿",
+      "version": "2019",
+      "section": "（四）标准住院日为5～7天",
+      "locator": "段落17",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（四）标准住院日为5～7天"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（四）标准住院日为5～7天",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:52a03f3e97ce0895"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-7FF318CF-S017",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-7FF318CF",
+      "title": "甲状舌管囊肿或鳃源性囊肿",
+      "version": "2019",
+      "section": "（五）进入路径标准",
+      "locator": "段落18",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（五）进入路径标准"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（五）进入路径标准",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:41b9c9c005d257f9"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-7FF318CF-S018",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-7FF318CF",
+      "title": "甲状舌管囊肿或鳃源性囊肿",
+      "version": "2019",
+      "section": "1.第一诊断必须符合ICD-10：Q89.202甲状舌管囊肿疾病编码或ICD-10：Q18.0鳃源性囊肿疾病编码。",
+      "locator": "段落19",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "1.第一诊断必须符合ICD-10：Q89.202甲状舌管囊肿疾病编码或ICD-10：Q18.0鳃源性囊肿疾病编码。"
+    },
+    "entities": [
+      {
+        "mention": "Q89.202",
+        "type": "Code",
+        "std_id": "ICD-10:Q89.202",
+        "role": "标准编码",
+        "conf": 0.99
+      },
+      {
+        "mention": "Q18.0",
+        "type": "Code",
+        "std_id": "ICD-10:Q18.0",
+        "role": "标准编码",
+        "conf": 0.99
+      }
+    ],
+    "relations": [
+      {
+        "head": "甲状舌管囊肿或鳃源性囊肿",
+        "pred": "对应标准编码",
+        "tail": "ICD-10:Q89.202",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "1.第一诊断必须符合ICD-10：Q89.202甲状舌管囊肿疾病编码或ICD-10：Q18.0鳃源性囊肿疾病编码。",
+      "page": null,
+      "standard_ref": [
+        "ICD-10:Q89.202",
+        "ICD-10:Q18.0"
+      ],
+      "source_hash": "sha256:92ed80c7029665ea"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.84,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-7FF318CF-S019",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-7FF318CF",
+      "title": "甲状舌管囊肿或鳃源性囊肿",
+      "version": "2019",
+      "section": "2.当患儿合并其他疾病，但住院期间不需特殊处理，也不影响第一诊断的临床路径实施时，可以进入路径。",
+      "locator": "段落20",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "2.当患儿合并其他疾病，但住院期间不需特殊处理，也不影响第一诊断的临床路径实施时，可以进入路径。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "2.当患儿合并其他疾病，但住院期间不需特殊处理，也不影响第一诊断的临床路径实施时，可以进入路径。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:108c4ce3af06e831"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-7FF318CF-S020",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-7FF318CF",
+      "title": "甲状舌管囊肿或鳃源性囊肿",
+      "version": "2019",
+      "section": "3.如囊肿或瘘存在明显感染，不进入路径，需抗菌药物控制感染后2～3个月后再行手术。",
+      "locator": "段落21",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "3.如囊肿或瘘存在明显感染，不进入路径，需抗菌药物控制感染后2～3个月后再行手术。"
+    },
+    "entities": [
+      {
+        "mention": "手术",
+        "type": "Operation",
+        "std_id": null,
+        "role": "治疗操作",
+        "conf": 0.8
+      }
+    ],
+    "relations": [
+      {
+        "head": "甲状舌管囊肿或鳃源性囊肿",
+        "pred": "推荐治疗",
+        "tail": "治疗/用药集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "3.如囊肿或瘘存在明显感染，不进入路径，需抗菌药物控制感染后2～3个月后再行手术。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:693c8d2f4543e32c"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-7FF318CF-S021",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-7FF318CF",
+      "title": "甲状舌管囊肿或鳃源性囊肿",
+      "version": "2019",
+      "section": "（六）术前准备（术前评估）1～2天",
+      "locator": "段落22",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（六）术前准备（术前评估）1～2天"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（六）术前准备（术前评估）1～2天",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:965bad3406f82964"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-7FF318CF-S022",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-7FF318CF",
+      "title": "甲状舌管囊肿或鳃源性囊肿",
+      "version": "2019",
+      "section": "（六）术前准备（术前评估）1～2天",
+      "locator": "段落23",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "必需的检查项目："
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "必需的检查项目：",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:274662e630a94151"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-7FF318CF-S023",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-7FF318CF",
+      "title": "甲状舌管囊肿或鳃源性囊肿",
+      "version": "2019",
+      "section": "1.实验室检查：血常规、C反应蛋白（必要时）、血型、尿常规、肝肾功能、电解质、凝血功能、感染性疾病筛查；",
+      "locator": "段落24",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "1.实验室检查：血常规、C反应蛋白（必要时）、血型、尿常规、肝肾功能、电解质、凝血功能、感染性疾病筛查；"
+    },
+    "entities": [
+      {
+        "mention": "血常规",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "尿常规",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "肾功能",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "凝血功能",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      }
+    ],
+    "relations": [
+      {
+        "head": "甲状舌管囊肿或鳃源性囊肿",
+        "pred": "需检查",
+        "tail": "检查项目集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "1.实验室检查：血常规、C反应蛋白（必要时）、血型、尿常规、肝肾功能、电解质、凝血功能、感染性疾病筛查；",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:f105e002e1637dcb"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.78,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-7FF318CF-S024",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-7FF318CF",
+      "title": "甲状舌管囊肿或鳃源性囊肿",
+      "version": "2019",
+      "section": "2.影像学检查：超声、X线胸片(正位)、心电图。",
+      "locator": "段落25",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "2.影像学检查：超声、X线胸片(正位)、心电图。"
+    },
+    "entities": [
+      {
+        "mention": "超声",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "心电图",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "胸片",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "线胸",
+        "type": "Drug",
+        "std_id": null,
+        "role": "用药",
+        "conf": 0.75
+      }
+    ],
+    "relations": [
+      {
+        "head": "甲状舌管囊肿或鳃源性囊肿",
+        "pred": "需检查",
+        "tail": "检查项目集合",
+        "evidence_based": true
+      },
+      {
+        "head": "甲状舌管囊肿或鳃源性囊肿",
+        "pred": "推荐治疗",
+        "tail": "治疗/用药集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "2.影像学检查：超声、X线胸片(正位)、心电图。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:c3ba2604dfc483b2"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.78,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-7FF318CF-S025",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-7FF318CF",
+      "title": "甲状舌管囊肿或鳃源性囊肿",
+      "version": "2019",
+      "section": "（七）预防性抗菌药物选择与使用时机",
+      "locator": "段落26",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（七）预防性抗菌药物选择与使用时机"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（七）预防性抗菌药物选择与使用时机",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:c7d260db347bd3c3"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-7FF318CF-S026",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-7FF318CF",
+      "title": "甲状舌管囊肿或鳃源性囊肿",
+      "version": "2019",
+      "section": "1.按照《抗菌药物临床应用指导原则》（卫医发〔2015〕43号），并结合患儿病情决定选择。",
+      "locator": "段落27",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "1.按照《抗菌药物临床应用指导原则》（卫医发〔2015〕43号），并结合患儿病情决定选择。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "1.按照《抗菌药物临床应用指导原则》（卫医发〔2015〕43号），并结合患儿病情决定选择。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:e2c1c0739acf185d"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-7FF318CF-S027",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-7FF318CF",
+      "title": "甲状舌管囊肿或鳃源性囊肿",
+      "version": "2019",
+      "section": "2.推荐药物治疗方案（使用《国家基本药物》的药物）。",
+      "locator": "段落28",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "2.推荐药物治疗方案（使用《国家基本药物》的药物）。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "2.推荐药物治疗方案（使用《国家基本药物》的药物）。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:7d6ab41b67869a79"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-7FF318CF-S028",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-7FF318CF",
+      "title": "甲状舌管囊肿或鳃源性囊肿",
+      "version": "2019",
+      "section": "3.预防性用药时间为1天，术前因感染已应用抗菌药物或术中发现有明显炎症者不在此列。",
+      "locator": "段落29",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "3.预防性用药时间为1天，术前因感染已应用抗菌药物或术中发现有明显炎症者不在此列。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "3.预防性用药时间为1天，术前因感染已应用抗菌药物或术中发现有明显炎症者不在此列。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:b55f9386e607a558"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-7FF318CF-S029",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-7FF318CF",
+      "title": "甲状舌管囊肿或鳃源性囊肿",
+      "version": "2019",
+      "section": "（八）手术日为入院第2～3天",
+      "locator": "段落30",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（八）手术日为入院第2～3天"
+    },
+    "entities": [
+      {
+        "mention": "手术",
+        "type": "Operation",
+        "std_id": null,
+        "role": "治疗操作",
+        "conf": 0.8
+      }
+    ],
+    "relations": [
+      {
+        "head": "甲状舌管囊肿或鳃源性囊肿",
+        "pred": "推荐治疗",
+        "tail": "治疗/用药集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "（八）手术日为入院第2～3天",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:c1c199130d014598"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-7FF318CF-S030",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-7FF318CF",
+      "title": "甲状舌管囊肿或鳃源性囊肿",
+      "version": "2019",
+      "section": "1.麻醉方式：气管插管全身麻醉。",
+      "locator": "段落31",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "1.麻醉方式：气管插管全身麻醉。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "1.麻醉方式：气管插管全身麻醉。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:5925f34aebd9ad1d"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-7FF318CF-S031",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-7FF318CF",
+      "title": "甲状舌管囊肿或鳃源性囊肿",
+      "version": "2019",
+      "section": "1.麻醉方式：气管插管全身麻醉。",
+      "locator": "段落32",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "2.预防性抗菌药物的给药方法：半合成青霉素、一代或二代头孢抗菌药静脉输入，切开皮肤前30分钟开始给药，手术延长到3小时以上时补充一个剂量。"
+    },
+    "entities": [
+      {
+        "mention": "手术",
+        "type": "Operation",
+        "std_id": null,
+        "role": "治疗操作",
+        "conf": 0.8
+      }
+    ],
+    "relations": [
+      {
+        "head": "甲状舌管囊肿或鳃源性囊肿",
+        "pred": "推荐治疗",
+        "tail": "治疗/用药集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "2.预防性抗菌药物的给药方法：半合成青霉素、一代或二代头孢抗菌药静脉输入，切开皮肤前30分钟开始给药，手术延长到3小时以上时补充一个剂量。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:97c3e1f21b132f6d"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-7FF318CF-S032",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-7FF318CF",
+      "title": "甲状舌管囊肿或鳃源性囊肿",
+      "version": "2019",
+      "section": "3.手术方式：甲状舌管囊肿切除术或鳃源性囊肿切除术。",
+      "locator": "段落33",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "3.手术方式：甲状舌管囊肿切除术或鳃源性囊肿切除术。"
+    },
+    "entities": [
+      {
+        "mention": "切除术",
+        "type": "Operation",
+        "std_id": null,
+        "role": "治疗操作",
+        "conf": 0.8
+      },
+      {
+        "mention": "手术",
+        "type": "Operation",
+        "std_id": null,
+        "role": "治疗操作",
+        "conf": 0.8
+      }
+    ],
+    "relations": [
+      {
+        "head": "甲状舌管囊肿或鳃源性囊肿",
+        "pred": "推荐治疗",
+        "tail": "治疗/用药集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "3.手术方式：甲状舌管囊肿切除术或鳃源性囊肿切除术。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:2febc9e5d5e7368c"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.74,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-7FF318CF-S033",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-7FF318CF",
+      "title": "甲状舌管囊肿或鳃源性囊肿",
+      "version": "2019",
+      "section": "4.手术内置物：切口皮片引流（必要时）。",
+      "locator": "段落34",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "4.手术内置物：切口皮片引流（必要时）。"
+    },
+    "entities": [
+      {
+        "mention": "切口皮",
+        "type": "Drug",
+        "std_id": null,
+        "role": "用药",
+        "conf": 0.75
+      },
+      {
+        "mention": "手术",
+        "type": "Operation",
+        "std_id": null,
+        "role": "治疗操作",
+        "conf": 0.8
+      }
+    ],
+    "relations": [
+      {
+        "head": "甲状舌管囊肿或鳃源性囊肿",
+        "pred": "推荐治疗",
+        "tail": "治疗/用药集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "4.手术内置物：切口皮片引流（必要时）。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:30e5264638ea4322"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.74,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-7FF318CF-S034",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-7FF318CF",
+      "title": "甲状舌管囊肿或鳃源性囊肿",
+      "version": "2019",
+      "section": "（九）术后住院恢复2～5天",
+      "locator": "段落35",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（九）术后住院恢复2～5天"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（九）术后住院恢复2～5天",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:74daf0457abcffa4"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-7FF318CF-S035",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-7FF318CF",
+      "title": "甲状舌管囊肿或鳃源性囊肿",
+      "version": "2019",
+      "section": "1.根据当时患儿情况而定：血常规。",
+      "locator": "段落36",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "1.根据当时患儿情况而定：血常规。"
+    },
+    "entities": [
+      {
+        "mention": "血常规",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      }
+    ],
+    "relations": [
+      {
+        "head": "甲状舌管囊肿或鳃源性囊肿",
+        "pred": "需检查",
+        "tail": "检查项目集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "1.根据当时患儿情况而定：血常规。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:01fa81b013c493ee"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-7FF318CF-S036",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-7FF318CF",
+      "title": "甲状舌管囊肿或鳃源性囊肿",
+      "version": "2019",
+      "section": "1.根据当时患儿情况而定：血常规。",
+      "locator": "段落37",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "2.术后抗菌药物：用于术中发现局部有炎症者，按照《抗菌药物临床应用指导原则》（卫医发〔2015〕43号）执行，用药时间一般为3～5天。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "2.术后抗菌药物：用于术中发现局部有炎症者，按照《抗菌药物临床应用指导原则》（卫医发〔2015〕43号）执行，用药时间一般为3～5天。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:9f5889269be859b3"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-7FF318CF-S037",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-7FF318CF",
+      "title": "甲状舌管囊肿或鳃源性囊肿",
+      "version": "2019",
+      "section": "（十）出院标准",
+      "locator": "段落38",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（十）出院标准"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（十）出院标准",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:9b379c2a4e6cd8c8"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-7FF318CF-S038",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-7FF318CF",
+      "title": "甲状舌管囊肿或鳃源性囊肿",
+      "version": "2019",
+      "section": "1.一般情况良好。",
+      "locator": "段落39",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "1.一般情况良好。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "1.一般情况良好。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:0ed3492f6f53102d"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-7FF318CF-S039",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-7FF318CF",
+      "title": "甲状舌管囊肿或鳃源性囊肿",
+      "version": "2019",
+      "section": "2.伤口愈合良好，无出血、感染或瘘。",
+      "locator": "段落40",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "2.伤口愈合良好，无出血、感染或瘘。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "2.伤口愈合良好，无出血、感染或瘘。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:3f1866e41c648392"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-7FF318CF-S040",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-7FF318CF",
+      "title": "甲状舌管囊肿或鳃源性囊肿",
+      "version": "2019",
+      "section": "3.无其他需要住院处理的并发症。",
+      "locator": "段落41",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "3.无其他需要住院处理的并发症。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "3.无其他需要住院处理的并发症。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:d165be822539d72c"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-7FF318CF-S041",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-7FF318CF",
+      "title": "甲状舌管囊肿或鳃源性囊肿",
+      "version": "2019",
+      "section": "（十一）变异及原因分析",
+      "locator": "段落42",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（十一）变异及原因分析"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（十一）变异及原因分析",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:1bb680a537f58388"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-7FF318CF-S042",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-7FF318CF",
+      "title": "甲状舌管囊肿或鳃源性囊肿",
+      "version": "2019",
+      "section": "1.围术期并发症等造成住院日延长和费用增加。",
+      "locator": "段落43",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "1.围术期并发症等造成住院日延长和费用增加。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "1.围术期并发症等造成住院日延长和费用增加。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:e0bcf64022fbc61d"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-7FF318CF-S043",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-7FF318CF",
+      "title": "甲状舌管囊肿或鳃源性囊肿",
+      "version": "2019",
+      "section": "2.术后切口感染、瘘复发等并发症，进入其他路径。",
+      "locator": "段落44",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "2.术后切口感染、瘘复发等并发症，进入其他路径。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "2.术后切口感染、瘘复发等并发症，进入其他路径。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:6511f6b2917e8a31"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-7FF318CF-S044",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-7FF318CF",
+      "title": "甲状舌管囊肿或鳃源性囊肿",
+      "version": "2019",
+      "section": "二、甲状舌管囊肿或鳃源性囊肿临床路径表单",
+      "locator": "段落45",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "二、甲状舌管囊肿或鳃源性囊肿临床路径表单"
+    },
+    "entities": [
+      {
+        "mention": "甲状舌管囊肿或鳃源性囊肿",
+        "type": "Disease",
+        "std_id": null,
+        "role": "第一诊断",
+        "conf": 0.95
+      }
+    ],
+    "relations": [],
+    "provenance": {
+      "quote": "二、甲状舌管囊肿或鳃源性囊肿临床路径表单",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:082f456ed5352e84"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-7FF318CF-S045",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-7FF318CF",
+      "title": "甲状舌管囊肿或鳃源性囊肿",
+      "version": "2019",
+      "section": "二、甲状舌管囊肿或鳃源性囊肿临床路径表单",
+      "locator": "段落46",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "适用对象：第一诊断为甲状舌管囊肿（ICD-10：Q89.202）或甲状舌管癌（ICD-10：Q89.206）或鳃源性囊肿(ICD-10：Q18.0）"
+    },
+    "entities": [
+      {
+        "mention": "Q89.202",
+        "type": "Code",
+        "std_id": "ICD-10:Q89.202",
+        "role": "标准编码",
+        "conf": 0.99
+      },
+      {
+        "mention": "Q89.206",
+        "type": "Code",
+        "std_id": "ICD-10:Q89.206",
+        "role": "标准编码",
+        "conf": 0.99
+      },
+      {
+        "mention": "Q18.0",
+        "type": "Code",
+        "std_id": "ICD-10:Q18.0",
+        "role": "标准编码",
+        "conf": 0.99
+      }
+    ],
+    "relations": [
+      {
+        "head": "甲状舌管囊肿或鳃源性囊肿",
+        "pred": "对应标准编码",
+        "tail": "ICD-10:Q89.202",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "适用对象：第一诊断为甲状舌管囊肿（ICD-10：Q89.202）或甲状舌管癌（ICD-10：Q89.206）或鳃源性囊肿(ICD-10：Q18.0）",
+      "page": null,
+      "standard_ref": [
+        "ICD-10:Q89.202",
+        "ICD-10:Q89.206",
+        "ICD-10:Q18.0"
+      ],
+      "source_hash": "sha256:0f8299f42486bec4"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.91,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-7FF318CF-S046",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-7FF318CF",
+      "title": "甲状舌管囊肿或鳃源性囊肿",
+      "version": "2019",
+      "section": "二、甲状舌管囊肿或鳃源性囊肿临床路径表单",
+      "locator": "段落47",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "行甲状舌管囊肿切除术（ICD-9-CM-3：06.7）或鳃源性囊肿切除术(ICD-9-CM-3：29.2）"
+    },
+    "entities": [
+      {
+        "mention": "06.7",
+        "type": "Code",
+        "std_id": "ICD-9-CM-3:06.7",
+        "role": "手术操作编码",
+        "conf": 0.99
+      },
+      {
+        "mention": "29.2",
+        "type": "Code",
+        "std_id": "ICD-9-CM-3:29.2",
+        "role": "手术操作编码",
+        "conf": 0.99
+      },
+      {
+        "mention": "切除术",
+        "type": "Operation",
+        "std_id": null,
+        "role": "治疗操作",
+        "conf": 0.8
+      }
+    ],
+    "relations": [
+      {
+        "head": "甲状舌管囊肿或鳃源性囊肿",
+        "pred": "推荐治疗",
+        "tail": "治疗/用药集合",
+        "evidence_based": true
+      },
+      {
+        "head": "甲状舌管囊肿或鳃源性囊肿",
+        "pred": "对应标准编码",
+        "tail": "ICD-9-CM-3:06.7",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "行甲状舌管囊肿切除术（ICD-9-CM-3：06.7）或鳃源性囊肿切除术(ICD-9-CM-3：29.2）",
+      "page": null,
+      "standard_ref": [
+        "ICD-9-CM-3:06.7",
+        "ICD-9-CM-3:29.2"
+      ],
+      "source_hash": "sha256:216a1cd17f72e316"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.86,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-7FF318CF-S047",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-7FF318CF",
+      "title": "甲状舌管囊肿或鳃源性囊肿",
+      "version": "2019",
+      "section": "二、甲状舌管囊肿或鳃源性囊肿临床路径表单",
+      "locator": "段落48",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "患者姓名：           性别：      年龄：      门诊号：     住院号："
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "患者姓名：           性别：      年龄：      门诊号：     住院号：",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:7df06d991c6bb0f7"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-7FF318CF-S048",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-7FF318CF",
+      "title": "甲状舌管囊肿或鳃源性囊肿",
+      "version": "2019",
+      "section": "二、甲状舌管囊肿或鳃源性囊肿临床路径表单",
+      "locator": "段落49",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "住院日期：___年____月____日 出院日期：____年____月____日 标准住院日：5～7天"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "住院日期：___年____月____日 出院日期：____年____月____日 标准住院日：5～7天",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:ea7c71a488a53b3f"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-7FF318CF-S049",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-7FF318CF",
+      "title": "甲状舌管囊肿或鳃源性囊肿",
+      "version": "2019",
+      "section": "路径表单1",
+      "locator": "表1 行2（表头: 时间 | 住院第1天 | 住院第2天 | 住院第3天 （手术日））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "主 要 诊 疗 工 作 | 询问病史与体格检查 上级医师查房与术前评估 确定诊断、术前准备和手术日期 向患儿监护人交代病情，签署相关医疗文书 | 上级医师查房与术前评估 评估检查结果符合诊断和手术条件 分析异常结果，处理后复查 麻醉科医师探望患儿并完成麻醉前书面评估 完成手术准备 | 手术 术者完成手术记录 完成术后医嘱和检查 上级医师查房 向患儿家长交代手术中情况和术后注意事项 确定有无手术和麻醉并发症 麻醉科医师随访和书面评价"
+    },
+    "entities": [
+      {
+        "mention": "手术",
+        "type": "Operation",
+        "std_id": null,
+        "role": "治疗操作",
+        "conf": 0.8
+      }
+    ],
+    "relations": [
+      {
+        "head": "甲状舌管囊肿或鳃源性囊肿",
+        "pred": "推荐治疗",
+        "tail": "治疗/用药集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "主 要 诊 疗 工 作 | 询问病史与体格检查 上级医师查房与术前评估 确定诊断、术前准备和手术日期 向患儿监护人交代病情，签署相关医疗文书 | 上级医师查房与术前评估 评估检查结果符合诊断和手术条件 分析异常结果，处理后复查 麻醉科医师探望患儿并完成麻醉前书面评估 完成手术准备 | 手术 术者完成手术记录 完成术后医嘱和检查 上级医师查房 向患儿家长交代手术中情况和术后注意事项 确定有无手术和麻醉并发症 麻醉科医师随访和书面评价",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:84d89961f4865dbd"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-7FF318CF-S050",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-7FF318CF",
+      "title": "甲状舌管囊肿或鳃源性囊肿",
+      "version": "2019",
+      "section": "路径表单1",
+      "locator": "表1 行3（表头: 时间 | 住院第1天 | 住院第2天 | 住院第3天 （手术日））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "重 点 医 嘱 | 长期医嘱： 小儿外科护理常规 二级护理 普通饮食 临时医嘱： 血常规、血型、尿常规、便常规 肝肾功能、C反应蛋白（必要时）、电解质、凝血功能 感染性疾病筛查 超声、心电图、X线胸片 CT、同位素（必要时） | 长期医嘱： 小儿外科护理常规 二级护理 普通饮食 临时医嘱： 明晨禁食 拟明日全身麻醉下行甲状舌管囊肿或鳃源性囊肿切除术 麻醉前用药 | 长期医嘱： 小儿外科术后护理常规 一级护理 心电监护 禁食 记24小时出入量 抗菌药物 临时医嘱： 按体重和出入量补充液体和电解质 切除组织送病理"
+    },
+    "entities": [
+      {
+        "mention": "甲状舌管囊肿或鳃源性囊肿",
+        "type": "Disease",
+        "std_id": null,
+        "role": "第一诊断",
+        "conf": 0.95
+      },
+      {
+        "mention": "超声",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "CT",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "病理",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "血常规",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "尿常规",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "肾功能",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "凝血功能",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "心电图",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "胸片",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "线胸",
+        "type": "Drug",
+        "std_id": null,
+        "role": "用药",
+        "conf": 0.75
+      },
+      {
+        "mention": "切除术",
+        "type": "Operation",
+        "std_id": null,
+        "role": "治疗操作",
+        "conf": 0.8
+      }
+    ],
+    "relations": [
+      {
+        "head": "甲状舌管囊肿或鳃源性囊肿",
+        "pred": "需检查",
+        "tail": "检查项目集合",
+        "evidence_based": true
+      },
+      {
+        "head": "甲状舌管囊肿或鳃源性囊肿",
+        "pred": "推荐治疗",
+        "tail": "治疗/用药集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "重 点 医 嘱 | 长期医嘱： 小儿外科护理常规 二级护理 普通饮食 临时医嘱： 血常规、血型、尿常规、便常规 肝肾功能、C反应蛋白（必要时）、电解质、凝血功能 感染性疾病筛查 超声、心电图、X线胸片 CT、同位素（必要时） | 长期医嘱： 小儿外科护理常规 二级护理 普通饮食 临时医嘱： 明晨禁食 拟明日全身麻醉下行甲状舌管囊肿或鳃源性囊肿切除术 麻醉前用药 | 长期医嘱： 小儿外科术后护理常规 一级护理 心电监护 禁食 记24小时出入量 抗菌药物 临时医嘱： 按体重和出入量补充液体和电解质 切除组织送病理",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:0d801e67d32c055f"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.94,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-7FF318CF-S051",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-7FF318CF",
+      "title": "甲状舌管囊肿或鳃源性囊肿",
+      "version": "2019",
+      "section": "路径表单1",
+      "locator": "表1 行4（表头: 时间 | 住院第1天 | 住院第2天 | 住院第3天 （手术日））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "主要 护理 工作 | 入院宣教：介绍医护人员、病房环境、设施和设备 入院护理评估 静脉取血（明晨取血） 指导患儿到相关科室完成辅助检查 | 颈部皮肤准备 手术前物品准备 手术前心理护理 明晨禁食、禁水 | 观察患儿生命体征 手术后心理与生活护理 观察切口引流情况"
+    },
+    "entities": [
+      {
+        "mention": "手术",
+        "type": "Operation",
+        "std_id": null,
+        "role": "治疗操作",
+        "conf": 0.8
+      }
+    ],
+    "relations": [
+      {
+        "head": "甲状舌管囊肿或鳃源性囊肿",
+        "pred": "推荐治疗",
+        "tail": "治疗/用药集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "主要 护理 工作 | 入院宣教：介绍医护人员、病房环境、设施和设备 入院护理评估 静脉取血（明晨取血） 指导患儿到相关科室完成辅助检查 | 颈部皮肤准备 手术前物品准备 手术前心理护理 明晨禁食、禁水 | 观察患儿生命体征 手术后心理与生活护理 观察切口引流情况",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:6710dea5775035e0"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-7FF318CF-S052",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-7FF318CF",
+      "title": "甲状舌管囊肿或鳃源性囊肿",
+      "version": "2019",
+      "section": "路径表单1",
+      "locator": "表1 行5（表头: 时间 | 住院第1天 | 住院第2天 | 住院第3天 （手术日））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "病情 变异 记录 | □无  □有，原因： 1. 2. | □无  □有，原因： 1. 2. | □无  □有，原因： 1. 2."
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "病情 变异 记录 | □无  □有，原因： 1. 2. | □无  □有，原因： 1. 2. | □无  □有，原因： 1. 2.",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:5cb0d6e1faec3b2f"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-7FF318CF-S053",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-7FF318CF",
+      "title": "甲状舌管囊肿或鳃源性囊肿",
+      "version": "2019",
+      "section": "路径表单1",
+      "locator": "表1 行6（表头: 时间 | 住院第1天 | 住院第2天 | 住院第3天 （手术日））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "护士 签名 |  |  | "
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "护士 签名 |  |  | ",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:71444dc46c840a87"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-7FF318CF-S054",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-7FF318CF",
+      "title": "甲状舌管囊肿或鳃源性囊肿",
+      "version": "2019",
+      "section": "路径表单1",
+      "locator": "表1 行7（表头: 时间 | 住院第1天 | 住院第2天 | 住院第3天 （手术日））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "医师 签名 |  |  | "
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "医师 签名 |  |  | ",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:0eb37740e19a1c96"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-7FF318CF-S055",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-7FF318CF",
+      "title": "甲状舌管囊肿或鳃源性囊肿",
+      "version": "2019",
+      "section": "路径表单2",
+      "locator": "表2 行2（表头: 时间 | 住院第4天 （术后第1天） | 住院第5–6天 （术后第2–3天） | 住院第7天 （出院日））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "主 要 诊 疗 工 作 | 上级医师查房 仔细观察患儿颈部切口情况 对手术进行评估 | 上级医师查房 仔细观察患儿颈部切口情况 对手术进行评估 | 检查患儿的一般情况 检查伤口换敷料 完成出院小结 交代患儿家长注意事项"
+    },
+    "entities": [
+      {
+        "mention": "手术",
+        "type": "Operation",
+        "std_id": null,
+        "role": "治疗操作",
+        "conf": 0.8
+      }
+    ],
+    "relations": [
+      {
+        "head": "甲状舌管囊肿或鳃源性囊肿",
+        "pred": "推荐治疗",
+        "tail": "治疗/用药集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "主 要 诊 疗 工 作 | 上级医师查房 仔细观察患儿颈部切口情况 对手术进行评估 | 上级医师查房 仔细观察患儿颈部切口情况 对手术进行评估 | 检查患儿的一般情况 检查伤口换敷料 完成出院小结 交代患儿家长注意事项",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:25418d62d00507d5"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-7FF318CF-S056",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-7FF318CF",
+      "title": "甲状舌管囊肿或鳃源性囊肿",
+      "version": "2019",
+      "section": "路径表单2",
+      "locator": "表2 行3（表头: 时间 | 住院第4天 （术后第1天） | 住院第5–6天 （术后第2–3天） | 住院第7天 （出院日））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "重 点 医 嘱 | 长期医嘱： 小儿外科术后护理常规 二级护理 流质饮食 抗菌药物 临时医嘱： 血常规 按体重和出入量补充液体和电解质（必要时） | 长期医嘱： 小儿外科术后护理常规 二级护理 普通饮食 抗菌药物（术后第三天停） 临时医嘱： 换敷料，拔除引流皮片 | 临时医嘱： 今日出院 带药（必要时） 出院后门诊拆线（如出院日为术后第5天，可在医院拆线）"
+    },
+    "entities": [
+      {
+        "mention": "血常规",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "拔除引流皮",
+        "type": "Drug",
+        "std_id": null,
+        "role": "用药",
+        "conf": 0.75
+      }
+    ],
+    "relations": [
+      {
+        "head": "甲状舌管囊肿或鳃源性囊肿",
+        "pred": "需检查",
+        "tail": "检查项目集合",
+        "evidence_based": true
+      },
+      {
+        "head": "甲状舌管囊肿或鳃源性囊肿",
+        "pred": "推荐治疗",
+        "tail": "治疗/用药集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "重 点 医 嘱 | 长期医嘱： 小儿外科术后护理常规 二级护理 流质饮食 抗菌药物 临时医嘱： 血常规 按体重和出入量补充液体和电解质（必要时） | 长期医嘱： 小儿外科术后护理常规 二级护理 普通饮食 抗菌药物（术后第三天停） 临时医嘱： 换敷料，拔除引流皮片 | 临时医嘱： 今日出院 带药（必要时） 出院后门诊拆线（如出院日为术后第5天，可在医院拆线）",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:96ac129c3620512d"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.74,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-7FF318CF-S057",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-7FF318CF",
+      "title": "甲状舌管囊肿或鳃源性囊肿",
+      "version": "2019",
+      "section": "路径表单2",
+      "locator": "表2 行4（表头: 时间 | 住院第4天 （术后第1天） | 住院第5–6天 （术后第2–3天） | 住院第7天 （出院日））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "主要 护理 工作 | 观察患儿情况 手术后生活护理 夜间巡视 观察记录颈部切口情况 疼痛护理指导 | 观察患儿情况 手术后生活护理 夜间巡视 观察记录颈部切口情况 | 指导家长办理出院手续等事项 出院宣教"
+    },
+    "entities": [
+      {
+        "mention": "手术",
+        "type": "Operation",
+        "std_id": null,
+        "role": "治疗操作",
+        "conf": 0.8
+      }
+    ],
+    "relations": [
+      {
+        "head": "甲状舌管囊肿或鳃源性囊肿",
+        "pred": "推荐治疗",
+        "tail": "治疗/用药集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "主要 护理 工作 | 观察患儿情况 手术后生活护理 夜间巡视 观察记录颈部切口情况 疼痛护理指导 | 观察患儿情况 手术后生活护理 夜间巡视 观察记录颈部切口情况 | 指导家长办理出院手续等事项 出院宣教",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:acdeb930a2c7ee7f"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-7FF318CF-S058",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-7FF318CF",
+      "title": "甲状舌管囊肿或鳃源性囊肿",
+      "version": "2019",
+      "section": "路径表单2",
+      "locator": "表2 行5（表头: 时间 | 住院第4天 （术后第1天） | 住院第5–6天 （术后第2–3天） | 住院第7天 （出院日））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "病情 变异 记录 | □无  □有，原因： 1. 2. | □无  □有，原因： 1. 2. | □无  □有，原因： 1. 2."
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "病情 变异 记录 | □无  □有，原因： 1. 2. | □无  □有，原因： 1. 2. | □无  □有，原因： 1. 2.",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:5cb0d6e1faec3b2f"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-7FF318CF-S059",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-7FF318CF",
+      "title": "甲状舌管囊肿或鳃源性囊肿",
+      "version": "2019",
+      "section": "路径表单2",
+      "locator": "表2 行6（表头: 时间 | 住院第4天 （术后第1天） | 住院第5–6天 （术后第2–3天） | 住院第7天 （出院日））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "护士 签名 |  |  | "
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "护士 签名 |  |  | ",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:71444dc46c840a87"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-7FF318CF-S060",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-7FF318CF",
+      "title": "甲状舌管囊肿或鳃源性囊肿",
+      "version": "2019",
+      "section": "路径表单2",
+      "locator": "表2 行7（表头: 时间 | 住院第4天 （术后第1天） | 住院第5–6天 （术后第2–3天） | 住院第7天 （出院日））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "医师 签名 |  |  | "
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "医师 签名 |  |  | ",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:0eb37740e19a1c96"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  }
+]

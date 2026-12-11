@@ -38,43 +38,43 @@
       "k_at_top_ratio": 34,
       "audit_invalid_ranks": [
         {
-          "edge_id": 114,
+          "edge_id": 143,
           "bad_ref": "ICD-10:H05.302",
           "rank": 9,
           "in_top10": true,
           "in_top20": true
         },
         {
-          "edge_id": 119,
+          "edge_id": 276,
           "bad_ref": "ICD-10:D59.001",
           "rank": 15,
           "in_top10": true,
           "in_top20": true
         },
         {
-          "edge_id": 151,
-          "bad_ref": "ICD-9-CM-3:49.7905",
+          "edge_id": 307,
+          "bad_ref": "ICD-9-CM-3:55.5108",
           "rank": 10,
           "in_top10": true,
           "in_top20": true
         },
         {
-          "edge_id": 152,
-          "bad_ref": "ICD-9-CM-3:49.7906",
+          "edge_id": 329,
+          "bad_ref": "ICD-9-CM-3:49.7905",
           "rank": 11,
           "in_top10": true,
           "in_top20": true
         },
         {
-          "edge_id": 153,
-          "bad_ref": "ICD-9-CM-3:49.7905/7906",
+          "edge_id": 330,
+          "bad_ref": "ICD-9-CM-3:49.7906",
           "rank": 12,
           "in_top10": true,
           "in_top20": true
         },
         {
-          "edge_id": 301,
-          "bad_ref": "ICD-9-CM-3:55.5108",
+          "edge_id": 331,
+          "bad_ref": "ICD-9-CM-3:49.7905/7906",
           "rank": 13,
           "in_top10": true,
           "in_top20": true
@@ -83,6 +83,7 @@
       "audit_invalid_in_topk": 6,
       "audit_invalid_total": 6,
       "audit_invalid_max_rank": 15,
+      "audit_invalid_min_rank": 9,
       "audit_invalid_min_budget_pct": 4.3,
       "tie_block_at_cut": {
         "cut_score": 0.215,
@@ -239,52 +240,53 @@
       "k_at_top_ratio": 34,
       "audit_invalid_ranks": [
         {
-          "edge_id": 114,
+          "edge_id": 143,
           "bad_ref": "ICD-10:H05.302",
-          "rank": 188,
+          "rank": 195,
           "in_top10": false,
           "in_top20": false
         },
         {
-          "edge_id": 119,
+          "edge_id": 276,
           "bad_ref": "ICD-10:D59.001",
-          "rank": 329,
+          "rank": 342,
           "in_top10": false,
           "in_top20": false
         },
         {
-          "edge_id": 151,
-          "bad_ref": "ICD-9-CM-3:49.7905",
-          "rank": 200,
-          "in_top10": false,
-          "in_top20": false
-        },
-        {
-          "edge_id": 152,
-          "bad_ref": "ICD-9-CM-3:49.7906",
-          "rank": 201,
-          "in_top10": false,
-          "in_top20": false
-        },
-        {
-          "edge_id": 153,
-          "bad_ref": "ICD-9-CM-3:49.7905/7906",
-          "rank": 202,
-          "in_top10": false,
-          "in_top20": false
-        },
-        {
-          "edge_id": 301,
+          "edge_id": 307,
           "bad_ref": "ICD-9-CM-3:55.5108",
-          "rank": 256,
+          "rank": 250,
+          "in_top10": false,
+          "in_top20": false
+        },
+        {
+          "edge_id": 329,
+          "bad_ref": "ICD-9-CM-3:49.7905",
+          "rank": 257,
+          "in_top10": false,
+          "in_top20": false
+        },
+        {
+          "edge_id": 330,
+          "bad_ref": "ICD-9-CM-3:49.7906",
+          "rank": 258,
+          "in_top10": false,
+          "in_top20": false
+        },
+        {
+          "edge_id": 331,
+          "bad_ref": "ICD-9-CM-3:49.7905/7906",
+          "rank": 259,
           "in_top10": false,
           "in_top20": false
         }
       ],
       "audit_invalid_in_topk": 0,
       "audit_invalid_total": 6,
-      "audit_invalid_max_rank": 329,
-      "audit_invalid_min_budget_pct": 94.5,
+      "audit_invalid_max_rank": 342,
+      "audit_invalid_min_rank": 195,
+      "audit_invalid_min_budget_pct": 98.3,
       "tie_block_at_cut": {
         "cut_score": 0.215,
         "block_size": 10,
@@ -440,43 +442,43 @@
       "k_at_top_ratio": 34,
       "audit_invalid_ranks": [
         {
-          "edge_id": 114,
+          "edge_id": 143,
           "bad_ref": "ICD-10:H05.302",
           "rank": 1,
           "in_top10": true,
           "in_top20": true
         },
         {
-          "edge_id": 119,
+          "edge_id": 276,
           "bad_ref": "ICD-10:D59.001",
           "rank": 8,
           "in_top10": true,
           "in_top20": true
         },
         {
-          "edge_id": 151,
-          "bad_ref": "ICD-9-CM-3:49.7905",
+          "edge_id": 307,
+          "bad_ref": "ICD-9-CM-3:55.5108",
           "rank": 2,
           "in_top10": true,
           "in_top20": true
         },
         {
-          "edge_id": 152,
-          "bad_ref": "ICD-9-CM-3:49.7906",
+          "edge_id": 329,
+          "bad_ref": "ICD-9-CM-3:49.7905",
           "rank": 3,
           "in_top10": true,
           "in_top20": true
         },
         {
-          "edge_id": 153,
-          "bad_ref": "ICD-9-CM-3:49.7905/7906",
+          "edge_id": 330,
+          "bad_ref": "ICD-9-CM-3:49.7906",
           "rank": 4,
           "in_top10": true,
           "in_top20": true
         },
         {
-          "edge_id": 301,
-          "bad_ref": "ICD-9-CM-3:55.5108",
+          "edge_id": 331,
+          "bad_ref": "ICD-9-CM-3:49.7905/7906",
           "rank": 5,
           "in_top10": true,
           "in_top20": true
@@ -485,6 +487,7 @@
       "audit_invalid_in_topk": 6,
       "audit_invalid_total": 6,
       "audit_invalid_max_rank": 8,
+      "audit_invalid_min_rank": 1,
       "audit_invalid_min_budget_pct": 2.3,
       "tie_block_at_cut": {
         "cut_score": 0.26,
@@ -565,7 +568,7 @@
       },
       "top_k_head_preview": [
         {
-          "edge_id": 114,
+          "edge_id": 143,
           "head": "H05.302",
           "pred": "对应标准编码",
           "score": 0.566,
@@ -573,7 +576,15 @@
           "code_check": "invalid"
         },
         {
-          "edge_id": 151,
+          "edge_id": 307,
+          "head": "55.5108",
+          "pred": "对应标准编码",
+          "score": 0.566,
+          "conflict": 0.9,
+          "code_check": "invalid"
+        },
+        {
+          "edge_id": 329,
           "head": "49.7905",
           "pred": "对应标准编码",
           "score": 0.566,
@@ -581,7 +592,7 @@
           "code_check": "invalid"
         },
         {
-          "edge_id": 152,
+          "edge_id": 330,
           "head": "49.7906",
           "pred": "对应标准编码",
           "score": 0.566,
@@ -589,16 +600,8 @@
           "code_check": "invalid"
         },
         {
-          "edge_id": 153,
+          "edge_id": 331,
           "head": "49.7905/7906",
-          "pred": "对应标准编码",
-          "score": 0.566,
-          "conflict": 0.9,
-          "code_check": "invalid"
-        },
-        {
-          "edge_id": 301,
-          "head": "55.5108",
           "pred": "对应标准编码",
           "score": 0.566,
           "conflict": 0.9,
@@ -621,7 +624,7 @@
           "code_check": "uncovered"
         },
         {
-          "edge_id": 119,
+          "edge_id": 276,
           "head": "自身免疫性溶血性贫血",
           "pred": "对应标准编码",
           "score": 0.53,
@@ -631,7 +634,7 @@
       ]
     }
   },
-  "reading_guide": "可辩护的一句话（用现行默认）：348 条边全量逐条审约 17.4 小时（2.17 人日）；按 ALOR 队列分层处置只需约 2.57 小时，省 85.2%，且审计已发现的 6 条问题编码全部落在 Top-4.3% 以内、审核人员第一眼就能看到。两条必须同时说出的限制：(1) 6/6 命中与值校验同源，属同义反复，只证明链路接上；关掉值校验后这 6 条散落到第 188–329 名（Top-10% 内 0 命中），说明它们完全依赖那一个信号；(2) 在真实抽取错误上 Top-10% 只覆盖约 10.6%、Top-30% 约 31%，所以 ALOR 是**审核队列的排序器**，不是“可以只看 10%”的过滤器——策略 C 的批量层与抽检层正是为这个缺口准备的。",
+  "reading_guide": "可辩护的一句话（用现行默认）：348 条边全量逐条审约 17.4 小时（2.17 人日）；按 ALOR 队列分层处置只需约 2.57 小时，省 85.2%，且审计已发现的 6 条问题编码全部落在 Top-4.3% 以内、审核人员第一眼就能看到。两条必须同时说出的限制：(1) 6/6 命中与值校验同源，属同义反复，只证明链路接上；关掉值校验后这 6 条散落到第 195–342 名（Top-10% 内 0 命中），说明它们完全依赖那一个信号；(2) 在真实抽取错误上 Top-10% 只覆盖约 10.6%、Top-30% 约 31%，所以 ALOR 是**审核队列的排序器**，不是“可以只看 10%”的过滤器——策略 C 的批量层与抽检层正是为这个缺口准备的。",
   "caveats": [
     "自评分模式：候选即图库自身，U 维支撑度信号对每条边一致地 +1，不影响相对排序",
     "分数并列严重（21 档不同分值覆盖 348 条边），Top-K 切点位置有并列块不确定性",

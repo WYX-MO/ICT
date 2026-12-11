@@ -1,0 +1,1794 @@
+[
+  {
+    "asset_id": "CP-A6D333F1-S001",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-A6D333F1",
+      "title": "隐睾",
+      "version": "2019",
+      "section": "文档开头",
+      "locator": "段落1",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "隐睾（睾丸可触及）临床路径"
+    },
+    "entities": [
+      {
+        "mention": "隐睾",
+        "type": "Disease",
+        "std_id": null,
+        "role": "第一诊断",
+        "conf": 0.95
+      }
+    ],
+    "relations": [],
+    "provenance": {
+      "quote": "隐睾（睾丸可触及）临床路径",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:cfff333143a03b33"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-A6D333F1-S002",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-A6D333F1",
+      "title": "隐睾",
+      "version": "2019",
+      "section": "文档开头",
+      "locator": "段落2",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（2019年版）"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（2019年版）",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:cfef7e8e7ea5a19b"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-A6D333F1-S003",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-A6D333F1",
+      "title": "隐睾",
+      "version": "2019",
+      "section": "一、隐睾（睾丸可触及）临床路径标准住院流程",
+      "locator": "段落4",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "一、隐睾（睾丸可触及）临床路径标准住院流程"
+    },
+    "entities": [
+      {
+        "mention": "隐睾",
+        "type": "Disease",
+        "std_id": null,
+        "role": "第一诊断",
+        "conf": 0.95
+      }
+    ],
+    "relations": [],
+    "provenance": {
+      "quote": "一、隐睾（睾丸可触及）临床路径标准住院流程",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:d95db805a9618318"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-A6D333F1-S004",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-A6D333F1",
+      "title": "隐睾",
+      "version": "2019",
+      "section": "（一）适用对象",
+      "locator": "段落5",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（一）适用对象"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（一）适用对象",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:1fa4c1576625704d"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-A6D333F1-S005",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-A6D333F1",
+      "title": "隐睾",
+      "version": "2019",
+      "section": "（一）适用对象",
+      "locator": "段落6",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "第一诊断为隐睾或睾丸下降不全（不包括腹内睾丸下降不全）（ICD-10：Q53.1-Q53.9）。"
+    },
+    "entities": [
+      {
+        "mention": "隐睾",
+        "type": "Disease",
+        "std_id": "ICD-10:Q53.1",
+        "role": "第一诊断",
+        "conf": 0.95
+      },
+      {
+        "mention": "Q53.1",
+        "type": "Code",
+        "std_id": "ICD-10:Q53.1",
+        "role": "标准编码",
+        "conf": 0.99
+      }
+    ],
+    "relations": [
+      {
+        "head": "隐睾",
+        "pred": "对应标准编码",
+        "tail": "ICD-10:Q53.1",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "第一诊断为隐睾或睾丸下降不全（不包括腹内睾丸下降不全）（ICD-10：Q53.1-Q53.9）。",
+      "page": null,
+      "standard_ref": [
+        "ICD-10:Q53.1"
+      ],
+      "source_hash": "sha256:7adc778c30126414"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.79,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-A6D333F1-S006",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-A6D333F1",
+      "title": "隐睾",
+      "version": "2019",
+      "section": "（一）适用对象",
+      "locator": "段落7",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "行睾丸下降固定术（ICD-9-CM-3：62.5）。"
+    },
+    "entities": [
+      {
+        "mention": "62.5",
+        "type": "Code",
+        "std_id": "ICD-9-CM-3:62.5",
+        "role": "手术操作编码",
+        "conf": 0.99
+      }
+    ],
+    "relations": [
+      {
+        "head": "隐睾",
+        "pred": "对应标准编码",
+        "tail": "ICD-9-CM-3:62.5",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "行睾丸下降固定术（ICD-9-CM-3：62.5）。",
+      "page": null,
+      "standard_ref": [
+        "ICD-9-CM-3:62.5"
+      ],
+      "source_hash": "sha256:3161f2398ac1408a"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.77,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-A6D333F1-S007",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-A6D333F1",
+      "title": "隐睾",
+      "version": "2019",
+      "section": "（二）诊断依据",
+      "locator": "段落8",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（二）诊断依据"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（二）诊断依据",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:db8c88524d1ecbff"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-A6D333F1-S008",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-A6D333F1",
+      "title": "隐睾",
+      "version": "2019",
+      "section": "（二）诊断依据",
+      "locator": "段落9",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "根据《张金哲小儿外科学》（张金哲主编，人民卫生出版社，2013年）,《临床诊疗指南·小儿外科学分册》（中华医学会编著，人民卫生出版社，2005年）,《临床技术操作规范·小儿外科学分册》（中华医学会编著，人民军医出版社，2005年）,《小儿外科学》（施诚仁等主编，人民卫生出版社，2010年）。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "根据《张金哲小儿外科学》（张金哲主编，人民卫生出版社，2013年）,《临床诊疗指南·小儿外科学分册》（中华医学会编著，人民卫生出版社，2005年）,《临床技术操作规范·小儿外科学分册》（中华医学会编著，人民军医出版社，2005年）,《小儿外科学》（施诚仁等主编，人民卫生出版社，2010年）。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:7eba331d52ad99a7"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-A6D333F1-S009",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-A6D333F1",
+      "title": "隐睾",
+      "version": "2019",
+      "section": "1.临床表现：患侧阴囊空虚、扁平、发育差、不对称、未扪及睾丸。",
+      "locator": "段落10",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "1.临床表现：患侧阴囊空虚、扁平、发育差、不对称、未扪及睾丸。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "1.临床表现：患侧阴囊空虚、扁平、发育差、不对称、未扪及睾丸。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:fcf4b43f8e1d367d"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-A6D333F1-S010",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-A6D333F1",
+      "title": "隐睾",
+      "version": "2019",
+      "section": "1.临床表现：患侧阴囊空虚、扁平、发育差、不对称、未扪及睾丸。",
+      "locator": "段落11",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "2.体格检查：患侧阴囊空虚，但可在阴囊顶部或腹股沟部扪及睾丸；或睾丸可推入阴囊内但放手即回缩，睾丸较正常小，可伴同侧鞘状突未闭。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "2.体格检查：患侧阴囊空虚，但可在阴囊顶部或腹股沟部扪及睾丸；或睾丸可推入阴囊内但放手即回缩，睾丸较正常小，可伴同侧鞘状突未闭。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:ae5d7f7c100b6c4a"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-A6D333F1-S011",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-A6D333F1",
+      "title": "隐睾",
+      "version": "2019",
+      "section": "3.影像学检查：超声可显示睾丸位置与大小。",
+      "locator": "段落12",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "3.影像学检查：超声可显示睾丸位置与大小。"
+    },
+    "entities": [
+      {
+        "mention": "超声",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      }
+    ],
+    "relations": [
+      {
+        "head": "隐睾",
+        "pred": "需检查",
+        "tail": "检查项目集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "3.影像学检查：超声可显示睾丸位置与大小。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:d2f41f8c7cd595f9"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-A6D333F1-S012",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-A6D333F1",
+      "title": "隐睾",
+      "version": "2019",
+      "section": "（三）治疗方案的选择",
+      "locator": "段落13",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（三）治疗方案的选择"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（三）治疗方案的选择",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:9ee35b0b6b85048b"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-A6D333F1-S013",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-A6D333F1",
+      "title": "隐睾",
+      "version": "2019",
+      "section": "（三）治疗方案的选择",
+      "locator": "段落14",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "根据《张金哲小儿外科学》（张金哲主编，人民卫生出版社，2013年），《临床诊疗指南·小儿外科学分册》（中华医学会编著，人民卫生出版社，2005年），《临床技术操作规范·小儿外科学分册》（中华医学会编著，人民军医出版社，2005年），《小儿外科学》（施诚仁等主编，人民卫生出版社，2010年）。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "根据《张金哲小儿外科学》（张金哲主编，人民卫生出版社，2013年），《临床诊疗指南·小儿外科学分册》（中华医学会编著，人民卫生出版社，2005年），《临床技术操作规范·小儿外科学分册》（中华医学会编著，人民军医出版社，2005年），《小儿外科学》（施诚仁等主编，人民卫生出版社，2010年）。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:8d1e7d1a3142b6d8"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-A6D333F1-S014",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-A6D333F1",
+      "title": "隐睾",
+      "version": "2019",
+      "section": "（三）治疗方案的选择",
+      "locator": "段落15",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "行睾丸下降固定术（ICD-9-CM-3：62.5）。"
+    },
+    "entities": [
+      {
+        "mention": "62.5",
+        "type": "Code",
+        "std_id": "ICD-9-CM-3:62.5",
+        "role": "手术操作编码",
+        "conf": 0.99
+      }
+    ],
+    "relations": [
+      {
+        "head": "隐睾",
+        "pred": "对应标准编码",
+        "tail": "ICD-9-CM-3:62.5",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "行睾丸下降固定术（ICD-9-CM-3：62.5）。",
+      "page": null,
+      "standard_ref": [
+        "ICD-9-CM-3:62.5"
+      ],
+      "source_hash": "sha256:3161f2398ac1408a"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.77,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-A6D333F1-S015",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-A6D333F1",
+      "title": "隐睾",
+      "version": "2019",
+      "section": "（四）标准住院日为3～5天",
+      "locator": "段落16",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（四）标准住院日为3～5天"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（四）标准住院日为3～5天",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:8e0db33813408cff"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-A6D333F1-S016",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-A6D333F1",
+      "title": "隐睾",
+      "version": "2019",
+      "section": "（五）进入路径标准",
+      "locator": "段落17",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（五）进入路径标准"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（五）进入路径标准",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:41b9c9c005d257f9"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-A6D333F1-S017",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-A6D333F1",
+      "title": "隐睾",
+      "version": "2019",
+      "section": "1.第一诊断必须符合ICD-10：Q53.1-Q53.9隐睾或睾丸下降不全（不包括腹内睾丸下降不全）疾病编码。",
+      "locator": "段落18",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "1.第一诊断必须符合ICD-10：Q53.1-Q53.9隐睾或睾丸下降不全（不包括腹内睾丸下降不全）疾病编码。"
+    },
+    "entities": [
+      {
+        "mention": "隐睾",
+        "type": "Disease",
+        "std_id": "ICD-10:Q53.1",
+        "role": "第一诊断",
+        "conf": 0.95
+      },
+      {
+        "mention": "Q53.1",
+        "type": "Code",
+        "std_id": "ICD-10:Q53.1",
+        "role": "标准编码",
+        "conf": 0.99
+      }
+    ],
+    "relations": [
+      {
+        "head": "隐睾",
+        "pred": "对应标准编码",
+        "tail": "ICD-10:Q53.1",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "1.第一诊断必须符合ICD-10：Q53.1-Q53.9隐睾或睾丸下降不全（不包括腹内睾丸下降不全）疾病编码。",
+      "page": null,
+      "standard_ref": [
+        "ICD-10:Q53.1"
+      ],
+      "source_hash": "sha256:57364e93ced62558"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.79,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-A6D333F1-S018",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-A6D333F1",
+      "title": "隐睾",
+      "version": "2019",
+      "section": "2.当患儿合并其他疾病，但住院期间不需特殊处理，也不影响第一诊断的临床路径实施时，可以进入路径。",
+      "locator": "段落19",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "2.当患儿合并其他疾病，但住院期间不需特殊处理，也不影响第一诊断的临床路径实施时，可以进入路径。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "2.当患儿合并其他疾病，但住院期间不需特殊处理，也不影响第一诊断的临床路径实施时，可以进入路径。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:108c4ce3af06e831"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-A6D333F1-S019",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-A6D333F1",
+      "title": "隐睾",
+      "version": "2019",
+      "section": "（六）术前准备（术前评估）1～2天",
+      "locator": "段落20",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（六）术前准备（术前评估）1～2天"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（六）术前准备（术前评估）1～2天",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:965bad3406f82964"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-A6D333F1-S020",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-A6D333F1",
+      "title": "隐睾",
+      "version": "2019",
+      "section": "（六）术前准备（术前评估）1～2天",
+      "locator": "段落21",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "必需的检查项目："
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "必需的检查项目：",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:274662e630a94151"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-A6D333F1-S021",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-A6D333F1",
+      "title": "隐睾",
+      "version": "2019",
+      "section": "（六）术前准备（术前评估）1～2天",
+      "locator": "段落22",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "1.实验室检查：血常规、C反应蛋白（必要时）、血型、尿常规、肝肾功能、凝血功能、感染性疾病筛查、双侧隐睾患儿行染色体+SRY基因检查；"
+    },
+    "entities": [
+      {
+        "mention": "隐睾",
+        "type": "Disease",
+        "std_id": null,
+        "role": "第一诊断",
+        "conf": 0.95
+      },
+      {
+        "mention": "血常规",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "尿常规",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "肾功能",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "凝血功能",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      }
+    ],
+    "relations": [
+      {
+        "head": "隐睾",
+        "pred": "需检查",
+        "tail": "检查项目集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "1.实验室检查：血常规、C反应蛋白（必要时）、血型、尿常规、肝肾功能、凝血功能、感染性疾病筛查、双侧隐睾患儿行染色体+SRY基因检查；",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:c71c75ed67dca54d"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.8,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-A6D333F1-S022",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-A6D333F1",
+      "title": "隐睾",
+      "version": "2019",
+      "section": "2.X线胸片(正位)、心电图、超声心动图(心电图异常者)；",
+      "locator": "段落23",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "2.X线胸片(正位)、心电图、超声心动图(心电图异常者)；"
+    },
+    "entities": [
+      {
+        "mention": "超声",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "心电图",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "胸片",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "线胸",
+        "type": "Drug",
+        "std_id": null,
+        "role": "用药",
+        "conf": 0.75
+      }
+    ],
+    "relations": [
+      {
+        "head": "隐睾",
+        "pred": "需检查",
+        "tail": "检查项目集合",
+        "evidence_based": true
+      },
+      {
+        "head": "隐睾",
+        "pred": "推荐治疗",
+        "tail": "治疗/用药集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "2.X线胸片(正位)、心电图、超声心动图(心电图异常者)；",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:3c9f4b1ee39091a8"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.78,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-A6D333F1-S023",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-A6D333F1",
+      "title": "隐睾",
+      "version": "2019",
+      "section": "3.泌尿系超声。",
+      "locator": "段落24",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "3.泌尿系超声。"
+    },
+    "entities": [
+      {
+        "mention": "超声",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      }
+    ],
+    "relations": [
+      {
+        "head": "隐睾",
+        "pred": "需检查",
+        "tail": "检查项目集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "3.泌尿系超声。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:1c3e23b6e94e876b"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-A6D333F1-S024",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-A6D333F1",
+      "title": "隐睾",
+      "version": "2019",
+      "section": "（七）预防性抗菌药物选择与使用时机",
+      "locator": "段落25",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（七）预防性抗菌药物选择与使用时机"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（七）预防性抗菌药物选择与使用时机",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:c7d260db347bd3c3"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-A6D333F1-S025",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-A6D333F1",
+      "title": "隐睾",
+      "version": "2019",
+      "section": "1.按照《抗菌药物临床应用指导原则》（卫医发〔2015〕43号）选择用药（推荐用药及剂量）。",
+      "locator": "段落26",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "1.按照《抗菌药物临床应用指导原则》（卫医发〔2015〕43号）选择用药（推荐用药及剂量）。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "1.按照《抗菌药物临床应用指导原则》（卫医发〔2015〕43号）选择用药（推荐用药及剂量）。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:b754a68edeaa0c9b"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-A6D333F1-S026",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-A6D333F1",
+      "title": "隐睾",
+      "version": "2019",
+      "section": "2.推荐药物治疗方案（使用《国家基本药物》的药物）。",
+      "locator": "段落27",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "2.推荐药物治疗方案（使用《国家基本药物》的药物）。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "2.推荐药物治疗方案（使用《国家基本药物》的药物）。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:7d6ab41b67869a79"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-A6D333F1-S027",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-A6D333F1",
+      "title": "隐睾",
+      "version": "2019",
+      "section": "（八）手术日为入院第2天",
+      "locator": "段落28",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（八）手术日为入院第2天"
+    },
+    "entities": [
+      {
+        "mention": "手术",
+        "type": "Operation",
+        "std_id": null,
+        "role": "治疗操作",
+        "conf": 0.8
+      }
+    ],
+    "relations": [
+      {
+        "head": "隐睾",
+        "pred": "推荐治疗",
+        "tail": "治疗/用药集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "（八）手术日为入院第2天",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:c620e144d66b361a"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-A6D333F1-S028",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-A6D333F1",
+      "title": "隐睾",
+      "version": "2019",
+      "section": "1.麻醉方式：气管插管全身麻醉，或基础+椎管内麻醉。",
+      "locator": "段落29",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "1.麻醉方式：气管插管全身麻醉，或基础+椎管内麻醉。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "1.麻醉方式：气管插管全身麻醉，或基础+椎管内麻醉。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:71042fc5fa5b8106"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-A6D333F1-S029",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-A6D333F1",
+      "title": "隐睾",
+      "version": "2019",
+      "section": "2.预防性抗菌药物的给药方法：手术切口为Ⅰ类切口，可不使用抗菌药物。",
+      "locator": "段落30",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "2.预防性抗菌药物的给药方法：手术切口为Ⅰ类切口，可不使用抗菌药物。"
+    },
+    "entities": [
+      {
+        "mention": "手术",
+        "type": "Operation",
+        "std_id": null,
+        "role": "治疗操作",
+        "conf": 0.8
+      }
+    ],
+    "relations": [
+      {
+        "head": "隐睾",
+        "pred": "推荐治疗",
+        "tail": "治疗/用药集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "2.预防性抗菌药物的给药方法：手术切口为Ⅰ类切口，可不使用抗菌药物。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:bcff4475a54bed21"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-A6D333F1-S030",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-A6D333F1",
+      "title": "隐睾",
+      "version": "2019",
+      "section": "3.手术内置物：无。",
+      "locator": "段落31",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "3.手术内置物：无。"
+    },
+    "entities": [
+      {
+        "mention": "手术",
+        "type": "Operation",
+        "std_id": null,
+        "role": "治疗操作",
+        "conf": 0.8
+      }
+    ],
+    "relations": [
+      {
+        "head": "隐睾",
+        "pred": "推荐治疗",
+        "tail": "治疗/用药集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "3.手术内置物：无。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:e71067f47880d357"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-A6D333F1-S031",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-A6D333F1",
+      "title": "隐睾",
+      "version": "2019",
+      "section": "4.输血：无。",
+      "locator": "段落32",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "4.输血：无。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "4.输血：无。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:620dda56dd0c8ddf"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-A6D333F1-S032",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-A6D333F1",
+      "title": "隐睾",
+      "version": "2019",
+      "section": "（九）术后住院恢复1～2天",
+      "locator": "段落33",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（九）术后住院恢复1～2天"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（九）术后住院恢复1～2天",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:7d3f29ebd1a9fb60"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-A6D333F1-S033",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-A6D333F1",
+      "title": "隐睾",
+      "version": "2019",
+      "section": "1.必须复查的检查项目：无。",
+      "locator": "段落34",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "1.必须复查的检查项目：无。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "1.必须复查的检查项目：无。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:0fdd5f5c5dcc6f2c"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-A6D333F1-S034",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-A6D333F1",
+      "title": "隐睾",
+      "version": "2019",
+      "section": "2.术后用药：无。",
+      "locator": "段落35",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "2.术后用药：无。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "2.术后用药：无。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:1d6158c45d0fbe39"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-A6D333F1-S035",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-A6D333F1",
+      "title": "隐睾",
+      "version": "2019",
+      "section": "（十）出院标准",
+      "locator": "段落36",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（十）出院标准"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（十）出院标准",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:9b379c2a4e6cd8c8"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-A6D333F1-S036",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-A6D333F1",
+      "title": "隐睾",
+      "version": "2019",
+      "section": "1.患儿体温、饮食、排便正常。",
+      "locator": "段落37",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "1.患儿体温、饮食、排便正常。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "1.患儿体温、饮食、排便正常。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:da4941d39aa77496"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-A6D333F1-S037",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-A6D333F1",
+      "title": "隐睾",
+      "version": "2019",
+      "section": "2.患儿体格检查睾丸位于阴囊内，阴囊无明显肿胀，伤口无渗血等。",
+      "locator": "段落38",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "2.患儿体格检查睾丸位于阴囊内，阴囊无明显肿胀，伤口无渗血等。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "2.患儿体格检查睾丸位于阴囊内，阴囊无明显肿胀，伤口无渗血等。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:c26206c83e836c44"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-A6D333F1-S038",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-A6D333F1",
+      "title": "隐睾",
+      "version": "2019",
+      "section": "（十一）变异及原因分析",
+      "locator": "段落39",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（十一）变异及原因分析"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（十一）变异及原因分析",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:1bb680a537f58388"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-A6D333F1-S039",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-A6D333F1",
+      "title": "隐睾",
+      "version": "2019",
+      "section": "（十一）变异及原因分析",
+      "locator": "段落40",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "精索紧，经充分游离，睾丸仍然无法下降至阴囊底部，可将睾丸先固定于可以到达的最低位，6～12个月后行二期手术。"
+    },
+    "entities": [
+      {
+        "mention": "手术",
+        "type": "Operation",
+        "std_id": null,
+        "role": "治疗操作",
+        "conf": 0.8
+      }
+    ],
+    "relations": [
+      {
+        "head": "隐睾",
+        "pred": "推荐治疗",
+        "tail": "治疗/用药集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "精索紧，经充分游离，睾丸仍然无法下降至阴囊底部，可将睾丸先固定于可以到达的最低位，6～12个月后行二期手术。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:aed34f15f64f78b4"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-A6D333F1-S040",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-A6D333F1",
+      "title": "隐睾",
+      "version": "2019",
+      "section": "二、隐睾（睾丸可触及）临床路径表单",
+      "locator": "段落42",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "二、隐睾（睾丸可触及）临床路径表单"
+    },
+    "entities": [
+      {
+        "mention": "隐睾",
+        "type": "Disease",
+        "std_id": null,
+        "role": "第一诊断",
+        "conf": 0.95
+      }
+    ],
+    "relations": [],
+    "provenance": {
+      "quote": "二、隐睾（睾丸可触及）临床路径表单",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:6f9e6ba712b2702e"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-A6D333F1-S041",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-A6D333F1",
+      "title": "隐睾",
+      "version": "2019",
+      "section": "二、隐睾（睾丸可触及）临床路径表单",
+      "locator": "段落43",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "适用对象：第一诊断为隐睾或睾丸下降不全（不包括腹内睾丸下降不全）（ICD-10：Q53.1-Q53.9）"
+    },
+    "entities": [
+      {
+        "mention": "隐睾",
+        "type": "Disease",
+        "std_id": "ICD-10:Q53.1",
+        "role": "第一诊断",
+        "conf": 0.95
+      },
+      {
+        "mention": "Q53.1",
+        "type": "Code",
+        "std_id": "ICD-10:Q53.1",
+        "role": "标准编码",
+        "conf": 0.99
+      }
+    ],
+    "relations": [
+      {
+        "head": "隐睾",
+        "pred": "对应标准编码",
+        "tail": "ICD-10:Q53.1",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "适用对象：第一诊断为隐睾或睾丸下降不全（不包括腹内睾丸下降不全）（ICD-10：Q53.1-Q53.9）",
+      "page": null,
+      "standard_ref": [
+        "ICD-10:Q53.1"
+      ],
+      "source_hash": "sha256:b031ed0d3a64e3c1"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.79,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-A6D333F1-S042",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-A6D333F1",
+      "title": "隐睾",
+      "version": "2019",
+      "section": "二、隐睾（睾丸可触及）临床路径表单",
+      "locator": "段落44",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "行睾丸下降固定术（ICD-9-CM-3：62.5）"
+    },
+    "entities": [
+      {
+        "mention": "62.5",
+        "type": "Code",
+        "std_id": "ICD-9-CM-3:62.5",
+        "role": "手术操作编码",
+        "conf": 0.99
+      }
+    ],
+    "relations": [
+      {
+        "head": "隐睾",
+        "pred": "对应标准编码",
+        "tail": "ICD-9-CM-3:62.5",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "行睾丸下降固定术（ICD-9-CM-3：62.5）",
+      "page": null,
+      "standard_ref": [
+        "ICD-9-CM-3:62.5"
+      ],
+      "source_hash": "sha256:094446367cd40897"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.77,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-A6D333F1-S043",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-A6D333F1",
+      "title": "隐睾",
+      "version": "2019",
+      "section": "二、隐睾（睾丸可触及）临床路径表单",
+      "locator": "段落45",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "患者姓名：__________ 性别：__________ 年龄：______ 门诊号：_____ 住院号：________"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "患者姓名：__________ 性别：__________ 年龄：______ 门诊号：_____ 住院号：________",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:4269a36241e292e3"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-A6D333F1-S044",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-A6D333F1",
+      "title": "隐睾",
+      "version": "2019",
+      "section": "二、隐睾（睾丸可触及）临床路径表单",
+      "locator": "段落46",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "住院日期：____年____月____日  出院日期：____年____月____日   标准住院日：3～5天"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "住院日期：____年____月____日  出院日期：____年____月____日   标准住院日：3～5天",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:ea076f6d0b25cb90"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-A6D333F1-S045",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-A6D333F1",
+      "title": "隐睾",
+      "version": "2019",
+      "section": "路径表单1",
+      "locator": "表1 行2（表头: 时间 | 住院第1～2天 | 住院第3天 （手术日） | 住院第4～5天 （术后第1～2天，出院日））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "主 要 诊 疗 工 作 | 完成病史询问和体格检查 完成病史撰写 完成术前检查 完成术前医嘱，手术预约 核查术前检查结果 完成术前讨论 术前与家长沟通，签署手术知情同意书 | 完成睾丸下降固定术 完成术后医嘱 麻醉苏醒后返回病房 | 完成出院前体格检查 完成出院前宣教 完成出院医嘱"
+    },
+    "entities": [
+      {
+        "mention": "手术",
+        "type": "Operation",
+        "std_id": null,
+        "role": "治疗操作",
+        "conf": 0.8
+      }
+    ],
+    "relations": [
+      {
+        "head": "隐睾",
+        "pred": "推荐治疗",
+        "tail": "治疗/用药集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "主 要 诊 疗 工 作 | 完成病史询问和体格检查 完成病史撰写 完成术前检查 完成术前医嘱，手术预约 核查术前检查结果 完成术前讨论 术前与家长沟通，签署手术知情同意书 | 完成睾丸下降固定术 完成术后医嘱 麻醉苏醒后返回病房 | 完成出院前体格检查 完成出院前宣教 完成出院医嘱",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:5113bf1ec2d8ba7a"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-A6D333F1-S046",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-A6D333F1",
+      "title": "隐睾",
+      "version": "2019",
+      "section": "路径表单1",
+      "locator": "表1 行3（表头: 时间 | 住院第1～2天 | 住院第3天 （手术日） | 住院第4～5天 （术后第1～2天，出院日））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "重 点 医 嘱 | 长期医嘱： 小儿外科护理常规 二级护理 普通饮食 临时医嘱： 血常规、血型、肝肾功能、凝血功能、感染性疾病筛查 心电图、X线胸片 腹股沟、阴囊、睾丸超声 | 长期医嘱： 小儿外科护理常规 一级护理 禁食6小时后半流食 临时医嘱： 今日行睾丸下降固定术 术后心率、呼吸、血压监护 术后静脉抗菌药物 | 长期医嘱： 小儿外科护理常规 二级护理 普通饮食 临时医嘱： 出院医嘱（术后5天门诊拆线） 口服抗菌药物（必要时） 定期复查超声，了解睾丸情况 出院带药（必要时）"
+    },
+    "entities": [
+      {
+        "mention": "超声",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "血常规",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "肾功能",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "凝血功能",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "心电图",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "胸片",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "线胸",
+        "type": "Drug",
+        "std_id": null,
+        "role": "用药",
+        "conf": 0.75
+      }
+    ],
+    "relations": [
+      {
+        "head": "隐睾",
+        "pred": "需检查",
+        "tail": "检查项目集合",
+        "evidence_based": true
+      },
+      {
+        "head": "隐睾",
+        "pred": "推荐治疗",
+        "tail": "治疗/用药集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "重 点 医 嘱 | 长期医嘱： 小儿外科护理常规 二级护理 普通饮食 临时医嘱： 血常规、血型、肝肾功能、凝血功能、感染性疾病筛查 心电图、X线胸片 腹股沟、阴囊、睾丸超声 | 长期医嘱： 小儿外科护理常规 一级护理 禁食6小时后半流食 临时医嘱： 今日行睾丸下降固定术 术后心率、呼吸、血压监护 术后静脉抗菌药物 | 长期医嘱： 小儿外科护理常规 二级护理 普通饮食 临时医嘱： 出院医嘱（术后5天门诊拆线） 口服抗菌药物（必要时） 定期复查超声，了解睾丸情况 出院带药（必要时）",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:4c17bec9a6944fcb"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.84,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-A6D333F1-S047",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-A6D333F1",
+      "title": "隐睾",
+      "version": "2019",
+      "section": "路径表单1",
+      "locator": "表1 行4（表头: 时间 | 住院第1～2天 | 住院第3天 （手术日） | 住院第4～5天 （术后第1～2天，出院日））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "主要 护理 工作 | 入院宣教：介绍病房环境、设施和设备、安全教育 入院护理评估 静脉采血 引导患儿及家长到相关科室进行心电图、X线胸片等检查 | 观察患儿情况 手术后生活护理 夜间巡视 | 观察患儿情况 手术后生活护理 指导家长办理出院手续等事项 出院宣教"
+    },
+    "entities": [
+      {
+        "mention": "心电图",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "胸片",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "线胸",
+        "type": "Drug",
+        "std_id": null,
+        "role": "用药",
+        "conf": 0.75
+      },
+      {
+        "mention": "手术",
+        "type": "Operation",
+        "std_id": null,
+        "role": "治疗操作",
+        "conf": 0.8
+      }
+    ],
+    "relations": [
+      {
+        "head": "隐睾",
+        "pred": "需检查",
+        "tail": "检查项目集合",
+        "evidence_based": true
+      },
+      {
+        "head": "隐睾",
+        "pred": "推荐治疗",
+        "tail": "治疗/用药集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "主要 护理 工作 | 入院宣教：介绍病房环境、设施和设备、安全教育 入院护理评估 静脉采血 引导患儿及家长到相关科室进行心电图、X线胸片等检查 | 观察患儿情况 手术后生活护理 夜间巡视 | 观察患儿情况 手术后生活护理 指导家长办理出院手续等事项 出院宣教",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:a91f461ef67294f5"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.78,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-A6D333F1-S048",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-A6D333F1",
+      "title": "隐睾",
+      "version": "2019",
+      "section": "路径表单1",
+      "locator": "表1 行5（表头: 时间 | 住院第1～2天 | 住院第3天 （手术日） | 住院第4～5天 （术后第1～2天，出院日））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "病情 变异 记录 | □无  □有，原因： 1. 2. | □无  □有，原因： 1. 2. | □无  □有，原因： 1. 2."
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "病情 变异 记录 | □无  □有，原因： 1. 2. | □无  □有，原因： 1. 2. | □无  □有，原因： 1. 2.",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:5cb0d6e1faec3b2f"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-A6D333F1-S049",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-A6D333F1",
+      "title": "隐睾",
+      "version": "2019",
+      "section": "路径表单1",
+      "locator": "表1 行6（表头: 时间 | 住院第1～2天 | 住院第3天 （手术日） | 住院第4～5天 （术后第1～2天，出院日））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "护士 签名 |  |  | "
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "护士 签名 |  |  | ",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:71444dc46c840a87"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-A6D333F1-S050",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-A6D333F1",
+      "title": "隐睾",
+      "version": "2019",
+      "section": "路径表单1",
+      "locator": "表1 行7（表头: 时间 | 住院第1～2天 | 住院第3天 （手术日） | 住院第4～5天 （术后第1～2天，出院日））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "医师 签名 |  |  | "
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "医师 签名 |  |  | ",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:0eb37740e19a1c96"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  }
+]

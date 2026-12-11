@@ -1,0 +1,2082 @@
+[
+  {
+    "asset_id": "CP-002FDDA8-S001",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-002FDDA8",
+      "title": "先天性幽门肥厚性狭窄",
+      "version": "2019",
+      "section": "文档开头",
+      "locator": "段落1",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "先天性幽门肥厚性狭窄临床路径"
+    },
+    "entities": [
+      {
+        "mention": "先天性幽门肥厚性狭窄",
+        "type": "Disease",
+        "std_id": null,
+        "role": "第一诊断",
+        "conf": 0.95
+      }
+    ],
+    "relations": [],
+    "provenance": {
+      "quote": "先天性幽门肥厚性狭窄临床路径",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:f219f8ca24c6a4f5"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-002FDDA8-S002",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-002FDDA8",
+      "title": "先天性幽门肥厚性狭窄",
+      "version": "2019",
+      "section": "文档开头",
+      "locator": "段落2",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（2019年版）"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（2019年版）",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:cfef7e8e7ea5a19b"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-002FDDA8-S003",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-002FDDA8",
+      "title": "先天性幽门肥厚性狭窄",
+      "version": "2019",
+      "section": "一、先天性幽门肥厚性狭窄临床路径标准住院流程",
+      "locator": "段落4",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "一、先天性幽门肥厚性狭窄临床路径标准住院流程"
+    },
+    "entities": [
+      {
+        "mention": "先天性幽门肥厚性狭窄",
+        "type": "Disease",
+        "std_id": null,
+        "role": "第一诊断",
+        "conf": 0.95
+      }
+    ],
+    "relations": [],
+    "provenance": {
+      "quote": "一、先天性幽门肥厚性狭窄临床路径标准住院流程",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:25240a94d8666bed"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-002FDDA8-S004",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-002FDDA8",
+      "title": "先天性幽门肥厚性狭窄",
+      "version": "2019",
+      "section": "（一）适用对象",
+      "locator": "段落5",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（一）适用对象"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（一）适用对象",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:1fa4c1576625704d"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-002FDDA8-S005",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-002FDDA8",
+      "title": "先天性幽门肥厚性狭窄",
+      "version": "2019",
+      "section": "（一）适用对象",
+      "locator": "段落6",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "第一诊断为先天性幽门肥厚性狭窄(ICD-10：Q40.0)。"
+    },
+    "entities": [
+      {
+        "mention": "先天性幽门肥厚性狭窄",
+        "type": "Disease",
+        "std_id": "ICD-10:Q40.0",
+        "role": "第一诊断",
+        "conf": 0.95
+      },
+      {
+        "mention": "Q40.0",
+        "type": "Code",
+        "std_id": "ICD-10:Q40.0",
+        "role": "标准编码",
+        "conf": 0.99
+      }
+    ],
+    "relations": [
+      {
+        "head": "先天性幽门肥厚性狭窄",
+        "pred": "对应标准编码",
+        "tail": "ICD-10:Q40.0",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "第一诊断为先天性幽门肥厚性狭窄(ICD-10：Q40.0)。",
+      "page": null,
+      "standard_ref": [
+        "ICD-10:Q40.0"
+      ],
+      "source_hash": "sha256:c4df1b477d2e903d"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.79,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-002FDDA8-S006",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-002FDDA8",
+      "title": "先天性幽门肥厚性狭窄",
+      "version": "2019",
+      "section": "（一）适用对象",
+      "locator": "段落7",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "行幽门环肌切开术或腹腔镜下幽门环肌切开术（ICD-9-CM-3：43.3）。"
+    },
+    "entities": [
+      {
+        "mention": "43.3",
+        "type": "Code",
+        "std_id": "ICD-9-CM-3:43.3",
+        "role": "手术操作编码",
+        "conf": 0.99
+      }
+    ],
+    "relations": [
+      {
+        "head": "先天性幽门肥厚性狭窄",
+        "pred": "对应标准编码",
+        "tail": "ICD-9-CM-3:43.3",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "行幽门环肌切开术或腹腔镜下幽门环肌切开术（ICD-9-CM-3：43.3）。",
+      "page": null,
+      "standard_ref": [
+        "ICD-9-CM-3:43.3"
+      ],
+      "source_hash": "sha256:07027ec04ee819aa"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.77,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-002FDDA8-S007",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-002FDDA8",
+      "title": "先天性幽门肥厚性狭窄",
+      "version": "2019",
+      "section": "（二）诊断依据",
+      "locator": "段落8",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（二）诊断依据"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（二）诊断依据",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:db8c88524d1ecbff"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-002FDDA8-S008",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-002FDDA8",
+      "title": "先天性幽门肥厚性狭窄",
+      "version": "2019",
+      "section": "（二）诊断依据",
+      "locator": "段落9",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "根据《张金哲小儿外科学》（张金哲主编，人民卫生出版社，2013年）,《临床诊疗指南·小儿外科学分册》（中华医学会编著，人民卫生出版社，2005年）,《临床技术操作规范·小儿外科学分册》（中华医学会编著，人民军医出版社，2005年）。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "根据《张金哲小儿外科学》（张金哲主编，人民卫生出版社，2013年）,《临床诊疗指南·小儿外科学分册》（中华医学会编著，人民卫生出版社，2005年）,《临床技术操作规范·小儿外科学分册》（中华医学会编著，人民军医出版社，2005年）。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:2e82cb848940ebf9"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-002FDDA8-S009",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-002FDDA8",
+      "title": "先天性幽门肥厚性狭窄",
+      "version": "2019",
+      "section": "1.典型临床症状表现为：生后2～4周出现喷射性呕吐，不含胆汁；失水、营养不良。",
+      "locator": "段落10",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "1.典型临床症状表现为：生后2～4周出现喷射性呕吐，不含胆汁；失水、营养不良。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "1.典型临床症状表现为：生后2～4周出现喷射性呕吐，不含胆汁；失水、营养不良。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:ab344a755dba6276"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-002FDDA8-S010",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-002FDDA8",
+      "title": "先天性幽门肥厚性狭窄",
+      "version": "2019",
+      "section": "2.体征：右上腹肋缘下腹直肌外缘处橄榄形肿块。",
+      "locator": "段落11",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "2.体征：右上腹肋缘下腹直肌外缘处橄榄形肿块。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "2.体征：右上腹肋缘下腹直肌外缘处橄榄形肿块。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:6764c707df2e8395"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-002FDDA8-S011",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-002FDDA8",
+      "title": "先天性幽门肥厚性狭窄",
+      "version": "2019",
+      "section": "3.超声检查：幽门环肌厚度≥4mm，幽门管长度≥15mm。",
+      "locator": "段落12",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "3.超声检查：幽门环肌厚度≥4mm，幽门管长度≥15mm。"
+    },
+    "entities": [
+      {
+        "mention": "超声",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      }
+    ],
+    "relations": [
+      {
+        "head": "先天性幽门肥厚性狭窄",
+        "pred": "需检查",
+        "tail": "检查项目集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "3.超声检查：幽门环肌厚度≥4mm，幽门管长度≥15mm。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:c879cfbd2ac8c081"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-002FDDA8-S012",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-002FDDA8",
+      "title": "先天性幽门肥厚性狭窄",
+      "version": "2019",
+      "section": "4.X线检查：吞稀钡造影特征表现：（1）胃扩张；（2）胃蠕动增强；（3）幽门管细长如鸟嘴状；（4）胃排空延迟。",
+      "locator": "段落13",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "4.X线检查：吞稀钡造影特征表现：（1）胃扩张；（2）胃蠕动增强；（3）幽门管细长如鸟嘴状；（4）胃排空延迟。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "4.X线检查：吞稀钡造影特征表现：（1）胃扩张；（2）胃蠕动增强；（3）幽门管细长如鸟嘴状；（4）胃排空延迟。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:b3fdf93182f25f34"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-002FDDA8-S013",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-002FDDA8",
+      "title": "先天性幽门肥厚性狭窄",
+      "version": "2019",
+      "section": "4.X线检查：吞稀钡造影特征表现：（1）胃扩张；（2）胃蠕动增强；（3）幽门管细长如鸟嘴状；（4）胃排空延迟。",
+      "locator": "段落14",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "其中3、4可任选1项。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "其中3、4可任选1项。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:bb09aa5d15af3d17"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-002FDDA8-S014",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-002FDDA8",
+      "title": "先天性幽门肥厚性狭窄",
+      "version": "2019",
+      "section": "（三）治疗方案的选择",
+      "locator": "段落15",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（三）治疗方案的选择"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（三）治疗方案的选择",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:9ee35b0b6b85048b"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-002FDDA8-S015",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-002FDDA8",
+      "title": "先天性幽门肥厚性狭窄",
+      "version": "2019",
+      "section": "（三）治疗方案的选择",
+      "locator": "段落16",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "根据《张金哲小儿外科学》（张金哲主编，人民卫生出版社，2013年），《临床诊疗指南·小儿外科学分册》（中华医学会编著，人民卫生出版社，2005年），《临床技术操作规范·小儿外科学分册》（中华医学会编著，人民军医出版社，2005年）。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "根据《张金哲小儿外科学》（张金哲主编，人民卫生出版社，2013年），《临床诊疗指南·小儿外科学分册》（中华医学会编著，人民卫生出版社，2005年），《临床技术操作规范·小儿外科学分册》（中华医学会编著，人民军医出版社，2005年）。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:aae31181ec06229e"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-002FDDA8-S016",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-002FDDA8",
+      "title": "先天性幽门肥厚性狭窄",
+      "version": "2019",
+      "section": "1.幽门环肌切开术。",
+      "locator": "段落17",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "1.幽门环肌切开术。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "1.幽门环肌切开术。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:08ab70a0e4255165"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-002FDDA8-S017",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-002FDDA8",
+      "title": "先天性幽门肥厚性狭窄",
+      "version": "2019",
+      "section": "2.腹腔镜下幽门环肌切开术。",
+      "locator": "段落18",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "2.腹腔镜下幽门环肌切开术。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "2.腹腔镜下幽门环肌切开术。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:234d2f5438a4fa4f"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-002FDDA8-S018",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-002FDDA8",
+      "title": "先天性幽门肥厚性狭窄",
+      "version": "2019",
+      "section": "（四）标准住院日为4～7天",
+      "locator": "段落19",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（四）标准住院日为4～7天"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（四）标准住院日为4～7天",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:9b0ef38c8296ec58"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-002FDDA8-S019",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-002FDDA8",
+      "title": "先天性幽门肥厚性狭窄",
+      "version": "2019",
+      "section": "（五）进入路径标准",
+      "locator": "段落20",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（五）进入路径标准"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（五）进入路径标准",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:41b9c9c005d257f9"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-002FDDA8-S020",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-002FDDA8",
+      "title": "先天性幽门肥厚性狭窄",
+      "version": "2019",
+      "section": "1.第一诊断必须符合ICD-10：Q40.0先天性幽门肥厚性狭窄疾病编码。",
+      "locator": "段落21",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "1.第一诊断必须符合ICD-10：Q40.0先天性幽门肥厚性狭窄疾病编码。"
+    },
+    "entities": [
+      {
+        "mention": "先天性幽门肥厚性狭窄",
+        "type": "Disease",
+        "std_id": "ICD-10:Q40.0",
+        "role": "第一诊断",
+        "conf": 0.95
+      },
+      {
+        "mention": "Q40.0",
+        "type": "Code",
+        "std_id": "ICD-10:Q40.0",
+        "role": "标准编码",
+        "conf": 0.99
+      }
+    ],
+    "relations": [
+      {
+        "head": "先天性幽门肥厚性狭窄",
+        "pred": "对应标准编码",
+        "tail": "ICD-10:Q40.0",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "1.第一诊断必须符合ICD-10：Q40.0先天性幽门肥厚性狭窄疾病编码。",
+      "page": null,
+      "standard_ref": [
+        "ICD-10:Q40.0"
+      ],
+      "source_hash": "sha256:e48c7bf7ffeb6468"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.79,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-002FDDA8-S021",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-002FDDA8",
+      "title": "先天性幽门肥厚性狭窄",
+      "version": "2019",
+      "section": "2.当患儿同时具有其他疾病诊断，但在住院期间不需要特殊处理也不影响第一诊断的临床路径实施时，可以进入路径。",
+      "locator": "段落22",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "2.当患儿同时具有其他疾病诊断，但在住院期间不需要特殊处理也不影响第一诊断的临床路径实施时，可以进入路径。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "2.当患儿同时具有其他疾病诊断，但在住院期间不需要特殊处理也不影响第一诊断的临床路径实施时，可以进入路径。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:cf1da85690dbbd74"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-002FDDA8-S022",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-002FDDA8",
+      "title": "先天性幽门肥厚性狭窄",
+      "version": "2019",
+      "section": "（六）术前准备1～2天",
+      "locator": "段落23",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（六）术前准备1～2天"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（六）术前准备1～2天",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:c1fb52210df63e75"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-002FDDA8-S023",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-002FDDA8",
+      "title": "先天性幽门肥厚性狭窄",
+      "version": "2019",
+      "section": "1.必需的检查项目：",
+      "locator": "段落24",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "1.必需的检查项目："
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "1.必需的检查项目：",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:ee80bc2ecf9dc1fd"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-002FDDA8-S024",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-002FDDA8",
+      "title": "先天性幽门肥厚性狭窄",
+      "version": "2019",
+      "section": "1.必需的检查项目：",
+      "locator": "段落25",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（1）实验室检查：血常规、尿常规、肝肾功能、电解质、血气分析、凝血功能、感染性疾病筛查（乙型肝炎、丙型肝炎、梅毒、艾滋病等）；"
+    },
+    "entities": [
+      {
+        "mention": "血常规",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "尿常规",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "肾功能",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "凝血功能",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      }
+    ],
+    "relations": [
+      {
+        "head": "先天性幽门肥厚性狭窄",
+        "pred": "需检查",
+        "tail": "检查项目集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "（1）实验室检查：血常规、尿常规、肝肾功能、电解质、血气分析、凝血功能、感染性疾病筛查（乙型肝炎、丙型肝炎、梅毒、艾滋病等）；",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:7c429b6842be9472"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.78,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-002FDDA8-S025",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-002FDDA8",
+      "title": "先天性幽门肥厚性狭窄",
+      "version": "2019",
+      "section": "1.必需的检查项目：",
+      "locator": "段落26",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（2）心电图、X线胸片(正位)。"
+    },
+    "entities": [
+      {
+        "mention": "心电图",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "胸片",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "线胸",
+        "type": "Drug",
+        "std_id": null,
+        "role": "用药",
+        "conf": 0.75
+      }
+    ],
+    "relations": [
+      {
+        "head": "先天性幽门肥厚性狭窄",
+        "pred": "需检查",
+        "tail": "检查项目集合",
+        "evidence_based": true
+      },
+      {
+        "head": "先天性幽门肥厚性狭窄",
+        "pred": "推荐治疗",
+        "tail": "治疗/用药集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "（2）心电图、X线胸片(正位)。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:3a86a1d70c296c06"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.76,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-002FDDA8-S026",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-002FDDA8",
+      "title": "先天性幽门肥厚性狭窄",
+      "version": "2019",
+      "section": "2.根据病情可选择：",
+      "locator": "段落27",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "2.根据病情可选择："
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "2.根据病情可选择：",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:b287926b6c5d2714"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-002FDDA8-S027",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-002FDDA8",
+      "title": "先天性幽门肥厚性狭窄",
+      "version": "2019",
+      "section": "2.根据病情可选择：",
+      "locator": "段落28",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（1）超声心动图(心电图异常者)；"
+    },
+    "entities": [
+      {
+        "mention": "超声",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "心电图",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      }
+    ],
+    "relations": [
+      {
+        "head": "先天性幽门肥厚性狭窄",
+        "pred": "需检查",
+        "tail": "检查项目集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "（1）超声心动图(心电图异常者)；",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:c8b4afcf1dced1d9"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.74,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-002FDDA8-S028",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-002FDDA8",
+      "title": "先天性幽门肥厚性狭窄",
+      "version": "2019",
+      "section": "2.根据病情可选择：",
+      "locator": "段落29",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（2）C反应蛋白等。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（2）C反应蛋白等。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:e859b46bc35b78d7"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-002FDDA8-S029",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-002FDDA8",
+      "title": "先天性幽门肥厚性狭窄",
+      "version": "2019",
+      "section": "3.注意补充水、电解质，维持内环境稳定。",
+      "locator": "段落30",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "3.注意补充水、电解质，维持内环境稳定。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "3.注意补充水、电解质，维持内环境稳定。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:5ec17b02e87751b9"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-002FDDA8-S030",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-002FDDA8",
+      "title": "先天性幽门肥厚性狭窄",
+      "version": "2019",
+      "section": "（七）预防性抗菌药物选择与使用时机",
+      "locator": "段落31",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（七）预防性抗菌药物选择与使用时机"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（七）预防性抗菌药物选择与使用时机",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:c7d260db347bd3c3"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-002FDDA8-S031",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-002FDDA8",
+      "title": "先天性幽门肥厚性狭窄",
+      "version": "2019",
+      "section": "（七）预防性抗菌药物选择与使用时机",
+      "locator": "段落32",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "抗菌药物使用：按照《抗菌药物临床应用指导原则》（卫医发〔2015〕43号）执行，并结合患儿的病情决定抗菌药物的选择与使用时间。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "抗菌药物使用：按照《抗菌药物临床应用指导原则》（卫医发〔2015〕43号）执行，并结合患儿的病情决定抗菌药物的选择与使用时间。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:d6d783f66c7a1e49"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-002FDDA8-S032",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-002FDDA8",
+      "title": "先天性幽门肥厚性狭窄",
+      "version": "2019",
+      "section": "（八）手术日为入院1～2天",
+      "locator": "段落33",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（八）手术日为入院1～2天"
+    },
+    "entities": [
+      {
+        "mention": "手术",
+        "type": "Operation",
+        "std_id": null,
+        "role": "治疗操作",
+        "conf": 0.8
+      }
+    ],
+    "relations": [
+      {
+        "head": "先天性幽门肥厚性狭窄",
+        "pred": "推荐治疗",
+        "tail": "治疗/用药集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "（八）手术日为入院1～2天",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:9467ce8cd5499e54"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-002FDDA8-S033",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-002FDDA8",
+      "title": "先天性幽门肥厚性狭窄",
+      "version": "2019",
+      "section": "1.麻醉方式：全身麻醉或骶管麻醉(年龄<30天者)。",
+      "locator": "段落34",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "1.麻醉方式：全身麻醉或骶管麻醉(年龄<30天者)。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "1.麻醉方式：全身麻醉或骶管麻醉(年龄<30天者)。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:7f1aea086aa1c7d2"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-002FDDA8-S034",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-002FDDA8",
+      "title": "先天性幽门肥厚性狭窄",
+      "version": "2019",
+      "section": "2.术中用药：麻醉常规用药。",
+      "locator": "段落35",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "2.术中用药：麻醉常规用药。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "2.术中用药：麻醉常规用药。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:f9c3ddac199412d5"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-002FDDA8-S035",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-002FDDA8",
+      "title": "先天性幽门肥厚性狭窄",
+      "version": "2019",
+      "section": "3.输血：视术中情况和患儿情况而定，一般不需要输血。",
+      "locator": "段落36",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "3.输血：视术中情况和患儿情况而定，一般不需要输血。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "3.输血：视术中情况和患儿情况而定，一般不需要输血。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:a13e4583aee8b2c7"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-002FDDA8-S036",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-002FDDA8",
+      "title": "先天性幽门肥厚性狭窄",
+      "version": "2019",
+      "section": "（九）术后住院恢复2～5天",
+      "locator": "段落37",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（九）术后住院恢复2～5天"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（九）术后住院恢复2～5天",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:74daf0457abcffa4"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-002FDDA8-S037",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-002FDDA8",
+      "title": "先天性幽门肥厚性狭窄",
+      "version": "2019",
+      "section": "1.必须检查的项目：电解质、血常规；",
+      "locator": "段落38",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "1.必须检查的项目：电解质、血常规；"
+    },
+    "entities": [
+      {
+        "mention": "血常规",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      }
+    ],
+    "relations": [
+      {
+        "head": "先天性幽门肥厚性狭窄",
+        "pred": "需检查",
+        "tail": "检查项目集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "1.必须检查的项目：电解质、血常规；",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:7e23f2cbd85790ca"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-002FDDA8-S038",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-002FDDA8",
+      "title": "先天性幽门肥厚性狭窄",
+      "version": "2019",
+      "section": "1.必须检查的项目：电解质、血常规；",
+      "locator": "段落39",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "2.术后用药：注意补充水、电解质，维持内环境稳定；一般无需使用抗菌药物，如合并肺炎必要时可选用一代或二代头孢类抗菌药物，使用一般不超过2天。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "2.术后用药：注意补充水、电解质，维持内环境稳定；一般无需使用抗菌药物，如合并肺炎必要时可选用一代或二代头孢类抗菌药物，使用一般不超过2天。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:5da4aad5639d1b9d"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-002FDDA8-S039",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-002FDDA8",
+      "title": "先天性幽门肥厚性狭窄",
+      "version": "2019",
+      "section": "（十）出院标准",
+      "locator": "段落40",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（十）出院标准"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（十）出院标准",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:9b379c2a4e6cd8c8"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-002FDDA8-S040",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-002FDDA8",
+      "title": "先天性幽门肥厚性狭窄",
+      "version": "2019",
+      "section": "1.一般情况良好，进食可，没有或偶有呕吐。",
+      "locator": "段落41",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "1.一般情况良好，进食可，没有或偶有呕吐。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "1.一般情况良好，进食可，没有或偶有呕吐。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:dec5e3e29282b858"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-002FDDA8-S041",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-002FDDA8",
+      "title": "先天性幽门肥厚性狭窄",
+      "version": "2019",
+      "section": "2.伤口愈合良好。",
+      "locator": "段落42",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "2.伤口愈合良好。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "2.伤口愈合良好。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:dbae614ad9117bb5"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-002FDDA8-S042",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-002FDDA8",
+      "title": "先天性幽门肥厚性狭窄",
+      "version": "2019",
+      "section": "3.没有需要住院处理的并发症。",
+      "locator": "段落43",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "3.没有需要住院处理的并发症。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "3.没有需要住院处理的并发症。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:9bdd0a77fa701881"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-002FDDA8-S043",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-002FDDA8",
+      "title": "先天性幽门肥厚性狭窄",
+      "version": "2019",
+      "section": "（十一）变异及原因分析",
+      "locator": "段落44",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（十一）变异及原因分析"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（十一）变异及原因分析",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:1bb680a537f58388"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-002FDDA8-S044",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-002FDDA8",
+      "title": "先天性幽门肥厚性狭窄",
+      "version": "2019",
+      "section": "1.围术期并发症等造成住院日延长和费用增加。",
+      "locator": "段落45",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "1.围术期并发症等造成住院日延长和费用增加。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "1.围术期并发症等造成住院日延长和费用增加。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:e0bcf64022fbc61d"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-002FDDA8-S045",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-002FDDA8",
+      "title": "先天性幽门肥厚性狭窄",
+      "version": "2019",
+      "section": "2.存在其他系统的先天畸形，不能耐受手术的患儿，转入相应的路径治疗。",
+      "locator": "段落46",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "2.存在其他系统的先天畸形，不能耐受手术的患儿，转入相应的路径治疗。"
+    },
+    "entities": [
+      {
+        "mention": "手术",
+        "type": "Operation",
+        "std_id": null,
+        "role": "治疗操作",
+        "conf": 0.8
+      }
+    ],
+    "relations": [
+      {
+        "head": "先天性幽门肥厚性狭窄",
+        "pred": "推荐治疗",
+        "tail": "治疗/用药集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "2.存在其他系统的先天畸形，不能耐受手术的患儿，转入相应的路径治疗。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:af47502d7529351c"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-002FDDA8-S046",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-002FDDA8",
+      "title": "先天性幽门肥厚性狭窄",
+      "version": "2019",
+      "section": "二、先天性幽门肥厚性狭窄临床路径表单",
+      "locator": "段落47",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "二、先天性幽门肥厚性狭窄临床路径表单"
+    },
+    "entities": [
+      {
+        "mention": "先天性幽门肥厚性狭窄",
+        "type": "Disease",
+        "std_id": null,
+        "role": "第一诊断",
+        "conf": 0.95
+      }
+    ],
+    "relations": [],
+    "provenance": {
+      "quote": "二、先天性幽门肥厚性狭窄临床路径表单",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:2abb41b3d83eefd3"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-002FDDA8-S047",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-002FDDA8",
+      "title": "先天性幽门肥厚性狭窄",
+      "version": "2019",
+      "section": "二、先天性幽门肥厚性狭窄临床路径表单",
+      "locator": "段落48",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "适用对象：第一诊断为先天性幽门肥厚性狭窄（ICD-10：Q40.0）"
+    },
+    "entities": [
+      {
+        "mention": "先天性幽门肥厚性狭窄",
+        "type": "Disease",
+        "std_id": "ICD-10:Q40.0",
+        "role": "第一诊断",
+        "conf": 0.95
+      },
+      {
+        "mention": "Q40.0",
+        "type": "Code",
+        "std_id": "ICD-10:Q40.0",
+        "role": "标准编码",
+        "conf": 0.99
+      }
+    ],
+    "relations": [
+      {
+        "head": "先天性幽门肥厚性狭窄",
+        "pred": "对应标准编码",
+        "tail": "ICD-10:Q40.0",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "适用对象：第一诊断为先天性幽门肥厚性狭窄（ICD-10：Q40.0）",
+      "page": null,
+      "standard_ref": [
+        "ICD-10:Q40.0"
+      ],
+      "source_hash": "sha256:9303658c13814b04"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.79,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-002FDDA8-S048",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-002FDDA8",
+      "title": "先天性幽门肥厚性狭窄",
+      "version": "2019",
+      "section": "二、先天性幽门肥厚性狭窄临床路径表单",
+      "locator": "段落49",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "行幽门环肌切开术或腹腔镜下幽门环肌切开术（ICD-9-CM-3：43.3）"
+    },
+    "entities": [
+      {
+        "mention": "43.3",
+        "type": "Code",
+        "std_id": "ICD-9-CM-3:43.3",
+        "role": "手术操作编码",
+        "conf": 0.99
+      }
+    ],
+    "relations": [
+      {
+        "head": "先天性幽门肥厚性狭窄",
+        "pred": "对应标准编码",
+        "tail": "ICD-9-CM-3:43.3",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "行幽门环肌切开术或腹腔镜下幽门环肌切开术（ICD-9-CM-3：43.3）",
+      "page": null,
+      "standard_ref": [
+        "ICD-9-CM-3:43.3"
+      ],
+      "source_hash": "sha256:203dcaa1911d70c6"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.77,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-002FDDA8-S049",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-002FDDA8",
+      "title": "先天性幽门肥厚性狭窄",
+      "version": "2019",
+      "section": "二、先天性幽门肥厚性狭窄临床路径表单",
+      "locator": "段落50",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "患者姓名：           性别：      年龄：     门诊号：       住院号："
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "患者姓名：           性别：      年龄：     门诊号：       住院号：",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:ba0cd9117434c30d"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-002FDDA8-S050",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-002FDDA8",
+      "title": "先天性幽门肥厚性狭窄",
+      "version": "2019",
+      "section": "二、先天性幽门肥厚性狭窄临床路径表单",
+      "locator": "段落51",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "住院日期：    年   月   日  出院日期：    年   月   日  标准住院日：4～7天"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "住院日期：    年   月   日  出院日期：    年   月   日  标准住院日：4～7天",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:a07640a80d4028ad"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-002FDDA8-S051",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-002FDDA8",
+      "title": "先天性幽门肥厚性狭窄",
+      "version": "2019",
+      "section": "路径表单1",
+      "locator": "表1 行2（表头: 时间 | 住院第1天 | 住院第1～2天 （手术日））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "主 要 诊 疗 工 作 | 询问病史与体格检查 上级医师查房与手术前评估 向患儿家长交代病情，患儿家长签署相关医疗文书 | 手术 术者完成手术记录 上级医师查房 向患儿家长交代病情"
+    },
+    "entities": [
+      {
+        "mention": "手术",
+        "type": "Operation",
+        "std_id": null,
+        "role": "治疗操作",
+        "conf": 0.8
+      }
+    ],
+    "relations": [
+      {
+        "head": "先天性幽门肥厚性狭窄",
+        "pred": "推荐治疗",
+        "tail": "治疗/用药集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "主 要 诊 疗 工 作 | 询问病史与体格检查 上级医师查房与手术前评估 向患儿家长交代病情，患儿家长签署相关医疗文书 | 手术 术者完成手术记录 上级医师查房 向患儿家长交代病情",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:36d8aeec121366f0"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-002FDDA8-S052",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-002FDDA8",
+      "title": "先天性幽门肥厚性狭窄",
+      "version": "2019",
+      "section": "路径表单1",
+      "locator": "表1 行3（表头: 时间 | 住院第1天 | 住院第1～2天 （手术日））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "重 点 医 嘱 | 长期医嘱： 小儿外科护理常规 一级护理 禁食 胃肠减压 临时医嘱： 血常规、尿常规 肝肾功能、电解质、血气分析、凝血功能、感染性疾病筛查 B超、心电图、X线胸片(正位) 抗菌药物  纠正水、电解质紊乱 | 长期医嘱： 行幽门环肌切开术 小儿外科护理常规 一级护理 心电监护 头罩吸氧 4小时 术后2小时糖水30ml  q3h p.o. 术后12小时婴奶 30ml q3h p.o. 临时医嘱： 复查血常规、血气分析、电解质"
+    },
+    "entities": [
+      {
+        "mention": "血常规",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "尿常规",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "肾功能",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "凝血功能",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "心电图",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "胸片",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "线胸",
+        "type": "Drug",
+        "std_id": null,
+        "role": "用药",
+        "conf": 0.75
+      }
+    ],
+    "relations": [
+      {
+        "head": "先天性幽门肥厚性狭窄",
+        "pred": "需检查",
+        "tail": "检查项目集合",
+        "evidence_based": true
+      },
+      {
+        "head": "先天性幽门肥厚性狭窄",
+        "pred": "推荐治疗",
+        "tail": "治疗/用药集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "重 点 医 嘱 | 长期医嘱： 小儿外科护理常规 一级护理 禁食 胃肠减压 临时医嘱： 血常规、尿常规 肝肾功能、电解质、血气分析、凝血功能、感染性疾病筛查 B超、心电图、X线胸片(正位) 抗菌药物  纠正水、电解质紊乱 | 长期医嘱： 行幽门环肌切开术 小儿外科护理常规 一级护理 心电监护 头罩吸氧 4小时 术后2小时糖水30ml  q3h p.o. 术后12小时婴奶 30ml q3h p.o. 临时医嘱： 复查血常规、血气分析、电解质",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:67296dad140c664e"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.84,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-002FDDA8-S053",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-002FDDA8",
+      "title": "先天性幽门肥厚性狭窄",
+      "version": "2019",
+      "section": "路径表单1",
+      "locator": "表1 行4（表头: 时间 | 住院第1天 | 住院第1～2天 （手术日））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "主要 护理 工作 | 入院宣教：介绍病房环境、设施和设备 入院护理评估 护理计划 | 观察患儿情况 手术后生活护理 夜间巡视"
+    },
+    "entities": [
+      {
+        "mention": "手术",
+        "type": "Operation",
+        "std_id": null,
+        "role": "治疗操作",
+        "conf": 0.8
+      }
+    ],
+    "relations": [
+      {
+        "head": "先天性幽门肥厚性狭窄",
+        "pred": "推荐治疗",
+        "tail": "治疗/用药集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "主要 护理 工作 | 入院宣教：介绍病房环境、设施和设备 入院护理评估 护理计划 | 观察患儿情况 手术后生活护理 夜间巡视",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:9aa5cb9da027a54e"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-002FDDA8-S054",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-002FDDA8",
+      "title": "先天性幽门肥厚性狭窄",
+      "version": "2019",
+      "section": "路径表单1",
+      "locator": "表1 行5（表头: 时间 | 住院第1天 | 住院第1～2天 （手术日））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "病情 变异 记录 | □无  □有，原因： 1. 2. | □无  □有，原因： 1. 2."
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "病情 变异 记录 | □无  □有，原因： 1. 2. | □无  □有，原因： 1. 2.",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:049e972035debc49"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-002FDDA8-S055",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-002FDDA8",
+      "title": "先天性幽门肥厚性狭窄",
+      "version": "2019",
+      "section": "路径表单1",
+      "locator": "表1 行6（表头: 时间 | 住院第1天 | 住院第1～2天 （手术日））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "护士 签名 |  | "
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "护士 签名 |  | ",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:ba2f2c2b33aeb858"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-002FDDA8-S056",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-002FDDA8",
+      "title": "先天性幽门肥厚性狭窄",
+      "version": "2019",
+      "section": "路径表单1",
+      "locator": "表1 行7（表头: 时间 | 住院第1天 | 住院第1～2天 （手术日））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "医师 签名 |  | "
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "医师 签名 |  | ",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:090375de01b650b7"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-002FDDA8-S057",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-002FDDA8",
+      "title": "先天性幽门肥厚性狭窄",
+      "version": "2019",
+      "section": "路径表单2",
+      "locator": "表2 行2（表头: 时间 | 住院第3天 | 住院第4～7天 （出院日））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "主 要 诊 疗 工 作 | 上级医师查房，对手术进行评估 确定该患儿是否可以出院 通知家长明天出院 向家长交代出院的注意事项，预约复诊及拆线日期 如果该患儿可以出院： 完成“出院小结” | 如果该患儿可以出院： 完成“出院小结” 如果该患儿需继续住院： 上级医师查房，确定患儿情况"
+    },
+    "entities": [
+      {
+        "mention": "手术",
+        "type": "Operation",
+        "std_id": null,
+        "role": "治疗操作",
+        "conf": 0.8
+      }
+    ],
+    "relations": [
+      {
+        "head": "先天性幽门肥厚性狭窄",
+        "pred": "推荐治疗",
+        "tail": "治疗/用药集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "主 要 诊 疗 工 作 | 上级医师查房，对手术进行评估 确定该患儿是否可以出院 通知家长明天出院 向家长交代出院的注意事项，预约复诊及拆线日期 如果该患儿可以出院： 完成“出院小结” | 如果该患儿可以出院： 完成“出院小结” 如果该患儿需继续住院： 上级医师查房，确定患儿情况",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:610523fda0d25f44"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-002FDDA8-S058",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-002FDDA8",
+      "title": "先天性幽门肥厚性狭窄",
+      "version": "2019",
+      "section": "路径表单2",
+      "locator": "表2 行3（表头: 时间 | 住院第3天 | 住院第4～7天 （出院日））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "重 点 医 嘱 | 长期医嘱： 二级护理 母乳或婴奶 60～90ml q3h | 出院医嘱： 二级护理 母乳或婴奶 60～90ml q3h"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "重 点 医 嘱 | 长期医嘱： 二级护理 母乳或婴奶 60～90ml q3h | 出院医嘱： 二级护理 母乳或婴奶 60～90ml q3h",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:21a4b4a428dd0f63"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-002FDDA8-S059",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-002FDDA8",
+      "title": "先天性幽门肥厚性狭窄",
+      "version": "2019",
+      "section": "路径表单2",
+      "locator": "表2 行4（表头: 时间 | 住院第3天 | 住院第4～7天 （出院日））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "主要护理 工作 | 观察患儿情况 手术后生活护理 观察患儿情况 手术后生活护理 夜间巡视 | 如果该患儿可以出院： 帮助办理出院手续 将出院小结交给家长 如果该患儿需继续住院： 观察患儿情况 手术后生活护理 夜间巡视"
+    },
+    "entities": [
+      {
+        "mention": "手术",
+        "type": "Operation",
+        "std_id": null,
+        "role": "治疗操作",
+        "conf": 0.8
+      }
+    ],
+    "relations": [
+      {
+        "head": "先天性幽门肥厚性狭窄",
+        "pred": "推荐治疗",
+        "tail": "治疗/用药集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "主要护理 工作 | 观察患儿情况 手术后生活护理 观察患儿情况 手术后生活护理 夜间巡视 | 如果该患儿可以出院： 帮助办理出院手续 将出院小结交给家长 如果该患儿需继续住院： 观察患儿情况 手术后生活护理 夜间巡视",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:314b0bebb5ee87c4"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-002FDDA8-S060",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-002FDDA8",
+      "title": "先天性幽门肥厚性狭窄",
+      "version": "2019",
+      "section": "路径表单2",
+      "locator": "表2 行5（表头: 时间 | 住院第3天 | 住院第4～7天 （出院日））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "病情变异记录 | □无  □有，原因： 1. 2. | □无  □有，原因： 1. 2."
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "病情变异记录 | □无  □有，原因： 1. 2. | □无  □有，原因： 1. 2.",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:e9fa88b308676d35"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-002FDDA8-S061",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-002FDDA8",
+      "title": "先天性幽门肥厚性狭窄",
+      "version": "2019",
+      "section": "路径表单2",
+      "locator": "表2 行6（表头: 时间 | 住院第3天 | 住院第4～7天 （出院日））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "护士签名 |  | "
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "护士签名 |  | ",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:75920570d87e8006"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-002FDDA8-S062",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-002FDDA8",
+      "title": "先天性幽门肥厚性狭窄",
+      "version": "2019",
+      "section": "路径表单2",
+      "locator": "表2 行7（表头: 时间 | 住院第3天 | 住院第4～7天 （出院日））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "医师签名 |  | "
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "医师签名 |  | ",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:907610c8130e3760"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  }
+]

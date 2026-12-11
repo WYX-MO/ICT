@@ -7,14 +7,15 @@
       "relation": "推荐用药",
       "target": "奥沙利铂",
       "evidence_ref": [
-        "CP-4B080BD9-S020"
+        "CP-ABA95E12-S020"
       ],
       "std_ref": [
         "ICD-10:C22.0",
         "ATC:L01XA03"
       ],
       "quote": "FOLFOX4方案：奥沙利铂85mg/m² 每2周重复一次",
-      "conf": 0.9
+      "conf": 0.9,
+      "unverified_ref": false
     },
     {
       "step": 2,
@@ -28,7 +29,8 @@
         "ATC:L01XA03"
       ],
       "quote": "药品标识\n- 通用名：注射用奥沙利铂（Oxaliplatin for Injection）\n- 药品类型：抗肿瘤药（铂类）\n- 处方类型：处方药\n- ATC 编码：L01XA03（铂类化合物）",
-      "conf": 0.9
+      "conf": 0.9,
+      "unverified_ref": false
     }
   ],
   "num_hops": 2,

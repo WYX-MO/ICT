@@ -15,6 +15,31 @@ from typing import Any
 
 DEFAULT_DB = Path(__file__).resolve().parent.parent / "data/kg/knowledge_graph.db"
 
+
+def _ver_tuple(v: str) -> tuple[int, ...]:
+    """`v0.10` → (0, 10)。版本号比较/排序一律走数值序，字符串序会把 v0.10 排到 v0.2 前。"""
+    core = v.strip().lstrip("vV")
+    parts = core.split(".")
+    try:
+        return tuple(int(p) for p in parts)
+    except ValueError:  # 非规范版本串（如 "draft"）退化为最小桶，不抛
+        return (-1, 0)
+
+
+def next_version(db_path: Path = DEFAULT_DB) -> str:
+    """当前最新版本 +0.1（v0.4 → v0.5）；空库回落到种子版本 v0.1。"""
+    init_db(db_path)
+    with sqlite3.connect(db_path) as conn:
+        vs = [r[0] for r in conn.execute(
+            "SELECT DISTINCT ontology_version FROM triples")]
+    if not vs:
+        return SEED_ONTOLOGY["version"]
+    latest = max(vs, key=_ver_tuple)
+    t = _ver_tuple(latest)
+    if len(t) >= 2:
+        return f"v{t[0]}.{t[1] + 1}"
+    return f"v{t[0]}.1"
+
 # 种子本体骨架：类、关系模式、约束（domain/range）
 SEED_ONTOLOGY: dict[str, Any] = {
     "version": "v0.1",
@@ -52,7 +77,7 @@ def init_db(db_path: Path = DEFAULT_DB) -> None:
                 ontology_version TEXT,
                 conf REAL,
                 reviewer TEXT,
-                status TEXT DEFAULT 'auto',
+                status TEXT DEFAULT 'unverified',
                 created_at TEXT
             )
         """)
@@ -62,13 +87,26 @@ def init_db(db_path: Path = DEFAULT_DB) -> None:
         conn.commit()
 
 
+# 模型侧常见字段名 → 内部规范名。契约靠 schema 传不下去（triples_json 是裸字符串），
+# 只能在这里做宽松归一 + 缺字段显式报错，不再让 KeyError 裸抛。
+FIELD_ALIAS = {"subject": "head", "predicate": "pred", "relation": "pred",
+               "object": "tail", "evidence": "quote", "confidence": "conf",
+               "standard_ref": "std_ref"}
+
+
 def upsert_triples(triples: list[dict[str, Any]], ontology_version: str,
                    reviewer: str = "auto", db_path: Path = DEFAULT_DB) -> dict[str, Any]:
     """版本化入库：同 (head,pred,tail,version) 去重；返回写入结果与 diff。"""
     init_db(db_path)
     added, skipped = 0, 0
     with sqlite3.connect(db_path) as conn:
-        for t in triples:
+        for i, raw in enumerate(triples):
+            t = {FIELD_ALIAS.get(k, k): v for k, v in raw.items()}
+            missing = {"head", "pred", "tail"} - t.keys()
+            if missing:
+                raise ValueError(
+                    f"第 {i} 条三元组缺少字段 {sorted(missing)}；"
+                    f"需要的键是 head/pred/tail（subject→head、relation→pred、object→tail 会自动兼容）")
             head, pred, tail = t["head"], t["pred"], t["tail"]
             cur = conn.execute(
                 "SELECT id FROM triples WHERE head=? AND pred=? AND tail=? AND ontology_version=?",
@@ -77,6 +115,8 @@ def upsert_triples(triples: list[dict[str, Any]], ontology_version: str,
             if cur.fetchone():
                 skipped += 1
                 continue
+            # 无证据边的诚实默认：拿不到 asset_id 就不能自称"自动可信"，落 unverified
+            status = t.get("status") or ("auto" if t.get("asset_id") else "unverified")
             conn.execute("""
                 INSERT INTO triples
                 (head, pred, tail, head_type, tail_type, asset_id, quote, std_ref,
@@ -88,7 +128,7 @@ def upsert_triples(triples: list[dict[str, Any]], ontology_version: str,
                 t.get("asset_id"), t.get("quote"),
                 json.dumps(t.get("std_ref", []), ensure_ascii=False),
                 ontology_version, t.get("conf", 0.8), reviewer,
-                t.get("status", "auto"),
+                status,
                 datetime.now(timezone.utc).isoformat(timespec="seconds"),
             ))
             added += 1
@@ -141,15 +181,32 @@ def multi_hop_query(start: str, max_hops: int = 3, relation_filter: str | None =
 
 
 def version_diff(old: str, new: str, db_path: Path = DEFAULT_DB) -> dict[str, Any]:
-    """两版本三元组 diff，用于演示本体的动态进化。"""
+    """两版本三元组 diff（累积语义），用于演示本体的动态进化。
+
+    入库既有"build_graph 每版全量快照"也有"kg_upsert 工具增量写"两种来源，
+    按各自版本行直接做差会把增量写的"未复制旧边"误报成"全部删除"（实测
+    v0.4→v0.5 只加 3 条却报 removed=296）。因此统一按版本链累积比较：
+    一个版本的集合 = 版本号 ≤ 它的全部行之并集。版本不存在时显式报错，
+    不再把"空集合"当合法输入。
+    """
     init_db(db_path)
     with sqlite3.connect(db_path) as conn:
-        old_set = {(r[0], r[1], r[2]) for r in conn.execute(
-            "SELECT head,pred,tail FROM triples WHERE ontology_version=?", (old,))}
-        new_set = {(r[0], r[1], r[2]) for r in conn.execute(
-            "SELECT head,pred,tail FROM triples WHERE ontology_version=?", (new,))}
+        vs = [r[0] for r in conn.execute(
+            "SELECT DISTINCT ontology_version FROM triples")]
+        missing = [v for v in (old, new) if v not in vs]
+        if missing:
+            raise ValueError(
+                f"版本 {missing} 不存在；现有版本：{sorted(vs, key=_ver_tuple)}")
+
+        def cumulative(v: str) -> set[tuple[str, str, str]]:
+            keep = [x for x in vs if _ver_tuple(x) <= _ver_tuple(v)]
+            ph = ",".join("?" * len(keep))
+            return {tuple(r) for r in conn.execute(
+                f"SELECT head,pred,tail FROM triples WHERE ontology_version IN ({ph})",
+                keep)}
+        old_set, new_set = cumulative(old), cumulative(new)
     return {
-        "from": old, "to": new,
+        "from": old, "to": new, "semantics": "cumulative",
         "added": [list(x) for x in sorted(new_set - old_set)],
         "removed": [list(x) for x in sorted(old_set - new_set)],
         "unchanged_count": len(old_set & new_set),
@@ -161,10 +218,14 @@ def get_stats(db_path: Path = DEFAULT_DB) -> dict[str, Any]:
     with sqlite3.connect(db_path) as conn:
         total = conn.execute("SELECT COUNT(*) FROM triples").fetchone()[0]
         versions = [r[0] for r in conn.execute(
-            "SELECT DISTINCT ontology_version FROM triples ORDER BY ontology_version")]
+            "SELECT DISTINCT ontology_version FROM triples")]
         by_pred = {r[0]: r[1] for r in conn.execute(
             "SELECT pred, COUNT(*) FROM triples GROUP BY pred")}
-    return {"total_triples": total, "versions": versions, "by_predicate": by_pred}
+    # 数值排序 + 显式 latest_version：别让调用方从字符串序里自己猜哪个是最新
+    versions.sort(key=_ver_tuple)
+    return {"total_triples": total, "versions": versions,
+            "latest_version": versions[-1] if versions else None,
+            "by_predicate": by_pred}
 
 
 if __name__ == "__main__":

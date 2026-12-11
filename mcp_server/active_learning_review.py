@@ -46,6 +46,7 @@ C 分量演进链（2026-12-07/08，评测驱动）：
 from __future__ import annotations
 
 import json
+import re
 import sqlite3
 from collections import Counter, defaultdict
 from pathlib import Path
@@ -70,6 +71,39 @@ VALUE_NOT_IN_STD = 0.9
 # tail 被官方码表确认存在时，tail_rarity（"图内无共识"代理信号）封顶值。
 # 非 0：外部标准确认 ≠ 文档抽取正确（编码对但挂错疾病仍是错），保留残余可疑度供 U/S 继续排序。
 STD_CONFIRM_CAP = 0.2
+
+# ---------- 裸编码形态判定（审查 X-06，2026-12-11） ----------
+# "对应标准编码"边的 tail 常是不带体系前缀的裸码。旧逻辑里 check_ref 对不含冒号的
+# 引用返回 not_a_code、直接不参与值校验，导致 ZZZ.999 这种"一眼假"的编码只吃到
+# U 维（高 conf → 低分），反而排在正常低置信候选之后。补两档：
+#   形态合法但表内不存在 → VALUE_NOT_IN_STD(0.9)；
+#   明显是编码尝试但形态非法 → CODE_FORMAT_INVALID(0.95)，且置顶不参与加权——
+#   "明显错的"不需要靠分数竞争（权重设计问题，非实现 bug）。
+CODE_FORMAT_INVALID = 0.95
+_ICD10_BARE_RE = re.compile(r"[A-Z]\d{2}(\.\d{1,3})?")
+_ICD9_BARE_RE = re.compile(r"\d{2}\.\d{2,4}(X\d+)?")
+_CODE_ATTEMPT_RE = re.compile(r"[A-Z][A-Z0-9]*\.?\d+[-/.A-Z0-9]*|\d+\.\d+")
+
+
+def _bare_code_verdict(tail: str, pred: str, codebook) -> str:
+    """裸码 tail 的三态判定：valid / invalid / format_invalid / skip。
+
+    仅对 pred == "对应标准编码" 生效——其余边的 tail 是实体名，不参与码表判定。
+    形态合法 → 交码表 check_code（按首字符形态推断体系）；
+    含数字的 ASCII 编码样式但两系形态都不符 → format_invalid。
+    """
+    if pred != "对应标准编码":
+        return "skip"
+    up = (tail or "").strip().upper()
+    if not up or ":" in up:
+        return "skip"
+    if _ICD10_BARE_RE.fullmatch(up):
+        return codebook.check_code("ICD-10", up)
+    if _ICD9_BARE_RE.fullmatch(up):
+        return codebook.check_code("ICD-9-CM-3", up)
+    if _CODE_ATTEMPT_RE.fullmatch(up) and any(c.isdigit() for c in up):
+        return "format_invalid"
+    return "skip"
 
 # 标准编码体系与实体类型的对应关系（来自种子本体）
 TYPE_TO_STD_SYSTEM: dict[str, str] = {
@@ -281,6 +315,12 @@ def compute_conflict(triple: dict, codebook=None) -> float:
             if codebook.check_ref(ref) == "invalid":
                 s_score = max(s_score, VALUE_NOT_IN_STD)
                 break
+        # 信号 5b（X-06）：裸码 tail——形态合法查表，形态非法给最高软档
+        verdict = _bare_code_verdict(tail, pred, codebook)
+        if verdict == "invalid":
+            s_score = max(s_score, VALUE_NOT_IN_STD)
+        elif verdict == "format_invalid":
+            s_score = max(s_score, CODE_FORMAT_INVALID)
 
     return s_score
 
@@ -344,6 +384,10 @@ def score_candidates(
                     and cent > STD_CONFIRM_CAP):
                 cent = STD_CONFIRM_CAP
         score = alpha * u + beta * cent + gamma * s
+        # X-06：形态非法的伪码置顶，不跟正常候选比分数（排序键第一位）
+        hard_invalid = (codebook is not None and
+                        _bare_code_verdict(c.get("tail") or "", c.get("pred") or "",
+                                           codebook) == "format_invalid")
 
         item: dict[str, Any] = {
             **c,
@@ -352,6 +396,7 @@ def score_candidates(
             "centrality_mode": centrality_mode,
             "conflict": round(s, 4),
             "score": round(score, 4),
+            "hard_invalid": hard_invalid,
         }
         if c_disabled:
             item["centrality_status"] = "disabled"
@@ -359,7 +404,7 @@ def score_candidates(
             item["code_check"] = code_check
         scored.append(item)
 
-    scored.sort(key=lambda x: x["score"], reverse=True)
+    scored.sort(key=lambda x: (bool(x.get("hard_invalid")), x["score"]), reverse=True)
     return scored
 
 
@@ -381,6 +426,9 @@ def select_top_k(
         Top-K 候选列表
     """
     n = len(scored_candidates)
+    # X-05：ratio<=0 的语义是"不审任何一条"，min_k 下限只保护 ratio>0 的情况
+    if ratio <= 0:
+        return []
     k = max(min_k, int(n * ratio))
     if max_k is not None:
         k = min(k, max_k)
@@ -401,6 +449,8 @@ def review_report(
         "total_candidates": len(scored_candidates),
         "review_batch_size": len(top_k),
         "review_ratio": round(len(top_k) / max(len(scored_candidates), 1), 4),
+        # X-06：置顶的形态非法伪码数（不参与加权竞争）
+        "pinned_hard_invalid": sum(1 for c in scored_candidates if c.get("hard_invalid")),
         # C 分量状态显式声明：默认 disabled，top_k 中的 centrality=null 表示未参与计算
         "centrality_mode": c_mode,
         "centrality_status": "disabled" if c_disabled else "active",

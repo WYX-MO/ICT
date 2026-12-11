@@ -1,0 +1,2455 @@
+[
+  {
+    "asset_id": "CP-037625AF-S001",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-037625AF",
+      "title": "甲状腺肿瘤",
+      "version": "2019",
+      "section": "文档开头",
+      "locator": "段落1",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "甲状腺肿瘤临床路径"
+    },
+    "entities": [
+      {
+        "mention": "甲状腺肿瘤",
+        "type": "Disease",
+        "std_id": null,
+        "role": "第一诊断",
+        "conf": 0.95
+      }
+    ],
+    "relations": [],
+    "provenance": {
+      "quote": "甲状腺肿瘤临床路径",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:0db1a822e613e197"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-037625AF-S002",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-037625AF",
+      "title": "甲状腺肿瘤",
+      "version": "2019",
+      "section": "文档开头",
+      "locator": "段落2",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（2019年版）"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（2019年版）",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:cfef7e8e7ea5a19b"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-037625AF-S003",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-037625AF",
+      "title": "甲状腺肿瘤",
+      "version": "2019",
+      "section": "一、甲状腺肿瘤临床路径标准住院流程",
+      "locator": "段落4",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "一、甲状腺肿瘤临床路径标准住院流程"
+    },
+    "entities": [
+      {
+        "mention": "甲状腺肿瘤",
+        "type": "Disease",
+        "std_id": null,
+        "role": "第一诊断",
+        "conf": 0.95
+      }
+    ],
+    "relations": [],
+    "provenance": {
+      "quote": "一、甲状腺肿瘤临床路径标准住院流程",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:a1ce380d6e33d303"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-037625AF-S004",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-037625AF",
+      "title": "甲状腺肿瘤",
+      "version": "2019",
+      "section": "（一）适用对象",
+      "locator": "段落5",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（一）适用对象"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（一）适用对象",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:1fa4c1576625704d"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-037625AF-S005",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-037625AF",
+      "title": "甲状腺肿瘤",
+      "version": "2019",
+      "section": "（一）适用对象",
+      "locator": "段落6",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "第一诊断为甲状腺肿瘤(ICD-10：C73/D09.302/D34/D44.0)。"
+    },
+    "entities": [
+      {
+        "mention": "甲状腺肿瘤",
+        "type": "Disease",
+        "std_id": "ICD-10:C73",
+        "role": "第一诊断",
+        "conf": 0.95
+      },
+      {
+        "mention": "C73",
+        "type": "Code",
+        "std_id": "ICD-10:C73",
+        "role": "标准编码",
+        "conf": 0.99
+      }
+    ],
+    "relations": [
+      {
+        "head": "甲状腺肿瘤",
+        "pred": "对应标准编码",
+        "tail": "ICD-10:C73",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "第一诊断为甲状腺肿瘤(ICD-10：C73/D09.302/D34/D44.0)。",
+      "page": null,
+      "standard_ref": [
+        "ICD-10:C73"
+      ],
+      "source_hash": "sha256:fdb37410f61d4225"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.79,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-037625AF-S006",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-037625AF",
+      "title": "甲状腺肿瘤",
+      "version": "2019",
+      "section": "（一）适用对象",
+      "locator": "段落7",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "行甲状腺肿瘤切除术(ICD-9-CM-3:06.2-06.4)。"
+    },
+    "entities": [
+      {
+        "mention": "甲状腺肿瘤",
+        "type": "Disease",
+        "std_id": null,
+        "role": "第一诊断",
+        "conf": 0.95
+      },
+      {
+        "mention": "06.2",
+        "type": "Code",
+        "std_id": "ICD-9-CM-3:06.2",
+        "role": "手术操作编码",
+        "conf": 0.99
+      },
+      {
+        "mention": "切除术",
+        "type": "Operation",
+        "std_id": null,
+        "role": "治疗操作",
+        "conf": 0.8
+      }
+    ],
+    "relations": [
+      {
+        "head": "甲状腺肿瘤",
+        "pred": "推荐治疗",
+        "tail": "治疗/用药集合",
+        "evidence_based": true
+      },
+      {
+        "head": "甲状腺肿瘤",
+        "pred": "对应标准编码",
+        "tail": "ICD-9-CM-3:06.2",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "行甲状腺肿瘤切除术(ICD-9-CM-3:06.2-06.4)。",
+      "page": null,
+      "standard_ref": [
+        "ICD-9-CM-3:06.2"
+      ],
+      "source_hash": "sha256:8b48c345ac5a0f29"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.81,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-037625AF-S007",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-037625AF",
+      "title": "甲状腺肿瘤",
+      "version": "2019",
+      "section": "（二）诊断依据",
+      "locator": "段落8",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（二）诊断依据"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（二）诊断依据",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:db8c88524d1ecbff"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-037625AF-S008",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-037625AF",
+      "title": "甲状腺肿瘤",
+      "version": "2019",
+      "section": "（二）诊断依据",
+      "locator": "段落9",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "根据《临床诊疗指南·耳鼻咽喉头颈外科分册》（中华医学会编著，人民卫生出版社，2009年）。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "根据《临床诊疗指南·耳鼻咽喉头颈外科分册》（中华医学会编著，人民卫生出版社，2009年）。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:b2881fc502fbb355"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-037625AF-S009",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-037625AF",
+      "title": "甲状腺肿瘤",
+      "version": "2019",
+      "section": "1.症状：颈前包块、声音嘶哑等。",
+      "locator": "段落10",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "1.症状：颈前包块、声音嘶哑等。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "1.症状：颈前包块、声音嘶哑等。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:fce4ee434afe63af"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-037625AF-S010",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-037625AF",
+      "title": "甲状腺肿瘤",
+      "version": "2019",
+      "section": "2.体征：甲状腺区肿块。",
+      "locator": "段落11",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "2.体征：甲状腺区肿块。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "2.体征：甲状腺区肿块。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:04ce03b9bc1b91ff"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-037625AF-S011",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-037625AF",
+      "title": "甲状腺肿瘤",
+      "version": "2019",
+      "section": "3.辅助检查：超声或CT或MRI、甲状腺功能测定、食道吞钡检查、喉镜检查、放射性同位素检查。",
+      "locator": "段落12",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "3.辅助检查：超声或CT或MRI、甲状腺功能测定、食道吞钡检查、喉镜检查、放射性同位素检查。"
+    },
+    "entities": [
+      {
+        "mention": "超声",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "CT",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "MRI",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      }
+    ],
+    "relations": [
+      {
+        "head": "甲状腺肿瘤",
+        "pred": "需检查",
+        "tail": "检查项目集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "3.辅助检查：超声或CT或MRI、甲状腺功能测定、食道吞钡检查、喉镜检查、放射性同位素检查。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:2d3572226138116e"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.76,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-037625AF-S012",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-037625AF",
+      "title": "甲状腺肿瘤",
+      "version": "2019",
+      "section": "4.术前穿刺、术中冷冻、术后病理组织学检查明确诊断。",
+      "locator": "段落13",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "4.术前穿刺、术中冷冻、术后病理组织学检查明确诊断。"
+    },
+    "entities": [
+      {
+        "mention": "病理",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "穿刺",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      }
+    ],
+    "relations": [
+      {
+        "head": "甲状腺肿瘤",
+        "pred": "需检查",
+        "tail": "检查项目集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "4.术前穿刺、术中冷冻、术后病理组织学检查明确诊断。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:ff74a82b7d775ad3"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.74,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-037625AF-S013",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-037625AF",
+      "title": "甲状腺肿瘤",
+      "version": "2019",
+      "section": "（三）治疗方案的选择",
+      "locator": "段落14",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（三）治疗方案的选择"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（三）治疗方案的选择",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:9ee35b0b6b85048b"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-037625AF-S014",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-037625AF",
+      "title": "甲状腺肿瘤",
+      "version": "2019",
+      "section": "（三）治疗方案的选择",
+      "locator": "段落15",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "根据《临床诊疗指南·耳鼻咽喉头颈外科分册》（中华医学会编著，人民卫生出版社，2009年）和《临床技术操作规范·耳鼻咽喉头颈外科分册》（中华医学会编著，人民军医出版社，2009年）。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "根据《临床诊疗指南·耳鼻咽喉头颈外科分册》（中华医学会编著，人民卫生出版社，2009年）和《临床技术操作规范·耳鼻咽喉头颈外科分册》（中华医学会编著，人民军医出版社，2009年）。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:0564ad54c1657ead"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-037625AF-S015",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-037625AF",
+      "title": "甲状腺肿瘤",
+      "version": "2019",
+      "section": "1.甲状腺腺瘤：根据腺瘤情况，行腺瘤切除术、患侧甲状腺大部切除或患侧甲状腺叶切除术。",
+      "locator": "段落16",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "1.甲状腺腺瘤：根据腺瘤情况，行腺瘤切除术、患侧甲状腺大部切除或患侧甲状腺叶切除术。"
+    },
+    "entities": [
+      {
+        "mention": "切除术",
+        "type": "Operation",
+        "std_id": null,
+        "role": "治疗操作",
+        "conf": 0.8
+      }
+    ],
+    "relations": [
+      {
+        "head": "甲状腺肿瘤",
+        "pred": "推荐治疗",
+        "tail": "治疗/用药集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "1.甲状腺腺瘤：根据腺瘤情况，行腺瘤切除术、患侧甲状腺大部切除或患侧甲状腺叶切除术。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:fd10fb8b24c7359d"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-037625AF-S016",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-037625AF",
+      "title": "甲状腺肿瘤",
+      "version": "2019",
+      "section": "2.甲状腺癌：根据甲状腺癌类型及范围选择一侧腺叶切除或甲状腺全切除术。",
+      "locator": "段落17",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "2.甲状腺癌：根据甲状腺癌类型及范围选择一侧腺叶切除或甲状腺全切除术。"
+    },
+    "entities": [
+      {
+        "mention": "切除术",
+        "type": "Operation",
+        "std_id": null,
+        "role": "治疗操作",
+        "conf": 0.8
+      }
+    ],
+    "relations": [
+      {
+        "head": "甲状腺肿瘤",
+        "pred": "推荐治疗",
+        "tail": "治疗/用药集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "2.甲状腺癌：根据甲状腺癌类型及范围选择一侧腺叶切除或甲状腺全切除术。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:248725a04e0b6d55"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-037625AF-S017",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-037625AF",
+      "title": "甲状腺肿瘤",
+      "version": "2019",
+      "section": "2.甲状腺癌：根据甲状腺癌类型及范围选择一侧腺叶切除或甲状腺全切除术。",
+      "locator": "段落18",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "3.颈淋巴结清扫术：T1～T2患者不一定做Ⅵ区淋巴结清扫，T3～T4常规Ⅳ区清扫。临床超声或穿刺细胞学（包括穿刺洗脱液Tg）证实颈侧淋巴结转移的患者行侧颈清扫，一般不建议预防性侧颈淋巴结清扫手术。"
+    },
+    "entities": [
+      {
+        "mention": "超声",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "穿刺",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "手术",
+        "type": "Operation",
+        "std_id": null,
+        "role": "治疗操作",
+        "conf": 0.8
+      }
+    ],
+    "relations": [
+      {
+        "head": "甲状腺肿瘤",
+        "pred": "需检查",
+        "tail": "检查项目集合",
+        "evidence_based": true
+      },
+      {
+        "head": "甲状腺肿瘤",
+        "pred": "推荐治疗",
+        "tail": "治疗/用药集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "3.颈淋巴结清扫术：T1～T2患者不一定做Ⅵ区淋巴结清扫，T3～T4常规Ⅳ区清扫。临床超声或穿刺细胞学（包括穿刺洗脱液Tg）证实颈侧淋巴结转移的患者行侧颈清扫，一般不建议预防性侧颈淋巴结清扫手术。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:066204cce597860f"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.76,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-037625AF-S018",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-037625AF",
+      "title": "甲状腺肿瘤",
+      "version": "2019",
+      "section": "（四）标准住院日为5～8天",
+      "locator": "段落19",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（四）标准住院日为5～8天"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（四）标准住院日为5～8天",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:a613381e33c26f38"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-037625AF-S019",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-037625AF",
+      "title": "甲状腺肿瘤",
+      "version": "2019",
+      "section": "（五）进入路径标准",
+      "locator": "段落20",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（五）进入路径标准"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（五）进入路径标准",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:41b9c9c005d257f9"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-037625AF-S020",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-037625AF",
+      "title": "甲状腺肿瘤",
+      "version": "2019",
+      "section": "1.第一诊断必须符合ICD-10：C73/D09.302/D34/D44.0甲状腺肿瘤疾病编码。",
+      "locator": "段落21",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "1.第一诊断必须符合ICD-10：C73/D09.302/D34/D44.0甲状腺肿瘤疾病编码。"
+    },
+    "entities": [
+      {
+        "mention": "甲状腺肿瘤",
+        "type": "Disease",
+        "std_id": "ICD-10:C73",
+        "role": "第一诊断",
+        "conf": 0.95
+      },
+      {
+        "mention": "C73",
+        "type": "Code",
+        "std_id": "ICD-10:C73",
+        "role": "标准编码",
+        "conf": 0.99
+      }
+    ],
+    "relations": [
+      {
+        "head": "甲状腺肿瘤",
+        "pred": "对应标准编码",
+        "tail": "ICD-10:C73",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "1.第一诊断必须符合ICD-10：C73/D09.302/D34/D44.0甲状腺肿瘤疾病编码。",
+      "page": null,
+      "standard_ref": [
+        "ICD-10:C73"
+      ],
+      "source_hash": "sha256:7e5a46bae48ea3da"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.79,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-037625AF-S021",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-037625AF",
+      "title": "甲状腺肿瘤",
+      "version": "2019",
+      "section": "2.当患者同时具有其他疾病诊断，但住院期间不需要特殊处理也不影响第一诊断的临床路径流程实施时，可以进入路径。",
+      "locator": "段落22",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "2.当患者同时具有其他疾病诊断，但住院期间不需要特殊处理也不影响第一诊断的临床路径流程实施时，可以进入路径。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "2.当患者同时具有其他疾病诊断，但住院期间不需要特殊处理也不影响第一诊断的临床路径流程实施时，可以进入路径。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:b91e5da005c1923e"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-037625AF-S022",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-037625AF",
+      "title": "甲状腺肿瘤",
+      "version": "2019",
+      "section": "（六）术前准备（术前评估）≤2天",
+      "locator": "段落23",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（六）术前准备（术前评估）≤2天"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（六）术前准备（术前评估）≤2天",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:e6320cb777c3f3b5"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-037625AF-S023",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-037625AF",
+      "title": "甲状腺肿瘤",
+      "version": "2019",
+      "section": "1.必须检查的项目:",
+      "locator": "段落24",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "1.必须检查的项目:"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "1.必须检查的项目:",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:d8c4e8ee3a30e96f"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-037625AF-S024",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-037625AF",
+      "title": "甲状腺肿瘤",
+      "version": "2019",
+      "section": "1.必须检查的项目:",
+      "locator": "段落25",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（1）血常规、尿常规、便常规。"
+    },
+    "entities": [
+      {
+        "mention": "血常规",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "尿常规",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      }
+    ],
+    "relations": [
+      {
+        "head": "甲状腺肿瘤",
+        "pred": "需检查",
+        "tail": "检查项目集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "（1）血常规、尿常规、便常规。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:b2d3d5c7d4e785c5"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.74,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-037625AF-S025",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-037625AF",
+      "title": "甲状腺肿瘤",
+      "version": "2019",
+      "section": "1.必须检查的项目:",
+      "locator": "段落26",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（2）肝肾功能、血糖、凝血功能。"
+    },
+    "entities": [
+      {
+        "mention": "肾功能",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "凝血功能",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      }
+    ],
+    "relations": [
+      {
+        "head": "甲状腺肿瘤",
+        "pred": "需检查",
+        "tail": "检查项目集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "（2）肝肾功能、血糖、凝血功能。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:6a330610b1d1cee2"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.74,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-037625AF-S026",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-037625AF",
+      "title": "甲状腺肿瘤",
+      "version": "2019",
+      "section": "1.必须检查的项目:",
+      "locator": "段落27",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（3）感染性疾病筛查（乙型肝炎、丙型肝炎、梅毒、艾滋病等）。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（3）感染性疾病筛查（乙型肝炎、丙型肝炎、梅毒、艾滋病等）。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:641cad8a79bceb55"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-037625AF-S027",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-037625AF",
+      "title": "甲状腺肿瘤",
+      "version": "2019",
+      "section": "1.必须检查的项目:",
+      "locator": "段落28",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（4）X线胸片、心电图。"
+    },
+    "entities": [
+      {
+        "mention": "心电图",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "胸片",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "线胸",
+        "type": "Drug",
+        "std_id": null,
+        "role": "用药",
+        "conf": 0.75
+      }
+    ],
+    "relations": [
+      {
+        "head": "甲状腺肿瘤",
+        "pred": "需检查",
+        "tail": "检查项目集合",
+        "evidence_based": true
+      },
+      {
+        "head": "甲状腺肿瘤",
+        "pred": "推荐治疗",
+        "tail": "治疗/用药集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "（4）X线胸片、心电图。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:8e49b97705b98a9b"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.76,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-037625AF-S028",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-037625AF",
+      "title": "甲状腺肿瘤",
+      "version": "2019",
+      "section": "1.必须检查的项目:",
+      "locator": "段落29",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（5）甲状腺超声。"
+    },
+    "entities": [
+      {
+        "mention": "超声",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      }
+    ],
+    "relations": [
+      {
+        "head": "甲状腺肿瘤",
+        "pred": "需检查",
+        "tail": "检查项目集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "（5）甲状腺超声。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:fb7062dd0ae516a6"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-037625AF-S029",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-037625AF",
+      "title": "甲状腺肿瘤",
+      "version": "2019",
+      "section": "1.必须检查的项目:",
+      "locator": "段落30",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（6）喉镜检查。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（6）喉镜检查。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:2e663f2a0bf4c9f0"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-037625AF-S030",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-037625AF",
+      "title": "甲状腺肿瘤",
+      "version": "2019",
+      "section": "1.必须检查的项目:",
+      "locator": "段落31",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（7）甲状腺功能。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（7）甲状腺功能。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:d6842fd324ce3d1a"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-037625AF-S031",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-037625AF",
+      "title": "甲状腺肿瘤",
+      "version": "2019",
+      "section": "2.根据患者情况可选择的检查项目:",
+      "locator": "段落32",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "2.根据患者情况可选择的检查项目:"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "2.根据患者情况可选择的检查项目:",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:0413c4efa151fd33"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-037625AF-S032",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-037625AF",
+      "title": "甲状腺肿瘤",
+      "version": "2019",
+      "section": "2.根据患者情况可选择的检查项目:",
+      "locator": "段落33",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（1）甲状旁腺功能。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（1）甲状旁腺功能。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:3785f1eec452edc1"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-037625AF-S033",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-037625AF",
+      "title": "甲状腺肿瘤",
+      "version": "2019",
+      "section": "2.根据患者情况可选择的检查项目:",
+      "locator": "段落34",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（2）CT或MRI。"
+    },
+    "entities": [
+      {
+        "mention": "CT",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "MRI",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      }
+    ],
+    "relations": [
+      {
+        "head": "甲状腺肿瘤",
+        "pred": "需检查",
+        "tail": "检查项目集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "（2）CT或MRI。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:0f5e769ced2ee109"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.74,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-037625AF-S034",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-037625AF",
+      "title": "甲状腺肿瘤",
+      "version": "2019",
+      "section": "2.根据患者情况可选择的检查项目:",
+      "locator": "段落35",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（3）放射性同位素检查。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（3）放射性同位素检查。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:b786a342b33ff06a"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-037625AF-S035",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-037625AF",
+      "title": "甲状腺肿瘤",
+      "version": "2019",
+      "section": "2.根据患者情况可选择的检查项目:",
+      "locator": "段落36",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（4）电解质。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（4）电解质。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:ee523fed717a4172"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-037625AF-S036",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-037625AF",
+      "title": "甲状腺肿瘤",
+      "version": "2019",
+      "section": "2.根据患者情况可选择的检查项目:",
+      "locator": "段落37",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（5）其他相关检查。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（5）其他相关检查。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:6d0abcc417780963"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-037625AF-S037",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-037625AF",
+      "title": "甲状腺肿瘤",
+      "version": "2019",
+      "section": "（七）预防性抗菌药物选择与使用时机",
+      "locator": "段落38",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（七）预防性抗菌药物选择与使用时机"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（七）预防性抗菌药物选择与使用时机",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:c7d260db347bd3c3"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-037625AF-S038",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-037625AF",
+      "title": "甲状腺肿瘤",
+      "version": "2019",
+      "section": "（七）预防性抗菌药物选择与使用时机",
+      "locator": "段落39",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "按照《抗菌药物临床应用指导原则》（卫医发〔2015〕43号）执行。一般不建议术前预防性使用抗菌药物。特殊情况可以术前30～60分钟静脉给予合理选用抗菌。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "按照《抗菌药物临床应用指导原则》（卫医发〔2015〕43号）执行。一般不建议术前预防性使用抗菌药物。特殊情况可以术前30～60分钟静脉给予合理选用抗菌。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:8992782473c92f1c"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-037625AF-S039",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-037625AF",
+      "title": "甲状腺肿瘤",
+      "version": "2019",
+      "section": "（八）手术日为入院第3～5天",
+      "locator": "段落40",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（八）手术日为入院第3～5天"
+    },
+    "entities": [
+      {
+        "mention": "手术",
+        "type": "Operation",
+        "std_id": null,
+        "role": "治疗操作",
+        "conf": 0.8
+      }
+    ],
+    "relations": [
+      {
+        "head": "甲状腺肿瘤",
+        "pred": "推荐治疗",
+        "tail": "治疗/用药集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "（八）手术日为入院第3～5天",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:87391005e136e369"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-037625AF-S040",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-037625AF",
+      "title": "甲状腺肿瘤",
+      "version": "2019",
+      "section": "1.麻醉方式：全身麻醉或颈从神经阻滞麻醉。",
+      "locator": "段落41",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "1.麻醉方式：全身麻醉或颈从神经阻滞麻醉。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "1.麻醉方式：全身麻醉或颈从神经阻滞麻醉。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:de47b1cd09fb99be"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-037625AF-S041",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-037625AF",
+      "title": "甲状腺肿瘤",
+      "version": "2019",
+      "section": "2.手术内固定物：无。",
+      "locator": "段落42",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "2.手术内固定物：无。"
+    },
+    "entities": [
+      {
+        "mention": "手术",
+        "type": "Operation",
+        "std_id": null,
+        "role": "治疗操作",
+        "conf": 0.8
+      }
+    ],
+    "relations": [
+      {
+        "head": "甲状腺肿瘤",
+        "pred": "推荐治疗",
+        "tail": "治疗/用药集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "2.手术内固定物：无。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:751e2f20bbb17428"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-037625AF-S042",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-037625AF",
+      "title": "甲状腺肿瘤",
+      "version": "2019",
+      "section": "3.术中用药：麻醉常规用药。",
+      "locator": "段落43",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "3.术中用药：麻醉常规用药。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "3.术中用药：麻醉常规用药。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:56eb0e6f535e362f"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-037625AF-S043",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-037625AF",
+      "title": "甲状腺肿瘤",
+      "version": "2019",
+      "section": "（九）术后住院恢复3～5天",
+      "locator": "段落44",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（九）术后住院恢复3～5天"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（九）术后住院恢复3～5天",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:7e7277001857fec7"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-037625AF-S044",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-037625AF",
+      "title": "甲状腺肿瘤",
+      "version": "2019",
+      "section": "1.术后用药：按照《抗菌药物临床应用指导原则》（卫医发〔2015〕43号）执行，合理选用抗菌药物。",
+      "locator": "段落45",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "1.术后用药：按照《抗菌药物临床应用指导原则》（卫医发〔2015〕43号）执行，合理选用抗菌药物。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "1.术后用药：按照《抗菌药物临床应用指导原则》（卫医发〔2015〕43号）执行，合理选用抗菌药物。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:7d5c33bf68450e9a"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-037625AF-S045",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-037625AF",
+      "title": "甲状腺肿瘤",
+      "version": "2019",
+      "section": "2. 根据患者情况确定复查的检查项目及需要的后续治疗。",
+      "locator": "段落46",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "2. 根据患者情况确定复查的检查项目及需要的后续治疗。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "2. 根据患者情况确定复查的检查项目及需要的后续治疗。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:69e4b0a7f6587ecb"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-037625AF-S046",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-037625AF",
+      "title": "甲状腺肿瘤",
+      "version": "2019",
+      "section": "（十）出院标准",
+      "locator": "段落47",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（十）出院标准"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（十）出院标准",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:9b379c2a4e6cd8c8"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-037625AF-S047",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-037625AF",
+      "title": "甲状腺肿瘤",
+      "version": "2019",
+      "section": "1.伤口无感染。",
+      "locator": "段落48",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "1.伤口无感染。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "1.伤口无感染。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:2bba58a15016f3df"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-037625AF-S048",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-037625AF",
+      "title": "甲状腺肿瘤",
+      "version": "2019",
+      "section": "2.无需要住院处理的并发症。",
+      "locator": "段落49",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "2.无需要住院处理的并发症。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "2.无需要住院处理的并发症。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:6234c9a15e9ffab0"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-037625AF-S049",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-037625AF",
+      "title": "甲状腺肿瘤",
+      "version": "2019",
+      "section": "（十一）变异及原因分析",
+      "locator": "段落50",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（十一）变异及原因分析"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（十一）变异及原因分析",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:1bb680a537f58388"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-037625AF-S050",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-037625AF",
+      "title": "甲状腺肿瘤",
+      "version": "2019",
+      "section": "1.伴有影响手术的合并症，需进行相关诊断和治疗等。",
+      "locator": "段落51",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "1.伴有影响手术的合并症，需进行相关诊断和治疗等。"
+    },
+    "entities": [
+      {
+        "mention": "手术",
+        "type": "Operation",
+        "std_id": null,
+        "role": "治疗操作",
+        "conf": 0.8
+      }
+    ],
+    "relations": [
+      {
+        "head": "甲状腺肿瘤",
+        "pred": "推荐治疗",
+        "tail": "治疗/用药集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "1.伴有影响手术的合并症，需进行相关诊断和治疗等。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:0b35aadbdfdb5abc"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-037625AF-S051",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-037625AF",
+      "title": "甲状腺肿瘤",
+      "version": "2019",
+      "section": "2.出现手术并发症，需进一步诊断和治疗。",
+      "locator": "段落52",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "2.出现手术并发症，需进一步诊断和治疗。"
+    },
+    "entities": [
+      {
+        "mention": "手术",
+        "type": "Operation",
+        "std_id": null,
+        "role": "治疗操作",
+        "conf": 0.8
+      }
+    ],
+    "relations": [
+      {
+        "head": "甲状腺肿瘤",
+        "pred": "推荐治疗",
+        "tail": "治疗/用药集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "2.出现手术并发症，需进一步诊断和治疗。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:86948d720f205aaa"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-037625AF-S052",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-037625AF",
+      "title": "甲状腺肿瘤",
+      "version": "2019",
+      "section": "二、甲状腺肿瘤临床路径表单",
+      "locator": "段落53",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "二、甲状腺肿瘤临床路径表单"
+    },
+    "entities": [
+      {
+        "mention": "甲状腺肿瘤",
+        "type": "Disease",
+        "std_id": null,
+        "role": "第一诊断",
+        "conf": 0.95
+      }
+    ],
+    "relations": [],
+    "provenance": {
+      "quote": "二、甲状腺肿瘤临床路径表单",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:9e5a16bf3892e68d"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-037625AF-S053",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-037625AF",
+      "title": "甲状腺肿瘤",
+      "version": "2019",
+      "section": "二、甲状腺肿瘤临床路径表单",
+      "locator": "段落54",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "适用对象：第一诊断为甲状腺肿瘤(ICD-10：C73/D09.302/D34/D44.0)"
+    },
+    "entities": [
+      {
+        "mention": "甲状腺肿瘤",
+        "type": "Disease",
+        "std_id": "ICD-10:C73",
+        "role": "第一诊断",
+        "conf": 0.95
+      },
+      {
+        "mention": "C73",
+        "type": "Code",
+        "std_id": "ICD-10:C73",
+        "role": "标准编码",
+        "conf": 0.99
+      }
+    ],
+    "relations": [
+      {
+        "head": "甲状腺肿瘤",
+        "pred": "对应标准编码",
+        "tail": "ICD-10:C73",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "适用对象：第一诊断为甲状腺肿瘤(ICD-10：C73/D09.302/D34/D44.0)",
+      "page": null,
+      "standard_ref": [
+        "ICD-10:C73"
+      ],
+      "source_hash": "sha256:d7d08efe115b62a0"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.79,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-037625AF-S054",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-037625AF",
+      "title": "甲状腺肿瘤",
+      "version": "2019",
+      "section": "二、甲状腺肿瘤临床路径表单",
+      "locator": "段落55",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "行甲状腺肿瘤切除术(ICD-9-CM-3:06.2-06.4)"
+    },
+    "entities": [
+      {
+        "mention": "甲状腺肿瘤",
+        "type": "Disease",
+        "std_id": null,
+        "role": "第一诊断",
+        "conf": 0.95
+      },
+      {
+        "mention": "06.2",
+        "type": "Code",
+        "std_id": "ICD-9-CM-3:06.2",
+        "role": "手术操作编码",
+        "conf": 0.99
+      },
+      {
+        "mention": "切除术",
+        "type": "Operation",
+        "std_id": null,
+        "role": "治疗操作",
+        "conf": 0.8
+      }
+    ],
+    "relations": [
+      {
+        "head": "甲状腺肿瘤",
+        "pred": "推荐治疗",
+        "tail": "治疗/用药集合",
+        "evidence_based": true
+      },
+      {
+        "head": "甲状腺肿瘤",
+        "pred": "对应标准编码",
+        "tail": "ICD-9-CM-3:06.2",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "行甲状腺肿瘤切除术(ICD-9-CM-3:06.2-06.4)",
+      "page": null,
+      "standard_ref": [
+        "ICD-9-CM-3:06.2"
+      ],
+      "source_hash": "sha256:62aab9dc5efc1882"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.81,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-037625AF-S055",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-037625AF",
+      "title": "甲状腺肿瘤",
+      "version": "2019",
+      "section": "二、甲状腺肿瘤临床路径表单",
+      "locator": "段落56",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "患者姓名：           性别：    年龄：    门诊号：       住院号："
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "患者姓名：           性别：    年龄：    门诊号：       住院号：",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:4229c8b257bca191"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-037625AF-S056",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-037625AF",
+      "title": "甲状腺肿瘤",
+      "version": "2019",
+      "section": "二、甲状腺肿瘤临床路径表单",
+      "locator": "段落57",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "住院日期：   年  月  日 出院日期：   年  月   日    标准住院日：≤8天"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "住院日期：   年  月  日 出院日期：   年  月   日    标准住院日：≤8天",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:3ab4577bdb0b5c41"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-037625AF-S057",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-037625AF",
+      "title": "甲状腺肿瘤",
+      "version": "2019",
+      "section": "二、甲状腺肿瘤临床路径表单",
+      "locator": "段落59",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "*：实际操作时需明确写出具体的术式"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "*：实际操作时需明确写出具体的术式",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:fbb3dc905ace8520"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-037625AF-S058",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-037625AF",
+      "title": "甲状腺肿瘤",
+      "version": "2019",
+      "section": "路径表单1",
+      "locator": "表1 行2（表头: 时间 | 住院第1天 | 住院第1～2天 （术前日） | 住院第3～5天 （手术日））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "主 要 诊 疗 工 作 | 询问病史及体格检查 完成病历书写 安排相关检查 上级医师查房与术前评估 初步确定手术方式和日期 病理会诊 | 上级医师查房 完成术前准备与术前评估 汇总检查结果，进行术前讨论，确定手术方案，甲状腺癌临床分期 相关科室会诊，可能会超出路径要求的时间，主管医师在表单记录 签署手术知情同意书、自费用品协议书等 向患者及家属交代围术期注意事项 完成术前讨论、手术医师查房记录等病历书写 | 全身麻醉或局部麻醉 手术 术者完成手术记录 住院医师完成术后病程 上级医师查房 向患者及家属交代病情及术后注意事项"
+    },
+    "entities": [
+      {
+        "mention": "病理",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "手术",
+        "type": "Operation",
+        "std_id": null,
+        "role": "治疗操作",
+        "conf": 0.8
+      }
+    ],
+    "relations": [
+      {
+        "head": "甲状腺肿瘤",
+        "pred": "需检查",
+        "tail": "检查项目集合",
+        "evidence_based": true
+      },
+      {
+        "head": "甲状腺肿瘤",
+        "pred": "推荐治疗",
+        "tail": "治疗/用药集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "主 要 诊 疗 工 作 | 询问病史及体格检查 完成病历书写 安排相关检查 上级医师查房与术前评估 初步确定手术方式和日期 病理会诊 | 上级医师查房 完成术前准备与术前评估 汇总检查结果，进行术前讨论，确定手术方案，甲状腺癌临床分期 相关科室会诊，可能会超出路径要求的时间，主管医师在表单记录 签署手术知情同意书、自费用品协议书等 向患者及家属交代围术期注意事项 完成术前讨论、手术医师查房记录等病历书写 | 全身麻醉或局部麻醉 手术 术者完成手术记录 住院医师完成术后病程 上级医师查房 向患者及家属交代病情及术后注意事项",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:b8d3d7d3ea2127d5"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.74,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-037625AF-S059",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-037625AF",
+      "title": "甲状腺肿瘤",
+      "version": "2019",
+      "section": "路径表单1",
+      "locator": "表1 行3（表头: 时间 | 住院第1天 | 住院第1～2天 （术前日） | 住院第3～5天 （手术日））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "重 点 医 嘱 | 长期医嘱： 耳鼻咽喉科护理常规 三级护理 普通饮食 临时医嘱： 血常规、尿常规 肝肾功能、电解质、血糖、血脂、凝血功能 甲状腺和甲状旁腺功能测定 感染性疾病筛查 X线胸片、心电图 甲状腺及颈部超声、喉镜检查 其他特殊检查：细胞学、CT、MRI、PET-CT、甲状腺同位素扫描、骨显像、内镜、肺功能、动态心电图等 | 长期医嘱： 耳鼻咽喉科护理常规 二级或三级护理 普通饮食 患者既往基础用药 临时医嘱： 术前医嘱：明日全身麻醉或局部麻醉下甲状腺切除或甲状腺癌联合根治术 术前禁食、禁水 术前抗菌药物及皮试 配血（必要时） 其他特殊医嘱 | 长期医嘱： 全麻后常规护理 一级护理 平卧床 禁食 抗菌药物 患者既往基础用药 临时医嘱： 心电监护 吸氧 镇痛药和镇吐药（必要时） 颈部引流记录 其他特殊医嘱"
+    },
+    "entities": [
+      {
+        "mention": "超声",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "CT",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "MRI",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "血常规",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "尿常规",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "肾功能",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "凝血功能",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "心电图",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "胸片",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "线胸",
+        "type": "Drug",
+        "std_id": null,
+        "role": "用药",
+        "conf": 0.75
+      }
+    ],
+    "relations": [
+      {
+        "head": "甲状腺肿瘤",
+        "pred": "需检查",
+        "tail": "检查项目集合",
+        "evidence_based": true
+      },
+      {
+        "head": "甲状腺肿瘤",
+        "pred": "推荐治疗",
+        "tail": "治疗/用药集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "重 点 医 嘱 | 长期医嘱： 耳鼻咽喉科护理常规 三级护理 普通饮食 临时医嘱： 血常规、尿常规 肝肾功能、电解质、血糖、血脂、凝血功能 甲状腺和甲状旁腺功能测定 感染性疾病筛查 X线胸片、心电图 甲状腺及颈部超声、喉镜检查 其他特殊检查：细胞学、CT、MRI、PET-CT、甲状腺同位素扫描、骨显像、内镜、肺功能、动态心电图等 | 长期医嘱： 耳鼻咽喉科护理常规 二级或三级护理 普通饮食 患者既往基础用药 临时医嘱： 术前医嘱：明日全身麻醉或局部麻醉下甲状腺切除或甲状腺癌联合根治术 术前禁食、禁水 术前抗菌药物及皮试 配血（必要时） 其他特殊医嘱 | 长期医嘱： 全麻后常规护理 一级护理 平",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:e1622902fabedd29"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.9,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-037625AF-S060",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-037625AF",
+      "title": "甲状腺肿瘤",
+      "version": "2019",
+      "section": "路径表单1",
+      "locator": "表1 行4（表头: 时间 | 住院第1天 | 住院第1～2天 （术前日） | 住院第3～5天 （手术日））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "病情变异记录 | □无  □有，原因： 1. 2. | □无  □有，原因： 1. 2. | □无  □有，原因： 1. 2."
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "病情变异记录 | □无  □有，原因： 1. 2. | □无  □有，原因： 1. 2. | □无  □有，原因： 1. 2.",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:ed2ebe590c663f78"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-037625AF-S061",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-037625AF",
+      "title": "甲状腺肿瘤",
+      "version": "2019",
+      "section": "路径表单1",
+      "locator": "表1 行5（表头: 时间 | 住院第1天 | 住院第1～2天 （术前日） | 住院第3～5天 （手术日））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "护士签名 |  |  | "
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "护士签名 |  |  | ",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:a015e53e0beacbb4"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-037625AF-S062",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-037625AF",
+      "title": "甲状腺肿瘤",
+      "version": "2019",
+      "section": "路径表单1",
+      "locator": "表1 行6（表头: 时间 | 住院第1天 | 住院第1～2天 （术前日） | 住院第3～5天 （手术日））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "医师 签名 |  |  | "
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "医师 签名 |  |  | ",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:0eb37740e19a1c96"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-037625AF-S063",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-037625AF",
+      "title": "甲状腺肿瘤",
+      "version": "2019",
+      "section": "路径表单2",
+      "locator": "表2 行2（表头: 时间 | 住院第3～7天 （术后第1～4天） | 住院第8天 （出院日））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "主要 诊疗 工作 | 上级医师查房 住院医师完成常规病历书写 注意病情变化 注意观察生命体征 注意有无并发症如伤口血肿、感染、乳糜漏等 注意引流量、颜色、性状 根据引流情况明确是否拔除引流皮条 | 上级医师查房，进行手术及伤口评估并拆线 确定患者可以出院 术后肿瘤病理分期，建议下一步治疗方案 开出出院诊断书 完成出院记录、出院证明书 向患者交代出院后的注意事项及复查日期 通知出院处"
+    },
+    "entities": [
+      {
+        "mention": "病理",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "手术",
+        "type": "Operation",
+        "std_id": null,
+        "role": "治疗操作",
+        "conf": 0.8
+      }
+    ],
+    "relations": [
+      {
+        "head": "甲状腺肿瘤",
+        "pred": "需检查",
+        "tail": "检查项目集合",
+        "evidence_based": true
+      },
+      {
+        "head": "甲状腺肿瘤",
+        "pred": "推荐治疗",
+        "tail": "治疗/用药集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "主要 诊疗 工作 | 上级医师查房 住院医师完成常规病历书写 注意病情变化 注意观察生命体征 注意有无并发症如伤口血肿、感染、乳糜漏等 注意引流量、颜色、性状 根据引流情况明确是否拔除引流皮条 | 上级医师查房，进行手术及伤口评估并拆线 确定患者可以出院 术后肿瘤病理分期，建议下一步治疗方案 开出出院诊断书 完成出院记录、出院证明书 向患者交代出院后的注意事项及复查日期 通知出院处",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:3e2db02820740135"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.74,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-037625AF-S064",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-037625AF",
+      "title": "甲状腺肿瘤",
+      "version": "2019",
+      "section": "路径表单2",
+      "locator": "表2 行3（表头: 时间 | 住院第3～7天 （术后第1～4天） | 住院第8天 （出院日））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "重 要 医 嘱 | 长期医嘱： 半流质饮食或、饮食 一级或二级护理 根据情况停用抗菌药物 根据情况停卧床 临时医嘱： 血常规 全甲状腺切除患者复查降钙素，血钙、磷 拔引流管、换药或拆线 其他特殊医嘱 | 出院医嘱： 通知出院 出院带药 拆线换药"
+    },
+    "entities": [
+      {
+        "mention": "血常规",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      }
+    ],
+    "relations": [
+      {
+        "head": "甲状腺肿瘤",
+        "pred": "需检查",
+        "tail": "检查项目集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "重 要 医 嘱 | 长期医嘱： 半流质饮食或、饮食 一级或二级护理 根据情况停用抗菌药物 根据情况停卧床 临时医嘱： 血常规 全甲状腺切除患者复查降钙素，血钙、磷 拔引流管、换药或拆线 其他特殊医嘱 | 出院医嘱： 通知出院 出院带药 拆线换药",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:18afcd5d3ebb7f63"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-037625AF-S065",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-037625AF",
+      "title": "甲状腺肿瘤",
+      "version": "2019",
+      "section": "路径表单2",
+      "locator": "表2 行4（表头: 时间 | 住院第3～7天 （术后第1～4天） | 住院第8天 （出院日））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "主要 护理 工作 | 观察患者情况 术后心理与生活护理 | 帮助患者办理出院手续 通知住院处 向患者交代出院后的注意事项，康复宣教"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "主要 护理 工作 | 观察患者情况 术后心理与生活护理 | 帮助患者办理出院手续 通知住院处 向患者交代出院后的注意事项，康复宣教",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:0d3394fb0fc12311"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-037625AF-S066",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-037625AF",
+      "title": "甲状腺肿瘤",
+      "version": "2019",
+      "section": "路径表单2",
+      "locator": "表2 行5（表头: 时间 | 住院第3～7天 （术后第1～4天） | 住院第8天 （出院日））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "病情变异记录 | □无  □有，原因： 1. 2. | □无  □有，原因： 1. 2."
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "病情变异记录 | □无  □有，原因： 1. 2. | □无  □有，原因： 1. 2.",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:e9fa88b308676d35"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-037625AF-S067",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-037625AF",
+      "title": "甲状腺肿瘤",
+      "version": "2019",
+      "section": "路径表单2",
+      "locator": "表2 行6（表头: 时间 | 住院第3～7天 （术后第1～4天） | 住院第8天 （出院日））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "护士签名 |  | "
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "护士签名 |  | ",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:75920570d87e8006"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-037625AF-S068",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-037625AF",
+      "title": "甲状腺肿瘤",
+      "version": "2019",
+      "section": "路径表单2",
+      "locator": "表2 行7（表头: 时间 | 住院第3～7天 （术后第1～4天） | 住院第8天 （出院日））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "医师 签名 |  | "
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "医师 签名 |  | ",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:090375de01b650b7"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  }
+]

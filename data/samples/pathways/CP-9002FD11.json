@@ -1,0 +1,2940 @@
+[
+  {
+    "asset_id": "CP-9002FD11-S001",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-9002FD11",
+      "title": "主动脉瓣病变人工机械瓣置换术",
+      "version": "2019",
+      "section": "文档开头",
+      "locator": "段落1",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "主动脉瓣病变人工机械瓣置换术临床路径"
+    },
+    "entities": [
+      {
+        "mention": "主动脉瓣病变人工机械瓣置换术",
+        "type": "Disease",
+        "std_id": null,
+        "role": "第一诊断",
+        "conf": 0.95
+      }
+    ],
+    "relations": [],
+    "provenance": {
+      "quote": "主动脉瓣病变人工机械瓣置换术临床路径",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:dbd61f3a5cf18ccc"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-9002FD11-S002",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-9002FD11",
+      "title": "主动脉瓣病变人工机械瓣置换术",
+      "version": "2019",
+      "section": "文档开头",
+      "locator": "段落2",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（2019年版）"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（2019年版）",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:cfef7e8e7ea5a19b"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-9002FD11-S003",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-9002FD11",
+      "title": "主动脉瓣病变人工机械瓣置换术",
+      "version": "2019",
+      "section": "一、主动脉瓣病变人工机械瓣置换术临床路径标准住院流程",
+      "locator": "段落4",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "一、主动脉瓣病变人工机械瓣置换术临床路径标准住院流程"
+    },
+    "entities": [
+      {
+        "mention": "主动脉瓣病变人工机械瓣置换术",
+        "type": "Disease",
+        "std_id": null,
+        "role": "第一诊断",
+        "conf": 0.95
+      }
+    ],
+    "relations": [],
+    "provenance": {
+      "quote": "一、主动脉瓣病变人工机械瓣置换术临床路径标准住院流程",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:f7380bf280fa7a0c"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-9002FD11-S004",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-9002FD11",
+      "title": "主动脉瓣病变人工机械瓣置换术",
+      "version": "2019",
+      "section": "（一）适用对象",
+      "locator": "段落5",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（一）适用对象"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（一）适用对象",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:1fa4c1576625704d"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-9002FD11-S005",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-9002FD11",
+      "title": "主动脉瓣病变人工机械瓣置换术",
+      "version": "2019",
+      "section": "（一）适用对象",
+      "locator": "段落6",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "因心脏主动脉瓣病变行主动脉瓣位人工机械瓣置换术（ICD-9-CM-3:35.22）。"
+    },
+    "entities": [
+      {
+        "mention": "35.22",
+        "type": "Code",
+        "std_id": "ICD-9-CM-3:35.22",
+        "role": "手术操作编码",
+        "conf": 0.99
+      }
+    ],
+    "relations": [
+      {
+        "head": "主动脉瓣病变人工机械瓣置换术",
+        "pred": "对应标准编码",
+        "tail": "ICD-9-CM-3:35.22",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "因心脏主动脉瓣病变行主动脉瓣位人工机械瓣置换术（ICD-9-CM-3:35.22）。",
+      "page": null,
+      "standard_ref": [
+        "ICD-9-CM-3:35.22"
+      ],
+      "source_hash": "sha256:ac1cb4cd782bb8d6"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.77,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-9002FD11-S006",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-9002FD11",
+      "title": "主动脉瓣病变人工机械瓣置换术",
+      "version": "2019",
+      "section": "（二）手术指征",
+      "locator": "段落7",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（二）手术指征"
+    },
+    "entities": [
+      {
+        "mention": "手术",
+        "type": "Operation",
+        "std_id": null,
+        "role": "治疗操作",
+        "conf": 0.8
+      }
+    ],
+    "relations": [
+      {
+        "head": "主动脉瓣病变人工机械瓣置换术",
+        "pred": "推荐治疗",
+        "tail": "治疗/用药集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "（二）手术指征",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:6314e4fc77b27d29"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-9002FD11-S007",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-9002FD11",
+      "title": "主动脉瓣病变人工机械瓣置换术",
+      "version": "2019",
+      "section": "（二）手术指征",
+      "locator": "段落8",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "根据《临床诊疗指南·心脏外科学分册》（中华医学会编著，人民卫生出版社，2009年）；《2017 年 ESC/EACTS 心脏瓣膜病管理指南》（欧洲心脏病学会，European Heart Journal，2017年）；《2017 AHA/ACC心脏瓣膜病患者的管理指南》（美国心脏病学会和美国心脏协会，Circulation，2017年）。"
+    },
+    "entities": [
+      {
+        "mention": "CT",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      }
+    ],
+    "relations": [
+      {
+        "head": "主动脉瓣病变人工机械瓣置换术",
+        "pred": "需检查",
+        "tail": "检查项目集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "根据《临床诊疗指南·心脏外科学分册》（中华医学会编著，人民卫生出版社，2009年）；《2017 年 ESC/EACTS 心脏瓣膜病管理指南》（欧洲心脏病学会，European Heart Journal，2017年）；《2017 AHA/ACC心脏瓣膜病患者的管理指南》（美国心脏病学会和美国心脏协会，Circulation，2017年）。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:c8532267c80cae0d"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-9002FD11-S008",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-9002FD11",
+      "title": "主动脉瓣病变人工机械瓣置换术",
+      "version": "2019",
+      "section": "1.诊断：主动脉瓣狭窄；主动脉瓣关闭不全；主动脉瓣狭窄合并关闭不全。",
+      "locator": "段落9",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "1.诊断：主动脉瓣狭窄；主动脉瓣关闭不全；主动脉瓣狭窄合并关闭不全。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "1.诊断：主动脉瓣狭窄；主动脉瓣关闭不全；主动脉瓣狭窄合并关闭不全。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:5ffd48816386ebb8"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-9002FD11-S009",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-9002FD11",
+      "title": "主动脉瓣病变人工机械瓣置换术",
+      "version": "2019",
+      "section": "2.手术适应证",
+      "locator": "段落10",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "2.手术适应证"
+    },
+    "entities": [
+      {
+        "mention": "手术",
+        "type": "Operation",
+        "std_id": null,
+        "role": "治疗操作",
+        "conf": 0.8
+      }
+    ],
+    "relations": [
+      {
+        "head": "主动脉瓣病变人工机械瓣置换术",
+        "pred": "推荐治疗",
+        "tail": "治疗/用药集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "2.手术适应证",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:f63f14642b71a154"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-9002FD11-S010",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-9002FD11",
+      "title": "主动脉瓣病变人工机械瓣置换术",
+      "version": "2019",
+      "section": "2.手术适应证",
+      "locator": "段落11",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（1）主动脉瓣重度狭窄：①存在主动脉瓣病变相关的临床症状，主动脉瓣峰值流速≥/s，或跨瓣压差≥40mmHg。②有症状，虽然主动脉瓣峰值流速＜/s，或跨瓣压差＜40mmHg，但LVEF＜50%，瓣口面积＜2。③有症状，虽然主动脉瓣峰值流速＜/s，或跨瓣压差＜40mmHg，同时LVEF＞50%，但瓣口面积＜2，每搏输出量＜35ml/m2。④无主动脉瓣病变相关的临床症状，但主动脉瓣峰值流速≥/s，或跨瓣压差≥40mmHg，左室射血分数（LVEF）≤50%。⑤无症状，但峰值流速≥/s，跨瓣压差≥60mmHg。⑥无症状但狭窄进展速度较快（峰值流速每年增速≥/s）。⑦无症状但运动激发试验阳性。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（1）主动脉瓣重度狭窄：①存在主动脉瓣病变相关的临床症状，主动脉瓣峰值流速≥/s，或跨瓣压差≥40mmHg。②有症状，虽然主动脉瓣峰值流速＜/s，或跨瓣压差＜40mmHg，但LVEF＜50%，瓣口面积＜2。③有症状，虽然主动脉瓣峰值流速＜/s，或跨瓣压差＜40mmHg，同时LVEF＞50%，但瓣口面积＜2，每搏输出量＜35ml/m2。④无主动脉瓣病变相关的临床症状，但主动脉瓣峰值流速≥/s，或跨瓣压差≥40mmHg，左室射血分数（LVEF）≤50%。⑤无症状，但峰值流速≥/s，跨瓣压差≥60mmHg。⑥无症状但狭窄进展速度较快（峰值流速每年增速≥/s）。⑦无症状但运动激发试验阳性。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:41d8daaffa8b32a7"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-9002FD11-S011",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-9002FD11",
+      "title": "主动脉瓣病变人工机械瓣置换术",
+      "version": "2019",
+      "section": "2.手术适应证",
+      "locator": "段落12",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（2）主动脉瓣重度关闭不全：①重度关闭不全且存在主动脉瓣病变相关的临床症状。②无症状的重度关闭不全，左室射血分数（LVEF）≤50%。③无症状的重度关闭不全，且LVEF≥50%，但左室明显扩大（LVESD＞或LVEDD＞）。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（2）主动脉瓣重度关闭不全：①重度关闭不全且存在主动脉瓣病变相关的临床症状。②无症状的重度关闭不全，左室射血分数（LVEF）≤50%。③无症状的重度关闭不全，且LVEF≥50%，但左室明显扩大（LVESD＞或LVEDD＞）。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:3885322774503073"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-9002FD11-S012",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-9002FD11",
+      "title": "主动脉瓣病变人工机械瓣置换术",
+      "version": "2019",
+      "section": "（三）标准住院日一般≤18天",
+      "locator": "段落13",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（三）标准住院日一般≤18天"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（三）标准住院日一般≤18天",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:77eadf12a84b601f"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-9002FD11-S013",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-9002FD11",
+      "title": "主动脉瓣病变人工机械瓣置换术",
+      "version": "2019",
+      "section": "（四）进入路径标准",
+      "locator": "段落14",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（四）进入路径标准"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（四）进入路径标准",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:39e8b3f04fc00683"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-9002FD11-S014",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-9002FD11",
+      "title": "主动脉瓣病变人工机械瓣置换术",
+      "version": "2019",
+      "section": "（四）进入路径标准",
+      "locator": "段落15",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "第一次接受单纯主动脉瓣位人工机械瓣置换术（北京版RC022-ICD-9:35.22）。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "第一次接受单纯主动脉瓣位人工机械瓣置换术（北京版RC022-ICD-9:35.22）。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:2d50429caf7e16f9"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-9002FD11-S015",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-9002FD11",
+      "title": "主动脉瓣病变人工机械瓣置换术",
+      "version": "2019",
+      "section": "（五）术前准备≤7天",
+      "locator": "段落16",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（五）术前准备≤7天"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（五）术前准备≤7天",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:9711ff303082080c"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-9002FD11-S016",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-9002FD11",
+      "title": "主动脉瓣病变人工机械瓣置换术",
+      "version": "2019",
+      "section": "1.必需的检查项目",
+      "locator": "段落17",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "1.必需的检查项目"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "1.必需的检查项目",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:186e12928281bc36"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-9002FD11-S017",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-9002FD11",
+      "title": "主动脉瓣病变人工机械瓣置换术",
+      "version": "2019",
+      "section": "1.必需的检查项目",
+      "locator": "段落18",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（1）血常规、尿常规、大便常规。"
+    },
+    "entities": [
+      {
+        "mention": "血常规",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "尿常规",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      }
+    ],
+    "relations": [
+      {
+        "head": "主动脉瓣病变人工机械瓣置换术",
+        "pred": "需检查",
+        "tail": "检查项目集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "（1）血常规、尿常规、大便常规。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:92f19d1d40347b94"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.74,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-9002FD11-S018",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-9002FD11",
+      "title": "主动脉瓣病变人工机械瓣置换术",
+      "version": "2019",
+      "section": "1.必需的检查项目",
+      "locator": "段落19",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（2）肝功能、肾功能，血电解质，血型、凝血功能，风湿活动筛查、感染性疾病筛查（乙型肝炎、丙型肝炎、梅毒、艾滋病等）。"
+    },
+    "entities": [
+      {
+        "mention": "肝功能",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "肾功能",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "凝血功能",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      }
+    ],
+    "relations": [
+      {
+        "head": "主动脉瓣病变人工机械瓣置换术",
+        "pred": "需检查",
+        "tail": "检查项目集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "（2）肝功能、肾功能，血电解质，血型、凝血功能，风湿活动筛查、感染性疾病筛查（乙型肝炎、丙型肝炎、梅毒、艾滋病等）。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:526285a4f1ca2dcf"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.76,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-9002FD11-S019",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-9002FD11",
+      "title": "主动脉瓣病变人工机械瓣置换术",
+      "version": "2019",
+      "section": "1.必需的检查项目",
+      "locator": "段落20",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（3）心电图、胸部X线平片、超声心动图、多排CT胸部平扫。"
+    },
+    "entities": [
+      {
+        "mention": "超声",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "CT",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "心电图",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "线平",
+        "type": "Drug",
+        "std_id": null,
+        "role": "用药",
+        "conf": 0.75
+      }
+    ],
+    "relations": [
+      {
+        "head": "主动脉瓣病变人工机械瓣置换术",
+        "pred": "需检查",
+        "tail": "检查项目集合",
+        "evidence_based": true
+      },
+      {
+        "head": "主动脉瓣病变人工机械瓣置换术",
+        "pred": "推荐治疗",
+        "tail": "治疗/用药集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "（3）心电图、胸部X线平片、超声心动图、多排CT胸部平扫。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:1ad0b11bcfda2e27"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.78,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-9002FD11-S020",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-9002FD11",
+      "title": "主动脉瓣病变人工机械瓣置换术",
+      "version": "2019",
+      "section": "1.必需的检查项目",
+      "locator": "段落21",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "2.根据患者具体情况可选择的检查项目：如心肌酶、免疫学检查（怀疑白塞综合征等）、24小时动态心电图、冠状动脉影像学检查(CT或造影)（有冠心病发病危险因素及年龄≥50岁患者）、血气分析和肺功能检查（高龄或既往有肺部病史者）、外周血管超声检查等。"
+    },
+    "entities": [
+      {
+        "mention": "超声",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "CT",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "心电图",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      }
+    ],
+    "relations": [
+      {
+        "head": "主动脉瓣病变人工机械瓣置换术",
+        "pred": "需检查",
+        "tail": "检查项目集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "2.根据患者具体情况可选择的检查项目：如心肌酶、免疫学检查（怀疑白塞综合征等）、24小时动态心电图、冠状动脉影像学检查(CT或造影)（有冠心病发病危险因素及年龄≥50岁患者）、血气分析和肺功能检查（高龄或既往有肺部病史者）、外周血管超声检查等。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:843b9b93d9dc6a11"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.76,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-9002FD11-S021",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-9002FD11",
+      "title": "主动脉瓣病变人工机械瓣置换术",
+      "version": "2019",
+      "section": "（六）预防性抗菌药物选择与使用时机",
+      "locator": "段落22",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（六）预防性抗菌药物选择与使用时机"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（六）预防性抗菌药物选择与使用时机",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:be50eb0061213399"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-9002FD11-S022",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-9002FD11",
+      "title": "主动脉瓣病变人工机械瓣置换术",
+      "version": "2019",
+      "section": "（六）预防性抗菌药物选择与使用时机",
+      "locator": "段落23",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "按照《抗菌药物临床应用指导原则》（卫医发〔2015〕43号）执行，并根据患者病情决定抗菌药物的选择与使用时间。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "按照《抗菌药物临床应用指导原则》（卫医发〔2015〕43号）执行，并根据患者病情决定抗菌药物的选择与使用时间。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:12f11ea39c63f984"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-9002FD11-S023",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-9002FD11",
+      "title": "主动脉瓣病变人工机械瓣置换术",
+      "version": "2019",
+      "section": "（七）手术日为入院2～8天",
+      "locator": "段落24",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（七）手术日为入院2～8天"
+    },
+    "entities": [
+      {
+        "mention": "手术",
+        "type": "Operation",
+        "std_id": null,
+        "role": "治疗操作",
+        "conf": 0.8
+      }
+    ],
+    "relations": [
+      {
+        "head": "主动脉瓣病变人工机械瓣置换术",
+        "pred": "推荐治疗",
+        "tail": "治疗/用药集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "（七）手术日为入院2～8天",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:cf4e3e00f23aa02f"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-9002FD11-S024",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-9002FD11",
+      "title": "主动脉瓣病变人工机械瓣置换术",
+      "version": "2019",
+      "section": "1.麻醉方式：全身麻醉。",
+      "locator": "段落25",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "1.麻醉方式：全身麻醉。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "1.麻醉方式：全身麻醉。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:303857b847286c2a"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-9002FD11-S025",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-9002FD11",
+      "title": "主动脉瓣病变人工机械瓣置换术",
+      "version": "2019",
+      "section": "2.体外循环辅助。",
+      "locator": "段落26",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "2.体外循环辅助。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "2.体外循环辅助。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:764ae8aae83c3a14"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-9002FD11-S026",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-9002FD11",
+      "title": "主动脉瓣病变人工机械瓣置换术",
+      "version": "2019",
+      "section": "3.手术切口：常规胸骨正中切口或胸骨上段小切口等无需特殊设备的微创切口。",
+      "locator": "段落27",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "3.手术切口：常规胸骨正中切口或胸骨上段小切口等无需特殊设备的微创切口。"
+    },
+    "entities": [
+      {
+        "mention": "手术",
+        "type": "Operation",
+        "std_id": null,
+        "role": "治疗操作",
+        "conf": 0.8
+      }
+    ],
+    "relations": [
+      {
+        "head": "主动脉瓣病变人工机械瓣置换术",
+        "pred": "推荐治疗",
+        "tail": "治疗/用药集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "3.手术切口：常规胸骨正中切口或胸骨上段小切口等无需特殊设备的微创切口。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:c85f9f45b05059eb"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-9002FD11-S027",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-9002FD11",
+      "title": "主动脉瓣病变人工机械瓣置换术",
+      "version": "2019",
+      "section": "4.手术植入物：人工机械瓣、胸骨固定钢丝等。",
+      "locator": "段落28",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "4.手术植入物：人工机械瓣、胸骨固定钢丝等。"
+    },
+    "entities": [
+      {
+        "mention": "手术",
+        "type": "Operation",
+        "std_id": null,
+        "role": "治疗操作",
+        "conf": 0.8
+      }
+    ],
+    "relations": [
+      {
+        "head": "主动脉瓣病变人工机械瓣置换术",
+        "pred": "推荐治疗",
+        "tail": "治疗/用药集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "4.手术植入物：人工机械瓣、胸骨固定钢丝等。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:a29d43e2d376f693"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-9002FD11-S028",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-9002FD11",
+      "title": "主动脉瓣病变人工机械瓣置换术",
+      "version": "2019",
+      "section": "5.手术操作",
+      "locator": "段落29",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "5.手术操作"
+    },
+    "entities": [
+      {
+        "mention": "手术",
+        "type": "Operation",
+        "std_id": null,
+        "role": "治疗操作",
+        "conf": 0.8
+      }
+    ],
+    "relations": [
+      {
+        "head": "主动脉瓣病变人工机械瓣置换术",
+        "pred": "推荐治疗",
+        "tail": "治疗/用药集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "5.手术操作",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:cdfa5701606eda21"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-9002FD11-S029",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-9002FD11",
+      "title": "主动脉瓣病变人工机械瓣置换术",
+      "version": "2019",
+      "section": "5.手术操作",
+      "locator": "段落30",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（1）升主动脉切口，切除病变瓣膜。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（1）升主动脉切口，切除病变瓣膜。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:bc15948c2f22efe6"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-9002FD11-S030",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-9002FD11",
+      "title": "主动脉瓣病变人工机械瓣置换术",
+      "version": "2019",
+      "section": "5.手术操作",
+      "locator": "段落31",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（2）经测量选择合适大小瓣膜，间断缝合或连续缝合植入瓣膜。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（2）经测量选择合适大小瓣膜，间断缝合或连续缝合植入瓣膜。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:5bab94e91feb210a"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-9002FD11-S031",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-9002FD11",
+      "title": "主动脉瓣病变人工机械瓣置换术",
+      "version": "2019",
+      "section": "5.手术操作",
+      "locator": "段落32",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（3）直视下测试瓣膜启闭功能，缝合升主动脉切口。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（3）直视下测试瓣膜启闭功能，缝合升主动脉切口。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:8277e10eff65b219"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-9002FD11-S032",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-9002FD11",
+      "title": "主动脉瓣病变人工机械瓣置换术",
+      "version": "2019",
+      "section": "5.手术操作",
+      "locator": "段落33",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（4）常规放置心外膜临时起搏导线。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（4）常规放置心外膜临时起搏导线。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:c4450bcd0a5bd19b"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-9002FD11-S033",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-9002FD11",
+      "title": "主动脉瓣病变人工机械瓣置换术",
+      "version": "2019",
+      "section": "6.术中用药：麻醉及体外循环常规用药。",
+      "locator": "段落34",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "6.术中用药：麻醉及体外循环常规用药。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "6.术中用药：麻醉及体外循环常规用药。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:79b12ed1072cfa66"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-9002FD11-S034",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-9002FD11",
+      "title": "主动脉瓣病变人工机械瓣置换术",
+      "version": "2019",
+      "section": "7.输血及血液制品：视术中情况而定。",
+      "locator": "段落35",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "7.输血及血液制品：视术中情况而定。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "7.输血及血液制品：视术中情况而定。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:c98e63cfefc9ee0b"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-9002FD11-S035",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-9002FD11",
+      "title": "主动脉瓣病变人工机械瓣置换术",
+      "version": "2019",
+      "section": "8.术中经食管超声（TEE）",
+      "locator": "段落36",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "8.术中经食管超声（TEE）"
+    },
+    "entities": [
+      {
+        "mention": "超声",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      }
+    ],
+    "relations": [
+      {
+        "head": "主动脉瓣病变人工机械瓣置换术",
+        "pred": "需检查",
+        "tail": "检查项目集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "8.术中经食管超声（TEE）",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:53e026243eec8b10"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-9002FD11-S036",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-9002FD11",
+      "title": "主动脉瓣病变人工机械瓣置换术",
+      "version": "2019",
+      "section": "8.术中经食管超声（TEE）",
+      "locator": "段落37",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（1）手术前TEE进一步明确病变情况、心脏功能等。"
+    },
+    "entities": [
+      {
+        "mention": "手术",
+        "type": "Operation",
+        "std_id": null,
+        "role": "治疗操作",
+        "conf": 0.8
+      }
+    ],
+    "relations": [
+      {
+        "head": "主动脉瓣病变人工机械瓣置换术",
+        "pred": "推荐治疗",
+        "tail": "治疗/用药集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "（1）手术前TEE进一步明确病变情况、心脏功能等。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:3856ecfda9d7a1e0"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-9002FD11-S037",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-9002FD11",
+      "title": "主动脉瓣病变人工机械瓣置换术",
+      "version": "2019",
+      "section": "8.术中经食管超声（TEE）",
+      "locator": "段落38",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（2）手术后TEE指导心脏排气，监测有无瓣周漏、瓣膜功能及心脏功能等。"
+    },
+    "entities": [
+      {
+        "mention": "手术",
+        "type": "Operation",
+        "std_id": null,
+        "role": "治疗操作",
+        "conf": 0.8
+      }
+    ],
+    "relations": [
+      {
+        "head": "主动脉瓣病变人工机械瓣置换术",
+        "pred": "推荐治疗",
+        "tail": "治疗/用药集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "（2）手术后TEE指导心脏排气，监测有无瓣周漏、瓣膜功能及心脏功能等。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:642760d03d68a4e1"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-9002FD11-S038",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-9002FD11",
+      "title": "主动脉瓣病变人工机械瓣置换术",
+      "version": "2019",
+      "section": "（八）术后住院恢复6～17天",
+      "locator": "段落39",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（八）术后住院恢复6～17天"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（八）术后住院恢复6～17天",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:d6711ed84fdfc058"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-9002FD11-S039",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-9002FD11",
+      "title": "主动脉瓣病变人工机械瓣置换术",
+      "version": "2019",
+      "section": "1.术后转监护病房，持续监测治疗。",
+      "locator": "段落40",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "1.术后转监护病房，持续监测治疗。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "1.术后转监护病房，持续监测治疗。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:f909cdadf98172b0"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-9002FD11-S040",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-9002FD11",
+      "title": "主动脉瓣病变人工机械瓣置换术",
+      "version": "2019",
+      "section": "2.患者清醒后早期拔出气管插管。",
+      "locator": "段落41",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "2.患者清醒后早期拔出气管插管。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "2.患者清醒后早期拔出气管插管。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:d55282c91a3b96ee"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-9002FD11-S041",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-9002FD11",
+      "title": "主动脉瓣病变人工机械瓣置换术",
+      "version": "2019",
+      "section": "3.病情平稳后转回普通病房。",
+      "locator": "段落42",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "3.病情平稳后转回普通病房。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "3.病情平稳后转回普通病房。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:8ac487be54d65fdc"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-9002FD11-S042",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-9002FD11",
+      "title": "主动脉瓣病变人工机械瓣置换术",
+      "version": "2019",
+      "section": "2.必须复查的检查项目：血常规、血电解质、血糖、肝肾功能、抗凝监测、心电图、胸部X线平片，超声心动图。",
+      "locator": "段落43",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "2.必须复查的检查项目：血常规、血电解质、血糖、肝肾功能、抗凝监测、心电图、胸部X线平片，超声心动图。"
+    },
+    "entities": [
+      {
+        "mention": "超声",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "血常规",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "肾功能",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "心电图",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "线平",
+        "type": "Drug",
+        "std_id": null,
+        "role": "用药",
+        "conf": 0.75
+      }
+    ],
+    "relations": [
+      {
+        "head": "主动脉瓣病变人工机械瓣置换术",
+        "pred": "需检查",
+        "tail": "检查项目集合",
+        "evidence_based": true
+      },
+      {
+        "head": "主动脉瓣病变人工机械瓣置换术",
+        "pred": "推荐治疗",
+        "tail": "治疗/用药集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "2.必须复查的检查项目：血常规、血电解质、血糖、肝肾功能、抗凝监测、心电图、胸部X线平片，超声心动图。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:2a2389d67d1dae70"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.8,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-9002FD11-S043",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-9002FD11",
+      "title": "主动脉瓣病变人工机械瓣置换术",
+      "version": "2019",
+      "section": "2.必须复查的检查项目：血常规、血电解质、血糖、肝肾功能、抗凝监测、心电图、胸部X线平片，超声心动图。",
+      "locator": "段落44",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "3.抗菌药物：按照《抗菌药物临床应用指导原则》（卫医发〔2015〕43号）执行，并根据患者的病情决定抗菌药物的选择与使用时间。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "3.抗菌药物：按照《抗菌药物临床应用指导原则》（卫医发〔2015〕43号）执行，并根据患者的病情决定抗菌药物的选择与使用时间。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:7ad78013d39eaadf"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-9002FD11-S044",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-9002FD11",
+      "title": "主动脉瓣病变人工机械瓣置换术",
+      "version": "2019",
+      "section": "4.抗血小板治疗。",
+      "locator": "段落45",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "4.抗血小板治疗。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "4.抗血小板治疗。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:52f776df501e1e1d"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-9002FD11-S045",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-9002FD11",
+      "title": "主动脉瓣病变人工机械瓣置换术",
+      "version": "2019",
+      "section": "5.抗凝：根据所测INR值调整抗凝药用量，终身抗凝治疗。",
+      "locator": "段落46",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "5.抗凝：根据所测INR值调整抗凝药用量，终身抗凝治疗。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "5.抗凝：根据所测INR值调整抗凝药用量，终身抗凝治疗。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:550c332b17f7b265"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-9002FD11-S046",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-9002FD11",
+      "title": "主动脉瓣病变人工机械瓣置换术",
+      "version": "2019",
+      "section": "6.根据病情需要可能进行强心、利尿等治疗。",
+      "locator": "段落47",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "6.根据病情需要可能进行强心、利尿等治疗。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "6.根据病情需要可能进行强心、利尿等治疗。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:e3535e3b26e8e4fb"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-9002FD11-S047",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-9002FD11",
+      "title": "主动脉瓣病变人工机械瓣置换术",
+      "version": "2019",
+      "section": "（九）出院标准",
+      "locator": "段落48",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（九）出院标准"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（九）出院标准",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:df2ca5122828ce04"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-9002FD11-S048",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-9002FD11",
+      "title": "主动脉瓣病变人工机械瓣置换术",
+      "version": "2019",
+      "section": "1.体温正常，血常规、电解质无明显异常。",
+      "locator": "段落49",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "1.体温正常，血常规、电解质无明显异常。"
+    },
+    "entities": [
+      {
+        "mention": "血常规",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      }
+    ],
+    "relations": [
+      {
+        "head": "主动脉瓣病变人工机械瓣置换术",
+        "pred": "需检查",
+        "tail": "检查项目集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "1.体温正常，血常规、电解质无明显异常。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:ce2b217e691d4788"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-9002FD11-S049",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-9002FD11",
+      "title": "主动脉瓣病变人工机械瓣置换术",
+      "version": "2019",
+      "section": "2.引流管拔除、切口愈合良好，无感染。",
+      "locator": "段落50",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "2.引流管拔除、切口愈合良好，无感染。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "2.引流管拔除、切口愈合良好，无感染。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:a73c3239ea0420dc"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-9002FD11-S050",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-9002FD11",
+      "title": "主动脉瓣病变人工机械瓣置换术",
+      "version": "2019",
+      "section": "3.无需要住院处理的并发症和（或）其他合并症。",
+      "locator": "段落51",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "3.无需要住院处理的并发症和（或）其他合并症。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "3.无需要住院处理的并发症和（或）其他合并症。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:df65a8c3d3d451c0"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-9002FD11-S051",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-9002FD11",
+      "title": "主动脉瓣病变人工机械瓣置换术",
+      "version": "2019",
+      "section": "4.抗凝基本稳定。",
+      "locator": "段落52",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "4.抗凝基本稳定。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "4.抗凝基本稳定。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:b9a36bcc0f7be640"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-9002FD11-S052",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-9002FD11",
+      "title": "主动脉瓣病变人工机械瓣置换术",
+      "version": "2019",
+      "section": "5.胸部X线平片未见气胸、积液或肺部感染等。",
+      "locator": "段落53",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "5.胸部X线平片未见气胸、积液或肺部感染等。"
+    },
+    "entities": [
+      {
+        "mention": "线平",
+        "type": "Drug",
+        "std_id": null,
+        "role": "用药",
+        "conf": 0.75
+      }
+    ],
+    "relations": [
+      {
+        "head": "主动脉瓣病变人工机械瓣置换术",
+        "pred": "推荐治疗",
+        "tail": "治疗/用药集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "5.胸部X线平片未见气胸、积液或肺部感染等。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:0a0c0e0b56f69731"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-9002FD11-S053",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-9002FD11",
+      "title": "主动脉瓣病变人工机械瓣置换术",
+      "version": "2019",
+      "section": "6.心电图无完全性房室传导阻滞或其他严重心律失常。",
+      "locator": "段落54",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "6.心电图无完全性房室传导阻滞或其他严重心律失常。"
+    },
+    "entities": [
+      {
+        "mention": "心电图",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      }
+    ],
+    "relations": [
+      {
+        "head": "主动脉瓣病变人工机械瓣置换术",
+        "pred": "需检查",
+        "tail": "检查项目集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "6.心电图无完全性房室传导阻滞或其他严重心律失常。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:551c0c29218e7406"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-9002FD11-S054",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-9002FD11",
+      "title": "主动脉瓣病变人工机械瓣置换术",
+      "version": "2019",
+      "section": "7.超声心动图证实人工机械瓣功能良好，无瓣周漏、心包积液等相关并发症。",
+      "locator": "段落55",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "7.超声心动图证实人工机械瓣功能良好，无瓣周漏、心包积液等相关并发症。"
+    },
+    "entities": [
+      {
+        "mention": "超声",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      }
+    ],
+    "relations": [
+      {
+        "head": "主动脉瓣病变人工机械瓣置换术",
+        "pred": "需检查",
+        "tail": "检查项目集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "7.超声心动图证实人工机械瓣功能良好，无瓣周漏、心包积液等相关并发症。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:dc2fd43693ecf96f"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-9002FD11-S055",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-9002FD11",
+      "title": "主动脉瓣病变人工机械瓣置换术",
+      "version": "2019",
+      "section": "（十一）变异及原因分析",
+      "locator": "段落56",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（十一）变异及原因分析"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（十一）变异及原因分析",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:1bb680a537f58388"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-9002FD11-S056",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-9002FD11",
+      "title": "主动脉瓣病变人工机械瓣置换术",
+      "version": "2019",
+      "section": "（十一）变异及原因分析",
+      "locator": "段落57",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "1.围术期并发症：主动脉根部出血、人工瓣功能障碍、心功能不全、瓣周漏、与抗凝相关的血栓栓塞和出血、溶血、感染性心内膜炎、术后伤口感染、重要脏器功能不全等造成住院日延长和费用增加。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "1.围术期并发症：主动脉根部出血、人工瓣功能障碍、心功能不全、瓣周漏、与抗凝相关的血栓栓塞和出血、溶血、感染性心内膜炎、术后伤口感染、重要脏器功能不全等造成住院日延长和费用增加。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:2a2c9854faf9b8f2"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-9002FD11-S057",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-9002FD11",
+      "title": "主动脉瓣病变人工机械瓣置换术",
+      "version": "2019",
+      "section": "2.合并有其他系统疾病加重而需要治疗，从而延长治疗时间和增加住院费用。",
+      "locator": "段落58",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "2.合并有其他系统疾病加重而需要治疗，从而延长治疗时间和增加住院费用。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "2.合并有其他系统疾病加重而需要治疗，从而延长治疗时间和增加住院费用。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:841d5012129002ea"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-9002FD11-S058",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-9002FD11",
+      "title": "主动脉瓣病变人工机械瓣置换术",
+      "version": "2019",
+      "section": "3.术前心功能及其他重要脏器功能不全需调整，特殊原因（如稀有血型短缺等）造成的住院时间延长费用增加等。",
+      "locator": "段落59",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "3.术前心功能及其他重要脏器功能不全需调整，特殊原因（如稀有血型短缺等）造成的住院时间延长费用增加等。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "3.术前心功能及其他重要脏器功能不全需调整，特殊原因（如稀有血型短缺等）造成的住院时间延长费用增加等。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:262cd23487f9da94"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-9002FD11-S059",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-9002FD11",
+      "title": "主动脉瓣病变人工机械瓣置换术",
+      "version": "2019",
+      "section": "4.医师认可的其他变异原因。",
+      "locator": "段落60",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "4.医师认可的其他变异原因。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "4.医师认可的其他变异原因。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:d13413c722f21147"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-9002FD11-S060",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-9002FD11",
+      "title": "主动脉瓣病变人工机械瓣置换术",
+      "version": "2019",
+      "section": "二、主动脉瓣病变人工机械瓣置换术临床路径表单",
+      "locator": "段落61",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "二、主动脉瓣病变人工机械瓣置换术临床路径表单"
+    },
+    "entities": [
+      {
+        "mention": "主动脉瓣病变人工机械瓣置换术",
+        "type": "Disease",
+        "std_id": null,
+        "role": "第一诊断",
+        "conf": 0.95
+      }
+    ],
+    "relations": [],
+    "provenance": {
+      "quote": "二、主动脉瓣病变人工机械瓣置换术临床路径表单",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:09b0557677fb86a1"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-9002FD11-S061",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-9002FD11",
+      "title": "主动脉瓣病变人工机械瓣置换术",
+      "version": "2019",
+      "section": "二、主动脉瓣病变人工机械瓣置换术临床路径表单",
+      "locator": "段落62",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "适用对象：第一诊断为心脏主动脉瓣病变(ICD-10:I06.0-I06.2/I35.0-I35.2/Q23.0-Q23.1)"
+    },
+    "entities": [
+      {
+        "mention": "I06.0",
+        "type": "Code",
+        "std_id": "ICD-10:I06.0",
+        "role": "标准编码",
+        "conf": 0.99
+      }
+    ],
+    "relations": [
+      {
+        "head": "主动脉瓣病变人工机械瓣置换术",
+        "pred": "对应标准编码",
+        "tail": "ICD-10:I06.0",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "适用对象：第一诊断为心脏主动脉瓣病变(ICD-10:I06.0-I06.2/I35.0-I35.2/Q23.0-Q23.1)",
+      "page": null,
+      "standard_ref": [
+        "ICD-10:I06.0"
+      ],
+      "source_hash": "sha256:faaf456ee45453e0"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.77,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-9002FD11-S062",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-9002FD11",
+      "title": "主动脉瓣病变人工机械瓣置换术",
+      "version": "2019",
+      "section": "二、主动脉瓣病变人工机械瓣置换术临床路径表单",
+      "locator": "段落63",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "行主动脉瓣位人工机械瓣置换术（ICD-9-CM-3:35.22）"
+    },
+    "entities": [
+      {
+        "mention": "35.22",
+        "type": "Code",
+        "std_id": "ICD-9-CM-3:35.22",
+        "role": "手术操作编码",
+        "conf": 0.99
+      }
+    ],
+    "relations": [
+      {
+        "head": "主动脉瓣病变人工机械瓣置换术",
+        "pred": "对应标准编码",
+        "tail": "ICD-9-CM-3:35.22",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "行主动脉瓣位人工机械瓣置换术（ICD-9-CM-3:35.22）",
+      "page": null,
+      "standard_ref": [
+        "ICD-9-CM-3:35.22"
+      ],
+      "source_hash": "sha256:9f1176a294f15394"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.77,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-9002FD11-S063",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-9002FD11",
+      "title": "主动脉瓣病变人工机械瓣置换术",
+      "version": "2019",
+      "section": "二、主动脉瓣病变人工机械瓣置换术临床路径表单",
+      "locator": "段落64",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "患者姓名：         性别：    年龄：    门诊号：       住院号："
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "患者姓名：         性别：    年龄：    门诊号：       住院号：",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:2202314bae324c8e"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-9002FD11-S064",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-9002FD11",
+      "title": "主动脉瓣病变人工机械瓣置换术",
+      "version": "2019",
+      "section": "二、主动脉瓣病变人工机械瓣置换术临床路径表单",
+      "locator": "段落65",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "住院日期：  年  月  日 出院日期：  年  月  日 标准住院日：≤18天"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "住院日期：  年  月  日 出院日期：  年  月  日 标准住院日：≤18天",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:1fcfd05740118ef8"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-9002FD11-S065",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-9002FD11",
+      "title": "主动脉瓣病变人工机械瓣置换术",
+      "version": "2019",
+      "section": "二、主动脉瓣病变人工机械瓣置换术临床路径表单",
+      "locator": "段落66",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "术前危险因素："
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "术前危险因素：",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:393966459ce7d100"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-9002FD11-S066",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-9002FD11",
+      "title": "主动脉瓣病变人工机械瓣置换术",
+      "version": "2019",
+      "section": "二、主动脉瓣病变人工机械瓣置换术临床路径表单",
+      "locator": "段落67",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "□ 糖尿病   □ 既往心肌梗死   □ 既往脑卒中   □ 急迫或急诊手术"
+    },
+    "entities": [
+      {
+        "mention": "手术",
+        "type": "Operation",
+        "std_id": null,
+        "role": "治疗操作",
+        "conf": 0.8
+      }
+    ],
+    "relations": [
+      {
+        "head": "主动脉瓣病变人工机械瓣置换术",
+        "pred": "推荐治疗",
+        "tail": "治疗/用药集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "□ 糖尿病   □ 既往心肌梗死   □ 既往脑卒中   □ 急迫或急诊手术",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:4e625d74ab41e2cb"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-9002FD11-S067",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-9002FD11",
+      "title": "主动脉瓣病变人工机械瓣置换术",
+      "version": "2019",
+      "section": "二、主动脉瓣病变人工机械瓣置换术临床路径表单",
+      "locator": "段落68",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "NYHA：□Ⅰ级  □Ⅱ级  □Ⅲ级  □Ⅳ级    LVEF：_____   血脂：_____  肌酐：____"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "NYHA：□Ⅰ级  □Ⅱ级  □Ⅲ级  □Ⅳ级    LVEF：_____   血脂：_____  肌酐：____",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:57b927bc70850bb4"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-9002FD11-S068",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-9002FD11",
+      "title": "主动脉瓣病变人工机械瓣置换术",
+      "version": "2019",
+      "section": "路径表单1",
+      "locator": "表1 行2（表头: 时间 | 住院第1天 | 住院第1～6天 （完成术前准备日） | 住院第1～7天 （术前日））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "主要 诊疗 工作 | □ 询问病史及体格检查 □ 上级医师查房 □ 初步的诊断和治疗方案 □ 住院医师完成住院志、首次病程、上级医师查房等病历书写 □ 开检查单 | □ 上级医师查房 □ 继续完成术前检查 □ 完成必要的相关科室会诊 □ 调整心脏及重要脏器功能 | □ 上级医师查房，术前评估和讨论，确定手术方案 □ 住院医师完成上级医师查房记录等 □ 向患者和（或）家属交待围手术期注意事项并签署手术知情同意书、自费用品协议书、输血同意书、委托书（患者本人不能签字时） □ 麻醉医师查房并与患者和（或）家属交待麻醉注意事项并签署麻醉知情同意书 □ 完成各项术前准备"
+    },
+    "entities": [
+      {
+        "mention": "手术",
+        "type": "Operation",
+        "std_id": null,
+        "role": "治疗操作",
+        "conf": 0.8
+      }
+    ],
+    "relations": [
+      {
+        "head": "主动脉瓣病变人工机械瓣置换术",
+        "pred": "推荐治疗",
+        "tail": "治疗/用药集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "主要 诊疗 工作 | □ 询问病史及体格检查 □ 上级医师查房 □ 初步的诊断和治疗方案 □ 住院医师完成住院志、首次病程、上级医师查房等病历书写 □ 开检查单 | □ 上级医师查房 □ 继续完成术前检查 □ 完成必要的相关科室会诊 □ 调整心脏及重要脏器功能 | □ 上级医师查房，术前评估和讨论，确定手术方案 □ 住院医师完成上级医师查房记录等 □ 向患者和（或）家属交待围手术期注意事项并签署手术知情同意书、自费用品协议书、输血同意书、委托书（患者本人不能签字时） □ 麻醉医师查房并与患者和（或）家属交待麻醉注意事项并签署麻醉知情同意书 □ 完成各项术前准备",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:71f4e6f1eb6146cb"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-9002FD11-S069",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-9002FD11",
+      "title": "主动脉瓣病变人工机械瓣置换术",
+      "version": "2019",
+      "section": "路径表单1",
+      "locator": "表1 行3（表头: 时间 | 住院第1天 | 住院第1～6天 （完成术前准备日） | 住院第1～7天 （术前日））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "重点 医嘱 | 长期医嘱 □ 心外科二级护理常规 □ 饮食 □ 患者既往基础用药 临时医嘱 □ 血常规、尿常规、大便常规、凝血功能、术前感染疾病筛查、肝肾功能、电解质、血气分析、风湿活动指标筛查 □ X线胸片、心电图、超声心动图 □ 根据患者心功能情况及年龄选择肺功能、脑血管检查、冠状动脉造影 | 长期医嘱 □ 患者基础用药 □ 既往用药 □ 强心、利尿、补钾治疗 临时医嘱 □ 根据会诊科室要求开检查单 □ 对症处理 | 长期医嘱 □ 同前 临时医嘱： □ 术前医嘱 □ 拟于明日在全身麻醉体外循环下行主动脉瓣人工机械瓣置换术 □ 术前禁食、禁水 □ 术前用抗菌药物皮试 □ 术区备皮 □ 术前灌肠 □ 配血 □ 术前镇静药（酌情） □ 其他特殊医嘱"
+    },
+    "entities": [
+      {
+        "mention": "超声",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "血常规",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "尿常规",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "肾功能",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "凝血功能",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "心电图",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "胸片",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "线胸",
+        "type": "Drug",
+        "std_id": null,
+        "role": "用药",
+        "conf": 0.75
+      }
+    ],
+    "relations": [
+      {
+        "head": "主动脉瓣病变人工机械瓣置换术",
+        "pred": "需检查",
+        "tail": "检查项目集合",
+        "evidence_based": true
+      },
+      {
+        "head": "主动脉瓣病变人工机械瓣置换术",
+        "pred": "推荐治疗",
+        "tail": "治疗/用药集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "重点 医嘱 | 长期医嘱 □ 心外科二级护理常规 □ 饮食 □ 患者既往基础用药 临时医嘱 □ 血常规、尿常规、大便常规、凝血功能、术前感染疾病筛查、肝肾功能、电解质、血气分析、风湿活动指标筛查 □ X线胸片、心电图、超声心动图 □ 根据患者心功能情况及年龄选择肺功能、脑血管检查、冠状动脉造影 | 长期医嘱 □ 患者基础用药 □ 既往用药 □ 强心、利尿、补钾治疗 临时医嘱 □ 根据会诊科室要求开检查单 □ 对症处理 | 长期医嘱 □ 同前 临时医嘱： □ 术前医嘱 □ 拟于明日在全身麻醉体外循环下行主动脉瓣人工机械瓣置换术 □ 术前禁食、禁水 □ 术前用抗菌药物皮试 □ 术区备皮 □ 术前灌",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:fc68bfd93b696e51"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.86,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-9002FD11-S070",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-9002FD11",
+      "title": "主动脉瓣病变人工机械瓣置换术",
+      "version": "2019",
+      "section": "路径表单1",
+      "locator": "表1 行4（表头: 时间 | 住院第1天 | 住院第1～6天 （完成术前准备日） | 住院第1～7天 （术前日））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "主要 护理 工作 | □ 入院宣教（环境、设施、人员等） □ 入院护理评估（营养状况、性格变化等） □ 病史询问，相应查体 □ 防止皮肤压疮护理 □ 联系相关检查 | □ 观察患者病情变化 □ 防止皮肤压疮护理 □ 心理和生活护理 □ 继续完成术前检查 | □ 汇总检查结果 □ 完成术前评估 □ 术前宣教（提醒患者术前禁食、禁水） □ 术前心理护理 □ 完成术前准备（备皮等）"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "主要 护理 工作 | □ 入院宣教（环境、设施、人员等） □ 入院护理评估（营养状况、性格变化等） □ 病史询问，相应查体 □ 防止皮肤压疮护理 □ 联系相关检查 | □ 观察患者病情变化 □ 防止皮肤压疮护理 □ 心理和生活护理 □ 继续完成术前检查 | □ 汇总检查结果 □ 完成术前评估 □ 术前宣教（提醒患者术前禁食、禁水） □ 术前心理护理 □ 完成术前准备（备皮等）",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:73ecbbce084b93b9"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-9002FD11-S071",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-9002FD11",
+      "title": "主动脉瓣病变人工机械瓣置换术",
+      "version": "2019",
+      "section": "路径表单1",
+      "locator": "表1 行5（表头: 时间 | 住院第1天 | 住院第1～6天 （完成术前准备日） | 住院第1～7天 （术前日））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "病情 变异 记录 | □无 □ 有，原因： 1. 2. | □无 □ 有，原因： 1. 2. | □无 □ 有，原因： 1. 2."
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "病情 变异 记录 | □无 □ 有，原因： 1. 2. | □无 □ 有，原因： 1. 2. | □无 □ 有，原因： 1. 2.",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:89882f6b94f3b031"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-9002FD11-S072",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-9002FD11",
+      "title": "主动脉瓣病变人工机械瓣置换术",
+      "version": "2019",
+      "section": "路径表单1",
+      "locator": "表1 行6（表头: 时间 | 住院第1天 | 住院第1～6天 （完成术前准备日） | 住院第1～7天 （术前日））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "护士签名 |  |  | "
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "护士签名 |  |  | ",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:a015e53e0beacbb4"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-9002FD11-S073",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-9002FD11",
+      "title": "主动脉瓣病变人工机械瓣置换术",
+      "version": "2019",
+      "section": "路径表单1",
+      "locator": "表1 行7（表头: 时间 | 住院第1天 | 住院第1～6天 （完成术前准备日） | 住院第1～7天 （术前日））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "医师 签名 |  |  | "
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "医师 签名 |  |  | ",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:0eb37740e19a1c96"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-9002FD11-S074",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-9002FD11",
+      "title": "主动脉瓣病变人工机械瓣置换术",
+      "version": "2019",
+      "section": "路径表单2",
+      "locator": "表2 行2（表头: 时间 | 住院第2～8天 （手术日） | 住院第3～9天 （术后第1天） | 住院第4～10天 （术后第2天））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "主要 诊疗 工作 | □ 手术 经测量选择合适大小瓣膜 缝合后评价瓣膜启闭功能 使用术中经食管超声 □ 向家属交代病情、手术过程及术后注意事项 □ 术者完成手术记录 □ 完成术后病程 □ 上级医师查房 □ 麻醉医师查房 □ 观察生命体征及有无术后并发症并做相应处理 | □ 上级医师查房 □ 住院医师完成常规病程记录 □ 根据病情变化及时完成病程记录 □ 观察伤口、引流量、体温、生命体征情况、有无并发症等并作出相应处理 | □ 上级医师查房 □ 住院医师完成病程记录 □ 根据引流量拔除引流管，伤口换药 □ 观察生命体征情况、有无并发症等并作出相应处理"
+    },
+    "entities": [
+      {
+        "mention": "超声",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "手术",
+        "type": "Operation",
+        "std_id": null,
+        "role": "治疗操作",
+        "conf": 0.8
+      }
+    ],
+    "relations": [
+      {
+        "head": "主动脉瓣病变人工机械瓣置换术",
+        "pred": "需检查",
+        "tail": "检查项目集合",
+        "evidence_based": true
+      },
+      {
+        "head": "主动脉瓣病变人工机械瓣置换术",
+        "pred": "推荐治疗",
+        "tail": "治疗/用药集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "主要 诊疗 工作 | □ 手术 经测量选择合适大小瓣膜 缝合后评价瓣膜启闭功能 使用术中经食管超声 □ 向家属交代病情、手术过程及术后注意事项 □ 术者完成手术记录 □ 完成术后病程 □ 上级医师查房 □ 麻醉医师查房 □ 观察生命体征及有无术后并发症并做相应处理 | □ 上级医师查房 □ 住院医师完成常规病程记录 □ 根据病情变化及时完成病程记录 □ 观察伤口、引流量、体温、生命体征情况、有无并发症等并作出相应处理 | □ 上级医师查房 □ 住院医师完成病程记录 □ 根据引流量拔除引流管，伤口换药 □ 观察生命体征情况、有无并发症等并作出相应处理",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:9595bd99186ceffa"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.74,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-9002FD11-S075",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-9002FD11",
+      "title": "主动脉瓣病变人工机械瓣置换术",
+      "version": "2019",
+      "section": "路径表单2",
+      "locator": "表2 行3（表头: 时间 | 住院第2～8天 （手术日） | 住院第3～9天 （术后第1天） | 住院第4～10天 （术后第2天））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "重点 医嘱 | 长期医嘱 □ 特级护理常规 □ 禁食、禁水 □ 氧气吸入 □ 留置引流管并计引流量 □ 心电、血压及经皮血氧饱和度监测 □ 预防用抗菌药物 □ 呼吸机辅助呼吸 □ 保留尿管并记录尿量 □ 胃黏膜保护剂 □ 其他特殊医嘱 临时医嘱 □ 主动脉瓣人工机械瓣置换术 □ 血管活性药 □ 血常规、生化全套、心电图、X线床旁像、血气分析、凝血功能检查 □ 输血和（或）补晶体、胶体液（必要时） □ 其他特殊医嘱 | 长期医嘱 □ 特级或一级护理，余同前 临时医嘱 □ 复查血常规 □ 输血和（或）补晶体、胶体液（必要时） □ 换药 □ 镇痛等对症处理 □ 补液 □ 血管活性药 □ 强心利尿药 □ 拔除气管插管后开始常规抗凝治疗、抗凝监测 | 长期医嘱 □ 同前 临时医嘱 □ 复查血常规、生化全套（必要时） □ 输血和（或）补晶体、胶体液（必要时） □ 换药，拔引流管 □ 镇痛等对症处理 □ 常规抗凝治疗、根据情况进行抗凝监测"
+    },
+    "entities": [
+      {
+        "mention": "血常规",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "凝血功能",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "心电图",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      }
+    ],
+    "relations": [
+      {
+        "head": "主动脉瓣病变人工机械瓣置换术",
+        "pred": "需检查",
+        "tail": "检查项目集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "重点 医嘱 | 长期医嘱 □ 特级护理常规 □ 禁食、禁水 □ 氧气吸入 □ 留置引流管并计引流量 □ 心电、血压及经皮血氧饱和度监测 □ 预防用抗菌药物 □ 呼吸机辅助呼吸 □ 保留尿管并记录尿量 □ 胃黏膜保护剂 □ 其他特殊医嘱 临时医嘱 □ 主动脉瓣人工机械瓣置换术 □ 血管活性药 □ 血常规、生化全套、心电图、X线床旁像、血气分析、凝血功能检查 □ 输血和（或）补晶体、胶体液（必要时） □ 其他特殊医嘱 | 长期医嘱 □ 特级或一级护理，余同前 临时医嘱 □ 复查血常规 □ 输血和（或）补晶体、胶体液（必要时） □ 换药 □ 镇痛等对症处理 □ 补液 □ 血管活性药 □ 强心利尿药 ",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:1ca662a38ff38f39"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.76,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-9002FD11-S076",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-9002FD11",
+      "title": "主动脉瓣病变人工机械瓣置换术",
+      "version": "2019",
+      "section": "路径表单2",
+      "locator": "表2 行4（表头: 时间 | 住院第2～8天 （手术日） | 住院第3～9天 （术后第1天） | 住院第4～10天 （术后第2天））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "主要 护理 工作 | □ 协助手术 □ 监测生命体征情况及有无电解质紊乱 □ 做好引流量、24小时出入量等相关记录 □ 观察患者病情变化并及时报告医师 □ 术后心理与生活护理 □ 防止皮肤压疮处理 | □ 监测生命体征情况，观察有无并发症等 □ 定时记录重要监测指标 □ 术后心理与生活护理 □ 术后康复指导 □ 防止皮肤压疮处理 | □ 观察生命体征情况、有无并发症等 □ 观察患者切口情况 □ 鼓励患者下床活动，利于恢复 □ 联系相关复查 □ 术后心理与生活护理 □ 术后康复指导 □ 防止皮肤压疮处理"
+    },
+    "entities": [
+      {
+        "mention": "手术",
+        "type": "Operation",
+        "std_id": null,
+        "role": "治疗操作",
+        "conf": 0.8
+      }
+    ],
+    "relations": [
+      {
+        "head": "主动脉瓣病变人工机械瓣置换术",
+        "pred": "推荐治疗",
+        "tail": "治疗/用药集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "主要 护理 工作 | □ 协助手术 □ 监测生命体征情况及有无电解质紊乱 □ 做好引流量、24小时出入量等相关记录 □ 观察患者病情变化并及时报告医师 □ 术后心理与生活护理 □ 防止皮肤压疮处理 | □ 监测生命体征情况，观察有无并发症等 □ 定时记录重要监测指标 □ 术后心理与生活护理 □ 术后康复指导 □ 防止皮肤压疮处理 | □ 观察生命体征情况、有无并发症等 □ 观察患者切口情况 □ 鼓励患者下床活动，利于恢复 □ 联系相关复查 □ 术后心理与生活护理 □ 术后康复指导 □ 防止皮肤压疮处理",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:65dcebfb5036b2a1"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-9002FD11-S077",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-9002FD11",
+      "title": "主动脉瓣病变人工机械瓣置换术",
+      "version": "2019",
+      "section": "路径表单2",
+      "locator": "表2 行5（表头: 时间 | 住院第2～8天 （手术日） | 住院第3～9天 （术后第1天） | 住院第4～10天 （术后第2天））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "病情 变异 记录 | □无 □有，原因： 1. 2. | □无 □有，原因： 1. 2. | □无 □有，原因： 1. 2."
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "病情 变异 记录 | □无 □有，原因： 1. 2. | □无 □有，原因： 1. 2. | □无 □有，原因： 1. 2.",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:7e1bea9e76104564"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-9002FD11-S078",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-9002FD11",
+      "title": "主动脉瓣病变人工机械瓣置换术",
+      "version": "2019",
+      "section": "路径表单2",
+      "locator": "表2 行6（表头: 时间 | 住院第2～8天 （手术日） | 住院第3～9天 （术后第1天） | 住院第4～10天 （术后第2天））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "护士签名 |  |  | "
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "护士签名 |  |  | ",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:a015e53e0beacbb4"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-9002FD11-S079",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-9002FD11",
+      "title": "主动脉瓣病变人工机械瓣置换术",
+      "version": "2019",
+      "section": "路径表单2",
+      "locator": "表2 行7（表头: 时间 | 住院第2～8天 （手术日） | 住院第3～9天 （术后第1天） | 住院第4～10天 （术后第2天））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "医师 签名 |  |  | "
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "医师 签名 |  |  | ",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:0eb37740e19a1c96"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-9002FD11-S080",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-9002FD11",
+      "title": "主动脉瓣病变人工机械瓣置换术",
+      "version": "2019",
+      "section": "路径表单3",
+      "locator": "表3 行2（表头: 时间 | 住院第5～11天 （术后第3天） | 住院第6～12天至出院 （术后第4天至出院前） | 住院第7～18天 （出院日））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "主要 诊疗 工作 | □ 上级医师查房 □ 住院医师完成病程记录 □ 伤口换药（必要时） □ 常规抗凝治疗 | □ 上级医师查房 □ 住院医师完成病程记录 □ 伤口换药或拆线（必要时） □ 调整各重要脏器功能 □ 指导抗凝治疗 □ 预防感染 | □ 上级医师查房，评估患者是否达到出院标准，明确是否出院 □ 完成出院志、病案首页、出院诊断证明书等所有病历 □ 向患者交代出院后的后续治疗及相关注意事项，如：抗凝治疗、心功能调整等，特别需对患者是否掌握抗凝治疗及监测进行评估检查及再次指导"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "主要 诊疗 工作 | □ 上级医师查房 □ 住院医师完成病程记录 □ 伤口换药（必要时） □ 常规抗凝治疗 | □ 上级医师查房 □ 住院医师完成病程记录 □ 伤口换药或拆线（必要时） □ 调整各重要脏器功能 □ 指导抗凝治疗 □ 预防感染 | □ 上级医师查房，评估患者是否达到出院标准，明确是否出院 □ 完成出院志、病案首页、出院诊断证明书等所有病历 □ 向患者交代出院后的后续治疗及相关注意事项，如：抗凝治疗、心功能调整等，特别需对患者是否掌握抗凝治疗及监测进行评估检查及再次指导",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:7b7e1ec4ef2af90f"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-9002FD11-S081",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-9002FD11",
+      "title": "主动脉瓣病变人工机械瓣置换术",
+      "version": "2019",
+      "section": "路径表单3",
+      "locator": "表3 行3（表头: 时间 | 住院第5～11天 （术后第3天） | 住院第6～12天至出院 （术后第4天至出院前） | 住院第7～18天 （出院日））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "重点 医嘱 | 长期医嘱 □ 同前 临时医嘱 □ 复查血尿常规、生化（必要时） □ 输血和（或）补晶体、胶体液（必要时） □ 换药（必要时） □ 镇痛等对症处理 □ 常规抗凝治疗、根据情况进行抗凝监测 | 长期医嘱 □ 根据病情变化调整抗菌药物等长期医嘱 临时医嘱 □ 复查血尿常规、生化（必要时） □ 输血和（或）补晶体、胶体液（必要时） □ 换药（必要时） □ 对症处理 □ 抗凝治疗 | 出院医嘱 □ 出院带药 □ 终身抗凝 □ 定期复查 □ 如有不适，随诊"
+    },
+    "entities": [
+      {
+        "mention": "尿常规",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      }
+    ],
+    "relations": [
+      {
+        "head": "主动脉瓣病变人工机械瓣置换术",
+        "pred": "需检查",
+        "tail": "检查项目集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "重点 医嘱 | 长期医嘱 □ 同前 临时医嘱 □ 复查血尿常规、生化（必要时） □ 输血和（或）补晶体、胶体液（必要时） □ 换药（必要时） □ 镇痛等对症处理 □ 常规抗凝治疗、根据情况进行抗凝监测 | 长期医嘱 □ 根据病情变化调整抗菌药物等长期医嘱 临时医嘱 □ 复查血尿常规、生化（必要时） □ 输血和（或）补晶体、胶体液（必要时） □ 换药（必要时） □ 对症处理 □ 抗凝治疗 | 出院医嘱 □ 出院带药 □ 终身抗凝 □ 定期复查 □ 如有不适，随诊",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:5f9b0d4d125af5cf"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-9002FD11-S082",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-9002FD11",
+      "title": "主动脉瓣病变人工机械瓣置换术",
+      "version": "2019",
+      "section": "路径表单3",
+      "locator": "表3 行4（表头: 时间 | 住院第5～11天 （术后第3天） | 住院第6～12天至出院 （术后第4天至出院前） | 住院第7～18天 （出院日））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "主要 护理 工作 | □ 观察患者一般状况及切口情况 □ 鼓励患者下床活动，利于恢复 □ 联系相关复查 □ 术后心理与生活护理 □ 术后康复指导 | □ 观察患者病情变化 □ 联系相关复查 □ 指导患者功能锻炼 □ 心理和生活护理 □ 术后康复指导 | □ 出院宣教 □ 向患者强调，终身抗凝治疗及监测的重要性 □ 向患者交代出院注意事项及复查日期 □ 帮助患者办理出院手续 □ 通知出院处"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "主要 护理 工作 | □ 观察患者一般状况及切口情况 □ 鼓励患者下床活动，利于恢复 □ 联系相关复查 □ 术后心理与生活护理 □ 术后康复指导 | □ 观察患者病情变化 □ 联系相关复查 □ 指导患者功能锻炼 □ 心理和生活护理 □ 术后康复指导 | □ 出院宣教 □ 向患者强调，终身抗凝治疗及监测的重要性 □ 向患者交代出院注意事项及复查日期 □ 帮助患者办理出院手续 □ 通知出院处",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:a102ccd399251bdf"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-9002FD11-S083",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-9002FD11",
+      "title": "主动脉瓣病变人工机械瓣置换术",
+      "version": "2019",
+      "section": "路径表单3",
+      "locator": "表3 行5（表头: 时间 | 住院第5～11天 （术后第3天） | 住院第6～12天至出院 （术后第4天至出院前） | 住院第7～18天 （出院日））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "病情 变异 记录 | □无 □有，原因： 1. 2. | □无 □有，原因： 1. 2. | □无 □有，原因： 1. 2."
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "病情 变异 记录 | □无 □有，原因： 1. 2. | □无 □有，原因： 1. 2. | □无 □有，原因： 1. 2.",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:7e1bea9e76104564"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-9002FD11-S084",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-9002FD11",
+      "title": "主动脉瓣病变人工机械瓣置换术",
+      "version": "2019",
+      "section": "路径表单3",
+      "locator": "表3 行6（表头: 时间 | 住院第5～11天 （术后第3天） | 住院第6～12天至出院 （术后第4天至出院前） | 住院第7～18天 （出院日））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "护士签名 |  |  | "
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "护士签名 |  |  | ",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:a015e53e0beacbb4"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-9002FD11-S085",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-9002FD11",
+      "title": "主动脉瓣病变人工机械瓣置换术",
+      "version": "2019",
+      "section": "路径表单3",
+      "locator": "表3 行7（表头: 时间 | 住院第5～11天 （术后第3天） | 住院第6～12天至出院 （术后第4天至出院前） | 住院第7～18天 （出院日））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "医师 签名 |  |  | "
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "医师 签名 |  |  | ",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:0eb37740e19a1c96"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  }
+]

@@ -1,9 +1,9 @@
 [
   {
-    "doc_id": "CP-899C8619",
+    "doc_id": "CP-80DE88FD",
     "title": "原发性骨质疏松症",
     "file": "原发性骨质疏松症临床路径（2019年版）.docx",
-    "out": "CP-899C8619.json",
+    "out": "CP-80DE88FD.json",
     "assets": 72,
     "entities": 26,
     "type_dist": {
@@ -14,10 +14,10 @@
     }
   },
   {
-    "doc_id": "CP-898D6867",
+    "doc_id": "CP-71A05968",
     "title": "口腔念珠菌病",
     "file": "口腔念珠菌病临床路径（2019年版）.docx",
-    "out": "CP-898D6867.json",
+    "out": "CP-71A05968.json",
     "assets": 72,
     "entities": 20,
     "type_dist": {
@@ -28,10 +28,10 @@
     }
   },
   {
-    "doc_id": "CP-46C0A629",
+    "doc_id": "CP-574A9B9F",
     "title": "医疗性引产",
     "file": "医疗性引产临床路径（2019年版）.docx",
-    "out": "CP-46C0A629.json",
+    "out": "CP-574A9B9F.json",
     "assets": 66,
     "entities": 26,
     "type_dist": {
@@ -42,10 +42,10 @@
     }
   },
   {
-    "doc_id": "CP-BCE44451",
+    "doc_id": "CP-A25702B5",
     "title": "子宫腺肌病（全子宫切除术）",
     "file": "子宫腺肌病（全子宫切除术）临床路径（2019年版）.docx",
-    "out": "CP-BCE44451.json",
+    "out": "CP-A25702B5.json",
     "assets": 63,
     "entities": 55,
     "type_dist": {
@@ -57,10 +57,10 @@
     }
   },
   {
-    "doc_id": "CP-0E6F84E7",
+    "doc_id": "CP-32E840F9",
     "title": "儿童成熟B细胞淋巴瘤",
     "file": "儿童成熟B细胞淋巴瘤临床路径（2019年版）.docx",
-    "out": "CP-0E6F84E7.json",
+    "out": "CP-32E840F9.json",
     "assets": 426,
     "entities": 154,
     "type_dist": {
@@ -72,10 +72,10 @@
     }
   },
   {
-    "doc_id": "CP-3CE9484A",
+    "doc_id": "CP-08C233D7",
     "title": "先天性巨结肠",
     "file": "先天性巨结肠临床路径（2019年版）.docx",
-    "out": "CP-3CE9484A.json",
+    "out": "CP-08C233D7.json",
     "assets": 70,
     "entities": 49,
     "type_dist": {
@@ -87,10 +87,10 @@
     }
   },
   {
-    "doc_id": "CP-6B0AC0C0",
+    "doc_id": "CP-002FDDA8",
     "title": "先天性幽门肥厚性狭窄",
     "file": "先天性幽门肥厚性狭窄临床路径（2019年版）.docx",
-    "out": "CP-6B0AC0C0.json",
+    "out": "CP-002FDDA8.json",
     "assets": 62,
     "entities": 35,
     "type_dist": {
@@ -102,10 +102,10 @@
     }
   },
   {
-    "doc_id": "CP-35D9313F",
+    "doc_id": "CP-9FDA86DC",
     "title": "先天性肌性斜颈",
     "file": "先天性肌性斜颈临床路径（2019年版）.docx",
-    "out": "CP-35D9313F.json",
+    "out": "CP-9FDA86DC.json",
     "assets": 63,
     "entities": 33,
     "type_dist": {
@@ -117,10 +117,10 @@
     }
   },
   {
-    "doc_id": "CP-3F745B81",
+    "doc_id": "CP-D74A75E4",
     "title": "先天性肛门直肠畸形（中低位）",
     "file": "先天性肛门直肠畸形（中低位）临床路径（2019年版）.docx",
-    "out": "CP-3F745B81.json",
+    "out": "CP-D74A75E4.json",
     "assets": 73,
     "entities": 59,
     "type_dist": {
@@ -132,10 +132,10 @@
     }
   },
   {
-    "doc_id": "CP-EE0F7D84",
+    "doc_id": "CP-0BF35960",
     "title": "先天性肠旋转不良",
     "file": "先天性肠旋转不良临床路径（2019年版）.docx",
-    "out": "CP-EE0F7D84.json",
+    "out": "CP-0BF35960.json",
     "assets": 76,
     "entities": 56,
     "type_dist": {
@@ -147,10 +147,10 @@
     }
   },
   {
-    "doc_id": "CP-6A3CD67D",
+    "doc_id": "CP-1B2597E8",
     "title": "先天性马蹄内翻足",
     "file": "先天性马蹄内翻足临床路径（2019年版）.docx",
-    "out": "CP-6A3CD67D.json",
+    "out": "CP-1B2597E8.json",
     "assets": 72,
     "entities": 31,
     "type_dist": {
@@ -162,10 +162,10 @@
     }
   },
   {
-    "doc_id": "CP-0919D088",
+    "doc_id": "CP-6D574C9F",
     "title": "尿道下裂",
     "file": "尿道下裂临床路径（2019年版）.docx",
-    "out": "CP-0919D088.json",
+    "out": "CP-6D574C9F.json",
     "assets": 61,
     "entities": 50,
     "type_dist": {
@@ -177,10 +177,10 @@
     }
   },
   {
-    "doc_id": "CP-D1C4A2E9",
+    "doc_id": "CP-5A4761AD",
     "title": "急性化脓性阑尾炎",
     "file": "急性化脓性阑尾炎临床路径（2019年版）.docx",
-    "out": "CP-D1C4A2E9.json",
+    "out": "CP-5A4761AD.json",
     "assets": 63,
     "entities": 40,
     "type_dist": {
@@ -192,10 +192,10 @@
     }
   },
   {
-    "doc_id": "CP-8187D059",
+    "doc_id": "CP-6A72690F",
     "title": "急性肠套叠",
     "file": "急性肠套叠临床路径（2019年版）.docx",
-    "out": "CP-8187D059.json",
+    "out": "CP-6A72690F.json",
     "assets": 60,
     "entities": 43,
     "type_dist": {
@@ -207,10 +207,10 @@
     }
   },
   {
-    "doc_id": "CP-D9764308",
+    "doc_id": "CP-CBEF4EC3",
     "title": "梅克尔憩室",
     "file": "梅克尔憩室临床路径（2019年版）.docx",
-    "out": "CP-D9764308.json",
+    "out": "CP-CBEF4EC3.json",
     "assets": 67,
     "entities": 41,
     "type_dist": {
@@ -222,10 +222,10 @@
     }
   },
   {
-    "doc_id": "CP-5597C910",
+    "doc_id": "CP-7FF318CF",
     "title": "甲状舌管囊肿或鳃源性囊肿",
     "file": "甲状舌管囊肿或鳃源性囊肿临床路径（2019年版）.docx",
-    "out": "CP-5597C910.json",
+    "out": "CP-7FF318CF.json",
     "assets": 60,
     "entities": 56,
     "type_dist": {
@@ -237,10 +237,10 @@
     }
   },
   {
-    "doc_id": "CP-91156E56",
+    "doc_id": "CP-A6D333F1",
     "title": "隐睾",
     "file": "隐睾临床路径（2019年版）.docx",
-    "out": "CP-91156E56.json",
+    "out": "CP-A6D333F1.json",
     "assets": 50,
     "entities": 39,
     "type_dist": {
@@ -252,10 +252,10 @@
     }
   },
   {
-    "doc_id": "CP-47A5CB97",
+    "doc_id": "CP-9002FD11",
     "title": "主动脉瓣病变人工机械瓣置换术",
     "file": "主动脉瓣病变人工机械瓣置换术临床路径（2019年版）.docx",
-    "out": "CP-47A5CB97.json",
+    "out": "CP-9002FD11.json",
     "assets": 85,
     "entities": 54,
     "type_dist": {
@@ -267,10 +267,10 @@
     }
   },
   {
-    "doc_id": "CP-4A99D43A",
+    "doc_id": "CP-37EB57EB",
     "title": "主动脉瓣置换术+冠状动脉旁路移植术",
     "file": "主动脉瓣置换术+冠状动脉旁路移植术（2019年版）.docx",
-    "out": "CP-4A99D43A.json",
+    "out": "CP-37EB57EB.json",
     "assets": 84,
     "entities": 78,
     "type_dist": {
@@ -282,10 +282,10 @@
     }
   },
   {
-    "doc_id": "CP-A1C1E04F",
+    "doc_id": "CP-A6D27B70",
     "title": "二尖瓣置换术+冠状动脉旁路移植术",
     "file": "二尖瓣置换术+冠状动脉旁路移植术（2019年版）.docx",
-    "out": "CP-A1C1E04F.json",
+    "out": "CP-A6D27B70.json",
     "assets": 84,
     "entities": 74,
     "type_dist": {
@@ -297,10 +297,10 @@
     }
   },
   {
-    "doc_id": "CP-9CEB8497",
+    "doc_id": "CP-9EBF3864",
     "title": "冠状动脉旁路移植术",
     "file": "冠状动脉旁路移植术临床路径（2019年版）.docx",
-    "out": "CP-9CEB8497.json",
+    "out": "CP-9EBF3864.json",
     "assets": 74,
     "entities": 61,
     "type_dist": {
@@ -312,10 +312,10 @@
     }
   },
   {
-    "doc_id": "CP-4A460D66",
+    "doc_id": "CP-F4BCD9AE",
     "title": "不稳定型心绞痛介入治疗",
     "file": "不稳定型心绞痛介入治疗临床路径（2019年版）.docx",
-    "out": "CP-4A460D66.json",
+    "out": "CP-F4BCD9AE.json",
     "assets": 93,
     "entities": 65,
     "type_dist": {
@@ -327,10 +327,10 @@
     }
   },
   {
-    "doc_id": "CP-F69E68FD",
+    "doc_id": "CP-BBF9BD84",
     "title": "病态窦房结综合征",
     "file": "病态窦房结综合征临床路径（2019年版）.docx",
-    "out": "CP-F69E68FD.json",
+    "out": "CP-BBF9BD84.json",
     "assets": 95,
     "entities": 43,
     "type_dist": {
@@ -342,10 +342,10 @@
     }
   },
   {
-    "doc_id": "CP-83E8D936",
+    "doc_id": "CP-CD9D99F7",
     "title": "乳腺良性肿瘤",
     "file": "乳腺良性肿瘤临床路径（2019年版）.docx",
-    "out": "CP-83E8D936.json",
+    "out": "CP-CD9D99F7.json",
     "assets": 67,
     "entities": 51,
     "type_dist": {
@@ -357,10 +357,10 @@
     }
   },
   {
-    "doc_id": "CP-4B080BD9",
+    "doc_id": "CP-ABA95E12",
     "title": "原发性肝细胞癌",
     "file": "原发性肝细胞癌临床路径（2019年版）.docx",
-    "out": "CP-4B080BD9.json",
+    "out": "CP-ABA95E12.json",
     "assets": 98,
     "entities": 94,
     "type_dist": {
@@ -372,10 +372,10 @@
     }
   },
   {
-    "doc_id": "CP-2FFEA393",
+    "doc_id": "CP-4B87F2D9",
     "title": "慢性胆囊炎(双版本）",
     "file": "慢性胆囊炎(双版本）临床路径（2019年版）.docx",
-    "out": "CP-2FFEA393.json",
+    "out": "CP-4B87F2D9.json",
     "assets": 140,
     "entities": 98,
     "type_dist": {
@@ -386,10 +386,10 @@
     }
   },
   {
-    "doc_id": "CP-F8E84B80",
+    "doc_id": "CP-5D8CBDF6",
     "title": "前列腺癌（开放前列腺癌根治术）",
     "file": "前列腺癌（开放前列腺癌根治术）临床路径（2019年版）.docx",
-    "out": "CP-F8E84B80.json",
+    "out": "CP-5D8CBDF6.json",
     "assets": 71,
     "entities": 35,
     "type_dist": {
@@ -401,10 +401,10 @@
     }
   },
   {
-    "doc_id": "CP-58C79F60",
+    "doc_id": "CP-119851C0",
     "title": "肾上腺无功能腺瘤（腹腔镜肾上腺无功能腺瘤切除术）",
     "file": "肾上腺无功能腺瘤（腹腔镜肾上腺无功能腺瘤切除术）临床路径（2019年版）.docx",
-    "out": "CP-58C79F60.json",
+    "out": "CP-119851C0.json",
     "assets": 70,
     "entities": 38,
     "type_dist": {
@@ -416,10 +416,10 @@
     }
   },
   {
-    "doc_id": "CP-DB5FCCD1",
+    "doc_id": "CP-CF54B9EA",
     "title": "肾盂癌（腹腔镜肾输尿管全长及膀胱部分切除术）",
     "file": "肾盂癌（腹腔镜肾输尿管全长及膀胱部分切除术）临床路径（2019年版）.docx",
-    "out": "CP-DB5FCCD1.json",
+    "out": "CP-CF54B9EA.json",
     "assets": 75,
     "entities": 40,
     "type_dist": {
@@ -430,10 +430,10 @@
     }
   },
   {
-    "doc_id": "CP-C4228B25",
+    "doc_id": "CP-B8371481",
     "title": "膀胱肿瘤经尿道等离子电切术",
     "file": "膀胱肿瘤经尿道等离子电切术临床路径（2019年版）.docx",
-    "out": "CP-C4228B25.json",
+    "out": "CP-B8371481.json",
     "assets": 66,
     "entities": 32,
     "type_dist": {
@@ -445,10 +445,10 @@
     }
   },
   {
-    "doc_id": "CP-C895DC9B",
+    "doc_id": "CP-A90C6C91",
     "title": "良性前列腺增生经尿道前列腺电切术",
     "file": "良性前列腺增生经尿道前列腺电切术临床路径（2019年版）.docx",
-    "out": "CP-C895DC9B.json",
+    "out": "CP-A90C6C91.json",
     "assets": 62,
     "entities": 29,
     "type_dist": {
@@ -459,10 +459,10 @@
     }
   },
   {
-    "doc_id": "CP-FE02B623",
+    "doc_id": "CP-4E4B50B9",
     "title": "良性前列腺增生经尿道前列腺等离子电切术",
     "file": "良性前列腺增生经尿道前列腺等离子电切术临床路径（2019年版）.docx",
-    "out": "CP-FE02B623.json",
+    "out": "CP-4E4B50B9.json",
     "assets": 67,
     "entities": 30,
     "type_dist": {
@@ -474,10 +474,10 @@
     }
   },
   {
-    "doc_id": "CP-57389171",
+    "doc_id": "CP-528BBC03",
     "title": "输尿管癌（腹腔镜机器人辅助腹腔镜切除术）",
     "file": "输尿管癌（腹腔镜机器人辅助腹腔镜切除术）临床路径（2019年版）.docx",
-    "out": "CP-57389171.json",
+    "out": "CP-528BBC03.json",
     "assets": 69,
     "entities": 42,
     "type_dist": {
@@ -488,10 +488,10 @@
     }
   },
   {
-    "doc_id": "CP-E7DC6A25",
+    "doc_id": "CP-6D166D76",
     "title": "上消化道出血",
     "file": "上消化道出血临床路径（2019年版）.docx",
-    "out": "CP-E7DC6A25.json",
+    "out": "CP-6D166D76.json",
     "assets": 79,
     "entities": 44,
     "type_dist": {
@@ -502,10 +502,10 @@
     }
   },
   {
-    "doc_id": "CP-EBE13D80",
+    "doc_id": "CP-2C118DB0",
     "title": "内镜下胃息肉切除术",
     "file": "内镜下胃息肉切除术临床路径（2019年版）.docx",
-    "out": "CP-EBE13D80.json",
+    "out": "CP-2C118DB0.json",
     "assets": 74,
     "entities": 47,
     "type_dist": {
@@ -517,10 +517,10 @@
     }
   },
   {
-    "doc_id": "CP-00206730",
+    "doc_id": "CP-F95F7FB6",
     "title": "十二指肠溃疡出血",
     "file": "十二指肠溃疡出血临床路径（2019年版）.docx",
-    "out": "CP-00206730.json",
+    "out": "CP-F95F7FB6.json",
     "assets": 87,
     "entities": 41,
     "type_dist": {
@@ -532,10 +532,10 @@
     }
   },
   {
-    "doc_id": "CP-F13CF31B",
+    "doc_id": "CP-7B7EC33C",
     "title": "大肠息肉",
     "file": "大肠息肉临床路径（2019年版）.docx",
-    "out": "CP-F13CF31B.json",
+    "out": "CP-7B7EC33C.json",
     "assets": 57,
     "entities": 36,
     "type_dist": {
@@ -547,10 +547,10 @@
     }
   },
   {
-    "doc_id": "CP-CFD7BC65",
+    "doc_id": "CP-5312CCBE",
     "title": "溃疡性结肠炎中度",
     "file": "溃疡性结肠炎中度临床路径（2019年版）.docx",
-    "out": "CP-CFD7BC65.json",
+    "out": "CP-5312CCBE.json",
     "assets": 104,
     "entities": 38,
     "type_dist": {
@@ -561,10 +561,10 @@
     }
   },
   {
-    "doc_id": "CP-8054EA21",
+    "doc_id": "CP-FBA85B38",
     "title": "经内镜胆管支架置入术",
     "file": "经内镜胆管支架置入术临床路径（2019年版）.docx",
-    "out": "CP-8054EA21.json",
+    "out": "CP-FBA85B38.json",
     "assets": 75,
     "entities": 43,
     "type_dist": {
@@ -576,10 +576,10 @@
     }
   },
   {
-    "doc_id": "CP-08064DD9",
+    "doc_id": "CP-C3329259",
     "title": "肝硬化并发肝性脑病",
     "file": "肝硬化并发肝性脑病临床路径（2019年版）.docx",
-    "out": "CP-08064DD9.json",
+    "out": "CP-C3329259.json",
     "assets": 82,
     "entities": 50,
     "type_dist": {
@@ -590,10 +590,10 @@
     }
   },
   {
-    "doc_id": "CP-AFA4330A",
+    "doc_id": "CP-89CFC741",
     "title": "肝硬化腹水",
     "file": "肝硬化腹水临床路径（2019年版）.docx",
-    "out": "CP-AFA4330A.json",
+    "out": "CP-89CFC741.json",
     "assets": 67,
     "entities": 46,
     "type_dist": {
@@ -604,10 +604,10 @@
     }
   },
   {
-    "doc_id": "CP-D2CD71FC",
+    "doc_id": "CP-FA3AA87B",
     "title": "胃溃疡合并出血（药物治疗）",
     "file": "胃溃疡合并出血（药物治疗）临床路径（2019年版）.docx",
-    "out": "CP-D2CD71FC.json",
+    "out": "CP-FA3AA87B.json",
     "assets": 83,
     "entities": 34,
     "type_dist": {
@@ -619,10 +619,10 @@
     }
   },
   {
-    "doc_id": "CP-EE4CDDFA",
+    "doc_id": "CP-C958AC3D",
     "title": "胆总管结石",
     "file": "胆总管结石临床路径（2019年版）.docx",
-    "out": "CP-EE4CDDFA.json",
+    "out": "CP-C958AC3D.json",
     "assets": 66,
     "entities": 43,
     "type_dist": {
@@ -633,10 +633,10 @@
     }
   },
   {
-    "doc_id": "CP-AE68B239",
+    "doc_id": "CP-2C09E321",
     "title": "贲门失弛症内镜下气囊扩张术",
     "file": "贲门失弛症内镜下气囊扩张术临床路径（2019年版）.docx",
-    "out": "CP-AE68B239.json",
+    "out": "CP-2C09E321.json",
     "assets": 74,
     "entities": 29,
     "type_dist": {
@@ -648,10 +648,10 @@
     }
   },
   {
-    "doc_id": "CP-F15572C1",
+    "doc_id": "CP-A7AAAF16",
     "title": "慢性泪囊炎泪囊鼻腔吻合术",
     "file": "慢性泪囊炎泪囊鼻腔吻合术临床路径（2019年版）.docx",
-    "out": "CP-F15572C1.json",
+    "out": "CP-A7AAAF16.json",
     "assets": 64,
     "entities": 29,
     "type_dist": {
@@ -662,10 +662,10 @@
     }
   },
   {
-    "doc_id": "CP-1ED7D443",
+    "doc_id": "CP-508FCFAF",
     "title": "角膜裂伤",
     "file": "角膜裂伤临床路径（2019年版）.docx",
-    "out": "CP-1ED7D443.json",
+    "out": "CP-508FCFAF.json",
     "assets": 63,
     "entities": 30,
     "type_dist": {
@@ -676,10 +676,10 @@
     }
   },
   {
-    "doc_id": "CP-CBF09383",
+    "doc_id": "CP-D5FF6D31",
     "title": "难治性青光眼睫状体冷凝术",
     "file": "难治性青光眼睫状体冷凝术临床路径（2019年版）.docx",
-    "out": "CP-CBF09383.json",
+    "out": "CP-D5FF6D31.json",
     "assets": 60,
     "entities": 29,
     "type_dist": {
@@ -691,10 +691,10 @@
     }
   },
   {
-    "doc_id": "CP-C9804452",
+    "doc_id": "CP-D235C1E7",
     "title": "大脑凸面脑膜瘤",
     "file": "大脑凸面脑膜瘤临床路径（2019年版）.docx",
-    "out": "CP-C9804452.json",
+    "out": "CP-D235C1E7.json",
     "assets": 81,
     "entities": 70,
     "type_dist": {
@@ -706,10 +706,10 @@
     }
   },
   {
-    "doc_id": "CP-9805D34C",
+    "doc_id": "CP-6482F3F6",
     "title": "大脑半球胶质瘤",
     "file": "大脑半球胶质瘤临床路径（2019年版）.docx",
-    "out": "CP-9805D34C.json",
+    "out": "CP-6482F3F6.json",
     "assets": 92,
     "entities": 84,
     "type_dist": {
@@ -721,10 +721,10 @@
     }
   },
   {
-    "doc_id": "CP-11963C6B",
+    "doc_id": "CP-20CE9127",
     "title": "慢性化脓性中耳炎",
     "file": "慢性化脓性中耳炎临床路径（2019年版）.docx",
-    "out": "CP-11963C6B.json",
+    "out": "CP-20CE9127.json",
     "assets": 73,
     "entities": 45,
     "type_dist": {
@@ -736,10 +736,10 @@
     }
   },
   {
-    "doc_id": "CP-6334F79A",
+    "doc_id": "CP-037625AF",
     "title": "甲状腺肿瘤",
     "file": "甲状腺肿瘤临床路径（2019年版） .docx",
-    "out": "CP-6334F79A.json",
+    "out": "CP-037625AF.json",
     "assets": 68,
     "entities": 54,
     "type_dist": {
@@ -751,10 +751,10 @@
     }
   },
   {
-    "doc_id": "CP-E2D2309B",
+    "doc_id": "CP-2B3B391B",
     "title": "腺样体肥大",
     "file": "腺样体肥大临床路径（2019年版）.docx",
-    "out": "CP-E2D2309B.json",
+    "out": "CP-2B3B391B.json",
     "assets": 62,
     "entities": 40,
     "type_dist": {
@@ -766,10 +766,10 @@
     }
   },
   {
-    "doc_id": "CP-2D3AC16A",
+    "doc_id": "CP-BC072AEB",
     "title": "自身免疫性溶血性贫血",
     "file": "自身免疫性溶血性贫血临床路径（2019年版）.docx",
-    "out": "CP-2D3AC16A.json",
+    "out": "CP-BC072AEB.json",
     "assets": 84,
     "entities": 38,
     "type_dist": {
@@ -781,10 +781,10 @@
     }
   },
   {
-    "doc_id": "CP-5477537C",
+    "doc_id": "CP-05E1A4C7",
     "title": "血友病A",
     "file": "血友病A临床路径（2019年版）.docx",
-    "out": "CP-5477537C.json",
+    "out": "CP-05E1A4C7.json",
     "assets": 82,
     "entities": 38,
     "type_dist": {
@@ -796,10 +796,10 @@
     }
   },
   {
-    "doc_id": "CP-3D74065A",
+    "doc_id": "CP-5A9C82C2",
     "title": "股骨干骨折",
     "file": "股骨干骨折临床路径（2019年版）.docx",
-    "out": "CP-3D74065A.json",
+    "out": "CP-5A9C82C2.json",
     "assets": 93,
     "entities": 55,
     "type_dist": {

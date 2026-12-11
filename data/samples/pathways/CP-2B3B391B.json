@@ -1,0 +1,2145 @@
+[
+  {
+    "asset_id": "CP-2B3B391B-S001",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-2B3B391B",
+      "title": "腺样体肥大",
+      "version": "2019",
+      "section": "文档开头",
+      "locator": "段落1",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "腺样体肥大临床路径"
+    },
+    "entities": [
+      {
+        "mention": "腺样体肥大",
+        "type": "Disease",
+        "std_id": null,
+        "role": "第一诊断",
+        "conf": 0.95
+      }
+    ],
+    "relations": [],
+    "provenance": {
+      "quote": "腺样体肥大临床路径",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:0c347a7aa731dafc"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-2B3B391B-S002",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-2B3B391B",
+      "title": "腺样体肥大",
+      "version": "2019",
+      "section": "文档开头",
+      "locator": "段落2",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（2019年版）"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（2019年版）",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:cfef7e8e7ea5a19b"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-2B3B391B-S003",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-2B3B391B",
+      "title": "腺样体肥大",
+      "version": "2019",
+      "section": "一、腺样体肥大临床路径标准住院流程",
+      "locator": "段落4",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "一、腺样体肥大临床路径标准住院流程"
+    },
+    "entities": [
+      {
+        "mention": "腺样体肥大",
+        "type": "Disease",
+        "std_id": null,
+        "role": "第一诊断",
+        "conf": 0.95
+      }
+    ],
+    "relations": [],
+    "provenance": {
+      "quote": "一、腺样体肥大临床路径标准住院流程",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:0f269bc7e28556ab"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-2B3B391B-S004",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-2B3B391B",
+      "title": "腺样体肥大",
+      "version": "2019",
+      "section": "（一）适用对象",
+      "locator": "段落5",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（一）适用对象"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（一）适用对象",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:1fa4c1576625704d"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-2B3B391B-S005",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-2B3B391B",
+      "title": "腺样体肥大",
+      "version": "2019",
+      "section": "（一）适用对象",
+      "locator": "段落6",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "第一诊断为腺样体肥大（ICD-10：J35.2）。"
+    },
+    "entities": [
+      {
+        "mention": "腺样体肥大",
+        "type": "Disease",
+        "std_id": "ICD-10:J35.2",
+        "role": "第一诊断",
+        "conf": 0.95
+      },
+      {
+        "mention": "J35.2",
+        "type": "Code",
+        "std_id": "ICD-10:J35.2",
+        "role": "标准编码",
+        "conf": 0.99
+      }
+    ],
+    "relations": [
+      {
+        "head": "腺样体肥大",
+        "pred": "对应标准编码",
+        "tail": "ICD-10:J35.2",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "第一诊断为腺样体肥大（ICD-10：J35.2）。",
+      "page": null,
+      "standard_ref": [
+        "ICD-10:J35.2"
+      ],
+      "source_hash": "sha256:52ae4189d4b86fe3"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.79,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-2B3B391B-S006",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-2B3B391B",
+      "title": "腺样体肥大",
+      "version": "2019",
+      "section": "（一）适用对象",
+      "locator": "段落7",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "行鼻内镜下经鼻腺样体切除术（ICD-9-CM-3:28.6x001），或腺样体切除术（ICD-9-CM-3:28.6x002），或鼻内镜下腺样体消融术（ICD-9-CM-3:28.6x005）。"
+    },
+    "entities": [
+      {
+        "mention": "28.6",
+        "type": "Code",
+        "std_id": "ICD-9-CM-3:28.6",
+        "role": "手术操作编码",
+        "conf": 0.99
+      },
+      {
+        "mention": "切除术",
+        "type": "Operation",
+        "std_id": null,
+        "role": "治疗操作",
+        "conf": 0.8
+      }
+    ],
+    "relations": [
+      {
+        "head": "腺样体肥大",
+        "pred": "推荐治疗",
+        "tail": "治疗/用药集合",
+        "evidence_based": true
+      },
+      {
+        "head": "腺样体肥大",
+        "pred": "对应标准编码",
+        "tail": "ICD-9-CM-3:28.6",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "行鼻内镜下经鼻腺样体切除术（ICD-9-CM-3:28.6x001），或腺样体切除术（ICD-9-CM-3:28.6x002），或鼻内镜下腺样体消融术（ICD-9-CM-3:28.6x005）。",
+      "page": null,
+      "standard_ref": [
+        "ICD-9-CM-3:28.6"
+      ],
+      "source_hash": "sha256:d9ea363cde5f48d7"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.79,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-2B3B391B-S007",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-2B3B391B",
+      "title": "腺样体肥大",
+      "version": "2019",
+      "section": "（二）诊断依据",
+      "locator": "段落8",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（二）诊断依据"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（二）诊断依据",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:db8c88524d1ecbff"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-2B3B391B-S008",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-2B3B391B",
+      "title": "腺样体肥大",
+      "version": "2019",
+      "section": "（二）诊断依据",
+      "locator": "段落9",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "根据《临床诊疗指南·耳鼻咽喉头颈外科分册》（中华医学会编著，人民卫生出版社，2009年）和《临床技术操作规范·耳鼻喉科头颈外科分册》（中华医学会编著，人民军医出版社，2009年）。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "根据《临床诊疗指南·耳鼻咽喉头颈外科分册》（中华医学会编著，人民卫生出版社，2009年）和《临床技术操作规范·耳鼻喉科头颈外科分册》（中华医学会编著，人民军医出版社，2009年）。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:e0e51b512ab72f5a"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-2B3B391B-S009",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-2B3B391B",
+      "title": "腺样体肥大",
+      "version": "2019",
+      "section": "（二）诊断依据",
+      "locator": "段落10",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "(1) 症状：鼻塞、张口呼吸、睡眠打鼾、耳闷、听力下降。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "(1) 症状：鼻塞、张口呼吸、睡眠打鼾、耳闷、听力下降。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:015b8e8070cccf1f"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-2B3B391B-S010",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-2B3B391B",
+      "title": "腺样体肥大",
+      "version": "2019",
+      "section": "（二）诊断依据",
+      "locator": "段落11",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "(2) 体征：腺样体肥大，可伴有鼓室积液，严重者可出现腺样体面容。"
+    },
+    "entities": [
+      {
+        "mention": "腺样体肥大",
+        "type": "Disease",
+        "std_id": null,
+        "role": "第一诊断",
+        "conf": 0.95
+      }
+    ],
+    "relations": [],
+    "provenance": {
+      "quote": "(2) 体征：腺样体肥大，可伴有鼓室积液，严重者可出现腺样体面容。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:e8f05be306d27c17"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-2B3B391B-S011",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-2B3B391B",
+      "title": "腺样体肥大",
+      "version": "2019",
+      "section": "（二）诊断依据",
+      "locator": "段落12",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "(3) 影像学或电子鼻咽镜/鼻内镜检查：提示腺样体肥大。（三）选择治疗方案的依据"
+    },
+    "entities": [
+      {
+        "mention": "腺样体肥大",
+        "type": "Disease",
+        "std_id": null,
+        "role": "第一诊断",
+        "conf": 0.95
+      }
+    ],
+    "relations": [],
+    "provenance": {
+      "quote": "(3) 影像学或电子鼻咽镜/鼻内镜检查：提示腺样体肥大。（三）选择治疗方案的依据",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:78097118797cd4e5"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-2B3B391B-S012",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-2B3B391B",
+      "title": "腺样体肥大",
+      "version": "2019",
+      "section": "（二）诊断依据",
+      "locator": "段落13",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "根据《临床诊疗指南·耳鼻咽喉头颈外科分册》（中华医学会编著，人民卫生出版社，2009年）和《临床技术操作规范·耳鼻喉科头颈外科分册》（中华医学会编著，人民军医出版社，2009年）。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "根据《临床诊疗指南·耳鼻咽喉头颈外科分册》（中华医学会编著，人民卫生出版社，2009年）和《临床技术操作规范·耳鼻喉科头颈外科分册》（中华医学会编著，人民军医出版社，2009年）。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:e0e51b512ab72f5a"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-2B3B391B-S013",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-2B3B391B",
+      "title": "腺样体肥大",
+      "version": "2019",
+      "section": "（二）诊断依据",
+      "locator": "段落14",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "内镜下低温等离子腺样体切除术"
+    },
+    "entities": [
+      {
+        "mention": "切除术",
+        "type": "Operation",
+        "std_id": null,
+        "role": "治疗操作",
+        "conf": 0.8
+      }
+    ],
+    "relations": [
+      {
+        "head": "腺样体肥大",
+        "pred": "推荐治疗",
+        "tail": "治疗/用药集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "内镜下低温等离子腺样体切除术",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:e333046d8fab1389"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-2B3B391B-S014",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-2B3B391B",
+      "title": "腺样体肥大",
+      "version": "2019",
+      "section": "（四）标准住院日≤5天",
+      "locator": "段落15",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（四）标准住院日≤5天"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（四）标准住院日≤5天",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:ff195d0bceaa9831"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-2B3B391B-S015",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-2B3B391B",
+      "title": "腺样体肥大",
+      "version": "2019",
+      "section": "（五）进入路径的标准",
+      "locator": "段落16",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（五）进入路径的标准"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（五）进入路径的标准",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:56b1a4d0074f0109"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-2B3B391B-S016",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-2B3B391B",
+      "title": "腺样体肥大",
+      "version": "2019",
+      "section": "1.第一诊断必须符合ICD-10：J35.2腺样体肥大疾病编码。",
+      "locator": "段落17",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "1.第一诊断必须符合ICD-10：J35.2腺样体肥大疾病编码。"
+    },
+    "entities": [
+      {
+        "mention": "腺样体肥大",
+        "type": "Disease",
+        "std_id": "ICD-10:J35.2",
+        "role": "第一诊断",
+        "conf": 0.95
+      },
+      {
+        "mention": "J35.2",
+        "type": "Code",
+        "std_id": "ICD-10:J35.2",
+        "role": "标准编码",
+        "conf": 0.99
+      }
+    ],
+    "relations": [
+      {
+        "head": "腺样体肥大",
+        "pred": "对应标准编码",
+        "tail": "ICD-10:J35.2",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "1.第一诊断必须符合ICD-10：J35.2腺样体肥大疾病编码。",
+      "page": null,
+      "standard_ref": [
+        "ICD-10:J35.2"
+      ],
+      "source_hash": "sha256:703c2488c4eb7ca6"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.79,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-2B3B391B-S017",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-2B3B391B",
+      "title": "腺样体肥大",
+      "version": "2019",
+      "section": "2.当患者同时具有其他疾病诊断，但住院期间不需要特殊处理也不影响第一诊断的临床路径流程实施时，可以进入路径。",
+      "locator": "段落18",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "2.当患者同时具有其他疾病诊断，但住院期间不需要特殊处理也不影响第一诊断的临床路径流程实施时，可以进入路径。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "2.当患者同时具有其他疾病诊断，但住院期间不需要特殊处理也不影响第一诊断的临床路径流程实施时，可以进入路径。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:b91e5da005c1923e"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-2B3B391B-S018",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-2B3B391B",
+      "title": "腺样体肥大",
+      "version": "2019",
+      "section": "（六）术前准备≤2天",
+      "locator": "段落19",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（六）术前准备≤2天"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（六）术前准备≤2天",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:22c1031091a82ad9"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-2B3B391B-S019",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-2B3B391B",
+      "title": "腺样体肥大",
+      "version": "2019",
+      "section": "1.必需的检查项目：",
+      "locator": "段落20",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "1.必需的检查项目："
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "1.必需的检查项目：",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:ee80bc2ecf9dc1fd"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-2B3B391B-S020",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-2B3B391B",
+      "title": "腺样体肥大",
+      "version": "2019",
+      "section": "1.必需的检查项目：",
+      "locator": "段落21",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（1）血常规、尿常规。"
+    },
+    "entities": [
+      {
+        "mention": "血常规",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "尿常规",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      }
+    ],
+    "relations": [
+      {
+        "head": "腺样体肥大",
+        "pred": "需检查",
+        "tail": "检查项目集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "（1）血常规、尿常规。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:32452d607be32145"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.74,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-2B3B391B-S021",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-2B3B391B",
+      "title": "腺样体肥大",
+      "version": "2019",
+      "section": "1.必需的检查项目：",
+      "locator": "段落22",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（2）肝肾功能、电解质、血糖、凝血功能。"
+    },
+    "entities": [
+      {
+        "mention": "肾功能",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "凝血功能",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      }
+    ],
+    "relations": [
+      {
+        "head": "腺样体肥大",
+        "pred": "需检查",
+        "tail": "检查项目集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "（2）肝肾功能、电解质、血糖、凝血功能。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:a1e3c0eae3c799c2"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.74,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-2B3B391B-S022",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-2B3B391B",
+      "title": "腺样体肥大",
+      "version": "2019",
+      "section": "1.必需的检查项目：",
+      "locator": "段落23",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（3）感染性疾病筛查（乙型肝炎、丙型肝炎、梅毒、艾滋病等）。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（3）感染性疾病筛查（乙型肝炎、丙型肝炎、梅毒、艾滋病等）。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:641cad8a79bceb55"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-2B3B391B-S023",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-2B3B391B",
+      "title": "腺样体肥大",
+      "version": "2019",
+      "section": "1.必需的检查项目：",
+      "locator": "段落24",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（4）X线胸片、心电图。"
+    },
+    "entities": [
+      {
+        "mention": "心电图",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "胸片",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "线胸",
+        "type": "Drug",
+        "std_id": null,
+        "role": "用药",
+        "conf": 0.75
+      }
+    ],
+    "relations": [
+      {
+        "head": "腺样体肥大",
+        "pred": "需检查",
+        "tail": "检查项目集合",
+        "evidence_based": true
+      },
+      {
+        "head": "腺样体肥大",
+        "pred": "推荐治疗",
+        "tail": "治疗/用药集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "（4）X线胸片、心电图。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:8e49b97705b98a9b"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.76,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-2B3B391B-S024",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-2B3B391B",
+      "title": "腺样体肥大",
+      "version": "2019",
+      "section": "2.根据患者情况可选择的检查项目：",
+      "locator": "段落25",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "2.根据患者情况可选择的检查项目："
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "2.根据患者情况可选择的检查项目：",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:e0e2c959156179ae"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-2B3B391B-S025",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-2B3B391B",
+      "title": "腺样体肥大",
+      "version": "2019",
+      "section": "2.根据患者情况可选择的检查项目：",
+      "locator": "段落26",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（1）鼻内镜/电子鼻咽镜检查。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（1）鼻内镜/电子鼻咽镜检查。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:7664054ac4b337b3"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-2B3B391B-S026",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-2B3B391B",
+      "title": "腺样体肥大",
+      "version": "2019",
+      "section": "2.根据患者情况可选择的检查项目：",
+      "locator": "段落27",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（2）PSG检查或睡眠血氧检测。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（2）PSG检查或睡眠血氧检测。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:5fb17748361283d1"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-2B3B391B-S027",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-2B3B391B",
+      "title": "腺样体肥大",
+      "version": "2019",
+      "section": "2.根据患者情况可选择的检查项目：",
+      "locator": "段落28",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（3）听力学检查：电测听、声导抗等。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（3）听力学检查：电测听、声导抗等。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:d744edb25fb56d56"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-2B3B391B-S028",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-2B3B391B",
+      "title": "腺样体肥大",
+      "version": "2019",
+      "section": "2.根据患者情况可选择的检查项目：",
+      "locator": "段落29",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（4）影像学检查：鼻腔和鼻咽部CT。"
+    },
+    "entities": [
+      {
+        "mention": "CT",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      }
+    ],
+    "relations": [
+      {
+        "head": "腺样体肥大",
+        "pred": "需检查",
+        "tail": "检查项目集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "（4）影像学检查：鼻腔和鼻咽部CT。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:bd99701072f26c40"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-2B3B391B-S029",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-2B3B391B",
+      "title": "腺样体肥大",
+      "version": "2019",
+      "section": "2.根据患者情况可选择的检查项目：",
+      "locator": "段落30",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（5）ABO血型"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（5）ABO血型",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:15f8acc69dcbec82"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-2B3B391B-S030",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-2B3B391B",
+      "title": "腺样体肥大",
+      "version": "2019",
+      "section": "（七）抗菌药物选择与使用时机",
+      "locator": "段落31",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（七）抗菌药物选择与使用时机"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（七）抗菌药物选择与使用时机",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:736a7098c63ce073"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-2B3B391B-S031",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-2B3B391B",
+      "title": "腺样体肥大",
+      "version": "2019",
+      "section": "（七）抗菌药物选择与使用时机",
+      "locator": "段落32",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "按照《抗菌药物临床应用指导原则》（卫医发〔2015〕43号）合理选用抗菌药物。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "按照《抗菌药物临床应用指导原则》（卫医发〔2015〕43号）合理选用抗菌药物。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:2e9b7e4fb6d2180c"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-2B3B391B-S032",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-2B3B391B",
+      "title": "腺样体肥大",
+      "version": "2019",
+      "section": "（八）手术时间、麻醉方式以及主要药物",
+      "locator": "段落33",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（八）手术时间、麻醉方式以及主要药物"
+    },
+    "entities": [
+      {
+        "mention": "手术",
+        "type": "Operation",
+        "std_id": null,
+        "role": "治疗操作",
+        "conf": 0.8
+      }
+    ],
+    "relations": [
+      {
+        "head": "腺样体肥大",
+        "pred": "推荐治疗",
+        "tail": "治疗/用药集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "（八）手术时间、麻醉方式以及主要药物",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:198575561acfd45d"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-2B3B391B-S033",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-2B3B391B",
+      "title": "腺样体肥大",
+      "version": "2019",
+      "section": "1.手术时间为：入院3天内。",
+      "locator": "段落34",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "1.手术时间为：入院3天内。"
+    },
+    "entities": [
+      {
+        "mention": "手术",
+        "type": "Operation",
+        "std_id": null,
+        "role": "治疗操作",
+        "conf": 0.8
+      }
+    ],
+    "relations": [
+      {
+        "head": "腺样体肥大",
+        "pred": "推荐治疗",
+        "tail": "治疗/用药集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "1.手术时间为：入院3天内。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:acb5cbe894f83419"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-2B3B391B-S034",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-2B3B391B",
+      "title": "腺样体肥大",
+      "version": "2019",
+      "section": "2.麻醉方式：全身麻醉。",
+      "locator": "段落35",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "2.麻醉方式：全身麻醉。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "2.麻醉方式：全身麻醉。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:82233e5b36841753"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-2B3B391B-S035",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-2B3B391B",
+      "title": "腺样体肥大",
+      "version": "2019",
+      "section": "3.主要药物：术前用药主要根据患者症状应用相应药物。",
+      "locator": "段落36",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "3.主要药物：术前用药主要根据患者症状应用相应药物。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "3.主要药物：术前用药主要根据患者症状应用相应药物。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:f2b1f7a176d4cf59"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-2B3B391B-S036",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-2B3B391B",
+      "title": "腺样体肥大",
+      "version": "2019",
+      "section": "（九）术后恢复期间的主要监测项目、检查和药物",
+      "locator": "段落37",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（九）术后恢复期间的主要监测项目、检查和药物"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（九）术后恢复期间的主要监测项目、检查和药物",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:a5d03fb4685b345d"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-2B3B391B-S037",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-2B3B391B",
+      "title": "腺样体肥大",
+      "version": "2019",
+      "section": "1.根据患者的情况确定复查的检查项目。",
+      "locator": "段落38",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "1.根据患者的情况确定复查的检查项目。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "1.根据患者的情况确定复查的检查项目。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:62c180a267f3b869"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-2B3B391B-S038",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-2B3B391B",
+      "title": "腺样体肥大",
+      "version": "2019",
+      "section": "1.根据患者的情况确定复查的检查项目。",
+      "locator": "段落39",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "2.按照《抗菌药物临床应用指导原则》（卫医发〔2015〕43号）合理选用抗菌药物；酌情使用止血药，局部黏膜血管收缩剂和（或）黏液促排剂，可用含漱液漱口。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "2.按照《抗菌药物临床应用指导原则》（卫医发〔2015〕43号）合理选用抗菌药物；酌情使用止血药，局部黏膜血管收缩剂和（或）黏液促排剂，可用含漱液漱口。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:c43b9ae07da373e7"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-2B3B391B-S039",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-2B3B391B",
+      "title": "腺样体肥大",
+      "version": "2019",
+      "section": "（十）出院标准",
+      "locator": "段落40",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（十）出院标准"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（十）出院标准",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:9b379c2a4e6cd8c8"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-2B3B391B-S040",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-2B3B391B",
+      "title": "腺样体肥大",
+      "version": "2019",
+      "section": "1. 一般情况良好，局部无感染征象。",
+      "locator": "段落41",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "1. 一般情况良好，局部无感染征象。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "1. 一般情况良好，局部无感染征象。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:e18803cec80f5565"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-2B3B391B-S041",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-2B3B391B",
+      "title": "腺样体肥大",
+      "version": "2019",
+      "section": "2.无需要住院处理的并发症。",
+      "locator": "段落42",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "2.无需要住院处理的并发症。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "2.无需要住院处理的并发症。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:6234c9a15e9ffab0"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-2B3B391B-S042",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-2B3B391B",
+      "title": "腺样体肥大",
+      "version": "2019",
+      "section": "（十一）变异及原因分析",
+      "locator": "段落43",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（十一）变异及原因分析"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（十一）变异及原因分析",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:1bb680a537f58388"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-2B3B391B-S043",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-2B3B391B",
+      "title": "腺样体肥大",
+      "version": "2019",
+      "section": "1. 伴有影响手术的合并症，需进行相关诊断和治疗等，导致住院时间延长，治疗费用增加。",
+      "locator": "段落44",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "1. 伴有影响手术的合并症，需进行相关诊断和治疗等，导致住院时间延长，治疗费用增加。"
+    },
+    "entities": [
+      {
+        "mention": "手术",
+        "type": "Operation",
+        "std_id": null,
+        "role": "治疗操作",
+        "conf": 0.8
+      }
+    ],
+    "relations": [
+      {
+        "head": "腺样体肥大",
+        "pred": "推荐治疗",
+        "tail": "治疗/用药集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "1. 伴有影响手术的合并症，需进行相关诊断和治疗等，导致住院时间延长，治疗费用增加。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:28d6390c7b3a5dea"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-2B3B391B-S044",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-2B3B391B",
+      "title": "腺样体肥大",
+      "version": "2019",
+      "section": "2.出现手术并发症，需进一步诊断和治疗，导致住院时间延长，治疗费用增加。",
+      "locator": "段落45",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "2.出现手术并发症，需进一步诊断和治疗，导致住院时间延长，治疗费用增加。"
+    },
+    "entities": [
+      {
+        "mention": "手术",
+        "type": "Operation",
+        "std_id": null,
+        "role": "治疗操作",
+        "conf": 0.8
+      }
+    ],
+    "relations": [
+      {
+        "head": "腺样体肥大",
+        "pred": "推荐治疗",
+        "tail": "治疗/用药集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "2.出现手术并发症，需进一步诊断和治疗，导致住院时间延长，治疗费用增加。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:88662592165699b7"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-2B3B391B-S045",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-2B3B391B",
+      "title": "腺样体肥大",
+      "version": "2019",
+      "section": "二、腺样体肥大临床路径表单",
+      "locator": "段落47",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "二、腺样体肥大临床路径表单"
+    },
+    "entities": [
+      {
+        "mention": "腺样体肥大",
+        "type": "Disease",
+        "std_id": null,
+        "role": "第一诊断",
+        "conf": 0.95
+      }
+    ],
+    "relations": [],
+    "provenance": {
+      "quote": "二、腺样体肥大临床路径表单",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:f3315d5bc3cd50a4"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-2B3B391B-S046",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-2B3B391B",
+      "title": "腺样体肥大",
+      "version": "2019",
+      "section": "二、腺样体肥大临床路径表单",
+      "locator": "段落48",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "适用对象：第一诊断为腺样体肥大（ICD-10:J35.2）"
+    },
+    "entities": [
+      {
+        "mention": "腺样体肥大",
+        "type": "Disease",
+        "std_id": "ICD-10:J35.2",
+        "role": "第一诊断",
+        "conf": 0.95
+      },
+      {
+        "mention": "J35.2",
+        "type": "Code",
+        "std_id": "ICD-10:J35.2",
+        "role": "标准编码",
+        "conf": 0.99
+      }
+    ],
+    "relations": [
+      {
+        "head": "腺样体肥大",
+        "pred": "对应标准编码",
+        "tail": "ICD-10:J35.2",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "适用对象：第一诊断为腺样体肥大（ICD-10:J35.2）",
+      "page": null,
+      "standard_ref": [
+        "ICD-10:J35.2"
+      ],
+      "source_hash": "sha256:649cfeb6af9e2337"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.79,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-2B3B391B-S047",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-2B3B391B",
+      "title": "腺样体肥大",
+      "version": "2019",
+      "section": "二、腺样体肥大临床路径表单",
+      "locator": "段落49",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "行鼻内镜下经鼻腺样体切除术（ICD-9-CM-3:28.6x001），或腺样体切除术（ICD-9-CM-3:28.6x002），或鼻内镜下腺样体消融术（ICD-9-CM-3:28.6x005）"
+    },
+    "entities": [
+      {
+        "mention": "28.6",
+        "type": "Code",
+        "std_id": "ICD-9-CM-3:28.6",
+        "role": "手术操作编码",
+        "conf": 0.99
+      },
+      {
+        "mention": "切除术",
+        "type": "Operation",
+        "std_id": null,
+        "role": "治疗操作",
+        "conf": 0.8
+      }
+    ],
+    "relations": [
+      {
+        "head": "腺样体肥大",
+        "pred": "推荐治疗",
+        "tail": "治疗/用药集合",
+        "evidence_based": true
+      },
+      {
+        "head": "腺样体肥大",
+        "pred": "对应标准编码",
+        "tail": "ICD-9-CM-3:28.6",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "行鼻内镜下经鼻腺样体切除术（ICD-9-CM-3:28.6x001），或腺样体切除术（ICD-9-CM-3:28.6x002），或鼻内镜下腺样体消融术（ICD-9-CM-3:28.6x005）",
+      "page": null,
+      "standard_ref": [
+        "ICD-9-CM-3:28.6"
+      ],
+      "source_hash": "sha256:1f867a8776598ea0"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.79,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-2B3B391B-S048",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-2B3B391B",
+      "title": "腺样体肥大",
+      "version": "2019",
+      "section": "二、腺样体肥大临床路径表单",
+      "locator": "段落50",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "患者姓名：\t\t\t性别：\t年龄：     门诊号：\t     住院号："
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "患者姓名：\t\t\t性别：\t年龄：     门诊号：\t     住院号：",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:46389114563bfb2b"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-2B3B391B-S049",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-2B3B391B",
+      "title": "腺样体肥大",
+      "version": "2019",
+      "section": "二、腺样体肥大临床路径表单",
+      "locator": "段落51",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "住院日期：  年  月  日   出院日期：  年  月  日  标准住院日：≤5天"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "住院日期：  年  月  日   出院日期：  年  月  日  标准住院日：≤5天",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:2fae148cee842d53"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-2B3B391B-S050",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-2B3B391B",
+      "title": "腺样体肥大",
+      "version": "2019",
+      "section": "二、腺样体肥大临床路径表单",
+      "locator": "段落52",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "*：实际操作时需明确写出具体的术式"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "*：实际操作时需明确写出具体的术式",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:fbb3dc905ace8520"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-2B3B391B-S051",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-2B3B391B",
+      "title": "腺样体肥大",
+      "version": "2019",
+      "section": "路径表单1",
+      "locator": "表1 行2（表头: 时间 | 住院第1天 | 住院第1～2天 （术前日））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "主 要 诊 疗 工 作 | □ 询问病史及体格检查 □ 完成病历书写 □ 上级医师查房及术前评估 □ 初步确定手术方式和日期 | □ 上级医师查房 □ 完成术前检查与术前评估 □ 根据检查结果等，进行术前讨论，确定手术方案 □ 完成必要的相关科室会诊 □ 签署手术知情同意书、自费用品协议书等 □ 患者及家属交代围术期注意事项"
+    },
+    "entities": [
+      {
+        "mention": "手术",
+        "type": "Operation",
+        "std_id": null,
+        "role": "治疗操作",
+        "conf": 0.8
+      }
+    ],
+    "relations": [
+      {
+        "head": "腺样体肥大",
+        "pred": "推荐治疗",
+        "tail": "治疗/用药集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "主 要 诊 疗 工 作 | □ 询问病史及体格检查 □ 完成病历书写 □ 上级医师查房及术前评估 □ 初步确定手术方式和日期 | □ 上级医师查房 □ 完成术前检查与术前评估 □ 根据检查结果等，进行术前讨论，确定手术方案 □ 完成必要的相关科室会诊 □ 签署手术知情同意书、自费用品协议书等 □ 患者及家属交代围术期注意事项",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:eee52d5a59038dd6"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-2B3B391B-S052",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-2B3B391B",
+      "title": "腺样体肥大",
+      "version": "2019",
+      "section": "路径表单1",
+      "locator": "表1 行3（表头: 时间 | 住院第1天 | 住院第1～2天 （术前日））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "重 点 医 嘱 | 长期医嘱： □ 耳鼻咽喉科护理常规 □ 二级或三级护理 □ 普通饮食 临时医嘱： □ 血常规、尿常规、ABO血型 □ 肝肾功能、血糖、电解质、凝血功能 □ 感染性疾病筛查 □ X线胸片、心电图 □ 鼻内镜/电子鼻咽镜检查 □ PSG检查/睡眠血氧检测 □ 酌情行听力学检查 □ 酌情行影像学检查 | 长期医嘱： □ 耳鼻咽喉科护理常规 □ 二级或三级护理 □ 普通饮食 □ 患者既往基础用药 临时医嘱： □ 术前医嘱：明日全身麻醉下腺样体切除术/腺样体等离子消融术 □ 术前禁食、禁水 □ 术前抗菌药物 □ 术前准备 □ 其他特殊医嘱"
+    },
+    "entities": [
+      {
+        "mention": "血常规",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "尿常规",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "肾功能",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "凝血功能",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "心电图",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "胸片",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "线胸",
+        "type": "Drug",
+        "std_id": null,
+        "role": "用药",
+        "conf": 0.75
+      },
+      {
+        "mention": "切除术",
+        "type": "Operation",
+        "std_id": null,
+        "role": "治疗操作",
+        "conf": 0.8
+      }
+    ],
+    "relations": [
+      {
+        "head": "腺样体肥大",
+        "pred": "需检查",
+        "tail": "检查项目集合",
+        "evidence_based": true
+      },
+      {
+        "head": "腺样体肥大",
+        "pred": "推荐治疗",
+        "tail": "治疗/用药集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "重 点 医 嘱 | 长期医嘱： □ 耳鼻咽喉科护理常规 □ 二级或三级护理 □ 普通饮食 临时医嘱： □ 血常规、尿常规、ABO血型 □ 肝肾功能、血糖、电解质、凝血功能 □ 感染性疾病筛查 □ X线胸片、心电图 □ 鼻内镜/电子鼻咽镜检查 □ PSG检查/睡眠血氧检测 □ 酌情行听力学检查 □ 酌情行影像学检查 | 长期医嘱： □ 耳鼻咽喉科护理常规 □ 二级或三级护理 □ 普通饮食 □ 患者既往基础用药 临时医嘱： □ 术前医嘱：明日全身麻醉下腺样体切除术/腺样体等离子消融术 □ 术前禁食、禁水 □ 术前抗菌药物 □ 术前准备 □ 其他特殊医嘱",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:4bfadf71c81da01f"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.86,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-2B3B391B-S053",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-2B3B391B",
+      "title": "腺样体肥大",
+      "version": "2019",
+      "section": "路径表单1",
+      "locator": "表1 行4（表头: 时间 | 住院第1天 | 住院第1～2天 （术前日））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "主要 护理 工作 | □ 介绍病房环境、设施和设备 □ 入院护理评估 | □ 宣教、备皮等术前准备 □ 提醒患者明晨禁水"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "主要 护理 工作 | □ 介绍病房环境、设施和设备 □ 入院护理评估 | □ 宣教、备皮等术前准备 □ 提醒患者明晨禁水",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:a02c0002cda4753d"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-2B3B391B-S054",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-2B3B391B",
+      "title": "腺样体肥大",
+      "version": "2019",
+      "section": "路径表单1",
+      "locator": "表1 行5（表头: 时间 | 住院第1天 | 住院第1～2天 （术前日））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "病情 变异 记录 | □无  □有，原因： 1. 2. | □无  □有，原因： 1. 2."
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "病情 变异 记录 | □无  □有，原因： 1. 2. | □无  □有，原因： 1. 2.",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:049e972035debc49"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-2B3B391B-S055",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-2B3B391B",
+      "title": "腺样体肥大",
+      "version": "2019",
+      "section": "路径表单1",
+      "locator": "表1 行6（表头: 时间 | 住院第1天 | 住院第1～2天 （术前日））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "护士 签名 |  | "
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "护士 签名 |  | ",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:ba2f2c2b33aeb858"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-2B3B391B-S056",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-2B3B391B",
+      "title": "腺样体肥大",
+      "version": "2019",
+      "section": "路径表单1",
+      "locator": "表1 行7（表头: 时间 | 住院第1天 | 住院第1～2天 （术前日））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "医师 签名 |  | "
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "医师 签名 |  | ",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:090375de01b650b7"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-2B3B391B-S057",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-2B3B391B",
+      "title": "腺样体肥大",
+      "version": "2019",
+      "section": "路径表单2",
+      "locator": "表2 行2（表头: 时间 | 住院第2～3天 （手术日） | 住院第3～4天 （术后第1天） | 住院第4～5天 （出院日））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "主 要 诊 疗 工 作 | □ 手术 □ 术者完成手术记录 □ 住院医师完成术后病程 □ 上级医师查房 □ 向患者及家属交代病情及术后注意事项 | □ 上级医师查房 □ 住院医师完成常规病历书写 □ 注意病情变化 □ 注意观察生命体征 □ 了解患者鼻腔、鼻咽部状况 | □ 上级医师查房，进行手术及伤口评估 □ 完成出院记录，出院证明书 □ 向患者及家属交代出院后的注意事项"
+    },
+    "entities": [
+      {
+        "mention": "手术",
+        "type": "Operation",
+        "std_id": null,
+        "role": "治疗操作",
+        "conf": 0.8
+      }
+    ],
+    "relations": [
+      {
+        "head": "腺样体肥大",
+        "pred": "推荐治疗",
+        "tail": "治疗/用药集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "主 要 诊 疗 工 作 | □ 手术 □ 术者完成手术记录 □ 住院医师完成术后病程 □ 上级医师查房 □ 向患者及家属交代病情及术后注意事项 | □ 上级医师查房 □ 住院医师完成常规病历书写 □ 注意病情变化 □ 注意观察生命体征 □ 了解患者鼻腔、鼻咽部状况 | □ 上级医师查房，进行手术及伤口评估 □ 完成出院记录，出院证明书 □ 向患者及家属交代出院后的注意事项",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:07787e2c2bea5047"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-2B3B391B-S058",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-2B3B391B",
+      "title": "腺样体肥大",
+      "version": "2019",
+      "section": "路径表单2",
+      "locator": "表2 行3（表头: 时间 | 住院第2～3天 （手术日） | 住院第3～4天 （术后第1天） | 住院第4～5天 （出院日））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "重 点 医 嘱 | 长期医嘱： □ 全身麻醉术后护理常规 □ 腺样体切除术/腺样体等离子消融术*术后护理常规 □ 一级护理 □ 冷流质饮食 □ 抗菌药物 临时医嘱： □ 标本送病理检查 □ 酌情心电监护 □ 酌情吸氧 □ 其他特殊医嘱 □ 漱口液 | 长期医嘱： □ 二级护理 □ 半流质饮食或普通饮食 □ 其他特殊医嘱  临时医嘱： □ 其他特殊医嘱 | 出院医嘱： □ 出院带药 □ 门诊随防"
+    },
+    "entities": [
+      {
+        "mention": "病理",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "切除术",
+        "type": "Operation",
+        "std_id": null,
+        "role": "治疗操作",
+        "conf": 0.8
+      }
+    ],
+    "relations": [
+      {
+        "head": "腺样体肥大",
+        "pred": "需检查",
+        "tail": "检查项目集合",
+        "evidence_based": true
+      },
+      {
+        "head": "腺样体肥大",
+        "pred": "推荐治疗",
+        "tail": "治疗/用药集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "重 点 医 嘱 | 长期医嘱： □ 全身麻醉术后护理常规 □ 腺样体切除术/腺样体等离子消融术*术后护理常规 □ 一级护理 □ 冷流质饮食 □ 抗菌药物 临时医嘱： □ 标本送病理检查 □ 酌情心电监护 □ 酌情吸氧 □ 其他特殊医嘱 □ 漱口液 | 长期医嘱： □ 二级护理 □ 半流质饮食或普通饮食 □ 其他特殊医嘱  临时医嘱： □ 其他特殊医嘱 | 出院医嘱： □ 出院带药 □ 门诊随防",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:65a4b544beb4f010"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.74,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-2B3B391B-S059",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-2B3B391B",
+      "title": "腺样体肥大",
+      "version": "2019",
+      "section": "路径表单2",
+      "locator": "表2 行4（表头: 时间 | 住院第2～3天 （手术日） | 住院第3～4天 （术后第1天） | 住院第4～5天 （出院日））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "主要 护理 工作 | □ 随时观察患者病情变化 □ 术后心理与生活护理 | □ 随时观察患者情况 □ 术后心理与生活护理 | □ 指导患者办理出院手续"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "主要 护理 工作 | □ 随时观察患者病情变化 □ 术后心理与生活护理 | □ 随时观察患者情况 □ 术后心理与生活护理 | □ 指导患者办理出院手续",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:a82de21c90b3c282"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-2B3B391B-S060",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-2B3B391B",
+      "title": "腺样体肥大",
+      "version": "2019",
+      "section": "路径表单2",
+      "locator": "表2 行5（表头: 时间 | 住院第2～3天 （手术日） | 住院第3～4天 （术后第1天） | 住院第4～5天 （出院日））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "病情 变异 记录 | □无  □有，原因： 1. 2. | □无  □有，原因： 1. 2. | □无  □有，原因： 1. 2."
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "病情 变异 记录 | □无  □有，原因： 1. 2. | □无  □有，原因： 1. 2. | □无  □有，原因： 1. 2.",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:5cb0d6e1faec3b2f"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-2B3B391B-S061",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-2B3B391B",
+      "title": "腺样体肥大",
+      "version": "2019",
+      "section": "路径表单2",
+      "locator": "表2 行6（表头: 时间 | 住院第2～3天 （手术日） | 住院第3～4天 （术后第1天） | 住院第4～5天 （出院日））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "护士 签名 |  |  | "
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "护士 签名 |  |  | ",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:71444dc46c840a87"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-2B3B391B-S062",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-2B3B391B",
+      "title": "腺样体肥大",
+      "version": "2019",
+      "section": "路径表单2",
+      "locator": "表2 行7（表头: 时间 | 住院第2～3天 （手术日） | 住院第3～4天 （术后第1天） | 住院第4～5天 （出院日））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "医师 签名 |  |  | "
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "医师 签名 |  |  | ",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:0eb37740e19a1c96"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  }
+]

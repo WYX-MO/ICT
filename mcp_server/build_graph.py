@@ -124,7 +124,7 @@ def main() -> None:
     v03_snapshot.append({
         "head": "原发性肝细胞癌", "pred": "推荐用药", "tail": "奥沙利铂",
         "head_type": "Disease", "tail_type": "Drug",
-        "asset_id": "CP-4B080BD9-S020",
+        "asset_id": "CP-ABA95E12-S020",
         "quote": "FOLFOX4方案：奥沙利铂85mg/m² 每2周重复一次",
         "std_ref": ["ICD-10:C22.0", "ATC:L01XA03"], "conf": 0.9,
     })

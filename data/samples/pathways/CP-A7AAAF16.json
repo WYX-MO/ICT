@@ -1,0 +1,2093 @@
+[
+  {
+    "asset_id": "CP-A7AAAF16-S001",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-A7AAAF16",
+      "title": "慢性泪囊炎泪囊鼻腔吻合术",
+      "version": "2019",
+      "section": "文档开头",
+      "locator": "段落1",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "慢性泪囊炎泪囊鼻腔吻合术临床路径"
+    },
+    "entities": [
+      {
+        "mention": "慢性泪囊炎泪囊鼻腔吻合术",
+        "type": "Disease",
+        "std_id": null,
+        "role": "第一诊断",
+        "conf": 0.95
+      }
+    ],
+    "relations": [],
+    "provenance": {
+      "quote": "慢性泪囊炎泪囊鼻腔吻合术临床路径",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:be5cd64e8fda2f90"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-A7AAAF16-S002",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-A7AAAF16",
+      "title": "慢性泪囊炎泪囊鼻腔吻合术",
+      "version": "2019",
+      "section": "文档开头",
+      "locator": "段落2",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（2019年版）"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（2019年版）",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:cfef7e8e7ea5a19b"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-A7AAAF16-S003",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-A7AAAF16",
+      "title": "慢性泪囊炎泪囊鼻腔吻合术",
+      "version": "2019",
+      "section": "一、慢性泪囊炎泪囊鼻腔吻合术临床路径标准住院流程",
+      "locator": "段落4",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "一、慢性泪囊炎泪囊鼻腔吻合术临床路径标准住院流程"
+    },
+    "entities": [
+      {
+        "mention": "慢性泪囊炎泪囊鼻腔吻合术",
+        "type": "Disease",
+        "std_id": null,
+        "role": "第一诊断",
+        "conf": 0.95
+      }
+    ],
+    "relations": [],
+    "provenance": {
+      "quote": "一、慢性泪囊炎泪囊鼻腔吻合术临床路径标准住院流程",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:f6e8ae002c91f11d"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-A7AAAF16-S004",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-A7AAAF16",
+      "title": "慢性泪囊炎泪囊鼻腔吻合术",
+      "version": "2019",
+      "section": "（一）适用对象",
+      "locator": "段落5",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（一）适用对象"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（一）适用对象",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:1fa4c1576625704d"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-A7AAAF16-S005",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-A7AAAF16",
+      "title": "慢性泪囊炎泪囊鼻腔吻合术",
+      "version": "2019",
+      "section": "（一）适用对象",
+      "locator": "段落6",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "第一诊断为慢性泪囊炎（ICD-10：H04.401），行泪囊鼻腔吻合术(ICD-9-CM-3:09.81）。"
+    },
+    "entities": [
+      {
+        "mention": "H04.401",
+        "type": "Code",
+        "std_id": "ICD-10:H04.401",
+        "role": "标准编码",
+        "conf": 0.99
+      },
+      {
+        "mention": "09.81",
+        "type": "Code",
+        "std_id": "ICD-9-CM-3:09.81",
+        "role": "手术操作编码",
+        "conf": 0.99
+      }
+    ],
+    "relations": [
+      {
+        "head": "慢性泪囊炎泪囊鼻腔吻合术",
+        "pred": "对应标准编码",
+        "tail": "ICD-10:H04.401",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "第一诊断为慢性泪囊炎（ICD-10：H04.401），行泪囊鼻腔吻合术(ICD-9-CM-3:09.81）。",
+      "page": null,
+      "standard_ref": [
+        "ICD-10:H04.401",
+        "ICD-9-CM-3:09.81"
+      ],
+      "source_hash": "sha256:38057157d6bf6b93"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.84,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-A7AAAF16-S006",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-A7AAAF16",
+      "title": "慢性泪囊炎泪囊鼻腔吻合术",
+      "version": "2019",
+      "section": "（二）诊断依据",
+      "locator": "段落7",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（二）诊断依据"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（二）诊断依据",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:db8c88524d1ecbff"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-A7AAAF16-S007",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-A7AAAF16",
+      "title": "慢性泪囊炎泪囊鼻腔吻合术",
+      "version": "2019",
+      "section": "（二）诊断依据",
+      "locator": "段落8",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "根据《临床诊疗指南·眼科学分册》（中华医学会编著，人民卫生出版社，2006年，第1版）。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "根据《临床诊疗指南·眼科学分册》（中华医学会编著，人民卫生出版社，2006年，第1版）。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:bfb6b53ab7477412"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-A7AAAF16-S008",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-A7AAAF16",
+      "title": "慢性泪囊炎泪囊鼻腔吻合术",
+      "version": "2019",
+      "section": "1.症状：溢泪，伴分泌物多或流脓，可伴内眦皮肤潮红、糜烂。",
+      "locator": "段落9",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "1.症状：溢泪，伴分泌物多或流脓，可伴内眦皮肤潮红、糜烂。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "1.症状：溢泪，伴分泌物多或流脓，可伴内眦皮肤潮红、糜烂。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:686513a7785e3133"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-A7AAAF16-S009",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-A7AAAF16",
+      "title": "慢性泪囊炎泪囊鼻腔吻合术",
+      "version": "2019",
+      "section": "2.体征：鼻侧球结膜充血,挤压泪囊区有黏液或黏脓性分泌物自泪点溢出。",
+      "locator": "段落10",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "2.体征：鼻侧球结膜充血,挤压泪囊区有黏液或黏脓性分泌物自泪点溢出。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "2.体征：鼻侧球结膜充血,挤压泪囊区有黏液或黏脓性分泌物自泪点溢出。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:c0628a2040c42fac"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-A7AAAF16-S010",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-A7AAAF16",
+      "title": "慢性泪囊炎泪囊鼻腔吻合术",
+      "version": "2019",
+      "section": "2.体征：鼻侧球结膜充血,挤压泪囊区有黏液或黏脓性分泌物自泪点溢出。",
+      "locator": "段落11",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "3泪道探查冲洗：鼻泪管不通，或不畅，但泪点正常，泪小管、泪总管通畅。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "3泪道探查冲洗：鼻泪管不通，或不畅，但泪点正常，泪小管、泪总管通畅。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:179b273c73bdf507"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-A7AAAF16-S011",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-A7AAAF16",
+      "title": "慢性泪囊炎泪囊鼻腔吻合术",
+      "version": "2019",
+      "section": "2.体征：鼻侧球结膜充血,挤压泪囊区有黏液或黏脓性分泌物自泪点溢出。",
+      "locator": "段落12",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "4.辅助检查：泪道碘油X线造影检查见泪囊显影，鼻泪管阻塞或重度狭窄。必要时做泪道CT造影+三维重建检查、泪道超声检查、泪道磁共振检查进一步明确。"
+    },
+    "entities": [
+      {
+        "mention": "超声",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "CT",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      }
+    ],
+    "relations": [
+      {
+        "head": "慢性泪囊炎泪囊鼻腔吻合术",
+        "pred": "需检查",
+        "tail": "检查项目集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "4.辅助检查：泪道碘油X线造影检查见泪囊显影，鼻泪管阻塞或重度狭窄。必要时做泪道CT造影+三维重建检查、泪道超声检查、泪道磁共振检查进一步明确。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:124bd044b737659c"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.74,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-A7AAAF16-S012",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-A7AAAF16",
+      "title": "慢性泪囊炎泪囊鼻腔吻合术",
+      "version": "2019",
+      "section": "（三）治疗方案的选择",
+      "locator": "段落13",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（三）治疗方案的选择"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（三）治疗方案的选择",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:9ee35b0b6b85048b"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-A7AAAF16-S013",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-A7AAAF16",
+      "title": "慢性泪囊炎泪囊鼻腔吻合术",
+      "version": "2019",
+      "section": "（三）治疗方案的选择",
+      "locator": "段落14",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "根据《临床诊疗指南·眼科学分册》（中华医学会编著，人民卫生出版社，2006年，第1版），符合以下条件者可选择行泪囊鼻腔吻合术。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "根据《临床诊疗指南·眼科学分册》（中华医学会编著，人民卫生出版社，2006年，第1版），符合以下条件者可选择行泪囊鼻腔吻合术。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:d2c6ccd6ec1808aa"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-A7AAAF16-S014",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-A7AAAF16",
+      "title": "慢性泪囊炎泪囊鼻腔吻合术",
+      "version": "2019",
+      "section": "（三）治疗方案的选择",
+      "locator": "段落15",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "泪囊大小基本正常,X线造影或CT造影显示泪囊垂直径≥、横径和前后径均≥以上，无出血性疾病,无鼻科相关的手术禁忌症，如: 鼻腔重度粘连或狭窄、鼻中隔明显偏曲、鼻黏膜明显萎缩和糜烂，或鼻腔有肿瘤、息肉等病变。"
+    },
+    "entities": [
+      {
+        "mention": "CT",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "手术",
+        "type": "Operation",
+        "std_id": null,
+        "role": "治疗操作",
+        "conf": 0.8
+      }
+    ],
+    "relations": [
+      {
+        "head": "慢性泪囊炎泪囊鼻腔吻合术",
+        "pred": "需检查",
+        "tail": "检查项目集合",
+        "evidence_based": true
+      },
+      {
+        "head": "慢性泪囊炎泪囊鼻腔吻合术",
+        "pred": "推荐治疗",
+        "tail": "治疗/用药集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "泪囊大小基本正常,X线造影或CT造影显示泪囊垂直径≥、横径和前后径均≥以上，无出血性疾病,无鼻科相关的手术禁忌症，如: 鼻腔重度粘连或狭窄、鼻中隔明显偏曲、鼻黏膜明显萎缩和糜烂，或鼻腔有肿瘤、息肉等病变。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:7ed8b426a3994b75"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.74,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-A7AAAF16-S015",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-A7AAAF16",
+      "title": "慢性泪囊炎泪囊鼻腔吻合术",
+      "version": "2019",
+      "section": "（四）标准住院日为5～7天",
+      "locator": "段落16",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（四）标准住院日为5～7天"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（四）标准住院日为5～7天",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:52a03f3e97ce0895"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-A7AAAF16-S016",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-A7AAAF16",
+      "title": "慢性泪囊炎泪囊鼻腔吻合术",
+      "version": "2019",
+      "section": "（五）进入路径标准",
+      "locator": "段落17",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（五）进入路径标准"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（五）进入路径标准",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:41b9c9c005d257f9"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-A7AAAF16-S017",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-A7AAAF16",
+      "title": "慢性泪囊炎泪囊鼻腔吻合术",
+      "version": "2019",
+      "section": "1.第一诊断必须符合ICD-10：H04.401慢性泪囊炎疾病编码。",
+      "locator": "段落18",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "1.第一诊断必须符合ICD-10：H04.401慢性泪囊炎疾病编码。"
+    },
+    "entities": [
+      {
+        "mention": "H04.401",
+        "type": "Code",
+        "std_id": "ICD-10:H04.401",
+        "role": "标准编码",
+        "conf": 0.99
+      }
+    ],
+    "relations": [
+      {
+        "head": "慢性泪囊炎泪囊鼻腔吻合术",
+        "pred": "对应标准编码",
+        "tail": "ICD-10:H04.401",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "1.第一诊断必须符合ICD-10：H04.401慢性泪囊炎疾病编码。",
+      "page": null,
+      "standard_ref": [
+        "ICD-10:H04.401"
+      ],
+      "source_hash": "sha256:56809c65fabf23f7"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.77,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-A7AAAF16-S018",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-A7AAAF16",
+      "title": "慢性泪囊炎泪囊鼻腔吻合术",
+      "version": "2019",
+      "section": "2.当患者同时具有其他疾病诊断，但在住院期间不需要特殊处理也不影响第一诊断的临床路径流程实施时，可以进入路径。",
+      "locator": "段落19",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "2.当患者同时具有其他疾病诊断，但在住院期间不需要特殊处理也不影响第一诊断的临床路径流程实施时，可以进入路径。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "2.当患者同时具有其他疾病诊断，但在住院期间不需要特殊处理也不影响第一诊断的临床路径流程实施时，可以进入路径。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:1939603c32d51c3b"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-A7AAAF16-S019",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-A7AAAF16",
+      "title": "慢性泪囊炎泪囊鼻腔吻合术",
+      "version": "2019",
+      "section": "（六）术前准备1～2天",
+      "locator": "段落20",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（六）术前准备1～2天"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（六）术前准备1～2天",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:c1fb52210df63e75"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-A7AAAF16-S020",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-A7AAAF16",
+      "title": "慢性泪囊炎泪囊鼻腔吻合术",
+      "version": "2019",
+      "section": "（六）术前准备1～2天",
+      "locator": "段落21",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "1.必需的检查项目：泪道探查冲洗、血常规、凝血分析、血生化（血糖、肝肾功能）、乙型肝炎抗原及抗体五项、丙型肝炎抗体、艾滋病抗体（抗HIV）、梅毒抗体（抗TP）、鼻内镜检查、泪道CT造影检查（水平位+冠状位）、心电图、胸部X线透视（或胸部X线片）。"
+    },
+    "entities": [
+      {
+        "mention": "CT",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "血常规",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "肾功能",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "心电图",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      }
+    ],
+    "relations": [
+      {
+        "head": "慢性泪囊炎泪囊鼻腔吻合术",
+        "pred": "需检查",
+        "tail": "检查项目集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "1.必需的检查项目：泪道探查冲洗、血常规、凝血分析、血生化（血糖、肝肾功能）、乙型肝炎抗原及抗体五项、丙型肝炎抗体、艾滋病抗体（抗HIV）、梅毒抗体（抗TP）、鼻内镜检查、泪道CT造影检查（水平位+冠状位）、心电图、胸部X线透视（或胸部X线片）。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:94fd48baf2c9dc95"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.78,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-A7AAAF16-S021",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-A7AAAF16",
+      "title": "慢性泪囊炎泪囊鼻腔吻合术",
+      "version": "2019",
+      "section": "2.根据患者情况，必要时可选择：泪道CT造影+三维重建检查、泪道磁共振检查、泪道内镜检查、请鼻科会诊，进一步明确。",
+      "locator": "段落22",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "2.根据患者情况，必要时可选择：泪道CT造影+三维重建检查、泪道磁共振检查、泪道内镜检查、请鼻科会诊，进一步明确。"
+    },
+    "entities": [
+      {
+        "mention": "CT",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      }
+    ],
+    "relations": [
+      {
+        "head": "慢性泪囊炎泪囊鼻腔吻合术",
+        "pred": "需检查",
+        "tail": "检查项目集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "2.根据患者情况，必要时可选择：泪道CT造影+三维重建检查、泪道磁共振检查、泪道内镜检查、请鼻科会诊，进一步明确。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:f7947ffd308235ca"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-A7AAAF16-S022",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-A7AAAF16",
+      "title": "慢性泪囊炎泪囊鼻腔吻合术",
+      "version": "2019",
+      "section": "3.当手术患者合并全身重要器官疾病时，需由相关科室会诊，实施必要的诊疗。",
+      "locator": "段落23",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "3.当手术患者合并全身重要器官疾病时，需由相关科室会诊，实施必要的诊疗。"
+    },
+    "entities": [
+      {
+        "mention": "手术",
+        "type": "Operation",
+        "std_id": null,
+        "role": "治疗操作",
+        "conf": 0.8
+      }
+    ],
+    "relations": [
+      {
+        "head": "慢性泪囊炎泪囊鼻腔吻合术",
+        "pred": "推荐治疗",
+        "tail": "治疗/用药集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "3.当手术患者合并全身重要器官疾病时，需由相关科室会诊，实施必要的诊疗。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:0c312131ab347a36"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-A7AAAF16-S023",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-A7AAAF16",
+      "title": "慢性泪囊炎泪囊鼻腔吻合术",
+      "version": "2019",
+      "section": "（七）抗感染性抗菌药物选择与使用时机",
+      "locator": "段落24",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（七）抗感染性抗菌药物选择与使用时机"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（七）抗感染性抗菌药物选择与使用时机",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:effdcbc616db5915"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-A7AAAF16-S024",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-A7AAAF16",
+      "title": "慢性泪囊炎泪囊鼻腔吻合术",
+      "version": "2019",
+      "section": "（七）抗感染性抗菌药物选择与使用时机",
+      "locator": "段落25",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "按照《抗菌药物临床应用指导原则》（卫医发〔2015〕43号）执行，并根据患者的病情决定抗菌药物的选择与使用时间。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "按照《抗菌药物临床应用指导原则》（卫医发〔2015〕43号）执行，并根据患者的病情决定抗菌药物的选择与使用时间。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:7286f88c01c3e8e9"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-A7AAAF16-S025",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-A7AAAF16",
+      "title": "慢性泪囊炎泪囊鼻腔吻合术",
+      "version": "2019",
+      "section": "（八）手术日为入院第2～3天",
+      "locator": "段落26",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（八）手术日为入院第2～3天"
+    },
+    "entities": [
+      {
+        "mention": "手术",
+        "type": "Operation",
+        "std_id": null,
+        "role": "治疗操作",
+        "conf": 0.8
+      }
+    ],
+    "relations": [
+      {
+        "head": "慢性泪囊炎泪囊鼻腔吻合术",
+        "pred": "推荐治疗",
+        "tail": "治疗/用药集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "（八）手术日为入院第2～3天",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:c1c199130d014598"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-A7AAAF16-S026",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-A7AAAF16",
+      "title": "慢性泪囊炎泪囊鼻腔吻合术",
+      "version": "2019",
+      "section": "1.麻醉方式：局部麻醉，必要时全身麻醉。",
+      "locator": "段落27",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "1.麻醉方式：局部麻醉，必要时全身麻醉。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "1.麻醉方式：局部麻醉，必要时全身麻醉。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:90814c78883dfa46"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-A7AAAF16-S027",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-A7AAAF16",
+      "title": "慢性泪囊炎泪囊鼻腔吻合术",
+      "version": "2019",
+      "section": "2.手术方式：泪囊鼻腔吻合术。",
+      "locator": "段落28",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "2.手术方式：泪囊鼻腔吻合术。"
+    },
+    "entities": [
+      {
+        "mention": "手术",
+        "type": "Operation",
+        "std_id": null,
+        "role": "治疗操作",
+        "conf": 0.8
+      }
+    ],
+    "relations": [
+      {
+        "head": "慢性泪囊炎泪囊鼻腔吻合术",
+        "pred": "推荐治疗",
+        "tail": "治疗/用药集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "2.手术方式：泪囊鼻腔吻合术。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:34d789f259130017"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-A7AAAF16-S028",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-A7AAAF16",
+      "title": "慢性泪囊炎泪囊鼻腔吻合术",
+      "version": "2019",
+      "section": "3.手术内置物：必要时需置入人工泪管。",
+      "locator": "段落29",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "3.手术内置物：必要时需置入人工泪管。"
+    },
+    "entities": [
+      {
+        "mention": "手术",
+        "type": "Operation",
+        "std_id": null,
+        "role": "治疗操作",
+        "conf": 0.8
+      }
+    ],
+    "relations": [
+      {
+        "head": "慢性泪囊炎泪囊鼻腔吻合术",
+        "pred": "推荐治疗",
+        "tail": "治疗/用药集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "3.手术内置物：必要时需置入人工泪管。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:bb65168a9a14b768"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-A7AAAF16-S029",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-A7AAAF16",
+      "title": "慢性泪囊炎泪囊鼻腔吻合术",
+      "version": "2019",
+      "section": "4.术中用药：必要时给镇静药、镇痛药、止血药和降血压药。",
+      "locator": "段落30",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "4.术中用药：必要时给镇静药、镇痛药、止血药和降血压药。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "4.术中用药：必要时给镇静药、镇痛药、止血药和降血压药。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:4fbf4767925e431b"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-A7AAAF16-S030",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-A7AAAF16",
+      "title": "慢性泪囊炎泪囊鼻腔吻合术",
+      "version": "2019",
+      "section": "5.输血：无。",
+      "locator": "段落31",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "5.输血：无。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "5.输血：无。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:9ac50a040d12ff8c"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-A7AAAF16-S031",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-A7AAAF16",
+      "title": "慢性泪囊炎泪囊鼻腔吻合术",
+      "version": "2019",
+      "section": "（九）术后住院恢复3～5天",
+      "locator": "段落32",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（九）术后住院恢复3～5天"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（九）术后住院恢复3～5天",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:7e7277001857fec7"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-A7AAAF16-S032",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-A7AAAF16",
+      "title": "慢性泪囊炎泪囊鼻腔吻合术",
+      "version": "2019",
+      "section": "1.必需复查的检查项目：泪道冲洗、鼻内镜检查。",
+      "locator": "段落33",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "1.必需复查的检查项目：泪道冲洗、鼻内镜检查。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "1.必需复查的检查项目：泪道冲洗、鼻内镜检查。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:46151a6ca2905309"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-A7AAAF16-S033",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-A7AAAF16",
+      "title": "慢性泪囊炎泪囊鼻腔吻合术",
+      "version": "2019",
+      "section": "1.必需复查的检查项目：泪道冲洗、鼻内镜检查。",
+      "locator": "段落34",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "2.术后用药：术眼点抗菌眼药和全身应用抗菌药3～5天,使用呋喃西林麻黄素滴鼻液滴患侧鼻,复方薄荷油滴鼻剂滴滴患侧鼻,3天后用抗菌药液体首次冲洗泪道。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "2.术后用药：术眼点抗菌眼药和全身应用抗菌药3～5天,使用呋喃西林麻黄素滴鼻液滴患侧鼻,复方薄荷油滴鼻剂滴滴患侧鼻,3天后用抗菌药液体首次冲洗泪道。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:eb0927d2d4c6fc1d"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-A7AAAF16-S034",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-A7AAAF16",
+      "title": "慢性泪囊炎泪囊鼻腔吻合术",
+      "version": "2019",
+      "section": "（十）出院标准",
+      "locator": "段落35",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（十）出院标准"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（十）出院标准",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:9b379c2a4e6cd8c8"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-A7AAAF16-S035",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-A7AAAF16",
+      "title": "慢性泪囊炎泪囊鼻腔吻合术",
+      "version": "2019",
+      "section": "1.切口清洁,无红肿溢脓。",
+      "locator": "段落36",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "1.切口清洁,无红肿溢脓。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "1.切口清洁,无红肿溢脓。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:16aeef1c4b16eb67"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-A7AAAF16-S036",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-A7AAAF16",
+      "title": "慢性泪囊炎泪囊鼻腔吻合术",
+      "version": "2019",
+      "section": "2.泪道冲洗通畅。",
+      "locator": "段落37",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "2.泪道冲洗通畅。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "2.泪道冲洗通畅。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:018749d7aa6a5e4d"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-A7AAAF16-S037",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-A7AAAF16",
+      "title": "慢性泪囊炎泪囊鼻腔吻合术",
+      "version": "2019",
+      "section": "3.无活动性鼻出血。",
+      "locator": "段落38",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "3.无活动性鼻出血。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "3.无活动性鼻出血。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:75d45d32be7468e8"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-A7AAAF16-S038",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-A7AAAF16",
+      "title": "慢性泪囊炎泪囊鼻腔吻合术",
+      "version": "2019",
+      "section": "（十一）变异及原因分析",
+      "locator": "段落39",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（十一）变异及原因分析"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（十一）变异及原因分析",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:1bb680a537f58388"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-A7AAAF16-S039",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-A7AAAF16",
+      "title": "慢性泪囊炎泪囊鼻腔吻合术",
+      "version": "2019",
+      "section": "（十一）变异及原因分析",
+      "locator": "段落40",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "1.同时伴有泪总管、泪小管和泪点阻塞或重度狭窄，需再行泪管疏通术、泪点成形术和人工泪管（泪道引流管）置入术,不进入路径。"
+    },
+    "entities": [
+      {
+        "mention": "成形术",
+        "type": "Operation",
+        "std_id": null,
+        "role": "治疗操作",
+        "conf": 0.8
+      }
+    ],
+    "relations": [
+      {
+        "head": "慢性泪囊炎泪囊鼻腔吻合术",
+        "pred": "推荐治疗",
+        "tail": "治疗/用药集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "1.同时伴有泪总管、泪小管和泪点阻塞或重度狭窄，需再行泪管疏通术、泪点成形术和人工泪管（泪道引流管）置入术,不进入路径。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:105d22d60212e296"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-A7AAAF16-S040",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-A7AAAF16",
+      "title": "慢性泪囊炎泪囊鼻腔吻合术",
+      "version": "2019",
+      "section": "2.同时伴有泪点、泪小管缺失，需要做泪点和泪小管再造术，不进入路径。",
+      "locator": "段落41",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "2.同时伴有泪点、泪小管缺失，需要做泪点和泪小管再造术，不进入路径。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "2.同时伴有泪点、泪小管缺失，需要做泪点和泪小管再造术，不进入路径。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:a26bbf277212ff6e"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-A7AAAF16-S041",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-A7AAAF16",
+      "title": "慢性泪囊炎泪囊鼻腔吻合术",
+      "version": "2019",
+      "section": "3.泪囊腔小,泪道X线造影或CT造影显示泪囊垂直径＜，横径和前后径均＜，泪囊黏膜瓣和鼻黏膜瓣吻合困难者,不进入路径。",
+      "locator": "段落42",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "3.泪囊腔小,泪道X线造影或CT造影显示泪囊垂直径＜，横径和前后径均＜，泪囊黏膜瓣和鼻黏膜瓣吻合困难者,不进入路径。"
+    },
+    "entities": [
+      {
+        "mention": "CT",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      }
+    ],
+    "relations": [
+      {
+        "head": "慢性泪囊炎泪囊鼻腔吻合术",
+        "pred": "需检查",
+        "tail": "检查项目集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "3.泪囊腔小,泪道X线造影或CT造影显示泪囊垂直径＜，横径和前后径均＜，泪囊黏膜瓣和鼻黏膜瓣吻合困难者,不进入路径。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:40edf1a062ddbe80"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-A7AAAF16-S042",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-A7AAAF16",
+      "title": "慢性泪囊炎泪囊鼻腔吻合术",
+      "version": "2019",
+      "section": "3.泪囊腔小,泪道X线造影或CT造影显示泪囊垂直径＜，横径和前后径均＜，泪囊黏膜瓣和鼻黏膜瓣吻合困难者,不进入路径。",
+      "locator": "段落43",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "4.手术中发现泪囊病变特殊，如泪囊有肿瘤、息肉、炎性肉芽肿等，需要切除病变送病理检查，切除后泪囊黏膜瓣太小，不足以再做泪囊鼻腔吻合术者，不进入路径。"
+    },
+    "entities": [
+      {
+        "mention": "病理",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "手术",
+        "type": "Operation",
+        "std_id": null,
+        "role": "治疗操作",
+        "conf": 0.8
+      }
+    ],
+    "relations": [
+      {
+        "head": "慢性泪囊炎泪囊鼻腔吻合术",
+        "pred": "需检查",
+        "tail": "检查项目集合",
+        "evidence_based": true
+      },
+      {
+        "head": "慢性泪囊炎泪囊鼻腔吻合术",
+        "pred": "推荐治疗",
+        "tail": "治疗/用药集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "4.手术中发现泪囊病变特殊，如泪囊有肿瘤、息肉、炎性肉芽肿等，需要切除病变送病理检查，切除后泪囊黏膜瓣太小，不足以再做泪囊鼻腔吻合术者，不进入路径。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:45ce8ccb1e7fdb08"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.74,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-A7AAAF16-S043",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-A7AAAF16",
+      "title": "慢性泪囊炎泪囊鼻腔吻合术",
+      "version": "2019",
+      "section": "3.泪囊腔小,泪道X线造影或CT造影显示泪囊垂直径＜，横径和前后径均＜，泪囊黏膜瓣和鼻黏膜瓣吻合困难者,不进入路径。",
+      "locator": "段落44",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "5.鼻腔重度粘连或狭窄、鼻中隔明显偏曲、鼻黏膜明显萎缩和糜烂，或鼻腔有肿瘤、息肉等病变，需要耳鼻喉科会诊治疗者，不进入路径。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "5.鼻腔重度粘连或狭窄、鼻中隔明显偏曲、鼻黏膜明显萎缩和糜烂，或鼻腔有肿瘤、息肉等病变，需要耳鼻喉科会诊治疗者，不进入路径。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:f77f11b14cd2e9f2"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-A7AAAF16-S044",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-A7AAAF16",
+      "title": "慢性泪囊炎泪囊鼻腔吻合术",
+      "version": "2019",
+      "section": "6.术后3天内泪道不通，可请鼻科会诊，去除鼻腔内血痂后再冲泪道仍不通者，不进入路径。",
+      "locator": "段落45",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "6.术后3天内泪道不通，可请鼻科会诊，去除鼻腔内血痂后再冲泪道仍不通者，不进入路径。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "6.术后3天内泪道不通，可请鼻科会诊，去除鼻腔内血痂后再冲泪道仍不通者，不进入路径。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:74bd67538b787391"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-A7AAAF16-S045",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-A7AAAF16",
+      "title": "慢性泪囊炎泪囊鼻腔吻合术",
+      "version": "2019",
+      "section": "7.术后出现严重并发症，如严重感染、鼻腔大出血、切口愈合不良等，不进入路径。",
+      "locator": "段落46",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "7.术后出现严重并发症，如严重感染、鼻腔大出血、切口愈合不良等，不进入路径。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "7.术后出现严重并发症，如严重感染、鼻腔大出血、切口愈合不良等，不进入路径。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:19b581e60dec20fe"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-A7AAAF16-S046",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-A7AAAF16",
+      "title": "慢性泪囊炎泪囊鼻腔吻合术",
+      "version": "2019",
+      "section": "8.出现全身疾病,住院期间需继续治疗,不进入路径。",
+      "locator": "段落47",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "8.出现全身疾病,住院期间需继续治疗,不进入路径。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "8.出现全身疾病,住院期间需继续治疗,不进入路径。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:c681bd6b53a70f35"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-A7AAAF16-S047",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-A7AAAF16",
+      "title": "慢性泪囊炎泪囊鼻腔吻合术",
+      "version": "2019",
+      "section": "9.需全身麻醉者不进入路径。",
+      "locator": "段落48",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "9.需全身麻醉者不进入路径。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "9.需全身麻醉者不进入路径。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:0d69bcd8d029026f"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-A7AAAF16-S048",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-A7AAAF16",
+      "title": "慢性泪囊炎泪囊鼻腔吻合术",
+      "version": "2019",
+      "section": "二、慢性泪囊炎泪囊鼻腔吻合术临床路径表单",
+      "locator": "段落49",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "二、慢性泪囊炎泪囊鼻腔吻合术临床路径表单"
+    },
+    "entities": [
+      {
+        "mention": "慢性泪囊炎泪囊鼻腔吻合术",
+        "type": "Disease",
+        "std_id": null,
+        "role": "第一诊断",
+        "conf": 0.95
+      }
+    ],
+    "relations": [],
+    "provenance": {
+      "quote": "二、慢性泪囊炎泪囊鼻腔吻合术临床路径表单",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:ae9f09d46f63f3a9"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-A7AAAF16-S049",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-A7AAAF16",
+      "title": "慢性泪囊炎泪囊鼻腔吻合术",
+      "version": "2019",
+      "section": "二、慢性泪囊炎泪囊鼻腔吻合术临床路径表单",
+      "locator": "段落50",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "适用对象：第一诊断为慢性泪囊炎（ICD-10：H04.401）"
+    },
+    "entities": [
+      {
+        "mention": "H04.401",
+        "type": "Code",
+        "std_id": "ICD-10:H04.401",
+        "role": "标准编码",
+        "conf": 0.99
+      }
+    ],
+    "relations": [
+      {
+        "head": "慢性泪囊炎泪囊鼻腔吻合术",
+        "pred": "对应标准编码",
+        "tail": "ICD-10:H04.401",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "适用对象：第一诊断为慢性泪囊炎（ICD-10：H04.401）",
+      "page": null,
+      "standard_ref": [
+        "ICD-10:H04.401"
+      ],
+      "source_hash": "sha256:bd75d79e234240cd"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.77,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-A7AAAF16-S050",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-A7AAAF16",
+      "title": "慢性泪囊炎泪囊鼻腔吻合术",
+      "version": "2019",
+      "section": "二、慢性泪囊炎泪囊鼻腔吻合术临床路径表单",
+      "locator": "段落51",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "行泪囊鼻腔吻合术(ICD-9-CM-3:09.81）"
+    },
+    "entities": [
+      {
+        "mention": "09.81",
+        "type": "Code",
+        "std_id": "ICD-9-CM-3:09.81",
+        "role": "手术操作编码",
+        "conf": 0.99
+      }
+    ],
+    "relations": [
+      {
+        "head": "慢性泪囊炎泪囊鼻腔吻合术",
+        "pred": "对应标准编码",
+        "tail": "ICD-9-CM-3:09.81",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "行泪囊鼻腔吻合术(ICD-9-CM-3:09.81）",
+      "page": null,
+      "standard_ref": [
+        "ICD-9-CM-3:09.81"
+      ],
+      "source_hash": "sha256:a6b7e7085410a25b"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.77,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-A7AAAF16-S051",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-A7AAAF16",
+      "title": "慢性泪囊炎泪囊鼻腔吻合术",
+      "version": "2019",
+      "section": "二、慢性泪囊炎泪囊鼻腔吻合术临床路径表单",
+      "locator": "段落52",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "患者姓名：            性别：       年龄：       门诊号：         住院号："
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "患者姓名：            性别：       年龄：       门诊号：         住院号：",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:900fd056be5ed2f6"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-A7AAAF16-S052",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-A7AAAF16",
+      "title": "慢性泪囊炎泪囊鼻腔吻合术",
+      "version": "2019",
+      "section": "二、慢性泪囊炎泪囊鼻腔吻合术临床路径表单",
+      "locator": "段落53",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "住院日期：     年    月   日  出院日期：    年    月   日   标准住院日：5～7天"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "住院日期：     年    月   日  出院日期：    年    月   日   标准住院日：5～7天",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:a3b1de229c459008"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-A7AAAF16-S053",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-A7AAAF16",
+      "title": "慢性泪囊炎泪囊鼻腔吻合术",
+      "version": "2019",
+      "section": "路径表单1",
+      "locator": "表1 行2（表头: 时间 | 住院第1天 | 住院第2天 | 住院第2～3天 （手术日））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "主 要 诊 疗 工 作 | □ 询问病史及查体 □ 完成病历书写 □ 开实验室检查单 □ 上级医师查房 □ 初步确定手术方式和日期 | □ 完成眼科特殊检查 □ 查阅\t化验报告单和检查报告 □ 上级医师查房，术前讨论 □ 完成必要的相关科室，如鼻科会诊 □ 完成术前准备与术前评估 □ 完成术前小结、术前讨论记录 □ 预约术中心电监护 □ 签署有关知情同意书、自费同意书 | □ 完成泪囊鼻腔吻合手术 □ 绷带加压包扎术眼 □ 观察术眼情况 □ 完成手术记录及术后病程 □ 术后查房"
+    },
+    "entities": [
+      {
+        "mention": "手术",
+        "type": "Operation",
+        "std_id": null,
+        "role": "治疗操作",
+        "conf": 0.8
+      }
+    ],
+    "relations": [
+      {
+        "head": "慢性泪囊炎泪囊鼻腔吻合术",
+        "pred": "推荐治疗",
+        "tail": "治疗/用药集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "主 要 诊 疗 工 作 | □ 询问病史及查体 □ 完成病历书写 □ 开实验室检查单 □ 上级医师查房 □ 初步确定手术方式和日期 | □ 完成眼科特殊检查 □ 查阅\t化验报告单和检查报告 □ 上级医师查房，术前讨论 □ 完成必要的相关科室，如鼻科会诊 □ 完成术前准备与术前评估 □ 完成术前小结、术前讨论记录 □ 预约术中心电监护 □ 签署有关知情同意书、自费同意书 | □ 完成泪囊鼻腔吻合手术 □ 绷带加压包扎术眼 □ 观察术眼情况 □ 完成手术记录及术后病程 □ 术后查房",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:e0f3e31024a52153"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-A7AAAF16-S054",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-A7AAAF16",
+      "title": "慢性泪囊炎泪囊鼻腔吻合术",
+      "version": "2019",
+      "section": "路径表单1",
+      "locator": "表1 行3（表头: 时间 | 住院第1天 | 住院第2天 | 住院第2～3天 （手术日））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "重 点 医 嘱 | 长期医嘱 □ 眼科三级护理 □ 饮食(普通饮食/糖尿病饮食/其他) □ 抗菌药眼液点患眼 □ 黏膜收缩剂点患侧鼻 □ 鼻腔黏膜润滑剂点患侧鼻 临时医嘱 □ 冲洗泪道 □ 泪道CT造影检查（水平位+冠状位），必要时做泪道CT造影+三维重建检查、泪道核磁共振检查和泪道B超检查 □ 血常规 □ 凝血分析 □ 血生化（血糖、肌酐、尿素氮、谷丙转氨酶） □ 乙肝抗原及抗体五项、丙肝抗体 □ 抗HIV、抗TP □ 心电图检查 □ 胸X线透视检查，必要时做胸X线片检查 □ 鼻内窥镜检查，必要时做泪道内窥镜检查 □ 必要时请鼻科会诊 | 长期医嘱 □ 眼科三级护理 □ 饮食(普通饮食/糖尿病饮食/其他) □ 抗菌药眼液点患眼 □ 黏膜收缩剂点患侧鼻 □ 鼻腔黏膜润滑剂点患侧鼻 临时医嘱 □ 开术前医嘱 □ 抗菌药物皮试 □ 术前准备 | 长期医嘱(术后) □ 眼科术后二级护理 □ 饮食(普通饮食/糖尿病饮食/其他) □ 全身使用抗菌药 □ 黏膜收缩剂点患侧鼻 □ 鼻腔黏膜润滑剂点患侧鼻 □ 止血药物（必要时） 临时医嘱 □ 镇痛药物（必要时）"
+    },
+    "entities": [
+      {
+        "mention": "CT",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "血常规",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "心电图",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      }
+    ],
+    "relations": [
+      {
+        "head": "慢性泪囊炎泪囊鼻腔吻合术",
+        "pred": "需检查",
+        "tail": "检查项目集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "重 点 医 嘱 | 长期医嘱 □ 眼科三级护理 □ 饮食(普通饮食/糖尿病饮食/其他) □ 抗菌药眼液点患眼 □ 黏膜收缩剂点患侧鼻 □ 鼻腔黏膜润滑剂点患侧鼻 临时医嘱 □ 冲洗泪道 □ 泪道CT造影检查（水平位+冠状位），必要时做泪道CT造影+三维重建检查、泪道核磁共振检查和泪道B超检查 □ 血常规 □ 凝血分析 □ 血生化（血糖、肌酐、尿素氮、谷丙转氨酶） □ 乙肝抗原及抗体五项、丙肝抗体 □ 抗HIV、抗TP □ 心电图检查 □ 胸X线透视检查，必要时做胸X线片检查 □ 鼻内窥镜检查，必要时做泪道内窥镜检查 □ 必要时请鼻科会诊 | 长期医嘱 □ 眼科三级护理 □ 饮食(普通饮食/糖尿",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:165ef2a8041ff88b"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.76,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-A7AAAF16-S055",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-A7AAAF16",
+      "title": "慢性泪囊炎泪囊鼻腔吻合术",
+      "version": "2019",
+      "section": "路径表单1",
+      "locator": "表1 行4（表头: 时间 | 住院第1天 | 住院第2天 | 住院第2～3天 （手术日））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "主要 护理 工作 | □ 入院宣教（环境、规章制度、饮食、有关疾病的护理、治疗、检查、用药等） □ 入院护理评估 □ 执行医嘱 | □ 执行医嘱，生命体征监测 □ 健康宣教：术前、术中和术后注意事项，重点是术前和术中事项 □ 术前护理准备 □ 术前心理与生活护理 | □ 执行医嘱，生命体征监测 □ 健康宣教：术前、术中和术后注意事项，重点是术中和术后事项 □ 术后心理与生活护理"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "主要 护理 工作 | □ 入院宣教（环境、规章制度、饮食、有关疾病的护理、治疗、检查、用药等） □ 入院护理评估 □ 执行医嘱 | □ 执行医嘱，生命体征监测 □ 健康宣教：术前、术中和术后注意事项，重点是术前和术中事项 □ 术前护理准备 □ 术前心理与生活护理 | □ 执行医嘱，生命体征监测 □ 健康宣教：术前、术中和术后注意事项，重点是术中和术后事项 □ 术后心理与生活护理",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:bb89d2f7c1a7b9c4"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-A7AAAF16-S056",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-A7AAAF16",
+      "title": "慢性泪囊炎泪囊鼻腔吻合术",
+      "version": "2019",
+      "section": "路径表单1",
+      "locator": "表1 行5（表头: 时间 | 住院第1天 | 住院第2天 | 住院第2～3天 （手术日））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "病情 变异 记录 | □无  □有，原因： 1. 2. | □无  □有，原因： 1. 2. | □无  □有，原因： 1. 2."
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "病情 变异 记录 | □无  □有，原因： 1. 2. | □无  □有，原因： 1. 2. | □无  □有，原因： 1. 2.",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:5cb0d6e1faec3b2f"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-A7AAAF16-S057",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-A7AAAF16",
+      "title": "慢性泪囊炎泪囊鼻腔吻合术",
+      "version": "2019",
+      "section": "路径表单1",
+      "locator": "表1 行6（表头: 时间 | 住院第1天 | 住院第2天 | 住院第2～3天 （手术日））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "护士 签名 |  |  | "
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "护士 签名 |  |  | ",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:71444dc46c840a87"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-A7AAAF16-S058",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-A7AAAF16",
+      "title": "慢性泪囊炎泪囊鼻腔吻合术",
+      "version": "2019",
+      "section": "路径表单1",
+      "locator": "表1 行7（表头: 时间 | 住院第1天 | 住院第2天 | 住院第2～3天 （手术日））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "医师 签名 |  |  | "
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "医师 签名 |  |  | ",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:0eb37740e19a1c96"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-A7AAAF16-S059",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-A7AAAF16",
+      "title": "慢性泪囊炎泪囊鼻腔吻合术",
+      "version": "2019",
+      "section": "路径表单2",
+      "locator": "表2 行2（表头: 时间 | 住院第3～4天 （术后第1天） | 住院第4～5天 （术后第2天） | 住院第5～7天 （出院日））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "主 要 诊 疗 工 作 | □ 上级医师查房 □ 必要时打开绷带敷料，切口换药，观察皮肤切口有无渗血溢脓及内眼情况等 □ 完成病程记录 | □ 必要时打开绷带敷料，切口换药，观察皮肤切口有无渗血溢脓及内眼情况等 □ 完成病程记录 | □ 打开绷带敷料，观察皮肤切口和内眼情况 □ 上级医师查房，决定出院时间 □ 完成病程记录 □ 完成出院小结 □ 进行出院指导：门诊复查和出院后注意事项"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "主 要 诊 疗 工 作 | □ 上级医师查房 □ 必要时打开绷带敷料，切口换药，观察皮肤切口有无渗血溢脓及内眼情况等 □ 完成病程记录 | □ 必要时打开绷带敷料，切口换药，观察皮肤切口有无渗血溢脓及内眼情况等 □ 完成病程记录 | □ 打开绷带敷料，观察皮肤切口和内眼情况 □ 上级医师查房，决定出院时间 □ 完成病程记录 □ 完成出院小结 □ 进行出院指导：门诊复查和出院后注意事项",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:bb49830f343416e4"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-A7AAAF16-S060",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-A7AAAF16",
+      "title": "慢性泪囊炎泪囊鼻腔吻合术",
+      "version": "2019",
+      "section": "路径表单2",
+      "locator": "表2 行3（表头: 时间 | 住院第3～4天 （术后第1天） | 住院第4～5天 （术后第2天） | 住院第5～7天 （出院日））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "重 点 医 嘱 | 长期医嘱 □ 眼科术后二级护理 □ 饮食(普通饮食/糖尿病饮食/其他) □ 全身使用抗菌药 □ 抗菌药眼液点患眼（必要时） □ 黏膜收缩剂点点患侧鼻 □ 鼻腔黏膜润滑剂点患侧鼻 □ 止血药物（必要时） 临时医嘱 □ 必要时切口清洁换药 | 长期医嘱 □ 眼科术后二级护理 □ 饮食(普通饮食/糖尿病饮食/其他) □ 全身使用抗菌药 □ 抗菌药眼液点患眼（必要时） □ 黏膜收缩剂点点患侧鼻 □ 鼻腔黏膜润滑剂点患侧鼻 □ 止血药物（必要时） 临时医嘱 □ 必要时切口清洁换药 | 长期医嘱 □ 眼科术后二级护理 □ 饮食(普通饮食/糖尿病饮食/其他) □ 抗菌药眼液、眼膏点患眼 □ 黏膜收缩剂点点患侧鼻 □ 鼻腔黏膜润滑剂点患侧鼻 □ 止血药物（必要时）  临时医嘱 □ 切口清洁换药 □ 泪道冲洗 □ 出院"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "重 点 医 嘱 | 长期医嘱 □ 眼科术后二级护理 □ 饮食(普通饮食/糖尿病饮食/其他) □ 全身使用抗菌药 □ 抗菌药眼液点患眼（必要时） □ 黏膜收缩剂点点患侧鼻 □ 鼻腔黏膜润滑剂点患侧鼻 □ 止血药物（必要时） 临时医嘱 □ 必要时切口清洁换药 | 长期医嘱 □ 眼科术后二级护理 □ 饮食(普通饮食/糖尿病饮食/其他) □ 全身使用抗菌药 □ 抗菌药眼液点患眼（必要时） □ 黏膜收缩剂点点患侧鼻 □ 鼻腔黏膜润滑剂点患侧鼻 □ 止血药物（必要时） 临时医嘱 □ 必要时切口清洁换药 | 长期医嘱 □ 眼科术后二级护理 □ 饮食(普通饮食/糖尿病饮食/其他) □ 抗菌药眼液、眼膏点患眼 ",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:9dce3a2d6dd6a13e"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-A7AAAF16-S061",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-A7AAAF16",
+      "title": "慢性泪囊炎泪囊鼻腔吻合术",
+      "version": "2019",
+      "section": "路径表单2",
+      "locator": "表2 行4（表头: 时间 | 住院第3～4天 （术后第1天） | 住院第4～5天 （术后第2天） | 住院第5～7天 （出院日））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "主要 护理 工作 | □ 执行术后医嘱、生命体征    监测、观察术眼情况 □ 健康宣教：术后注意事项 □ 术后心理与生活护理 | □ 执行术后医嘱、生命体征    监测、观察术眼情况 □ 健康宣教：术后注意事项 □ 术后心理与生活护理 | □ 执行术后医嘱、生命体征监测、观察术眼情况 □ 健康宣教：术后注意事项 □ 术后心理与生活护理 □ 执行出院医嘱 □ 出院指导：生活、饮食、用药等"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "主要 护理 工作 | □ 执行术后医嘱、生命体征    监测、观察术眼情况 □ 健康宣教：术后注意事项 □ 术后心理与生活护理 | □ 执行术后医嘱、生命体征    监测、观察术眼情况 □ 健康宣教：术后注意事项 □ 术后心理与生活护理 | □ 执行术后医嘱、生命体征监测、观察术眼情况 □ 健康宣教：术后注意事项 □ 术后心理与生活护理 □ 执行出院医嘱 □ 出院指导：生活、饮食、用药等",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:bb437102ba5d38be"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-A7AAAF16-S062",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-A7AAAF16",
+      "title": "慢性泪囊炎泪囊鼻腔吻合术",
+      "version": "2019",
+      "section": "路径表单2",
+      "locator": "表2 行5（表头: 时间 | 住院第3～4天 （术后第1天） | 住院第4～5天 （术后第2天） | 住院第5～7天 （出院日））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "病情 变异 记录 | □无  □有，原因： 1. 2. | □无  □有，原因： 1. 2. | □无  □有，原因： 1. 2."
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "病情 变异 记录 | □无  □有，原因： 1. 2. | □无  □有，原因： 1. 2. | □无  □有，原因： 1. 2.",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:5cb0d6e1faec3b2f"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-A7AAAF16-S063",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-A7AAAF16",
+      "title": "慢性泪囊炎泪囊鼻腔吻合术",
+      "version": "2019",
+      "section": "路径表单2",
+      "locator": "表2 行6（表头: 时间 | 住院第3～4天 （术后第1天） | 住院第4～5天 （术后第2天） | 住院第5～7天 （出院日））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "护士 签名 |  |  | "
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "护士 签名 |  |  | ",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:71444dc46c840a87"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-A7AAAF16-S064",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-A7AAAF16",
+      "title": "慢性泪囊炎泪囊鼻腔吻合术",
+      "version": "2019",
+      "section": "路径表单2",
+      "locator": "表2 行7（表头: 时间 | 住院第3～4天 （术后第1天） | 住院第4～5天 （术后第2天） | 住院第5～7天 （出院日））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "医师 签名 |  |  | "
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "医师 签名 |  |  | ",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:0eb37740e19a1c96"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  }
+]

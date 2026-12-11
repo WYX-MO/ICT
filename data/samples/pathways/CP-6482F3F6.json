@@ -1,0 +1,3430 @@
+[
+  {
+    "asset_id": "CP-6482F3F6-S001",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-6482F3F6",
+      "title": "大脑半球胶质瘤",
+      "version": "2019",
+      "section": "文档开头",
+      "locator": "段落1",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "大脑半球胶质瘤临床路径"
+    },
+    "entities": [
+      {
+        "mention": "大脑半球胶质瘤",
+        "type": "Disease",
+        "std_id": null,
+        "role": "第一诊断",
+        "conf": 0.95
+      }
+    ],
+    "relations": [],
+    "provenance": {
+      "quote": "大脑半球胶质瘤临床路径",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:5e352bc4b39b5389"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-6482F3F6-S002",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-6482F3F6",
+      "title": "大脑半球胶质瘤",
+      "version": "2019",
+      "section": "文档开头",
+      "locator": "段落2",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（2019年版）"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（2019年版）",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:cfef7e8e7ea5a19b"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-6482F3F6-S003",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-6482F3F6",
+      "title": "大脑半球胶质瘤",
+      "version": "2019",
+      "section": "一、大脑半球胶质瘤临床路径标准住院流程",
+      "locator": "段落4",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "一、大脑半球胶质瘤临床路径标准住院流程"
+    },
+    "entities": [
+      {
+        "mention": "大脑半球胶质瘤",
+        "type": "Disease",
+        "std_id": null,
+        "role": "第一诊断",
+        "conf": 0.95
+      }
+    ],
+    "relations": [],
+    "provenance": {
+      "quote": "一、大脑半球胶质瘤临床路径标准住院流程",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:e84acae308b75c9b"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-6482F3F6-S004",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-6482F3F6",
+      "title": "大脑半球胶质瘤",
+      "version": "2019",
+      "section": "（一）适用对象",
+      "locator": "段落5",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（一）适用对象"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（一）适用对象",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:1fa4c1576625704d"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-6482F3F6-S005",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-6482F3F6",
+      "title": "大脑半球胶质瘤",
+      "version": "2019",
+      "section": "（一）适用对象",
+      "locator": "段落6",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "第一诊断为大脑半球胶质瘤（ICD-10:C71/D43.0-D43.2）。"
+    },
+    "entities": [
+      {
+        "mention": "大脑半球胶质瘤",
+        "type": "Disease",
+        "std_id": "ICD-10:C71",
+        "role": "第一诊断",
+        "conf": 0.95
+      },
+      {
+        "mention": "C71",
+        "type": "Code",
+        "std_id": "ICD-10:C71",
+        "role": "标准编码",
+        "conf": 0.99
+      }
+    ],
+    "relations": [
+      {
+        "head": "大脑半球胶质瘤",
+        "pred": "对应标准编码",
+        "tail": "ICD-10:C71",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "第一诊断为大脑半球胶质瘤（ICD-10:C71/D43.0-D43.2）。",
+      "page": null,
+      "standard_ref": [
+        "ICD-10:C71"
+      ],
+      "source_hash": "sha256:5e466573af7bc0bc"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.79,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-6482F3F6-S006",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-6482F3F6",
+      "title": "大脑半球胶质瘤",
+      "version": "2019",
+      "section": "（一）适用对象",
+      "locator": "段落7",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "行幕上开颅大脑半球胶质瘤切除术(ICD-9-CM-3:01.52-01.59)。"
+    },
+    "entities": [
+      {
+        "mention": "大脑半球胶质瘤",
+        "type": "Disease",
+        "std_id": null,
+        "role": "第一诊断",
+        "conf": 0.95
+      },
+      {
+        "mention": "01.52",
+        "type": "Code",
+        "std_id": "ICD-9-CM-3:01.52",
+        "role": "手术操作编码",
+        "conf": 0.99
+      },
+      {
+        "mention": "切除术",
+        "type": "Operation",
+        "std_id": null,
+        "role": "治疗操作",
+        "conf": 0.8
+      }
+    ],
+    "relations": [
+      {
+        "head": "大脑半球胶质瘤",
+        "pred": "推荐治疗",
+        "tail": "治疗/用药集合",
+        "evidence_based": true
+      },
+      {
+        "head": "大脑半球胶质瘤",
+        "pred": "对应标准编码",
+        "tail": "ICD-9-CM-3:01.52",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "行幕上开颅大脑半球胶质瘤切除术(ICD-9-CM-3:01.52-01.59)。",
+      "page": null,
+      "standard_ref": [
+        "ICD-9-CM-3:01.52"
+      ],
+      "source_hash": "sha256:91ccd842160cab7b"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.81,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-6482F3F6-S007",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-6482F3F6",
+      "title": "大脑半球胶质瘤",
+      "version": "2019",
+      "section": "（二）诊断依据",
+      "locator": "段落8",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（二）诊断依据"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（二）诊断依据",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:db8c88524d1ecbff"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-6482F3F6-S008",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-6482F3F6",
+      "title": "大脑半球胶质瘤",
+      "version": "2019",
+      "section": "（二）诊断依据",
+      "locator": "段落9",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "根据《临床诊疗指南·神经外科学分册》（中华医学会编著，人民卫生出版社）、《临床技术操作规范·神经外科分册》（中华医学会编著，人民军医出版社）、《王忠诚神经外科学》（王忠诚主编，湖北科学技术出版社）、《神经外科学》（赵继宗主编，人民卫生出版社）。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "根据《临床诊疗指南·神经外科学分册》（中华医学会编著，人民卫生出版社）、《临床技术操作规范·神经外科分册》（中华医学会编著，人民军医出版社）、《王忠诚神经外科学》（王忠诚主编，湖北科学技术出版社）、《神经外科学》（赵继宗主编，人民卫生出版社）。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:7b6fef87be8ecbad"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-6482F3F6-S009",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-6482F3F6",
+      "title": "大脑半球胶质瘤",
+      "version": "2019",
+      "section": "（二）诊断依据",
+      "locator": "段落10",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "1.临床表现：依病变所在部位及性质不同而表现各异；肿瘤体积增大或周围水肿引起颅压增高表现，主要为头痛、恶心、呕吐、视盘水肿等；肿瘤位于功能区或其附近，可早期出现神经系统定位体征："
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "1.临床表现：依病变所在部位及性质不同而表现各异；肿瘤体积增大或周围水肿引起颅压增高表现，主要为头痛、恶心、呕吐、视盘水肿等；肿瘤位于功能区或其附近，可早期出现神经系统定位体征：",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:39b9be87b4f06b52"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-6482F3F6-S010",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-6482F3F6",
+      "title": "大脑半球胶质瘤",
+      "version": "2019",
+      "section": "（二）诊断依据",
+      "locator": "段落11",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（1）精神症状：主要表现为反应迟钝、生活懒散、记忆力减退、判断能力差；亦可有脾气暴躁、易激动或欣快等。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（1）精神症状：主要表现为反应迟钝、生活懒散、记忆力减退、判断能力差；亦可有脾气暴躁、易激动或欣快等。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:c95c16b91e984289"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-6482F3F6-S011",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-6482F3F6",
+      "title": "大脑半球胶质瘤",
+      "version": "2019",
+      "section": "（二）诊断依据",
+      "locator": "段落12",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（2）癫痫发作：包括全身性及局限性发作，部分患者表现为发作性感觉异常。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（2）癫痫发作：包括全身性及局限性发作，部分患者表现为发作性感觉异常。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:dda413a5909317f7"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-6482F3F6-S012",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-6482F3F6",
+      "title": "大脑半球胶质瘤",
+      "version": "2019",
+      "section": "（二）诊断依据",
+      "locator": "段落13",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（3）锥体束损伤：肿瘤对侧半身或单一肢体力弱或瘫痪。病初为一侧腹壁反射减弱或消失，继而病变对侧腱反射亢进、肌张力增加和病理反射阳性。"
+    },
+    "entities": [
+      {
+        "mention": "病理",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      }
+    ],
+    "relations": [
+      {
+        "head": "大脑半球胶质瘤",
+        "pred": "需检查",
+        "tail": "检查项目集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "（3）锥体束损伤：肿瘤对侧半身或单一肢体力弱或瘫痪。病初为一侧腹壁反射减弱或消失，继而病变对侧腱反射亢进、肌张力增加和病理反射阳性。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:f88a10c07e3770e4"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-6482F3F6-S013",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-6482F3F6",
+      "title": "大脑半球胶质瘤",
+      "version": "2019",
+      "section": "（二）诊断依据",
+      "locator": "段落14",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（4）感觉异常：主要表现为皮质觉障碍，如肿瘤对侧肢体的关节位置觉、两点辨别觉、图形觉、实体感觉等障碍。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（4）感觉异常：主要表现为皮质觉障碍，如肿瘤对侧肢体的关节位置觉、两点辨别觉、图形觉、实体感觉等障碍。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:ab709352d0357b1d"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-6482F3F6-S014",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-6482F3F6",
+      "title": "大脑半球胶质瘤",
+      "version": "2019",
+      "section": "（二）诊断依据",
+      "locator": "段落15",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（5）失语和视野改变：如肿瘤位于语言中枢，视觉传导通路或视觉中枢，可出现相应表现。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（5）失语和视野改变：如肿瘤位于语言中枢，视觉传导通路或视觉中枢，可出现相应表现。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:b73f85174cae22bc"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-6482F3F6-S015",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-6482F3F6",
+      "title": "大脑半球胶质瘤",
+      "version": "2019",
+      "section": "（二）诊断依据",
+      "locator": "段落16",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "2.辅助检查：主要依据电子计算机断层扫描（CT）和磁共振成像（MRI），多数低级别胶质瘤的CT、MRI检查显示病灶增强不明显，CT扫描通常表现为低密度，MRI的T1加权像为低信号；T2加权像为高信号且范围超过肿瘤的边界；胶质母细胞瘤一般环形增强，中央为坏死区域。"
+    },
+    "entities": [
+      {
+        "mention": "CT",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "MRI",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      }
+    ],
+    "relations": [
+      {
+        "head": "大脑半球胶质瘤",
+        "pred": "需检查",
+        "tail": "检查项目集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "2.辅助检查：主要依据电子计算机断层扫描（CT）和磁共振成像（MRI），多数低级别胶质瘤的CT、MRI检查显示病灶增强不明显，CT扫描通常表现为低密度，MRI的T1加权像为低信号；T2加权像为高信号且范围超过肿瘤的边界；胶质母细胞瘤一般环形增强，中央为坏死区域。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:e89c03475d57604a"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.74,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-6482F3F6-S016",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-6482F3F6",
+      "title": "大脑半球胶质瘤",
+      "version": "2019",
+      "section": "（二）诊断依据",
+      "locator": "段落17",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "为进一步术前评估，根据患者病情可行磁共振波谱（MRS）、功能磁共振（fMRI）、正电子发射计算机断层显像（PET）、弥散张量成像（DTI）、弥散成像（DWI）、脑磁图（MEG）、脑电图、电生理等检查。"
+    },
+    "entities": [
+      {
+        "mention": "MRI",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      }
+    ],
+    "relations": [
+      {
+        "head": "大脑半球胶质瘤",
+        "pred": "需检查",
+        "tail": "检查项目集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "为进一步术前评估，根据患者病情可行磁共振波谱（MRS）、功能磁共振（fMRI）、正电子发射计算机断层显像（PET）、弥散张量成像（DTI）、弥散成像（DWI）、脑磁图（MEG）、脑电图、电生理等检查。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:2515f7b26e0018ce"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-6482F3F6-S017",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-6482F3F6",
+      "title": "大脑半球胶质瘤",
+      "version": "2019",
+      "section": "（三）选择治疗方案的依据",
+      "locator": "段落18",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（三）选择治疗方案的依据"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（三）选择治疗方案的依据",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:e037e4a77018a0a2"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-6482F3F6-S018",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-6482F3F6",
+      "title": "大脑半球胶质瘤",
+      "version": "2019",
+      "section": "（三）选择治疗方案的依据",
+      "locator": "段落19",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "根据《临床诊疗指南·神经外科学分册》（中华医学会编著，人民卫生出版社）、《临床技术操作规范·神经外科分册》（中华医学会编著，人民军医出版社）、《王忠诚神经外科学》（王忠诚主编，湖北科学技术出版社）、《神经外科学》（赵继宗主编，人民卫生出版社）。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "根据《临床诊疗指南·神经外科学分册》（中华医学会编著，人民卫生出版社）、《临床技术操作规范·神经外科分册》（中华医学会编著，人民军医出版社）、《王忠诚神经外科学》（王忠诚主编，湖北科学技术出版社）、《神经外科学》（赵继宗主编，人民卫生出版社）。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:7b6fef87be8ecbad"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-6482F3F6-S019",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-6482F3F6",
+      "title": "大脑半球胶质瘤",
+      "version": "2019",
+      "section": "（三）选择治疗方案的依据",
+      "locator": "段落20",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "1.影像学怀疑为大脑半球胶质瘤者，均需进行病理诊断。有颅内压增高症状或局灶性症状者需手术治疗，手术方法为幕上开颅肿瘤切除术。症状不明显者可行开颅手术，也可以行立体定向活检。"
+    },
+    "entities": [
+      {
+        "mention": "大脑半球胶质瘤",
+        "type": "Disease",
+        "std_id": null,
+        "role": "第一诊断",
+        "conf": 0.95
+      },
+      {
+        "mention": "病理",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "切除术",
+        "type": "Operation",
+        "std_id": null,
+        "role": "治疗操作",
+        "conf": 0.8
+      },
+      {
+        "mention": "手术",
+        "type": "Operation",
+        "std_id": null,
+        "role": "治疗操作",
+        "conf": 0.8
+      }
+    ],
+    "relations": [
+      {
+        "head": "大脑半球胶质瘤",
+        "pred": "需检查",
+        "tail": "检查项目集合",
+        "evidence_based": true
+      },
+      {
+        "head": "大脑半球胶质瘤",
+        "pred": "推荐治疗",
+        "tail": "治疗/用药集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "1.影像学怀疑为大脑半球胶质瘤者，均需进行病理诊断。有颅内压增高症状或局灶性症状者需手术治疗，手术方法为幕上开颅肿瘤切除术。症状不明显者可行开颅手术，也可以行立体定向活检。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:87229b93d3399f83"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.78,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-6482F3F6-S020",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-6482F3F6",
+      "title": "大脑半球胶质瘤",
+      "version": "2019",
+      "section": "2.低级别（Ⅰ-Ⅱ级）大脑半球胶质瘤，下列情况应当考虑手术治疗：",
+      "locator": "段落21",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "2.低级别（Ⅰ-Ⅱ级）大脑半球胶质瘤，下列情况应当考虑手术治疗："
+    },
+    "entities": [
+      {
+        "mention": "大脑半球胶质瘤",
+        "type": "Disease",
+        "std_id": null,
+        "role": "第一诊断",
+        "conf": 0.95
+      },
+      {
+        "mention": "手术",
+        "type": "Operation",
+        "std_id": null,
+        "role": "治疗操作",
+        "conf": 0.8
+      }
+    ],
+    "relations": [
+      {
+        "head": "大脑半球胶质瘤",
+        "pred": "推荐治疗",
+        "tail": "治疗/用药集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "2.低级别（Ⅰ-Ⅱ级）大脑半球胶质瘤，下列情况应当考虑手术治疗：",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:cc241aa6c5e65e74"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.74,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-6482F3F6-S021",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-6482F3F6",
+      "title": "大脑半球胶质瘤",
+      "version": "2019",
+      "section": "2.低级别（Ⅰ-Ⅱ级）大脑半球胶质瘤，下列情况应当考虑手术治疗：",
+      "locator": "段落22",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（1）临床和影像学资料不能获得确切诊断的患者，建议行手术活检或部分切除以确立诊断。"
+    },
+    "entities": [
+      {
+        "mention": "手术",
+        "type": "Operation",
+        "std_id": null,
+        "role": "治疗操作",
+        "conf": 0.8
+      }
+    ],
+    "relations": [
+      {
+        "head": "大脑半球胶质瘤",
+        "pred": "推荐治疗",
+        "tail": "治疗/用药集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "（1）临床和影像学资料不能获得确切诊断的患者，建议行手术活检或部分切除以确立诊断。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:55b0e7af165cbefd"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-6482F3F6-S022",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-6482F3F6",
+      "title": "大脑半球胶质瘤",
+      "version": "2019",
+      "section": "2.低级别（Ⅰ-Ⅱ级）大脑半球胶质瘤，下列情况应当考虑手术治疗：",
+      "locator": "段落23",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（2）肿瘤巨大或占位效应明显，有导致脑疝的可能。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（2）肿瘤巨大或占位效应明显，有导致脑疝的可能。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:468d64c3cd310916"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-6482F3F6-S023",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-6482F3F6",
+      "title": "大脑半球胶质瘤",
+      "version": "2019",
+      "section": "2.低级别（Ⅰ-Ⅱ级）大脑半球胶质瘤，下列情况应当考虑手术治疗：",
+      "locator": "段落24",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（3）难治性癫痫。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（3）难治性癫痫。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:a276a0dd43b7eb25"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-6482F3F6-S024",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-6482F3F6",
+      "title": "大脑半球胶质瘤",
+      "version": "2019",
+      "section": "2.低级别（Ⅰ-Ⅱ级）大脑半球胶质瘤，下列情况应当考虑手术治疗：",
+      "locator": "段落25",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（4）为推迟辅助性治疗及其对儿童的副作用（尤其是年龄小于5岁的患儿）。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（4）为推迟辅助性治疗及其对儿童的副作用（尤其是年龄小于5岁的患儿）。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:fef7a09e7240ca77"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-6482F3F6-S025",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-6482F3F6",
+      "title": "大脑半球胶质瘤",
+      "version": "2019",
+      "section": "2.低级别（Ⅰ-Ⅱ级）大脑半球胶质瘤，下列情况应当考虑手术治疗：",
+      "locator": "段落26",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（5）大多数浸润生长的大脑半球胶质瘤外科手术无法治愈，在保留功能前提下最大程度切除肿瘤可改善预后。"
+    },
+    "entities": [
+      {
+        "mention": "大脑半球胶质瘤",
+        "type": "Disease",
+        "std_id": null,
+        "role": "第一诊断",
+        "conf": 0.95
+      },
+      {
+        "mention": "手术",
+        "type": "Operation",
+        "std_id": null,
+        "role": "治疗操作",
+        "conf": 0.8
+      }
+    ],
+    "relations": [
+      {
+        "head": "大脑半球胶质瘤",
+        "pred": "推荐治疗",
+        "tail": "治疗/用药集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "（5）大多数浸润生长的大脑半球胶质瘤外科手术无法治愈，在保留功能前提下最大程度切除肿瘤可改善预后。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:fc0544817231442f"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.74,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-6482F3F6-S026",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-6482F3F6",
+      "title": "大脑半球胶质瘤",
+      "version": "2019",
+      "section": "2.低级别（Ⅰ-Ⅱ级）大脑半球胶质瘤，下列情况应当考虑手术治疗：",
+      "locator": "段落27",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "3.手术风险较大者（高龄、妊娠期、合并较严重内科疾病等），需向患者或家属充分交代手术风险；如不同意手术，应履行签字手续。"
+    },
+    "entities": [
+      {
+        "mention": "手术",
+        "type": "Operation",
+        "std_id": null,
+        "role": "治疗操作",
+        "conf": 0.8
+      }
+    ],
+    "relations": [
+      {
+        "head": "大脑半球胶质瘤",
+        "pred": "推荐治疗",
+        "tail": "治疗/用药集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "3.手术风险较大者（高龄、妊娠期、合并较严重内科疾病等），需向患者或家属充分交代手术风险；如不同意手术，应履行签字手续。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:6e0e099f91555a99"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-6482F3F6-S027",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-6482F3F6",
+      "title": "大脑半球胶质瘤",
+      "version": "2019",
+      "section": "（四）标准住院日为≤14天",
+      "locator": "段落28",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（四）标准住院日为≤14天"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（四）标准住院日为≤14天",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:8832db2196af0fb8"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-6482F3F6-S028",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-6482F3F6",
+      "title": "大脑半球胶质瘤",
+      "version": "2019",
+      "section": "（五）进入路径标准",
+      "locator": "段落29",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（五）进入路径标准"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（五）进入路径标准",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:41b9c9c005d257f9"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-6482F3F6-S029",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-6482F3F6",
+      "title": "大脑半球胶质瘤",
+      "version": "2019",
+      "section": "1.第一诊断必须符合（ICD-10:C71/D43.0-D43.2）大脑半球胶质瘤疾病编码。",
+      "locator": "段落30",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "1.第一诊断必须符合（ICD-10:C71/D43.0-D43.2）大脑半球胶质瘤疾病编码。"
+    },
+    "entities": [
+      {
+        "mention": "大脑半球胶质瘤",
+        "type": "Disease",
+        "std_id": "ICD-10:C71",
+        "role": "第一诊断",
+        "conf": 0.95
+      },
+      {
+        "mention": "C71",
+        "type": "Code",
+        "std_id": "ICD-10:C71",
+        "role": "标准编码",
+        "conf": 0.99
+      }
+    ],
+    "relations": [
+      {
+        "head": "大脑半球胶质瘤",
+        "pred": "对应标准编码",
+        "tail": "ICD-10:C71",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "1.第一诊断必须符合（ICD-10:C71/D43.0-D43.2）大脑半球胶质瘤疾病编码。",
+      "page": null,
+      "standard_ref": [
+        "ICD-10:C71"
+      ],
+      "source_hash": "sha256:c60870b6439aed07"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.79,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-6482F3F6-S030",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-6482F3F6",
+      "title": "大脑半球胶质瘤",
+      "version": "2019",
+      "section": "2.患者虽然同时具有其他疾病诊断，但在住院期间不需特殊处理、不影响第一诊断的临床路径流程实施时，可以进入路径。",
+      "locator": "段落31",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "2.患者虽然同时具有其他疾病诊断，但在住院期间不需特殊处理、不影响第一诊断的临床路径流程实施时，可以进入路径。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "2.患者虽然同时具有其他疾病诊断，但在住院期间不需特殊处理、不影响第一诊断的临床路径流程实施时，可以进入路径。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:7b6128bc9925f0d1"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-6482F3F6-S031",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-6482F3F6",
+      "title": "大脑半球胶质瘤",
+      "version": "2019",
+      "section": "（六）术前准备3天",
+      "locator": "段落32",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（六）术前准备3天"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（六）术前准备3天",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:93e3799e9ca0574c"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-6482F3F6-S032",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-6482F3F6",
+      "title": "大脑半球胶质瘤",
+      "version": "2019",
+      "section": "1.必需的检查项目",
+      "locator": "段落33",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "1.必需的检查项目"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "1.必需的检查项目",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:186e12928281bc36"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-6482F3F6-S033",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-6482F3F6",
+      "title": "大脑半球胶质瘤",
+      "version": "2019",
+      "section": "1.必需的检查项目",
+      "locator": "段落34",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（1）血常规、尿常规，血型。"
+    },
+    "entities": [
+      {
+        "mention": "血常规",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "尿常规",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      }
+    ],
+    "relations": [
+      {
+        "head": "大脑半球胶质瘤",
+        "pred": "需检查",
+        "tail": "检查项目集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "（1）血常规、尿常规，血型。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:b90cd65be7391df9"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.74,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-6482F3F6-S034",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-6482F3F6",
+      "title": "大脑半球胶质瘤",
+      "version": "2019",
+      "section": "1.必需的检查项目",
+      "locator": "段落35",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（2）凝血功能、肝肾功能、血电解质、血糖、感染性疾病筛查（乙型肝炎、丙型肝炎、艾滋病、梅毒等）。"
+    },
+    "entities": [
+      {
+        "mention": "肾功能",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "凝血功能",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      }
+    ],
+    "relations": [
+      {
+        "head": "大脑半球胶质瘤",
+        "pred": "需检查",
+        "tail": "检查项目集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "（2）凝血功能、肝肾功能、血电解质、血糖、感染性疾病筛查（乙型肝炎、丙型肝炎、艾滋病、梅毒等）。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:a4302bf967f51069"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.74,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-6482F3F6-S035",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-6482F3F6",
+      "title": "大脑半球胶质瘤",
+      "version": "2019",
+      "section": "1.必需的检查项目",
+      "locator": "段落36",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（3）心电图、胸部X线平片。"
+    },
+    "entities": [
+      {
+        "mention": "心电图",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "线平",
+        "type": "Drug",
+        "std_id": null,
+        "role": "用药",
+        "conf": 0.75
+      }
+    ],
+    "relations": [
+      {
+        "head": "大脑半球胶质瘤",
+        "pred": "需检查",
+        "tail": "检查项目集合",
+        "evidence_based": true
+      },
+      {
+        "head": "大脑半球胶质瘤",
+        "pred": "推荐治疗",
+        "tail": "治疗/用药集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "（3）心电图、胸部X线平片。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:671764c2ba475df5"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.74,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-6482F3F6-S036",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-6482F3F6",
+      "title": "大脑半球胶质瘤",
+      "version": "2019",
+      "section": "1.必需的检查项目",
+      "locator": "段落37",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（4）颅脑CT。"
+    },
+    "entities": [
+      {
+        "mention": "CT",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      }
+    ],
+    "relations": [
+      {
+        "head": "大脑半球胶质瘤",
+        "pred": "需检查",
+        "tail": "检查项目集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "（4）颅脑CT。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:fc0be465b4422ece"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-6482F3F6-S037",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-6482F3F6",
+      "title": "大脑半球胶质瘤",
+      "version": "2019",
+      "section": "1.必需的检查项目",
+      "locator": "段落38",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（5）颅脑MRI。"
+    },
+    "entities": [
+      {
+        "mention": "MRI",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      }
+    ],
+    "relations": [
+      {
+        "head": "大脑半球胶质瘤",
+        "pred": "需检查",
+        "tail": "检查项目集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "（5）颅脑MRI。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:2ef16780367359cf"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-6482F3F6-S038",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-6482F3F6",
+      "title": "大脑半球胶质瘤",
+      "version": "2019",
+      "section": "2.根据肿瘤部位和临床表现行针对性检查：如视力视野检查，脑电图、脑皮层/脑干诱发电位等检查。",
+      "locator": "段落39",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "2.根据肿瘤部位和临床表现行针对性检查：如视力视野检查，脑电图、脑皮层/脑干诱发电位等检查。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "2.根据肿瘤部位和临床表现行针对性检查：如视力视野检查，脑电图、脑皮层/脑干诱发电位等检查。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:aca9b2caa71bd331"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-6482F3F6-S039",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-6482F3F6",
+      "title": "大脑半球胶质瘤",
+      "version": "2019",
+      "section": "2.根据肿瘤部位和临床表现行针对性检查：如视力视野检查，脑电图、脑皮层/脑干诱发电位等检查。",
+      "locator": "段落40",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "3.心肺功能、神经电生理检查和认知功能评定；为进一步完善术前评估，可行MRS、fMRI、PET、DTI、DWI、MEG等检查。"
+    },
+    "entities": [
+      {
+        "mention": "MRI",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      }
+    ],
+    "relations": [
+      {
+        "head": "大脑半球胶质瘤",
+        "pred": "需检查",
+        "tail": "检查项目集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "3.心肺功能、神经电生理检查和认知功能评定；为进一步完善术前评估，可行MRS、fMRI、PET、DTI、DWI、MEG等检查。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:737ac31037c23617"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-6482F3F6-S040",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-6482F3F6",
+      "title": "大脑半球胶质瘤",
+      "version": "2019",
+      "section": "（七）预防性抗菌药物选择与使用时机",
+      "locator": "段落41",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（七）预防性抗菌药物选择与使用时机"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（七）预防性抗菌药物选择与使用时机",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:c7d260db347bd3c3"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-6482F3F6-S041",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-6482F3F6",
+      "title": "大脑半球胶质瘤",
+      "version": "2019",
+      "section": "（七）预防性抗菌药物选择与使用时机",
+      "locator": "段落42",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "1.按照《抗菌药物临床应用指导原则》（国卫办医发〔2015〕43号）选择用药。建议使用第一代、第二代头孢菌素；明确感染患者，可根据药敏试验结果调整抗菌药物。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "1.按照《抗菌药物临床应用指导原则》（国卫办医发〔2015〕43号）选择用药。建议使用第一代、第二代头孢菌素；明确感染患者，可根据药敏试验结果调整抗菌药物。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:7176cfddd2e07fd4"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-6482F3F6-S042",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-6482F3F6",
+      "title": "大脑半球胶质瘤",
+      "version": "2019",
+      "section": "2.预防性使用抗菌药物，时间为术前30分钟。",
+      "locator": "段落43",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "2.预防性使用抗菌药物，时间为术前30分钟。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "2.预防性使用抗菌药物，时间为术前30分钟。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:7ba969d8f129920a"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-6482F3F6-S043",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-6482F3F6",
+      "title": "大脑半球胶质瘤",
+      "version": "2019",
+      "section": "（八）手术日为入院后≤4天",
+      "locator": "段落44",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（八）手术日为入院后≤4天"
+    },
+    "entities": [
+      {
+        "mention": "手术",
+        "type": "Operation",
+        "std_id": null,
+        "role": "治疗操作",
+        "conf": 0.8
+      }
+    ],
+    "relations": [
+      {
+        "head": "大脑半球胶质瘤",
+        "pred": "推荐治疗",
+        "tail": "治疗/用药集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "（八）手术日为入院后≤4天",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:47e50135cda85310"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-6482F3F6-S044",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-6482F3F6",
+      "title": "大脑半球胶质瘤",
+      "version": "2019",
+      "section": "1.麻醉方式：全身麻醉。",
+      "locator": "段落45",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "1.麻醉方式：全身麻醉。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "1.麻醉方式：全身麻醉。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:303857b847286c2a"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-6482F3F6-S045",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-6482F3F6",
+      "title": "大脑半球胶质瘤",
+      "version": "2019",
+      "section": "1.麻醉方式：全身麻醉。",
+      "locator": "段落46",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "2.手术方式：幕上开颅大脑半球胶质瘤切除术；根据患者病情，术中可选用手术相关设备包括：显微镜、神经内镜、开颅动力系统、神经导航系统、神经电生理监测、超声波、超声吸引系统等。"
+    },
+    "entities": [
+      {
+        "mention": "大脑半球胶质瘤",
+        "type": "Disease",
+        "std_id": null,
+        "role": "第一诊断",
+        "conf": 0.95
+      },
+      {
+        "mention": "超声",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "切除术",
+        "type": "Operation",
+        "std_id": null,
+        "role": "治疗操作",
+        "conf": 0.8
+      },
+      {
+        "mention": "手术",
+        "type": "Operation",
+        "std_id": null,
+        "role": "治疗操作",
+        "conf": 0.8
+      }
+    ],
+    "relations": [
+      {
+        "head": "大脑半球胶质瘤",
+        "pred": "需检查",
+        "tail": "检查项目集合",
+        "evidence_based": true
+      },
+      {
+        "head": "大脑半球胶质瘤",
+        "pred": "推荐治疗",
+        "tail": "治疗/用药集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "2.手术方式：幕上开颅大脑半球胶质瘤切除术；根据患者病情，术中可选用手术相关设备包括：显微镜、神经内镜、开颅动力系统、神经导航系统、神经电生理监测、超声波、超声吸引系统等。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:fa64e1cdea07df75"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.78,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-6482F3F6-S046",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-6482F3F6",
+      "title": "大脑半球胶质瘤",
+      "version": "2019",
+      "section": "3.手术置入物：颅骨修补材料、硬脑膜修复材料，颅骨固定材料，止血材料、引流管系统等。",
+      "locator": "段落47",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "3.手术置入物：颅骨修补材料、硬脑膜修复材料，颅骨固定材料，止血材料、引流管系统等。"
+    },
+    "entities": [
+      {
+        "mention": "手术",
+        "type": "Operation",
+        "std_id": null,
+        "role": "治疗操作",
+        "conf": 0.8
+      }
+    ],
+    "relations": [
+      {
+        "head": "大脑半球胶质瘤",
+        "pred": "推荐治疗",
+        "tail": "治疗/用药集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "3.手术置入物：颅骨修补材料、硬脑膜修复材料，颅骨固定材料，止血材料、引流管系统等。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:4de53ae73dca50a0"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-6482F3F6-S047",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-6482F3F6",
+      "title": "大脑半球胶质瘤",
+      "version": "2019",
+      "section": "4.术中用药：激素、脱水药、抗菌药物，关颅时应用抗癫痫药物等。",
+      "locator": "段落48",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "4.术中用药：激素、脱水药、抗菌药物，关颅时应用抗癫痫药物等。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "4.术中用药：激素、脱水药、抗菌药物，关颅时应用抗癫痫药物等。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:2d53e7482453c764"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-6482F3F6-S048",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-6482F3F6",
+      "title": "大脑半球胶质瘤",
+      "version": "2019",
+      "section": "5.输血：根据手术失血情况决定。",
+      "locator": "段落49",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "5.输血：根据手术失血情况决定。"
+    },
+    "entities": [
+      {
+        "mention": "手术",
+        "type": "Operation",
+        "std_id": null,
+        "role": "治疗操作",
+        "conf": 0.8
+      }
+    ],
+    "relations": [
+      {
+        "head": "大脑半球胶质瘤",
+        "pred": "推荐治疗",
+        "tail": "治疗/用药集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "5.输血：根据手术失血情况决定。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:5b71695978187163"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-6482F3F6-S049",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-6482F3F6",
+      "title": "大脑半球胶质瘤",
+      "version": "2019",
+      "section": "6.术中快速冰冻病理检查。",
+      "locator": "段落50",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "6.术中快速冰冻病理检查。"
+    },
+    "entities": [
+      {
+        "mention": "病理",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      }
+    ],
+    "relations": [
+      {
+        "head": "大脑半球胶质瘤",
+        "pred": "需检查",
+        "tail": "检查项目集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "6.术中快速冰冻病理检查。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:b01efb0b76245e84"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-6482F3F6-S050",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-6482F3F6",
+      "title": "大脑半球胶质瘤",
+      "version": "2019",
+      "section": "7.建议行肿瘤分子标志物检测。",
+      "locator": "段落51",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "7.建议行肿瘤分子标志物检测。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "7.建议行肿瘤分子标志物检测。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:201af9d949dcf3f7"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-6482F3F6-S051",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-6482F3F6",
+      "title": "大脑半球胶质瘤",
+      "version": "2019",
+      "section": "（九）术后住院恢复10天",
+      "locator": "段落52",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（九）术后住院恢复10天"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（九）术后住院恢复10天",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:17aae7ba1b3bfc8b"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-6482F3F6-S052",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-6482F3F6",
+      "title": "大脑半球胶质瘤",
+      "version": "2019",
+      "section": "（九）术后住院恢复10天",
+      "locator": "段落53",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "1.必须复查的检查项目：头颅CT、MRI扫描，血常规、肝肾功能、血电解质；根据术前情况酌情复查视力视野、脑电图、脑皮层/脑干诱发电位、认知功能评定等检查。"
+    },
+    "entities": [
+      {
+        "mention": "CT",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "MRI",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "血常规",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "肾功能",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      }
+    ],
+    "relations": [
+      {
+        "head": "大脑半球胶质瘤",
+        "pred": "需检查",
+        "tail": "检查项目集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "1.必须复查的检查项目：头颅CT、MRI扫描，血常规、肝肾功能、血电解质；根据术前情况酌情复查视力视野、脑电图、脑皮层/脑干诱发电位、认知功能评定等检查。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:ac57dc83afaa0399"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.78,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-6482F3F6-S053",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-6482F3F6",
+      "title": "大脑半球胶质瘤",
+      "version": "2019",
+      "section": "2.术后用药：抗生素、抗癫痫药物、脱水药、激素等。",
+      "locator": "段落54",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "2.术后用药：抗生素、抗癫痫药物、脱水药、激素等。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "2.术后用药：抗生素、抗癫痫药物、脱水药、激素等。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:2f255df90ddab5cf"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-6482F3F6-S054",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-6482F3F6",
+      "title": "大脑半球胶质瘤",
+      "version": "2019",
+      "section": "（十）出院标准",
+      "locator": "段落55",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（十）出院标准"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（十）出院标准",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:9b379c2a4e6cd8c8"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-6482F3F6-S055",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-6482F3F6",
+      "title": "大脑半球胶质瘤",
+      "version": "2019",
+      "section": "1.患者病情稳定，体温正常，恢复良好，手术切口愈合良好；生命体征平稳。",
+      "locator": "段落56",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "1.患者病情稳定，体温正常，恢复良好，手术切口愈合良好；生命体征平稳。"
+    },
+    "entities": [
+      {
+        "mention": "手术",
+        "type": "Operation",
+        "std_id": null,
+        "role": "治疗操作",
+        "conf": 0.8
+      }
+    ],
+    "relations": [
+      {
+        "head": "大脑半球胶质瘤",
+        "pred": "推荐治疗",
+        "tail": "治疗/用药集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "1.患者病情稳定，体温正常，恢复良好，手术切口愈合良好；生命体征平稳。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:f893b6dcd8bc11bc"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-6482F3F6-S056",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-6482F3F6",
+      "title": "大脑半球胶质瘤",
+      "version": "2019",
+      "section": "2.没有需要住院处理的并发症和（或）其他疾病。",
+      "locator": "段落57",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "2.没有需要住院处理的并发症和（或）其他疾病。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "2.没有需要住院处理的并发症和（或）其他疾病。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:be08a83e052f09e5"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-6482F3F6-S057",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-6482F3F6",
+      "title": "大脑半球胶质瘤",
+      "version": "2019",
+      "section": "（十一）变异及原因分析",
+      "locator": "段落58",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（十一）变异及原因分析"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（十一）变异及原因分析",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:1bb680a537f58388"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-6482F3F6-S058",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-6482F3F6",
+      "title": "大脑半球胶质瘤",
+      "version": "2019",
+      "section": "1.术中或术后继发手术部位或其他部位颅内血肿、脑水肿等并发症，严重者需要二次手术，导致住院时间延长、费用增加。",
+      "locator": "段落59",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "1.术中或术后继发手术部位或其他部位颅内血肿、脑水肿等并发症，严重者需要二次手术，导致住院时间延长、费用增加。"
+    },
+    "entities": [
+      {
+        "mention": "手术",
+        "type": "Operation",
+        "std_id": null,
+        "role": "治疗操作",
+        "conf": 0.8
+      }
+    ],
+    "relations": [
+      {
+        "head": "大脑半球胶质瘤",
+        "pred": "推荐治疗",
+        "tail": "治疗/用药集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "1.术中或术后继发手术部位或其他部位颅内血肿、脑水肿等并发症，严重者需要二次手术，导致住院时间延长、费用增加。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:751d98a30b91c56a"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-6482F3F6-S059",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-6482F3F6",
+      "title": "大脑半球胶质瘤",
+      "version": "2019",
+      "section": "2.术后继发脑脊液漏、切口感染或延期愈合、颅内感染和神经血管损伤，导致住院时间延长、费用增加。",
+      "locator": "段落60",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "2.术后继发脑脊液漏、切口感染或延期愈合、颅内感染和神经血管损伤，导致住院时间延长、费用增加。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "2.术后继发脑脊液漏、切口感染或延期愈合、颅内感染和神经血管损伤，导致住院时间延长、费用增加。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:690b120655dfe649"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-6482F3F6-S060",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-6482F3F6",
+      "title": "大脑半球胶质瘤",
+      "version": "2019",
+      "section": "3.术后伴发其他内、外科疾病需进一步诊治，导致住院时间延长。",
+      "locator": "段落61",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "3.术后伴发其他内、外科疾病需进一步诊治，导致住院时间延长。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "3.术后伴发其他内、外科疾病需进一步诊治，导致住院时间延长。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:02f98c0cd6f14fb8"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-6482F3F6-S061",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-6482F3F6",
+      "title": "大脑半球胶质瘤",
+      "version": "2019",
+      "section": "3.术后伴发其他内、外科疾病需进一步诊治，导致住院时间延长。",
+      "locator": "段落62",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "4.肿瘤位于重要功能区、累及重要血管或位于临近部位、或者肿瘤临近脑室，导致患者功能障碍，进而延长术后住院时间、增加费用。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "4.肿瘤位于重要功能区、累及重要血管或位于临近部位、或者肿瘤临近脑室，导致患者功能障碍，进而延长术后住院时间、增加费用。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:5f472edb4df9d25d"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-6482F3F6-S062",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-6482F3F6",
+      "title": "大脑半球胶质瘤",
+      "version": "2019",
+      "section": "5.若术中脑室开放、或肿瘤残腔大，根据术中情况需留置引流管，导致住院时间延长。",
+      "locator": "段落63",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "5.若术中脑室开放、或肿瘤残腔大，根据术中情况需留置引流管，导致住院时间延长。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "5.若术中脑室开放、或肿瘤残腔大，根据术中情况需留置引流管，导致住院时间延长。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:65c703bbb0399ea7"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-6482F3F6-S063",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-6482F3F6",
+      "title": "大脑半球胶质瘤",
+      "version": "2019",
+      "section": "6.术后需行早期辅助治疗，导致住院时间延长、费用增加。",
+      "locator": "段落64",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "6.术后需行早期辅助治疗，导致住院时间延长、费用增加。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "6.术后需行早期辅助治疗，导致住院时间延长、费用增加。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:5f66b8a6067e4fea"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-6482F3F6-S064",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-6482F3F6",
+      "title": "大脑半球胶质瘤",
+      "version": "2019",
+      "section": "二、大脑半球胶质瘤临床路径表单",
+      "locator": "段落66",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "二、大脑半球胶质瘤临床路径表单"
+    },
+    "entities": [
+      {
+        "mention": "大脑半球胶质瘤",
+        "type": "Disease",
+        "std_id": null,
+        "role": "第一诊断",
+        "conf": 0.95
+      }
+    ],
+    "relations": [],
+    "provenance": {
+      "quote": "二、大脑半球胶质瘤临床路径表单",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:a4e4d92790adedea"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-6482F3F6-S065",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-6482F3F6",
+      "title": "大脑半球胶质瘤",
+      "version": "2019",
+      "section": "二、大脑半球胶质瘤临床路径表单",
+      "locator": "段落67",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "适用对象：第一诊断为大脑半球胶质瘤（ICD-10 :C71/D43.0-D43.2）"
+    },
+    "entities": [
+      {
+        "mention": "大脑半球胶质瘤",
+        "type": "Disease",
+        "std_id": null,
+        "role": "第一诊断",
+        "conf": 0.95
+      }
+    ],
+    "relations": [],
+    "provenance": {
+      "quote": "适用对象：第一诊断为大脑半球胶质瘤（ICD-10 :C71/D43.0-D43.2）",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:008e1aa4af7260be"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-6482F3F6-S066",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-6482F3F6",
+      "title": "大脑半球胶质瘤",
+      "version": "2019",
+      "section": "二、大脑半球胶质瘤临床路径表单",
+      "locator": "段落68",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "行幕上开颅大脑半球胶质瘤切除术（ICD-9-CM-3:01.52-01.59）"
+    },
+    "entities": [
+      {
+        "mention": "大脑半球胶质瘤",
+        "type": "Disease",
+        "std_id": null,
+        "role": "第一诊断",
+        "conf": 0.95
+      },
+      {
+        "mention": "01.52",
+        "type": "Code",
+        "std_id": "ICD-9-CM-3:01.52",
+        "role": "手术操作编码",
+        "conf": 0.99
+      },
+      {
+        "mention": "切除术",
+        "type": "Operation",
+        "std_id": null,
+        "role": "治疗操作",
+        "conf": 0.8
+      }
+    ],
+    "relations": [
+      {
+        "head": "大脑半球胶质瘤",
+        "pred": "推荐治疗",
+        "tail": "治疗/用药集合",
+        "evidence_based": true
+      },
+      {
+        "head": "大脑半球胶质瘤",
+        "pred": "对应标准编码",
+        "tail": "ICD-9-CM-3:01.52",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "行幕上开颅大脑半球胶质瘤切除术（ICD-9-CM-3:01.52-01.59）",
+      "page": null,
+      "standard_ref": [
+        "ICD-9-CM-3:01.52"
+      ],
+      "source_hash": "sha256:b99abfa5415a1755"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.81,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-6482F3F6-S067",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-6482F3F6",
+      "title": "大脑半球胶质瘤",
+      "version": "2019",
+      "section": "二、大脑半球胶质瘤临床路径表单",
+      "locator": "段落69",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "患者姓名：             性别：      年龄：      门诊号：          住院号："
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "患者姓名：             性别：      年龄：      门诊号：          住院号：",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:380cb8ea52a0078a"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-6482F3F6-S068",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-6482F3F6",
+      "title": "大脑半球胶质瘤",
+      "version": "2019",
+      "section": "二、大脑半球胶质瘤临床路径表单",
+      "locator": "段落70",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "住院日期：     年  月  日    出院日期：       年  月   日    标准住院日：≤14天"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "住院日期：     年  月  日    出院日期：       年  月   日    标准住院日：≤14天",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:95199b4515b38b2d"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-6482F3F6-S069",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-6482F3F6",
+      "title": "大脑半球胶质瘤",
+      "version": "2019",
+      "section": "路径表单1",
+      "locator": "表1 行2（表头: 时间 | 住院第1天 | 住院第2天 | 住院第3天）",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "主要 诊疗 工作 | 病史采集，体格检查 完成病历书写 完善检查 预约影像学检查 视情况预约脑电图、视力视野，皮层/脑干诱发电位等检查 向患者家属交代手术可能达到的效果及手术风险 | 汇总辅助检查结果 上级医师查房，对患者病情及术前检查准备情况进行评估，必要时请相关科室会诊 完善术前准备 | 术者查房 根据术前检查结果，进行术前讨论， 明确诊断，决定术式，制订治疗方案 向患者和（或）家属交代病情，并签署手术知情同意书、麻醉知情同意书等"
+    },
+    "entities": [
+      {
+        "mention": "手术",
+        "type": "Operation",
+        "std_id": null,
+        "role": "治疗操作",
+        "conf": 0.8
+      }
+    ],
+    "relations": [
+      {
+        "head": "大脑半球胶质瘤",
+        "pred": "推荐治疗",
+        "tail": "治疗/用药集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "主要 诊疗 工作 | 病史采集，体格检查 完成病历书写 完善检查 预约影像学检查 视情况预约脑电图、视力视野，皮层/脑干诱发电位等检查 向患者家属交代手术可能达到的效果及手术风险 | 汇总辅助检查结果 上级医师查房，对患者病情及术前检查准备情况进行评估，必要时请相关科室会诊 完善术前准备 | 术者查房 根据术前检查结果，进行术前讨论， 明确诊断，决定术式，制订治疗方案 向患者和（或）家属交代病情，并签署手术知情同意书、麻醉知情同意书等",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:795066a0728bf307"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-6482F3F6-S070",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-6482F3F6",
+      "title": "大脑半球胶质瘤",
+      "version": "2019",
+      "section": "路径表单1",
+      "locator": "表1 行3（表头: 时间 | 住院第1天 | 住院第2天 | 住院第3天）",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "重 点 医 嘱 | 长期医嘱： 一级护理 饮食 临时医嘱： 血常规、血型，尿常规 凝血功能 肝肾功能、血电解质、血糖 感染性疾病筛查 胸部X线平片，心电图 颅脑CT、MRI 脑电图、视力视野，皮层/脑干诱发电位等检查 必要时查心、肺功能 | 长期医嘱： 一级护理 饮食 | 长期医嘱： 一级护理 术前禁食水  临时医嘱： 备皮、剃头 麻醉科会诊 抗菌药物皮试 根据手术情况备血 通知家属"
+    },
+    "entities": [
+      {
+        "mention": "CT",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "MRI",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "血常规",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "尿常规",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "肾功能",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "凝血功能",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "心电图",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "线平",
+        "type": "Drug",
+        "std_id": null,
+        "role": "用药",
+        "conf": 0.75
+      },
+      {
+        "mention": "手术",
+        "type": "Operation",
+        "std_id": null,
+        "role": "治疗操作",
+        "conf": 0.8
+      }
+    ],
+    "relations": [
+      {
+        "head": "大脑半球胶质瘤",
+        "pred": "需检查",
+        "tail": "检查项目集合",
+        "evidence_based": true
+      },
+      {
+        "head": "大脑半球胶质瘤",
+        "pred": "推荐治疗",
+        "tail": "治疗/用药集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "重 点 医 嘱 | 长期医嘱： 一级护理 饮食 临时医嘱： 血常规、血型，尿常规 凝血功能 肝肾功能、血电解质、血糖 感染性疾病筛查 胸部X线平片，心电图 颅脑CT、MRI 脑电图、视力视野，皮层/脑干诱发电位等检查 必要时查心、肺功能 | 长期医嘱： 一级护理 饮食 | 长期医嘱： 一级护理 术前禁食水  临时医嘱： 备皮、剃头 麻醉科会诊 抗菌药物皮试 根据手术情况备血 通知家属",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:dde4795ee2bae670"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.88,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-6482F3F6-S071",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-6482F3F6",
+      "title": "大脑半球胶质瘤",
+      "version": "2019",
+      "section": "路径表单1",
+      "locator": "表1 行4（表头: 时间 | 住院第1天 | 住院第2天 | 住院第3天）",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "主要 护理 工作 | 观察患者一般状况 观察神经系统状况 入院护理评估及入院宣教 观察神志、瞳孔及生命体征 完成首次护理记录 遵医嘱完成化验检查 | 观察患者一般状况 观察神经系统状况 心理护理及基础护理 | 观察患者一般状况 观察神经系统状况 术前宣教 完成术前准备 遵医嘱给药并观察用药后反应 心理护理及基础护理 完成护理记录"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "主要 护理 工作 | 观察患者一般状况 观察神经系统状况 入院护理评估及入院宣教 观察神志、瞳孔及生命体征 完成首次护理记录 遵医嘱完成化验检查 | 观察患者一般状况 观察神经系统状况 心理护理及基础护理 | 观察患者一般状况 观察神经系统状况 术前宣教 完成术前准备 遵医嘱给药并观察用药后反应 心理护理及基础护理 完成护理记录",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:03dbcd7f3894b112"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-6482F3F6-S072",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-6482F3F6",
+      "title": "大脑半球胶质瘤",
+      "version": "2019",
+      "section": "路径表单1",
+      "locator": "表1 行5（表头: 时间 | 住院第1天 | 住院第2天 | 住院第3天）",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "病情 变异 记录 | □无  □有，原因： 1. 2. | □无  □有，原因： 1. 2. | □无  □有，原因： 1. 2."
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "病情 变异 记录 | □无  □有，原因： 1. 2. | □无  □有，原因： 1. 2. | □无  □有，原因： 1. 2.",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:5cb0d6e1faec3b2f"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-6482F3F6-S073",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-6482F3F6",
+      "title": "大脑半球胶质瘤",
+      "version": "2019",
+      "section": "路径表单1",
+      "locator": "表1 行6（表头: 时间 | 住院第1天 | 住院第2天 | 住院第3天）",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "护士 签名 |  |  | "
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "护士 签名 |  |  | ",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:71444dc46c840a87"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-6482F3F6-S074",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-6482F3F6",
+      "title": "大脑半球胶质瘤",
+      "version": "2019",
+      "section": "路径表单1",
+      "locator": "表1 行7（表头: 时间 | 住院第1天 | 住院第2天 | 住院第3天）",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "医师 签名 |  |  | "
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "医师 签名 |  |  | ",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:0eb37740e19a1c96"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-6482F3F6-S075",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-6482F3F6",
+      "title": "大脑半球胶质瘤",
+      "version": "2019",
+      "section": "路径表单2",
+      "locator": "表2 行2（表头: 时间 | 住院第4天 （手术当天） | 住院第5天 （术后第1天） | 住院第6天 （术后第2天））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "主要 诊疗 工作 | 手术室内核对患者信息无误 全麻下幕上开颅大脑半球胶质瘤切除术 完成手术记录和术后记录 根据病情手术完成4～6小时急诊头颅CT检查，评价结果后采取相应措施 | 观察记录患者神志、瞳孔、生命体征 观察患者四肢活动及语言情况及其他神经系统体征 切口换药，观察手术切口情况，有无脑脊液漏 复查血常规、肝肾功能及血电解质 预约头颅MRI检查 完成病程记录 | 观察记录患者神志、瞳孔、生命体征 观察患者四肢活动及语言情况及其他神经系统体征 评价实验室结果 完成病程记录"
+    },
+    "entities": [
+      {
+        "mention": "大脑半球胶质瘤",
+        "type": "Disease",
+        "std_id": null,
+        "role": "第一诊断",
+        "conf": 0.95
+      },
+      {
+        "mention": "CT",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "MRI",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "血常规",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "肾功能",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "切除术",
+        "type": "Operation",
+        "std_id": null,
+        "role": "治疗操作",
+        "conf": 0.8
+      },
+      {
+        "mention": "手术",
+        "type": "Operation",
+        "std_id": null,
+        "role": "治疗操作",
+        "conf": 0.8
+      }
+    ],
+    "relations": [
+      {
+        "head": "大脑半球胶质瘤",
+        "pred": "需检查",
+        "tail": "检查项目集合",
+        "evidence_based": true
+      },
+      {
+        "head": "大脑半球胶质瘤",
+        "pred": "推荐治疗",
+        "tail": "治疗/用药集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "主要 诊疗 工作 | 手术室内核对患者信息无误 全麻下幕上开颅大脑半球胶质瘤切除术 完成手术记录和术后记录 根据病情手术完成4～6小时急诊头颅CT检查，评价结果后采取相应措施 | 观察记录患者神志、瞳孔、生命体征 观察患者四肢活动及语言情况及其他神经系统体征 切口换药，观察手术切口情况，有无脑脊液漏 复查血常规、肝肾功能及血电解质 预约头颅MRI检查 完成病程记录 | 观察记录患者神志、瞳孔、生命体征 观察患者四肢活动及语言情况及其他神经系统体征 评价实验室结果 完成病程记录",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:49e5efddf775ed69"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.84,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-6482F3F6-S076",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-6482F3F6",
+      "title": "大脑半球胶质瘤",
+      "version": "2019",
+      "section": "路径表单2",
+      "locator": "表2 行3（表头: 时间 | 住院第4天 （手术当天） | 住院第5天 （术后第1天） | 住院第6天 （术后第2天））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "重 点 医 嘱 | 长期医嘱： 一级护理 禁食水 多参数心电监护 吸氧 脱水治疗 临时医嘱： 预防感染、抑酸和抗癫痫治疗 观察记录患者神志、瞳孔、生命体征 颅脑CT、MRI | 长期医嘱： 一级护理 流食 临时医嘱： 换药 血常规 肝肾功能及血电解质 头颅MRI | 长期医嘱： 一级护理 半流食 临时医嘱： 视情况预约视力视野、脑电图、皮层/脑干诱发电位检查"
+    },
+    "entities": [
+      {
+        "mention": "CT",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "MRI",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "血常规",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "肾功能",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      }
+    ],
+    "relations": [
+      {
+        "head": "大脑半球胶质瘤",
+        "pred": "需检查",
+        "tail": "检查项目集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "重 点 医 嘱 | 长期医嘱： 一级护理 禁食水 多参数心电监护 吸氧 脱水治疗 临时医嘱： 预防感染、抑酸和抗癫痫治疗 观察记录患者神志、瞳孔、生命体征 颅脑CT、MRI | 长期医嘱： 一级护理 流食 临时医嘱： 换药 血常规 肝肾功能及血电解质 头颅MRI | 长期医嘱： 一级护理 半流食 临时医嘱： 视情况预约视力视野、脑电图、皮层/脑干诱发电位检查",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:d0115477d72bdd0e"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.78,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-6482F3F6-S077",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-6482F3F6",
+      "title": "大脑半球胶质瘤",
+      "version": "2019",
+      "section": "路径表单2",
+      "locator": "表2 行4（表头: 时间 | 住院第4天 （手术当天） | 住院第5天 （术后第1天） | 住院第6天 （术后第2天））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "主要 护理 工作 | 观察患者一般状况 观察神经系统状况 观察记录患者神志、瞳孔、生命体征手术切口敷料情况 观察记录患者神志、瞳孔、生命体征及手术切口敷料情况 遵医嘱给药并观察用药后反应 遵医嘱完成化验检查 预防并发症护理 进行心理护理及基础护理 完成护理记录 | 观察患者一般状况 观察神经系统状况 观察记录患者神志、瞳孔、生命体征及手术切口敷料情况 遵医嘱给药并观察用药后反应 遵医嘱完成化验检查 预防并发症护理 进行心理护理及基础护理 完成护理记录 | 观察患者一般状况 观察神经系统状况 观察记录患者神志、瞳孔、生命体征及手术切口敷料情况 遵医嘱给药并观察用药后反应 预防并发症护理 进行心理护理及基础护理 完成护理记录"
+    },
+    "entities": [
+      {
+        "mention": "手术",
+        "type": "Operation",
+        "std_id": null,
+        "role": "治疗操作",
+        "conf": 0.8
+      }
+    ],
+    "relations": [
+      {
+        "head": "大脑半球胶质瘤",
+        "pred": "推荐治疗",
+        "tail": "治疗/用药集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "主要 护理 工作 | 观察患者一般状况 观察神经系统状况 观察记录患者神志、瞳孔、生命体征手术切口敷料情况 观察记录患者神志、瞳孔、生命体征及手术切口敷料情况 遵医嘱给药并观察用药后反应 遵医嘱完成化验检查 预防并发症护理 进行心理护理及基础护理 完成护理记录 | 观察患者一般状况 观察神经系统状况 观察记录患者神志、瞳孔、生命体征及手术切口敷料情况 遵医嘱给药并观察用药后反应 遵医嘱完成化验检查 预防并发症护理 进行心理护理及基础护理 完成护理记录 | 观察患者一般状况 观察神经系统状况 观察记录患者神志、瞳孔、生命体征及手术切口敷料情况 遵医嘱给药并观察用药后反应 预防并发症护理 进行心理",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:de0524ae0f76f3d4"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-6482F3F6-S078",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-6482F3F6",
+      "title": "大脑半球胶质瘤",
+      "version": "2019",
+      "section": "路径表单2",
+      "locator": "表2 行5（表头: 时间 | 住院第4天 （手术当天） | 住院第5天 （术后第1天） | 住院第6天 （术后第2天））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "病情 变异 记录 | □无  □有，原因： 1. 2. | □无  □有，原因： 1. 2. | □无  □有，原因： 1. 2."
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "病情 变异 记录 | □无  □有，原因： 1. 2. | □无  □有，原因： 1. 2. | □无  □有，原因： 1. 2.",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:5cb0d6e1faec3b2f"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-6482F3F6-S079",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-6482F3F6",
+      "title": "大脑半球胶质瘤",
+      "version": "2019",
+      "section": "路径表单2",
+      "locator": "表2 行6（表头: 时间 | 住院第4天 （手术当天） | 住院第5天 （术后第1天） | 住院第6天 （术后第2天））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "护士 签名 |  |  | "
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "护士 签名 |  |  | ",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:71444dc46c840a87"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-6482F3F6-S080",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-6482F3F6",
+      "title": "大脑半球胶质瘤",
+      "version": "2019",
+      "section": "路径表单2",
+      "locator": "表2 行7（表头: 时间 | 住院第4天 （手术当天） | 住院第5天 （术后第1天） | 住院第6天 （术后第2天））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "医师 签名 |  |  | "
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "医师 签名 |  |  | ",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:0eb37740e19a1c96"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-6482F3F6-S081",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-6482F3F6",
+      "title": "大脑半球胶质瘤",
+      "version": "2019",
+      "section": "路径表单3",
+      "locator": "表3 行2（表头: 时间 | 住院第7天 （术后第3天） | 住院第8天 （术后第4天） | 住院第9天 （术后第5天） | 住院第10天 （术后第6天））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "主要 诊疗 工作 | 观察患者四肢活动、语言情况及其他神经系统体征 观察切口愈合情况 复查血常规 复查肝肾功能及血电解质 记录病程 | 嘱患者在床上坐起锻炼 伤口换药 | 嘱患者在床上坐起锻炼 评价术后化验检查 | 嘱患者离床活动 观察切口情况 神经系统查体 记录术后症状和体征变化，完成病程记录"
+    },
+    "entities": [
+      {
+        "mention": "血常规",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "肾功能",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      }
+    ],
+    "relations": [
+      {
+        "head": "大脑半球胶质瘤",
+        "pred": "需检查",
+        "tail": "检查项目集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "主要 诊疗 工作 | 观察患者四肢活动、语言情况及其他神经系统体征 观察切口愈合情况 复查血常规 复查肝肾功能及血电解质 记录病程 | 嘱患者在床上坐起锻炼 伤口换药 | 嘱患者在床上坐起锻炼 评价术后化验检查 | 嘱患者离床活动 观察切口情况 神经系统查体 记录术后症状和体征变化，完成病程记录",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:ee5e541e903af3d3"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.74,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-6482F3F6-S082",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-6482F3F6",
+      "title": "大脑半球胶质瘤",
+      "version": "2019",
+      "section": "路径表单3",
+      "locator": "表3 行3（表头: 时间 | 住院第7天 （术后第3天） | 住院第8天 （术后第4天） | 住院第9天 （术后第5天） | 住院第10天 （术后第6天））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "重 点 医 嘱 | 长期医嘱： 一级护理 半流食 观察记录患者神志、瞳孔、生命体征 临时医嘱： 血常规 肝肾功能及血电解质 | 长期医嘱： 一级护理 普食 临时医嘱： 换药 | 长期医嘱： 一级护理 普食 | 长期医嘱： 一级护理 普食"
+    },
+    "entities": [
+      {
+        "mention": "血常规",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "肾功能",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      }
+    ],
+    "relations": [
+      {
+        "head": "大脑半球胶质瘤",
+        "pred": "需检查",
+        "tail": "检查项目集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "重 点 医 嘱 | 长期医嘱： 一级护理 半流食 观察记录患者神志、瞳孔、生命体征 临时医嘱： 血常规 肝肾功能及血电解质 | 长期医嘱： 一级护理 普食 临时医嘱： 换药 | 长期医嘱： 一级护理 普食 | 长期医嘱： 一级护理 普食",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:d491547859dede94"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.74,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-6482F3F6-S083",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-6482F3F6",
+      "title": "大脑半球胶质瘤",
+      "version": "2019",
+      "section": "路径表单3",
+      "locator": "表3 行4（表头: 时间 | 住院第7天 （术后第3天） | 住院第8天 （术后第4天） | 住院第9天 （术后第5天） | 住院第10天 （术后第6天））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "主要 护理 工作 | 观察患者一般状况 观察神经系统状况 观察记录患者神志、瞳孔、生命体征及手术切口敷料情况 遵医嘱给药并观察用药后反应 遵医嘱完成化验检查 预防并发症护理 进行心理护理及基础护理 术后宣教及用药指导 协助患者功能锻炼 完成护理记录 | 观察患者一般状况 观察神经系统状况 观察手术切口敷料情况 遵医嘱给药并观察用药后反应 预防并发症护理 进行心理护理及基础护理 协助患者功能锻炼 | 观察患者一般状况 观察神经系统状况 观察手术切口敷料情况 遵医嘱给药并观察用药后反应 预防并发症护理 进行心理护理及基础护理 协助患者功能锻炼 | 观察患者一般状况 观察神经系统状况 观察手术切口敷料情况 遵医嘱给药并观察用药后反应 预防并发症护理 进行心理护理及基础护理 协助患者功能锻炼"
+    },
+    "entities": [
+      {
+        "mention": "手术",
+        "type": "Operation",
+        "std_id": null,
+        "role": "治疗操作",
+        "conf": 0.8
+      }
+    ],
+    "relations": [
+      {
+        "head": "大脑半球胶质瘤",
+        "pred": "推荐治疗",
+        "tail": "治疗/用药集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "主要 护理 工作 | 观察患者一般状况 观察神经系统状况 观察记录患者神志、瞳孔、生命体征及手术切口敷料情况 遵医嘱给药并观察用药后反应 遵医嘱完成化验检查 预防并发症护理 进行心理护理及基础护理 术后宣教及用药指导 协助患者功能锻炼 完成护理记录 | 观察患者一般状况 观察神经系统状况 观察手术切口敷料情况 遵医嘱给药并观察用药后反应 预防并发症护理 进行心理护理及基础护理 协助患者功能锻炼 | 观察患者一般状况 观察神经系统状况 观察手术切口敷料情况 遵医嘱给药并观察用药后反应 预防并发症护理 进行心理护理及基础护理 协助患者功能锻炼 | 观察患者一般状况 观察神经系统状况 观察手术切口敷",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:740064bc72c55fef"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-6482F3F6-S084",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-6482F3F6",
+      "title": "大脑半球胶质瘤",
+      "version": "2019",
+      "section": "路径表单3",
+      "locator": "表3 行5（表头: 时间 | 住院第7天 （术后第3天） | 住院第8天 （术后第4天） | 住院第9天 （术后第5天） | 住院第10天 （术后第6天））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "病情 变异 记录 | □无  □有，原因： 1. 2. | □无  □有，原因： 1. 2. | □无  □有，原因： 1. 2. | □无  □有，原因： 1. 2."
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "病情 变异 记录 | □无  □有，原因： 1. 2. | □无  □有，原因： 1. 2. | □无  □有，原因： 1. 2. | □无  □有，原因： 1. 2.",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:23548ca5f099d6c0"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-6482F3F6-S085",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-6482F3F6",
+      "title": "大脑半球胶质瘤",
+      "version": "2019",
+      "section": "路径表单3",
+      "locator": "表3 行6（表头: 时间 | 住院第7天 （术后第3天） | 住院第8天 （术后第4天） | 住院第9天 （术后第5天） | 住院第10天 （术后第6天））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "护士 签名 |  |  |  | "
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "护士 签名 |  |  |  | ",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:72f08a0e04834b58"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-6482F3F6-S086",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-6482F3F6",
+      "title": "大脑半球胶质瘤",
+      "version": "2019",
+      "section": "路径表单3",
+      "locator": "表3 行7（表头: 时间 | 住院第7天 （术后第3天） | 住院第8天 （术后第4天） | 住院第9天 （术后第5天） | 住院第10天 （术后第6天））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "医师 签名 |  |  |  | "
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "医师 签名 |  |  |  | ",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:f38f14a58349bc12"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-6482F3F6-S087",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-6482F3F6",
+      "title": "大脑半球胶质瘤",
+      "version": "2019",
+      "section": "路径表单4",
+      "locator": "表4 行2（表头: 时间 | 住院第11天 （术后第7天） | 住院第12天 （术后第8天） | 住院第13天 （术后第9天） | 住院第14天 （术后第10天））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "主要 诊疗 工作 | 切口换药、拆线 复查血常规、肝肾功能及血电解质 | 停用脱水药物 观察神经系统体征变化 | 神经系统查体，对比手术前后症状、体征变化 汇总术后辅助检查结果      评估手术效果 | 确定患者可以出院 向患者交代出院注意事项、复查日期 向患者交代进一步的专科放疗和/或化疗 通知出院处 开出院诊断书 完成出院记录"
+    },
+    "entities": [
+      {
+        "mention": "血常规",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "肾功能",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "手术",
+        "type": "Operation",
+        "std_id": null,
+        "role": "治疗操作",
+        "conf": 0.8
+      }
+    ],
+    "relations": [
+      {
+        "head": "大脑半球胶质瘤",
+        "pred": "需检查",
+        "tail": "检查项目集合",
+        "evidence_based": true
+      },
+      {
+        "head": "大脑半球胶质瘤",
+        "pred": "推荐治疗",
+        "tail": "治疗/用药集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "主要 诊疗 工作 | 切口换药、拆线 复查血常规、肝肾功能及血电解质 | 停用脱水药物 观察神经系统体征变化 | 神经系统查体，对比手术前后症状、体征变化 汇总术后辅助检查结果      评估手术效果 | 确定患者可以出院 向患者交代出院注意事项、复查日期 向患者交代进一步的专科放疗和/或化疗 通知出院处 开出院诊断书 完成出院记录",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:2fd9cdae5ecfa5b7"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.76,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-6482F3F6-S088",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-6482F3F6",
+      "title": "大脑半球胶质瘤",
+      "version": "2019",
+      "section": "路径表单4",
+      "locator": "表4 行3（表头: 时间 | 住院第11天 （术后第7天） | 住院第12天 （术后第8天） | 住院第13天 （术后第9天） | 住院第14天 （术后第10天））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "重 点 医 嘱 | 长期医嘱： 二级护理 普食 临时医嘱： 拆线 血常规 肝肾功能及血电解质 | 长期医嘱： 二级护理 普食 | 长期医嘱： 三级护理 普食 | 临时医嘱： 出院通知 出院带药"
+    },
+    "entities": [
+      {
+        "mention": "血常规",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "肾功能",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      }
+    ],
+    "relations": [
+      {
+        "head": "大脑半球胶质瘤",
+        "pred": "需检查",
+        "tail": "检查项目集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "重 点 医 嘱 | 长期医嘱： 二级护理 普食 临时医嘱： 拆线 血常规 肝肾功能及血电解质 | 长期医嘱： 二级护理 普食 | 长期医嘱： 三级护理 普食 | 临时医嘱： 出院通知 出院带药",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:d2cdcace0c6da3c8"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.74,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-6482F3F6-S089",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-6482F3F6",
+      "title": "大脑半球胶质瘤",
+      "version": "2019",
+      "section": "路径表单4",
+      "locator": "表4 行4（表头: 时间 | 住院第11天 （术后第7天） | 住院第12天 （术后第8天） | 住院第13天 （术后第9天） | 住院第14天 （术后第10天））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "主要 护理 工作 | 观察患者一般状况 观察神经系统状况 观察手术切口敷料情况 遵医嘱给药并观察用药后反应 遵医嘱完成化验检查 预防并发症护理 进行心理护理及基础护理 协助患者功能锻炼 | 观察患者一般状况 观察神经系统状况 观察手术切口敷料情况 预防并发症护理 进行心理护理及基础护理 协助患者功能锻炼 | 观察患者一般状况 观察神经系统状况 观察手术切口敷料情况 预防并发症护理 进行心理护理及基础护理 进行出院指导 协助患者功能锻炼 | 完成出院指导 帮助患者办理出院手续 □完成护理记录"
+    },
+    "entities": [
+      {
+        "mention": "手术",
+        "type": "Operation",
+        "std_id": null,
+        "role": "治疗操作",
+        "conf": 0.8
+      }
+    ],
+    "relations": [
+      {
+        "head": "大脑半球胶质瘤",
+        "pred": "推荐治疗",
+        "tail": "治疗/用药集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "主要 护理 工作 | 观察患者一般状况 观察神经系统状况 观察手术切口敷料情况 遵医嘱给药并观察用药后反应 遵医嘱完成化验检查 预防并发症护理 进行心理护理及基础护理 协助患者功能锻炼 | 观察患者一般状况 观察神经系统状况 观察手术切口敷料情况 预防并发症护理 进行心理护理及基础护理 协助患者功能锻炼 | 观察患者一般状况 观察神经系统状况 观察手术切口敷料情况 预防并发症护理 进行心理护理及基础护理 进行出院指导 协助患者功能锻炼 | 完成出院指导 帮助患者办理出院手续 □完成护理记录",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:59815147879d632a"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-6482F3F6-S090",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-6482F3F6",
+      "title": "大脑半球胶质瘤",
+      "version": "2019",
+      "section": "路径表单4",
+      "locator": "表4 行5（表头: 时间 | 住院第11天 （术后第7天） | 住院第12天 （术后第8天） | 住院第13天 （术后第9天） | 住院第14天 （术后第10天））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "病情 变异 记录 | □无  □有，原因： 1. 2. | □无  □有，原因： 1. 2. | □无  □有，原因： 1. 2. | □无  □有，原因： 1. 2."
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "病情 变异 记录 | □无  □有，原因： 1. 2. | □无  □有，原因： 1. 2. | □无  □有，原因： 1. 2. | □无  □有，原因： 1. 2.",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:23548ca5f099d6c0"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-6482F3F6-S091",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-6482F3F6",
+      "title": "大脑半球胶质瘤",
+      "version": "2019",
+      "section": "路径表单4",
+      "locator": "表4 行6（表头: 时间 | 住院第11天 （术后第7天） | 住院第12天 （术后第8天） | 住院第13天 （术后第9天） | 住院第14天 （术后第10天））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "护士 签名 |  |  |  | "
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "护士 签名 |  |  |  | ",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:72f08a0e04834b58"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-6482F3F6-S092",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-6482F3F6",
+      "title": "大脑半球胶质瘤",
+      "version": "2019",
+      "section": "路径表单4",
+      "locator": "表4 行7（表头: 时间 | 住院第11天 （术后第7天） | 住院第12天 （术后第8天） | 住院第13天 （术后第9天） | 住院第14天 （术后第10天））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "医师 签名 |  |  |  | "
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "医师 签名 |  |  |  | ",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:f38f14a58349bc12"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  }
+]

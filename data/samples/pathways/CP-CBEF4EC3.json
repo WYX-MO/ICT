@@ -1,0 +1,2278 @@
+[
+  {
+    "asset_id": "CP-CBEF4EC3-S001",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-CBEF4EC3",
+      "title": "梅克尔憩室",
+      "version": "2019",
+      "section": "文档开头",
+      "locator": "段落1",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "梅克尔憩室临床路径"
+    },
+    "entities": [
+      {
+        "mention": "梅克尔憩室",
+        "type": "Disease",
+        "std_id": null,
+        "role": "第一诊断",
+        "conf": 0.95
+      }
+    ],
+    "relations": [],
+    "provenance": {
+      "quote": "梅克尔憩室临床路径",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:c0320e9f687eb7b3"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-CBEF4EC3-S002",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-CBEF4EC3",
+      "title": "梅克尔憩室",
+      "version": "2019",
+      "section": "文档开头",
+      "locator": "段落2",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（2019年版）"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（2019年版）",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:cfef7e8e7ea5a19b"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-CBEF4EC3-S003",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-CBEF4EC3",
+      "title": "梅克尔憩室",
+      "version": "2019",
+      "section": "一、梅克尔憩室临床路径标准住院流程",
+      "locator": "段落4",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "一、梅克尔憩室临床路径标准住院流程"
+    },
+    "entities": [
+      {
+        "mention": "梅克尔憩室",
+        "type": "Disease",
+        "std_id": null,
+        "role": "第一诊断",
+        "conf": 0.95
+      }
+    ],
+    "relations": [],
+    "provenance": {
+      "quote": "一、梅克尔憩室临床路径标准住院流程",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:c33e8268d411759f"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-CBEF4EC3-S004",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-CBEF4EC3",
+      "title": "梅克尔憩室",
+      "version": "2019",
+      "section": "（一）适用对象",
+      "locator": "段落5",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（一）适用对象"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（一）适用对象",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:1fa4c1576625704d"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-CBEF4EC3-S005",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-CBEF4EC3",
+      "title": "梅克尔憩室",
+      "version": "2019",
+      "section": "（一）适用对象",
+      "locator": "段落6",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "第一诊断为梅克尔憩室(ICD-10：Q43.0)。"
+    },
+    "entities": [
+      {
+        "mention": "梅克尔憩室",
+        "type": "Disease",
+        "std_id": "ICD-10:Q43.0",
+        "role": "第一诊断",
+        "conf": 0.95
+      },
+      {
+        "mention": "Q43.0",
+        "type": "Code",
+        "std_id": "ICD-10:Q43.0",
+        "role": "标准编码",
+        "conf": 0.99
+      }
+    ],
+    "relations": [
+      {
+        "head": "梅克尔憩室",
+        "pred": "对应标准编码",
+        "tail": "ICD-10:Q43.0",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "第一诊断为梅克尔憩室(ICD-10：Q43.0)。",
+      "page": null,
+      "standard_ref": [
+        "ICD-10:Q43.0"
+      ],
+      "source_hash": "sha256:1451dc2b9f419668"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.79,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-CBEF4EC3-S006",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-CBEF4EC3",
+      "title": "梅克尔憩室",
+      "version": "2019",
+      "section": "（一）适用对象",
+      "locator": "段落7",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "行开腹或腹腔镜憩室切除+小肠吻合术(ICD-9-CM-3：45.33伴45.91)。"
+    },
+    "entities": [
+      {
+        "mention": "45.33",
+        "type": "Code",
+        "std_id": "ICD-9-CM-3:45.33",
+        "role": "手术操作编码",
+        "conf": 0.99
+      }
+    ],
+    "relations": [
+      {
+        "head": "梅克尔憩室",
+        "pred": "对应标准编码",
+        "tail": "ICD-9-CM-3:45.33",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "行开腹或腹腔镜憩室切除+小肠吻合术(ICD-9-CM-3：45.33伴45.91)。",
+      "page": null,
+      "standard_ref": [
+        "ICD-9-CM-3:45.33"
+      ],
+      "source_hash": "sha256:b3fb2edac6f3e26b"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.77,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-CBEF4EC3-S007",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-CBEF4EC3",
+      "title": "梅克尔憩室",
+      "version": "2019",
+      "section": "（二）诊断依据",
+      "locator": "段落8",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（二）诊断依据"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（二）诊断依据",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:db8c88524d1ecbff"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-CBEF4EC3-S008",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-CBEF4EC3",
+      "title": "梅克尔憩室",
+      "version": "2019",
+      "section": "（二）诊断依据",
+      "locator": "段落9",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "根据《张金哲小儿外科学》（张金哲主编，人民卫生出版社，2013年）,《临床诊疗指南·小儿外科学分册》（中华医学会编著，人民卫生出版社，2005年）、《临床技术操作规范·小儿外科学分册》（中华医学会编著，人民军医出版社，2005年）,《小儿外科学》（施诚仁等主编，人民卫生出版社，2010年）。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "根据《张金哲小儿外科学》（张金哲主编，人民卫生出版社，2013年）,《临床诊疗指南·小儿外科学分册》（中华医学会编著，人民卫生出版社，2005年）、《临床技术操作规范·小儿外科学分册》（中华医学会编著，人民军医出版社，2005年）,《小儿外科学》（施诚仁等主编，人民卫生出版社，2010年）。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:294502d5b6e0372e"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-CBEF4EC3-S009",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-CBEF4EC3",
+      "title": "梅克尔憩室",
+      "version": "2019",
+      "section": "（二）诊断依据",
+      "locator": "段落10",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "1.临床表现：患儿以无痛性便血、肠梗阻或炎症三者之一为主要表现。便血者大便呈鲜红、暗红或褐色，大量出血时可发生休克；肠梗阻与炎症者与其他原因引起的机械性肠梗阻及阑尾炎的临床表现相似。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "1.临床表现：患儿以无痛性便血、肠梗阻或炎症三者之一为主要表现。便血者大便呈鲜红、暗红或褐色，大量出血时可发生休克；肠梗阻与炎症者与其他原因引起的机械性肠梗阻及阑尾炎的临床表现相似。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:a7981484d4442d88"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-CBEF4EC3-S010",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-CBEF4EC3",
+      "title": "梅克尔憩室",
+      "version": "2019",
+      "section": "2.体格检查：便血者腹部无特殊体征，大量出血者呈贫血貌；肠梗阻与炎症者与其他机械性肠梗阻及阑尾炎相似。",
+      "locator": "段落11",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "2.体格检查：便血者腹部无特殊体征，大量出血者呈贫血貌；肠梗阻与炎症者与其他机械性肠梗阻及阑尾炎相似。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "2.体格检查：便血者腹部无特殊体征，大量出血者呈贫血貌；肠梗阻与炎症者与其他机械性肠梗阻及阑尾炎相似。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:8850ce7425d40a7b"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-CBEF4EC3-S011",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-CBEF4EC3",
+      "title": "梅克尔憩室",
+      "version": "2019",
+      "section": "3.梅克尔憩室24小时核素显像检查：99Tcm同位素扫描可见中腹部或偏下存在异常浓聚灶。",
+      "locator": "段落12",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "3.梅克尔憩室24小时核素显像检查：99Tcm同位素扫描可见中腹部或偏下存在异常浓聚灶。"
+    },
+    "entities": [
+      {
+        "mention": "梅克尔憩室",
+        "type": "Disease",
+        "std_id": null,
+        "role": "第一诊断",
+        "conf": 0.95
+      }
+    ],
+    "relations": [],
+    "provenance": {
+      "quote": "3.梅克尔憩室24小时核素显像检查：99Tcm同位素扫描可见中腹部或偏下存在异常浓聚灶。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:7f9f5823891fb35c"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-CBEF4EC3-S012",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-CBEF4EC3",
+      "title": "梅克尔憩室",
+      "version": "2019",
+      "section": "4.术中探查：探查回肠末端而证实。",
+      "locator": "段落13",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "4.术中探查：探查回肠末端而证实。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "4.术中探查：探查回肠末端而证实。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:9687cd03e63dedd9"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-CBEF4EC3-S013",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-CBEF4EC3",
+      "title": "梅克尔憩室",
+      "version": "2019",
+      "section": "（三）治疗方案的选择",
+      "locator": "段落14",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（三）治疗方案的选择"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（三）治疗方案的选择",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:9ee35b0b6b85048b"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-CBEF4EC3-S014",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-CBEF4EC3",
+      "title": "梅克尔憩室",
+      "version": "2019",
+      "section": "（三）治疗方案的选择",
+      "locator": "段落15",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "根据《张金哲小儿外科学》（张金哲主编，人民卫生出版社，2013年）,《临床诊疗指南·小儿外科学分册》（中华医学会编著，人民卫生出版社，2005年）、《临床技术操作规范·小儿外科学分册》（中华医学会编著，人民军医出版社，2005年）,《小儿外科学》（施诚仁等主编，人民卫生出版社，2010年）。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "根据《张金哲小儿外科学》（张金哲主编，人民卫生出版社，2013年）,《临床诊疗指南·小儿外科学分册》（中华医学会编著，人民卫生出版社，2005年）、《临床技术操作规范·小儿外科学分册》（中华医学会编著，人民军医出版社，2005年）,《小儿外科学》（施诚仁等主编，人民卫生出版社，2010年）。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:294502d5b6e0372e"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-CBEF4EC3-S015",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-CBEF4EC3",
+      "title": "梅克尔憩室",
+      "version": "2019",
+      "section": "（三）治疗方案的选择",
+      "locator": "段落16",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "行开腹或腹腔镜憩室切除+小肠吻合术(ICD-9-CM-3：45.33伴45.91)。"
+    },
+    "entities": [
+      {
+        "mention": "45.33",
+        "type": "Code",
+        "std_id": "ICD-9-CM-3:45.33",
+        "role": "手术操作编码",
+        "conf": 0.99
+      }
+    ],
+    "relations": [
+      {
+        "head": "梅克尔憩室",
+        "pred": "对应标准编码",
+        "tail": "ICD-9-CM-3:45.33",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "行开腹或腹腔镜憩室切除+小肠吻合术(ICD-9-CM-3：45.33伴45.91)。",
+      "page": null,
+      "standard_ref": [
+        "ICD-9-CM-3:45.33"
+      ],
+      "source_hash": "sha256:b3fb2edac6f3e26b"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.77,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-CBEF4EC3-S016",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-CBEF4EC3",
+      "title": "梅克尔憩室",
+      "version": "2019",
+      "section": "（四）标准住院日为10天",
+      "locator": "段落17",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（四）标准住院日为10天"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（四）标准住院日为10天",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:3ebcaa093ad8979d"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-CBEF4EC3-S017",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-CBEF4EC3",
+      "title": "梅克尔憩室",
+      "version": "2019",
+      "section": "（五）进入路径标准",
+      "locator": "段落18",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（五）进入路径标准"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（五）进入路径标准",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:41b9c9c005d257f9"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-CBEF4EC3-S018",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-CBEF4EC3",
+      "title": "梅克尔憩室",
+      "version": "2019",
+      "section": "1.第一诊断必须符合ICD-10：Q43.0梅克尔憩室疾病编码。",
+      "locator": "段落19",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "1.第一诊断必须符合ICD-10：Q43.0梅克尔憩室疾病编码。"
+    },
+    "entities": [
+      {
+        "mention": "梅克尔憩室",
+        "type": "Disease",
+        "std_id": "ICD-10:Q43.0",
+        "role": "第一诊断",
+        "conf": 0.95
+      },
+      {
+        "mention": "Q43.0",
+        "type": "Code",
+        "std_id": "ICD-10:Q43.0",
+        "role": "标准编码",
+        "conf": 0.99
+      }
+    ],
+    "relations": [
+      {
+        "head": "梅克尔憩室",
+        "pred": "对应标准编码",
+        "tail": "ICD-10:Q43.0",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "1.第一诊断必须符合ICD-10：Q43.0梅克尔憩室疾病编码。",
+      "page": null,
+      "standard_ref": [
+        "ICD-10:Q43.0"
+      ],
+      "source_hash": "sha256:35764130ef2cba5b"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.79,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-CBEF4EC3-S019",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-CBEF4EC3",
+      "title": "梅克尔憩室",
+      "version": "2019",
+      "section": "2.当患儿合并其他疾病，但住院期间不需特殊处理，也不影响第一诊断的临床路径实施时，可以进入路径。",
+      "locator": "段落20",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "2.当患儿合并其他疾病，但住院期间不需特殊处理，也不影响第一诊断的临床路径实施时，可以进入路径。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "2.当患儿合并其他疾病，但住院期间不需特殊处理，也不影响第一诊断的临床路径实施时，可以进入路径。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:108c4ce3af06e831"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-CBEF4EC3-S020",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-CBEF4EC3",
+      "title": "梅克尔憩室",
+      "version": "2019",
+      "section": "（六）术前准备（术前评估）２天",
+      "locator": "段落21",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（六）术前准备（术前评估）２天"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（六）术前准备（术前评估）２天",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:bf7f730e7cae50bd"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-CBEF4EC3-S021",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-CBEF4EC3",
+      "title": "梅克尔憩室",
+      "version": "2019",
+      "section": "1.必需的检查项目：",
+      "locator": "段落22",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "1.必需的检查项目："
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "1.必需的检查项目：",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:ee80bc2ecf9dc1fd"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-CBEF4EC3-S022",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-CBEF4EC3",
+      "title": "梅克尔憩室",
+      "version": "2019",
+      "section": "1.必需的检查项目：",
+      "locator": "段落23",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（1）实验室检查：血常规、血型、尿常规(必要时)、便常规(必要时)、肝肾功能、电解质、血气分析(必要时)、凝血功能、感染性疾病筛查；"
+    },
+    "entities": [
+      {
+        "mention": "血常规",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "尿常规",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "肾功能",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "凝血功能",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      }
+    ],
+    "relations": [
+      {
+        "head": "梅克尔憩室",
+        "pred": "需检查",
+        "tail": "检查项目集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "（1）实验室检查：血常规、血型、尿常规(必要时)、便常规(必要时)、肝肾功能、电解质、血气分析(必要时)、凝血功能、感染性疾病筛查；",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:671b7cff96571f1b"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.78,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-CBEF4EC3-S023",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-CBEF4EC3",
+      "title": "梅克尔憩室",
+      "version": "2019",
+      "section": "1.必需的检查项目：",
+      "locator": "段落24",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（2）X线胸片、心电图；"
+    },
+    "entities": [
+      {
+        "mention": "心电图",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "胸片",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "线胸",
+        "type": "Drug",
+        "std_id": null,
+        "role": "用药",
+        "conf": 0.75
+      }
+    ],
+    "relations": [
+      {
+        "head": "梅克尔憩室",
+        "pred": "需检查",
+        "tail": "检查项目集合",
+        "evidence_based": true
+      },
+      {
+        "head": "梅克尔憩室",
+        "pred": "推荐治疗",
+        "tail": "治疗/用药集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "（2）X线胸片、心电图；",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:6069a5fdf14e6730"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.76,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-CBEF4EC3-S024",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-CBEF4EC3",
+      "title": "梅克尔憩室",
+      "version": "2019",
+      "section": "2.根据患儿情况可选择的检查项目：锝-99核素扫描、超声、钡剂灌肠造影、消化内镜、CT、MRI等。",
+      "locator": "段落25",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "2.根据患儿情况可选择的检查项目：锝-99核素扫描、超声、钡剂灌肠造影、消化内镜、CT、MRI等。"
+    },
+    "entities": [
+      {
+        "mention": "超声",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "CT",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "MRI",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      }
+    ],
+    "relations": [
+      {
+        "head": "梅克尔憩室",
+        "pred": "需检查",
+        "tail": "检查项目集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "2.根据患儿情况可选择的检查项目：锝-99核素扫描、超声、钡剂灌肠造影、消化内镜、CT、MRI等。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:ebed7d73608ee765"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.76,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-CBEF4EC3-S025",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-CBEF4EC3",
+      "title": "梅克尔憩室",
+      "version": "2019",
+      "section": "（七）预防性抗菌药物选择与使用时机",
+      "locator": "段落26",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（七）预防性抗菌药物选择与使用时机"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（七）预防性抗菌药物选择与使用时机",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:c7d260db347bd3c3"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-CBEF4EC3-S026",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-CBEF4EC3",
+      "title": "梅克尔憩室",
+      "version": "2019",
+      "section": "1.按照《抗菌药物临床应用指导原则》（卫医发〔2015〕43号），并结合患儿病情决定选择。",
+      "locator": "段落27",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "1.按照《抗菌药物临床应用指导原则》（卫医发〔2015〕43号），并结合患儿病情决定选择。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "1.按照《抗菌药物临床应用指导原则》（卫医发〔2015〕43号），并结合患儿病情决定选择。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:e2c1c0739acf185d"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-CBEF4EC3-S027",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-CBEF4EC3",
+      "title": "梅克尔憩室",
+      "version": "2019",
+      "section": "2.推荐药物治疗方案（使用《国家基本药物》的药物）。",
+      "locator": "段落28",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "2.推荐药物治疗方案（使用《国家基本药物》的药物）。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "2.推荐药物治疗方案（使用《国家基本药物》的药物）。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:7d6ab41b67869a79"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-CBEF4EC3-S028",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-CBEF4EC3",
+      "title": "梅克尔憩室",
+      "version": "2019",
+      "section": "（八）手术日为入院第３天",
+      "locator": "段落29",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（八）手术日为入院第３天"
+    },
+    "entities": [
+      {
+        "mention": "手术",
+        "type": "Operation",
+        "std_id": null,
+        "role": "治疗操作",
+        "conf": 0.8
+      }
+    ],
+    "relations": [
+      {
+        "head": "梅克尔憩室",
+        "pred": "推荐治疗",
+        "tail": "治疗/用药集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "（八）手术日为入院第３天",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:f75b12d8bcc9d4bd"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-CBEF4EC3-S029",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-CBEF4EC3",
+      "title": "梅克尔憩室",
+      "version": "2019",
+      "section": "1.麻醉方式：气管插管全身麻醉。",
+      "locator": "段落30",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "1.麻醉方式：气管插管全身麻醉。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "1.麻醉方式：气管插管全身麻醉。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:5925f34aebd9ad1d"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-CBEF4EC3-S030",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-CBEF4EC3",
+      "title": "梅克尔憩室",
+      "version": "2019",
+      "section": "1.麻醉方式：气管插管全身麻醉。",
+      "locator": "段落31",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "2.预防性抗菌药物的给药方法：可选择二代头孢类（如头孢呋辛）+甲硝唑静脉输入，切开皮肤前30分钟开始给药，如有明显感染高危因素，可再用一次或数次，一般不超过2天。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "2.预防性抗菌药物的给药方法：可选择二代头孢类（如头孢呋辛）+甲硝唑静脉输入，切开皮肤前30分钟开始给药，如有明显感染高危因素，可再用一次或数次，一般不超过2天。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:de9ec8bdcdf07bd3"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-CBEF4EC3-S031",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-CBEF4EC3",
+      "title": "梅克尔憩室",
+      "version": "2019",
+      "section": "3.手术方式：（开腹或腹腔镜）憩室切除+小肠吻合术。",
+      "locator": "段落32",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "3.手术方式：（开腹或腹腔镜）憩室切除+小肠吻合术。"
+    },
+    "entities": [
+      {
+        "mention": "手术",
+        "type": "Operation",
+        "std_id": null,
+        "role": "治疗操作",
+        "conf": 0.8
+      }
+    ],
+    "relations": [
+      {
+        "head": "梅克尔憩室",
+        "pred": "推荐治疗",
+        "tail": "治疗/用药集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "3.手术方式：（开腹或腹腔镜）憩室切除+小肠吻合术。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:8d5cf98e6d0ac388"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-CBEF4EC3-S032",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-CBEF4EC3",
+      "title": "梅克尔憩室",
+      "version": "2019",
+      "section": "4.手术内置物：无。",
+      "locator": "段落33",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "4.手术内置物：无。"
+    },
+    "entities": [
+      {
+        "mention": "手术",
+        "type": "Operation",
+        "std_id": null,
+        "role": "治疗操作",
+        "conf": 0.8
+      }
+    ],
+    "relations": [
+      {
+        "head": "梅克尔憩室",
+        "pred": "推荐治疗",
+        "tail": "治疗/用药集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "4.手术内置物：无。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:80d6c9d0be4c0082"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-CBEF4EC3-S033",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-CBEF4EC3",
+      "title": "梅克尔憩室",
+      "version": "2019",
+      "section": "5.输血：必要时。",
+      "locator": "段落34",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "5.输血：必要时。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "5.输血：必要时。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:f704ced72b9b5d35"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-CBEF4EC3-S034",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-CBEF4EC3",
+      "title": "梅克尔憩室",
+      "version": "2019",
+      "section": "（九）术后住院恢复7天",
+      "locator": "段落35",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（九）术后住院恢复7天"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（九）术后住院恢复7天",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:394ca384ec2bec02"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-CBEF4EC3-S035",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-CBEF4EC3",
+      "title": "梅克尔憩室",
+      "version": "2019",
+      "section": "1.必须复查的检查项目：血常规、尿常规（必要时）、肝肾功能（必要时）、电解质（必要时）。",
+      "locator": "段落36",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "1.必须复查的检查项目：血常规、尿常规（必要时）、肝肾功能（必要时）、电解质（必要时）。"
+    },
+    "entities": [
+      {
+        "mention": "血常规",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "尿常规",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "肾功能",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      }
+    ],
+    "relations": [
+      {
+        "head": "梅克尔憩室",
+        "pred": "需检查",
+        "tail": "检查项目集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "1.必须复查的检查项目：血常规、尿常规（必要时）、肝肾功能（必要时）、电解质（必要时）。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:c3997bd9157311b0"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.76,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-CBEF4EC3-S036",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-CBEF4EC3",
+      "title": "梅克尔憩室",
+      "version": "2019",
+      "section": "2.术后用药：抗菌治疗药物使用按照《抗菌药物临床应用指导原则》（卫医发〔2015〕43号）执行。",
+      "locator": "段落37",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "2.术后用药：抗菌治疗药物使用按照《抗菌药物临床应用指导原则》（卫医发〔2015〕43号）执行。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "2.术后用药：抗菌治疗药物使用按照《抗菌药物临床应用指导原则》（卫医发〔2015〕43号）执行。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:201c0546fc1eb95e"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-CBEF4EC3-S037",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-CBEF4EC3",
+      "title": "梅克尔憩室",
+      "version": "2019",
+      "section": "（十）出院标准",
+      "locator": "段落38",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（十）出院标准"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（十）出院标准",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:9b379c2a4e6cd8c8"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-CBEF4EC3-S038",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-CBEF4EC3",
+      "title": "梅克尔憩室",
+      "version": "2019",
+      "section": "1.一般情况良好。",
+      "locator": "段落39",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "1.一般情况良好。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "1.一般情况良好。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:0ed3492f6f53102d"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-CBEF4EC3-S039",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-CBEF4EC3",
+      "title": "梅克尔憩室",
+      "version": "2019",
+      "section": "2.伤口愈合良好，无出血、感染等。",
+      "locator": "段落40",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "2.伤口愈合良好，无出血、感染等。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "2.伤口愈合良好，无出血、感染等。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:502dce1164aa194b"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-CBEF4EC3-S040",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-CBEF4EC3",
+      "title": "梅克尔憩室",
+      "version": "2019",
+      "section": "3. 腹部查体无异常。",
+      "locator": "段落41",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "3. 腹部查体无异常。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "3. 腹部查体无异常。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:e86c98a0d7365ef6"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-CBEF4EC3-S041",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-CBEF4EC3",
+      "title": "梅克尔憩室",
+      "version": "2019",
+      "section": "4.无其他需要住院处理的并发症。",
+      "locator": "段落42",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "4.无其他需要住院处理的并发症。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "4.无其他需要住院处理的并发症。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:4fffa11176ad82e1"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-CBEF4EC3-S042",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-CBEF4EC3",
+      "title": "梅克尔憩室",
+      "version": "2019",
+      "section": "（十一）变异及原因分析",
+      "locator": "段落43",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（十一）变异及原因分析"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（十一）变异及原因分析",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:1bb680a537f58388"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-CBEF4EC3-S043",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-CBEF4EC3",
+      "title": "梅克尔憩室",
+      "version": "2019",
+      "section": "1.围术期并发症等造成住院时间延长和费用增加。",
+      "locator": "段落44",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "1.围术期并发症等造成住院时间延长和费用增加。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "1.围术期并发症等造成住院时间延长和费用增加。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:8120c9abc2d6773a"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-CBEF4EC3-S044",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-CBEF4EC3",
+      "title": "梅克尔憩室",
+      "version": "2019",
+      "section": "2.存在其他系统的先天畸形，不能耐受手术的患儿，转入相应的路径治疗。",
+      "locator": "段落45",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "2.存在其他系统的先天畸形，不能耐受手术的患儿，转入相应的路径治疗。"
+    },
+    "entities": [
+      {
+        "mention": "手术",
+        "type": "Operation",
+        "std_id": null,
+        "role": "治疗操作",
+        "conf": 0.8
+      }
+    ],
+    "relations": [
+      {
+        "head": "梅克尔憩室",
+        "pred": "推荐治疗",
+        "tail": "治疗/用药集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "2.存在其他系统的先天畸形，不能耐受手术的患儿，转入相应的路径治疗。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:af47502d7529351c"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-CBEF4EC3-S045",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-CBEF4EC3",
+      "title": "梅克尔憩室",
+      "version": "2019",
+      "section": "二、梅克尔憩室临床路径表单",
+      "locator": "段落47",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "二、梅克尔憩室临床路径表单"
+    },
+    "entities": [
+      {
+        "mention": "梅克尔憩室",
+        "type": "Disease",
+        "std_id": null,
+        "role": "第一诊断",
+        "conf": 0.95
+      }
+    ],
+    "relations": [],
+    "provenance": {
+      "quote": "二、梅克尔憩室临床路径表单",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:5e192f9e768f0b19"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-CBEF4EC3-S046",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-CBEF4EC3",
+      "title": "梅克尔憩室",
+      "version": "2019",
+      "section": "二、梅克尔憩室临床路径表单",
+      "locator": "段落48",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "适用对象：第一诊断为梅克尔憩室（ICD-10：Q43.0）"
+    },
+    "entities": [
+      {
+        "mention": "梅克尔憩室",
+        "type": "Disease",
+        "std_id": "ICD-10:Q43.0",
+        "role": "第一诊断",
+        "conf": 0.95
+      },
+      {
+        "mention": "Q43.0",
+        "type": "Code",
+        "std_id": "ICD-10:Q43.0",
+        "role": "标准编码",
+        "conf": 0.99
+      }
+    ],
+    "relations": [
+      {
+        "head": "梅克尔憩室",
+        "pred": "对应标准编码",
+        "tail": "ICD-10:Q43.0",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "适用对象：第一诊断为梅克尔憩室（ICD-10：Q43.0）",
+      "page": null,
+      "standard_ref": [
+        "ICD-10:Q43.0"
+      ],
+      "source_hash": "sha256:800237fc0a22b7ac"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.79,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-CBEF4EC3-S047",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-CBEF4EC3",
+      "title": "梅克尔憩室",
+      "version": "2019",
+      "section": "二、梅克尔憩室临床路径表单",
+      "locator": "段落49",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "行开腹/腹腔镜憩室切除+小肠吻合术(ICD-9-CM-3：45.33伴45.91)"
+    },
+    "entities": [
+      {
+        "mention": "45.33",
+        "type": "Code",
+        "std_id": "ICD-9-CM-3:45.33",
+        "role": "手术操作编码",
+        "conf": 0.99
+      }
+    ],
+    "relations": [
+      {
+        "head": "梅克尔憩室",
+        "pred": "对应标准编码",
+        "tail": "ICD-9-CM-3:45.33",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "行开腹/腹腔镜憩室切除+小肠吻合术(ICD-9-CM-3：45.33伴45.91)",
+      "page": null,
+      "standard_ref": [
+        "ICD-9-CM-3:45.33"
+      ],
+      "source_hash": "sha256:8d8334cd0500cdc3"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.77,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-CBEF4EC3-S048",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-CBEF4EC3",
+      "title": "梅克尔憩室",
+      "version": "2019",
+      "section": "二、梅克尔憩室临床路径表单",
+      "locator": "段落50",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "患者姓名：           性别：      年龄：      门诊号：       住院号："
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "患者姓名：           性别：      年龄：      门诊号：       住院号：",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:743ad74f67e128a5"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-CBEF4EC3-S049",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-CBEF4EC3",
+      "title": "梅克尔憩室",
+      "version": "2019",
+      "section": "二、梅克尔憩室临床路径表单",
+      "locator": "段落51",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "住院日期：     年   月   日 出院日期：     年   月    日  标准住院日：10天"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "住院日期：     年   月   日 出院日期：     年   月    日  标准住院日：10天",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:361eb6a7eb51408e"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-CBEF4EC3-S050",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-CBEF4EC3",
+      "title": "梅克尔憩室",
+      "version": "2019",
+      "section": "路径表单1",
+      "locator": "表1 行2（表头: 时间 | 住院第1～2天 | 住院第3天 （手术日））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "主 要 诊 疗 工 作 | 询问病史，体格检查，完成病历书写 开检查、化验单 上级医师查房并确定手术指征，确定手术方案 改善一般情况，完善术前准备 向患儿家长交代围术期注意事项、签署相关医疗文书 | 手术 完成手术记录、麻醉记录和术后当天的病程记录 上级医师查房 开术后医嘱 向患儿家长交代病情及术后注意事项 确定有无麻醉、手术并发症"
+    },
+    "entities": [
+      {
+        "mention": "手术",
+        "type": "Operation",
+        "std_id": null,
+        "role": "治疗操作",
+        "conf": 0.8
+      }
+    ],
+    "relations": [
+      {
+        "head": "梅克尔憩室",
+        "pred": "推荐治疗",
+        "tail": "治疗/用药集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "主 要 诊 疗 工 作 | 询问病史，体格检查，完成病历书写 开检查、化验单 上级医师查房并确定手术指征，确定手术方案 改善一般情况，完善术前准备 向患儿家长交代围术期注意事项、签署相关医疗文书 | 手术 完成手术记录、麻醉记录和术后当天的病程记录 上级医师查房 开术后医嘱 向患儿家长交代病情及术后注意事项 确定有无麻醉、手术并发症",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:73a950c8bb81dc58"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-CBEF4EC3-S051",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-CBEF4EC3",
+      "title": "梅克尔憩室",
+      "version": "2019",
+      "section": "路径表单1",
+      "locator": "表1 行3（表头: 时间 | 住院第1～2天 | 住院第3天 （手术日））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "重 点 医 嘱 | 长期医嘱： 外科常规护理 二级护理 无渣饮食 临时医嘱： 血常规、血型、尿常规（必要时）、便常规（必要时） 肝肾功能，凝血功能，电解质 感染性疾病筛查 心电图、X线胸片 核素扫描或腹B超 开塞露或灌肠通便 | 长期医嘱： 外科术后常规护理 一级护理 禁食 记24小时出入量 留置胃管、胃肠减压、记量 尿管接袋记尿量 抗菌药物 心电监护 临时医嘱： 术后急查血常规（必要时）、电解质（必要时） 按体重和出入量补充液体和电解质 其他特殊医嘱"
+    },
+    "entities": [
+      {
+        "mention": "血常规",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "尿常规",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "肾功能",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "凝血功能",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "心电图",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "胸片",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "线胸",
+        "type": "Drug",
+        "std_id": null,
+        "role": "用药",
+        "conf": 0.75
+      }
+    ],
+    "relations": [
+      {
+        "head": "梅克尔憩室",
+        "pred": "需检查",
+        "tail": "检查项目集合",
+        "evidence_based": true
+      },
+      {
+        "head": "梅克尔憩室",
+        "pred": "推荐治疗",
+        "tail": "治疗/用药集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "重 点 医 嘱 | 长期医嘱： 外科常规护理 二级护理 无渣饮食 临时医嘱： 血常规、血型、尿常规（必要时）、便常规（必要时） 肝肾功能，凝血功能，电解质 感染性疾病筛查 心电图、X线胸片 核素扫描或腹B超 开塞露或灌肠通便 | 长期医嘱： 外科术后常规护理 一级护理 禁食 记24小时出入量 留置胃管、胃肠减压、记量 尿管接袋记尿量 抗菌药物 心电监护 临时医嘱： 术后急查血常规（必要时）、电解质（必要时） 按体重和出入量补充液体和电解质 其他特殊医嘱",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:525a88fa634d25e3"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.84,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-CBEF4EC3-S052",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-CBEF4EC3",
+      "title": "梅克尔憩室",
+      "version": "2019",
+      "section": "路径表单1",
+      "locator": "表1 行4（表头: 时间 | 住院第1～2天 | 住院第3天 （手术日））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "主要 护理 工作 | 入院宣教：介绍责任护士、主诊医师、病房环境、设施和设备 入院护理评估 静脉取血（明晨取血） 指导患儿到相关科室进行检查 | 保留胃管、尿管 术后密切观察患儿情况 术后心理、生活护理 疼痛护理 留置管道护理及指导 记录24小时出入量观察患儿生命体征和腹部体征"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "主要 护理 工作 | 入院宣教：介绍责任护士、主诊医师、病房环境、设施和设备 入院护理评估 静脉取血（明晨取血） 指导患儿到相关科室进行检查 | 保留胃管、尿管 术后密切观察患儿情况 术后心理、生活护理 疼痛护理 留置管道护理及指导 记录24小时出入量观察患儿生命体征和腹部体征",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:08882a6e70549d31"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-CBEF4EC3-S053",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-CBEF4EC3",
+      "title": "梅克尔憩室",
+      "version": "2019",
+      "section": "路径表单1",
+      "locator": "表1 行5（表头: 时间 | 住院第1～2天 | 住院第3天 （手术日））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "病情 变异 记录 | □无  □有，原因： 1. 2. | □无  □有，原因： 1. 2."
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "病情 变异 记录 | □无  □有，原因： 1. 2. | □无  □有，原因： 1. 2.",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:049e972035debc49"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-CBEF4EC3-S054",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-CBEF4EC3",
+      "title": "梅克尔憩室",
+      "version": "2019",
+      "section": "路径表单1",
+      "locator": "表1 行6（表头: 时间 | 住院第1～2天 | 住院第3天 （手术日））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "护士 签名 |  | "
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "护士 签名 |  | ",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:ba2f2c2b33aeb858"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-CBEF4EC3-S055",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-CBEF4EC3",
+      "title": "梅克尔憩室",
+      "version": "2019",
+      "section": "路径表单1",
+      "locator": "表1 行7（表头: 时间 | 住院第1～2天 | 住院第3天 （手术日））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "医师 签名 |  | "
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "医师 签名 |  | ",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:090375de01b650b7"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-CBEF4EC3-S056",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-CBEF4EC3",
+      "title": "梅克尔憩室",
+      "version": "2019",
+      "section": "路径表单2",
+      "locator": "表2 行2（表头: 时间 | 住院第4天 （术后第1天） | 住院第5天 （术后第2天））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "主 要 诊 疗 工 作 | 上级医师查房 注意观察生命体征 观察胃管、尿管及引流液性状 观察肠功能恢复情况 观察切口情况 评估辅助检查结果 完成病历书写 | 上级医师查房 注意胃管、尿管及引流液性状 观察肠功能恢复情况 观察切口情况 完成病历书写"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "主 要 诊 疗 工 作 | 上级医师查房 注意观察生命体征 观察胃管、尿管及引流液性状 观察肠功能恢复情况 观察切口情况 评估辅助检查结果 完成病历书写 | 上级医师查房 注意胃管、尿管及引流液性状 观察肠功能恢复情况 观察切口情况 完成病历书写",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:15aa6867a6a72467"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-CBEF4EC3-S057",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-CBEF4EC3",
+      "title": "梅克尔憩室",
+      "version": "2019",
+      "section": "路径表单2",
+      "locator": "表2 行3（表头: 时间 | 住院第4天 （术后第1天） | 住院第5天 （术后第2天））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "重 点 医 嘱 | 长期医嘱： 外科术后常规护理 一/二级护理 禁食 记24小时出入量 留置胃管、胃肠减压、胃管护理记量 停尿管接袋记尿量 抗菌药物 心电监护 临时医嘱： 按体重和出入量补充液体和电解质 | 长期医嘱： 外科术后常规护理 一/二级护理 禁食 记24小时出入量 留置胃管、胃肠减压、胃管护理记量 抗菌药物 临时医嘱： 按体重和出入量补充液体和电解质"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "重 点 医 嘱 | 长期医嘱： 外科术后常规护理 一/二级护理 禁食 记24小时出入量 留置胃管、胃肠减压、胃管护理记量 停尿管接袋记尿量 抗菌药物 心电监护 临时医嘱： 按体重和出入量补充液体和电解质 | 长期医嘱： 外科术后常规护理 一/二级护理 禁食 记24小时出入量 留置胃管、胃肠减压、胃管护理记量 抗菌药物 临时医嘱： 按体重和出入量补充液体和电解质",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:df85c37af0674ced"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-CBEF4EC3-S058",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-CBEF4EC3",
+      "title": "梅克尔憩室",
+      "version": "2019",
+      "section": "路径表单2",
+      "locator": "表2 行4（表头: 时间 | 住院第4天 （术后第1天） | 住院第5天 （术后第2天））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "主要 护理 工作 | 密切观察患儿病情变化  观察胃肠功能恢复情况 留置管道护理及指导 生活、心理护理 记录24小时出入量 疼痛护理 按医嘱拔除尿管 | 密切观察患儿病情变化 观察胃肠功能恢复情况 留置管道护理及指导 生活、心理护理 记录24小时出入量 疼痛护理"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "主要 护理 工作 | 密切观察患儿病情变化  观察胃肠功能恢复情况 留置管道护理及指导 生活、心理护理 记录24小时出入量 疼痛护理 按医嘱拔除尿管 | 密切观察患儿病情变化 观察胃肠功能恢复情况 留置管道护理及指导 生活、心理护理 记录24小时出入量 疼痛护理",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:e1a700ba9a8ce435"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-CBEF4EC3-S059",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-CBEF4EC3",
+      "title": "梅克尔憩室",
+      "version": "2019",
+      "section": "路径表单2",
+      "locator": "表2 行5（表头: 时间 | 住院第4天 （术后第1天） | 住院第5天 （术后第2天））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "病情 变异 记录 | □无  □有，原因： 1. 2. | □无  □有，原因： 1. 2."
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "病情 变异 记录 | □无  □有，原因： 1. 2. | □无  □有，原因： 1. 2.",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:049e972035debc49"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-CBEF4EC3-S060",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-CBEF4EC3",
+      "title": "梅克尔憩室",
+      "version": "2019",
+      "section": "路径表单2",
+      "locator": "表2 行6（表头: 时间 | 住院第4天 （术后第1天） | 住院第5天 （术后第2天））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "护士 签名 |  | "
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "护士 签名 |  | ",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:ba2f2c2b33aeb858"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-CBEF4EC3-S061",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-CBEF4EC3",
+      "title": "梅克尔憩室",
+      "version": "2019",
+      "section": "路径表单2",
+      "locator": "表2 行7（表头: 时间 | 住院第4天 （术后第1天） | 住院第5天 （术后第2天））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "医师 签名 |  | "
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "医师 签名 |  | ",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:090375de01b650b7"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-CBEF4EC3-S062",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-CBEF4EC3",
+      "title": "梅克尔憩室",
+      "version": "2019",
+      "section": "路径表单3",
+      "locator": "表3 行2（表头: 时间 | 住院第6天 （术后第3天） | 住院第7～9天 （术后第4～6天） | 住院第10天 （术后第7天，出院日））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "主 要 诊 疗 工 作 | 上级医师查房 完成病历书写 注意病情变化、引流量 确定有无手术并发症和手术切口感染 注意观察体温、血压等 | 上级医师查房 完成病历书写 注意病情变化，确定有无手术并发症和手术切口感染 注意观察体温、血压等 | 上级医师查房 完成病历书写 注意病情变化，确定有无手术并发症和手术切口感染 术后7天拆线 通知患儿家长出院 交代出院后注意事项及术后随访事宜，预约复诊日期"
+    },
+    "entities": [
+      {
+        "mention": "手术",
+        "type": "Operation",
+        "std_id": null,
+        "role": "治疗操作",
+        "conf": 0.8
+      }
+    ],
+    "relations": [
+      {
+        "head": "梅克尔憩室",
+        "pred": "推荐治疗",
+        "tail": "治疗/用药集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "主 要 诊 疗 工 作 | 上级医师查房 完成病历书写 注意病情变化、引流量 确定有无手术并发症和手术切口感染 注意观察体温、血压等 | 上级医师查房 完成病历书写 注意病情变化，确定有无手术并发症和手术切口感染 注意观察体温、血压等 | 上级医师查房 完成病历书写 注意病情变化，确定有无手术并发症和手术切口感染 术后7天拆线 通知患儿家长出院 交代出院后注意事项及术后随访事宜，预约复诊日期",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:389eee0cab48a08e"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-CBEF4EC3-S063",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-CBEF4EC3",
+      "title": "梅克尔憩室",
+      "version": "2019",
+      "section": "路径表单3",
+      "locator": "表3 行3（表头: 时间 | 住院第6天 （术后第3天） | 住院第7～9天 （术后第4～6天） | 住院第10天 （术后第7天，出院日））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "重 点 医 嘱 | 长期医嘱： 外科术后常规护理 二级护理 停留置胃管、胃肠减压、胃管护理记量 抗菌药物 临时医嘱： 切口换药 复查血常规、电解质 拔除胃管（酌情） 拔除尿管 | 长期医嘱： 外科术后常规护理 二级护理 少量饮水过渡至半流质饮食 视情况停抗菌药物 | 出院医嘱： 出院带药 定期随访"
+    },
+    "entities": [
+      {
+        "mention": "血常规",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      }
+    ],
+    "relations": [
+      {
+        "head": "梅克尔憩室",
+        "pred": "需检查",
+        "tail": "检查项目集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "重 点 医 嘱 | 长期医嘱： 外科术后常规护理 二级护理 停留置胃管、胃肠减压、胃管护理记量 抗菌药物 临时医嘱： 切口换药 复查血常规、电解质 拔除胃管（酌情） 拔除尿管 | 长期医嘱： 外科术后常规护理 二级护理 少量饮水过渡至半流质饮食 视情况停抗菌药物 | 出院医嘱： 出院带药 定期随访",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:a58c025548bf4682"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-CBEF4EC3-S064",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-CBEF4EC3",
+      "title": "梅克尔憩室",
+      "version": "2019",
+      "section": "路径表单3",
+      "locator": "表3 行4（表头: 时间 | 住院第6天 （术后第3天） | 住院第7～9天 （术后第4～6天） | 住院第10天 （术后第7天，出院日））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "主要 护理 工作 | 密切观察患儿病情变化 生活、心理护理 按医嘱拔除胃管 | 观察患儿情况 手术后生活护理 | 观察患儿情况 手术后生活护理 对患儿家长进行出院准备指导和出院宣教 帮助患儿家长办理出院手续"
+    },
+    "entities": [
+      {
+        "mention": "手术",
+        "type": "Operation",
+        "std_id": null,
+        "role": "治疗操作",
+        "conf": 0.8
+      }
+    ],
+    "relations": [
+      {
+        "head": "梅克尔憩室",
+        "pred": "推荐治疗",
+        "tail": "治疗/用药集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "主要 护理 工作 | 密切观察患儿病情变化 生活、心理护理 按医嘱拔除胃管 | 观察患儿情况 手术后生活护理 | 观察患儿情况 手术后生活护理 对患儿家长进行出院准备指导和出院宣教 帮助患儿家长办理出院手续",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:ab66050a0409351a"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-CBEF4EC3-S065",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-CBEF4EC3",
+      "title": "梅克尔憩室",
+      "version": "2019",
+      "section": "路径表单3",
+      "locator": "表3 行5（表头: 时间 | 住院第6天 （术后第3天） | 住院第7～9天 （术后第4～6天） | 住院第10天 （术后第7天，出院日））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "病情 变异 记录 | □无  □有，原因： 1. 2. | □无  □有，原因： 1. 2. | □无  □有，原因： 1. 2."
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "病情 变异 记录 | □无  □有，原因： 1. 2. | □无  □有，原因： 1. 2. | □无  □有，原因： 1. 2.",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:5cb0d6e1faec3b2f"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-CBEF4EC3-S066",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-CBEF4EC3",
+      "title": "梅克尔憩室",
+      "version": "2019",
+      "section": "路径表单3",
+      "locator": "表3 行6（表头: 时间 | 住院第6天 （术后第3天） | 住院第7～9天 （术后第4～6天） | 住院第10天 （术后第7天，出院日））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "护士 签名 |  |  | "
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "护士 签名 |  |  | ",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:71444dc46c840a87"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-CBEF4EC3-S067",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-CBEF4EC3",
+      "title": "梅克尔憩室",
+      "version": "2019",
+      "section": "路径表单3",
+      "locator": "表3 行7（表头: 时间 | 住院第6天 （术后第3天） | 住院第7～9天 （术后第4～6天） | 住院第10天 （术后第7天，出院日））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "医师 签名 |  |  | "
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "医师 签名 |  |  | ",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:0eb37740e19a1c96"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  }
+]

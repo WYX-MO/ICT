@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-10T14:45:08+00:00",
-  "total": 10,
-  "passed": 10,
+  "generated_at": "2026-12-11T08:21:19+00:00",
+  "total": 15,
+  "passed": 15,
   "results": [
     {
       "tool": "parse_medical_asset",
@@ -12,7 +12,7 @@
     {
       "tool": "extract_ontology_candidates",
       "status": "PASS",
-      "detail": "2",
+      "detail": "3",
       "error": null
     },
     {
@@ -40,7 +40,31 @@
       "error": null
     },
     {
+      "tool": "trace_decision_chain 拒绝伪造引用",
+      "status": "PASS",
+      "detail": "(False, True)",
+      "error": null
+    },
+    {
       "tool": "review_candidate",
+      "status": "PASS",
+      "detail": "('gold', 1, False)",
+      "error": null
+    },
+    {
+      "tool": "review_candidate 拒绝 asset_id 批量改状态",
+      "status": "PASS",
+      "detail": "True",
+      "error": null
+    },
+    {
+      "tool": "kg_upsert 别名归一且不污染种子版",
+      "status": "PASS",
+      "detail": "(1, True)",
+      "error": null
+    },
+    {
+      "tool": "kg_upsert 缺字段显式报错",
       "status": "PASS",
       "detail": "True",
       "error": null
@@ -49,6 +73,12 @@
       "tool": "ontology_version_diff",
       "status": "PASS",
       "detail": "(8, 0)",
+      "error": null
+    },
+    {
+      "tool": "ontology_version_diff 拒绝不存在版本",
+      "status": "PASS",
+      "detail": "True",
       "error": null
     },
     {

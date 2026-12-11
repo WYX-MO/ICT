@@ -81,16 +81,16 @@
             "recall": 1.0,
             "difficulty": "easy"
           },
-          "std_system_mismatch": {
-            "total": 50,
-            "caught": 50,
-            "recall": 1.0,
-            "difficulty": "hard"
-          },
           "fake_code_value": {
             "total": 50,
             "caught": 49,
             "recall": 0.98,
+            "difficulty": "hard"
+          },
+          "std_system_mismatch": {
+            "total": 50,
+            "caught": 50,
+            "recall": 1.0,
             "difficulty": "hard"
           }
         },
@@ -139,11 +139,11 @@
               "caught": 5,
               "total": 5
             },
-            "std_system_mismatch": {
+            "fake_code_value": {
               "caught": 5,
               "total": 5
             },
-            "fake_code_value": {
+            "std_system_mismatch": {
               "caught": 5,
               "total": 5
             }
@@ -563,11 +563,11 @@
               "caught": 5,
               "total": 5
             },
-            "std_system_mismatch": {
+            "fake_code_value": {
               "caught": 5,
               "total": 5
             },
-            "fake_code_value": {
+            "std_system_mismatch": {
               "caught": 5,
               "total": 5
             }
@@ -616,11 +616,11 @@
               "caught": 5,
               "total": 5
             },
-            "std_system_mismatch": {
+            "fake_code_value": {
               "caught": 5,
               "total": 5
             },
-            "fake_code_value": {
+            "std_system_mismatch": {
               "caught": 5,
               "total": 5
             }
@@ -656,17 +656,17 @@
             "recall": 0.96,
             "difficulty": "easy"
           },
-          "constraint_violation": {
-            "total": 50,
-            "caught": 50,
-            "recall": 1.0,
-            "difficulty": "easy"
-          },
           "std_system_mismatch": {
             "total": 50,
             "caught": 50,
             "recall": 1.0,
             "difficulty": "hard"
+          },
+          "constraint_violation": {
+            "total": 50,
+            "caught": 50,
+            "recall": 1.0,
+            "difficulty": "easy"
           },
           "fake_code_value": {
             "total": 50,
@@ -716,11 +716,11 @@
               "caught": 3,
               "total": 5
             },
-            "constraint_violation": {
+            "std_system_mismatch": {
               "caught": 5,
               "total": 5
             },
-            "std_system_mismatch": {
+            "constraint_violation": {
               "caught": 5,
               "total": 5
             },
@@ -769,11 +769,11 @@
               "caught": 5,
               "total": 5
             },
-            "std_system_mismatch": {
+            "constraint_violation": {
               "caught": 5,
               "total": 5
             },
-            "constraint_violation": {
+            "std_system_mismatch": {
               "caught": 5,
               "total": 5
             },
@@ -875,11 +875,11 @@
               "caught": 5,
               "total": 5
             },
-            "constraint_violation": {
+            "std_system_mismatch": {
               "caught": 5,
               "total": 5
             },
-            "std_system_mismatch": {
+            "constraint_violation": {
               "caught": 5,
               "total": 5
             },
@@ -1803,14 +1803,14 @@
       "centrality_mode": "degree",
       "code_validation": false,
       "summary": {
-        "recall_all": "52.5% ± 3.4%",
-        "recall_all_mean": 0.525,
+        "recall_all": "51.0% ± 3.0%",
+        "recall_all_mean": 0.51,
         "recall_easy": "100.0% ± 0.0%",
         "recall_easy_mean": 1.0,
-        "recall_hard": "5.0% ± 6.7%",
-        "recall_hard_mean": 0.05,
-        "improvement_all": 2.63,
-        "improvement_hard": 0.27,
+        "recall_hard": "2.0% ± 6.0%",
+        "recall_hard_mean": 0.02,
+        "improvement_all": 2.55,
+        "improvement_hard": 0.11,
         "by_type": {
           "spurious_relation": {
             "total": 50,
@@ -1826,8 +1826,8 @@
           },
           "std_system_mismatch": {
             "total": 50,
-            "caught": 5,
-            "recall": 0.1,
+            "caught": 2,
+            "recall": 0.04,
             "difficulty": "hard"
           },
           "fake_code_value": {
@@ -1961,14 +1961,14 @@
           "n_errors": 20,
           "review_k": 75,
           "review_ratio": 0.2,
-          "recall_all": 0.55,
-          "precision_all": 0.1467,
-          "caught_all": 11,
+          "recall_all": 0.5,
+          "precision_all": 0.1333,
+          "caught_all": 10,
           "recall_easy": 1.0,
-          "recall_hard": 0.1,
+          "recall_hard": 0.0,
           "caught_easy": 10,
           "total_easy": 10,
-          "caught_hard": 1,
+          "caught_hard": 0,
           "total_hard": 10,
           "random_recall_all": 0.196,
           "random_std_all": 0.091,
@@ -1976,9 +1976,9 @@
           "random_std_easy": 0.1264,
           "random_recall_hard": 0.188,
           "random_std_hard": 0.116,
-          "improvement_all": 2.8061,
+          "improvement_all": 2.551,
           "improvement_easy": 4.902,
-          "improvement_hard": 0.5319,
+          "improvement_hard": 0.0,
           "by_type": {
             "spurious_relation": {
               "caught": 5,
@@ -1989,7 +1989,7 @@
               "total": 5
             },
             "std_system_mismatch": {
-              "caught": 1,
+              "caught": 0,
               "total": 5
             },
             "fake_code_value": {
@@ -2226,14 +2226,14 @@
           "n_errors": 20,
           "review_k": 75,
           "review_ratio": 0.2,
-          "recall_all": 0.55,
-          "precision_all": 0.1467,
-          "caught_all": 11,
+          "recall_all": 0.5,
+          "precision_all": 0.1333,
+          "caught_all": 10,
           "recall_easy": 1.0,
-          "recall_hard": 0.1,
+          "recall_hard": 0.0,
           "caught_easy": 10,
           "total_easy": 10,
-          "caught_hard": 1,
+          "caught_hard": 0,
           "total_hard": 10,
           "random_recall_all": 0.205,
           "random_std_all": 0.0856,
@@ -2241,9 +2241,9 @@
           "random_std_easy": 0.1157,
           "random_recall_hard": 0.212,
           "random_std_hard": 0.1291,
-          "improvement_all": 2.6829,
+          "improvement_all": 2.439,
           "improvement_easy": 5.0505,
-          "improvement_hard": 0.4717,
+          "improvement_hard": 0.0,
           "by_type": {
             "spurious_relation": {
               "caught": 5,
@@ -2254,7 +2254,7 @@
               "total": 5
             },
             "std_system_mismatch": {
-              "caught": 1,
+              "caught": 0,
               "total": 5
             },
             "fake_code_value": {
@@ -2279,14 +2279,14 @@
           "n_errors": 20,
           "review_k": 75,
           "review_ratio": 0.2,
-          "recall_all": 0.55,
-          "precision_all": 0.1467,
-          "caught_all": 11,
+          "recall_all": 0.5,
+          "precision_all": 0.1333,
+          "caught_all": 10,
           "recall_easy": 1.0,
-          "recall_hard": 0.1,
+          "recall_hard": 0.0,
           "caught_easy": 10,
           "total_easy": 10,
-          "caught_hard": 1,
+          "caught_hard": 0,
           "total_hard": 10,
           "random_recall_all": 0.197,
           "random_std_all": 0.0803,
@@ -2294,9 +2294,9 @@
           "random_std_easy": 0.1276,
           "random_recall_hard": 0.176,
           "random_std_hard": 0.1159,
-          "improvement_all": 2.7919,
+          "improvement_all": 2.5381,
           "improvement_easy": 4.5872,
-          "improvement_hard": 0.5682,
+          "improvement_hard": 0.0,
           "by_type": {
             "spurious_relation": {
               "caught": 5,
@@ -2307,7 +2307,7 @@
               "total": 5
             },
             "std_system_mismatch": {
-              "caught": 1,
+              "caught": 0,
               "total": 5
             },
             "fake_code_value": {
@@ -3561,17 +3561,17 @@
             "recall": 1.0,
             "difficulty": "easy"
           },
-          "constraint_violation": {
-            "total": 50,
-            "caught": 50,
-            "recall": 1.0,
-            "difficulty": "easy"
-          },
           "std_system_mismatch": {
             "total": 50,
             "caught": 50,
             "recall": 1.0,
             "difficulty": "hard"
+          },
+          "constraint_violation": {
+            "total": 50,
+            "caught": 50,
+            "recall": 1.0,
+            "difficulty": "easy"
           },
           "fake_code_value": {
             "total": 50,
@@ -3621,11 +3621,11 @@
               "caught": 5,
               "total": 5
             },
-            "constraint_violation": {
+            "std_system_mismatch": {
               "caught": 5,
               "total": 5
             },
-            "std_system_mismatch": {
+            "constraint_violation": {
               "caught": 5,
               "total": 5
             },
@@ -4142,17 +4142,17 @@
             "recall": 0.96,
             "difficulty": "easy"
           },
-          "constraint_violation": {
-            "total": 50,
-            "caught": 50,
-            "recall": 1.0,
-            "difficulty": "easy"
-          },
           "std_system_mismatch": {
             "total": 50,
             "caught": 50,
             "recall": 1.0,
             "difficulty": "hard"
+          },
+          "constraint_violation": {
+            "total": 50,
+            "caught": 50,
+            "recall": 1.0,
+            "difficulty": "easy"
           },
           "fake_code_value": {
             "total": 50,
@@ -4202,11 +4202,11 @@
               "caught": 3,
               "total": 5
             },
-            "constraint_violation": {
+            "std_system_mismatch": {
               "caught": 5,
               "total": 5
             },
-            "std_system_mismatch": {
+            "constraint_violation": {
               "caught": 5,
               "total": 5
             },
@@ -4255,11 +4255,11 @@
               "caught": 5,
               "total": 5
             },
-            "std_system_mismatch": {
+            "constraint_violation": {
               "caught": 5,
               "total": 5
             },
-            "constraint_violation": {
+            "std_system_mismatch": {
               "caught": 5,
               "total": 5
             },
@@ -4361,11 +4361,11 @@
               "caught": 5,
               "total": 5
             },
-            "constraint_violation": {
+            "std_system_mismatch": {
               "caught": 5,
               "total": 5
             },
-            "std_system_mismatch": {
+            "constraint_violation": {
               "caught": 5,
               "total": 5
             },
@@ -4723,17 +4723,17 @@
             "recall": 0.98,
             "difficulty": "easy"
           },
-          "constraint_violation": {
-            "total": 50,
-            "caught": 50,
-            "recall": 1.0,
-            "difficulty": "easy"
-          },
           "std_system_mismatch": {
             "total": 50,
             "caught": 50,
             "recall": 1.0,
             "difficulty": "hard"
+          },
+          "constraint_violation": {
+            "total": 50,
+            "caught": 50,
+            "recall": 1.0,
+            "difficulty": "easy"
           },
           "fake_code_value": {
             "total": 50,
@@ -4783,11 +4783,11 @@
               "caught": 4,
               "total": 5
             },
-            "constraint_violation": {
+            "std_system_mismatch": {
               "caught": 5,
               "total": 5
             },
-            "std_system_mismatch": {
+            "constraint_violation": {
               "caught": 5,
               "total": 5
             },
@@ -4836,11 +4836,11 @@
               "caught": 5,
               "total": 5
             },
-            "std_system_mismatch": {
+            "constraint_violation": {
               "caught": 5,
               "total": 5
             },
-            "constraint_violation": {
+            "std_system_mismatch": {
               "caught": 5,
               "total": 5
             },
@@ -4942,11 +4942,11 @@
               "caught": 5,
               "total": 5
             },
-            "constraint_violation": {
+            "std_system_mismatch": {
               "caught": 5,
               "total": 5
             },
-            "std_system_mismatch": {
+            "constraint_violation": {
               "caught": 5,
               "total": 5
             },
@@ -5304,17 +5304,17 @@
             "recall": 0.96,
             "difficulty": "easy"
           },
-          "constraint_violation": {
-            "total": 50,
-            "caught": 50,
-            "recall": 1.0,
-            "difficulty": "easy"
-          },
           "std_system_mismatch": {
             "total": 50,
             "caught": 50,
             "recall": 1.0,
             "difficulty": "hard"
+          },
+          "constraint_violation": {
+            "total": 50,
+            "caught": 50,
+            "recall": 1.0,
+            "difficulty": "easy"
           },
           "fake_code_value": {
             "total": 50,
@@ -5364,11 +5364,11 @@
               "caught": 3,
               "total": 5
             },
-            "constraint_violation": {
+            "std_system_mismatch": {
               "caught": 5,
               "total": 5
             },
-            "std_system_mismatch": {
+            "constraint_violation": {
               "caught": 5,
               "total": 5
             },
@@ -5841,11 +5841,11 @@
               "caught": 5,
               "total": 5
             },
-            "std_system_mismatch": {
+            "constraint_violation": {
               "caught": 5,
               "total": 5
             },
-            "constraint_violation": {
+            "std_system_mismatch": {
               "caught": 5,
               "total": 5
             },
@@ -5870,25 +5870,25 @@
       "centrality_mode": "novelty",
       "code_validation": false,
       "summary": {
-        "recall_all": "15.5% ± 4.7%",
-        "recall_all_mean": 0.155,
+        "recall_all": "14.5% ± 5.7%",
+        "recall_all_mean": 0.145,
         "recall_easy": "0.0% ± 0.0%",
         "recall_easy_mean": 0.0,
-        "recall_hard": "31.0% ± 9.4%",
-        "recall_hard_mean": 0.31,
-        "improvement_all": 0.77,
-        "improvement_hard": 1.62,
+        "recall_hard": "29.0% ± 11.4%",
+        "recall_hard_mean": 0.29,
+        "improvement_all": 0.73,
+        "improvement_hard": 1.5,
         "by_type": {
           "std_system_mismatch": {
             "total": 50,
-            "caught": 13,
-            "recall": 0.26,
+            "caught": 17,
+            "recall": 0.34,
             "difficulty": "hard"
           },
           "fake_code_value": {
             "total": 50,
-            "caught": 18,
-            "recall": 0.36,
+            "caught": 12,
+            "recall": 0.24,
             "difficulty": "hard"
           },
           "constraint_violation": {
@@ -5922,14 +5922,14 @@
           "n_errors": 20,
           "review_k": 75,
           "review_ratio": 0.2,
-          "recall_all": 0.2,
-          "precision_all": 0.0533,
-          "caught_all": 4,
+          "recall_all": 0.15,
+          "precision_all": 0.04,
+          "caught_all": 3,
           "recall_easy": 0.0,
-          "recall_hard": 0.4,
+          "recall_hard": 0.3,
           "caught_easy": 0,
           "total_easy": 10,
-          "caught_hard": 4,
+          "caught_hard": 3,
           "total_hard": 10,
           "random_recall_all": 0.202,
           "random_std_all": 0.08,
@@ -5937,16 +5937,16 @@
           "random_std_easy": 0.1281,
           "random_recall_hard": 0.19,
           "random_std_hard": 0.1082,
-          "improvement_all": 0.9901,
+          "improvement_all": 0.7426,
           "improvement_easy": 0.0,
-          "improvement_hard": 2.1053,
+          "improvement_hard": 1.5789,
           "by_type": {
             "std_system_mismatch": {
-              "caught": 1,
+              "caught": 2,
               "total": 5
             },
             "fake_code_value": {
-              "caught": 3,
+              "caught": 1,
               "total": 5
             },
             "constraint_violation": {
@@ -5995,11 +5995,11 @@
           "improvement_hard": 2.1053,
           "by_type": {
             "std_system_mismatch": {
-              "caught": 1,
+              "caught": 2,
               "total": 5
             },
             "fake_code_value": {
-              "caught": 3,
+              "caught": 2,
               "total": 5
             },
             "constraint_violation": {
@@ -6028,14 +6028,14 @@
           "n_errors": 20,
           "review_k": 75,
           "review_ratio": 0.2,
-          "recall_all": 0.15,
-          "precision_all": 0.04,
-          "caught_all": 3,
+          "recall_all": 0.25,
+          "precision_all": 0.0667,
+          "caught_all": 5,
           "recall_easy": 0.0,
-          "recall_hard": 0.3,
+          "recall_hard": 0.5,
           "caught_easy": 0,
           "total_easy": 10,
-          "caught_hard": 3,
+          "caught_hard": 5,
           "total_hard": 10,
           "random_recall_all": 0.196,
           "random_std_all": 0.091,
@@ -6043,12 +6043,12 @@
           "random_std_easy": 0.1264,
           "random_recall_hard": 0.188,
           "random_std_hard": 0.116,
-          "improvement_all": 0.7653,
+          "improvement_all": 1.2755,
           "improvement_easy": 0.0,
-          "improvement_hard": 1.5957,
+          "improvement_hard": 2.6596,
           "by_type": {
             "std_system_mismatch": {
-              "caught": 2,
+              "caught": 4,
               "total": 5
             },
             "fake_code_value": {
@@ -6081,14 +6081,14 @@
           "n_errors": 20,
           "review_k": 75,
           "review_ratio": 0.2,
-          "recall_all": 0.2,
-          "precision_all": 0.0533,
-          "caught_all": 4,
+          "recall_all": 0.05,
+          "precision_all": 0.0133,
+          "caught_all": 1,
           "recall_easy": 0.0,
-          "recall_hard": 0.4,
+          "recall_hard": 0.1,
           "caught_easy": 0,
           "total_easy": 10,
-          "caught_hard": 4,
+          "caught_hard": 1,
           "total_hard": 10,
           "random_recall_all": 0.207,
           "random_std_all": 0.09,
@@ -6096,12 +6096,12 @@
           "random_std_easy": 0.1244,
           "random_recall_hard": 0.196,
           "random_std_hard": 0.1076,
-          "improvement_all": 0.9662,
+          "improvement_all": 0.2415,
           "improvement_easy": 0.0,
-          "improvement_hard": 2.0408,
+          "improvement_hard": 0.5102,
           "by_type": {
             "fake_code_value": {
-              "caught": 4,
+              "caught": 1,
               "total": 5
             },
             "std_system_mismatch": {
@@ -6134,14 +6134,14 @@
           "n_errors": 20,
           "review_k": 75,
           "review_ratio": 0.2,
-          "recall_all": 0.15,
-          "precision_all": 0.04,
-          "caught_all": 3,
+          "recall_all": 0.1,
+          "precision_all": 0.0267,
+          "caught_all": 2,
           "recall_easy": 0.0,
-          "recall_hard": 0.3,
+          "recall_hard": 0.2,
           "caught_easy": 0,
           "total_easy": 10,
-          "caught_hard": 3,
+          "caught_hard": 2,
           "total_hard": 10,
           "random_recall_all": 0.202,
           "random_std_all": 0.0959,
@@ -6149,16 +6149,16 @@
           "random_std_easy": 0.1246,
           "random_recall_hard": 0.196,
           "random_std_hard": 0.1296,
-          "improvement_all": 0.7426,
+          "improvement_all": 0.495,
           "improvement_easy": 0.0,
-          "improvement_hard": 1.5306,
+          "improvement_hard": 1.0204,
           "by_type": {
-            "std_system_mismatch": {
+            "fake_code_value": {
               "caught": 2,
               "total": 5
             },
-            "fake_code_value": {
-              "caught": 1,
+            "std_system_mismatch": {
+              "caught": 0,
               "total": 5
             },
             "constraint_violation": {
@@ -6187,14 +6187,14 @@
           "n_errors": 20,
           "review_k": 75,
           "review_ratio": 0.2,
-          "recall_all": 0.1,
-          "precision_all": 0.0267,
-          "caught_all": 2,
+          "recall_all": 0.15,
+          "precision_all": 0.04,
+          "caught_all": 3,
           "recall_easy": 0.0,
-          "recall_hard": 0.2,
+          "recall_hard": 0.3,
           "caught_easy": 0,
           "total_easy": 10,
-          "caught_hard": 2,
+          "caught_hard": 3,
           "total_hard": 10,
           "random_recall_all": 0.196,
           "random_std_all": 0.1095,
@@ -6202,12 +6202,12 @@
           "random_std_easy": 0.1404,
           "random_recall_hard": 0.202,
           "random_std_hard": 0.1304,
-          "improvement_all": 0.5102,
+          "improvement_all": 0.7653,
           "improvement_easy": 0.0,
-          "improvement_hard": 0.9901,
+          "improvement_hard": 1.4851,
           "by_type": {
             "std_system_mismatch": {
-              "caught": 2,
+              "caught": 3,
               "total": 5
             },
             "constraint_violation": {
@@ -6240,14 +6240,14 @@
           "n_errors": 20,
           "review_k": 75,
           "review_ratio": 0.2,
-          "recall_all": 0.05,
-          "precision_all": 0.0133,
-          "caught_all": 1,
+          "recall_all": 0.2,
+          "precision_all": 0.0533,
+          "caught_all": 4,
           "recall_easy": 0.0,
-          "recall_hard": 0.1,
+          "recall_hard": 0.4,
           "caught_easy": 0,
           "total_easy": 10,
-          "caught_hard": 1,
+          "caught_hard": 4,
           "total_hard": 10,
           "random_recall_all": 0.206,
           "random_std_all": 0.0875,
@@ -6255,11 +6255,15 @@
           "random_std_easy": 0.1058,
           "random_recall_hard": 0.212,
           "random_std_hard": 0.1395,
-          "improvement_all": 0.2427,
+          "improvement_all": 0.9709,
           "improvement_easy": 0.0,
-          "improvement_hard": 0.4717,
+          "improvement_hard": 1.8868,
           "by_type": {
             "std_system_mismatch": {
+              "caught": 3,
+              "total": 5
+            },
+            "fake_code_value": {
               "caught": 1,
               "total": 5
             },
@@ -6268,10 +6272,6 @@
               "total": 5
             },
             "spurious_relation": {
-              "caught": 0,
-              "total": 5
-            },
-            "fake_code_value": {
               "caught": 0,
               "total": 5
             }
@@ -6293,14 +6293,14 @@
           "n_errors": 20,
           "review_k": 75,
           "review_ratio": 0.2,
-          "recall_all": 0.15,
-          "precision_all": 0.04,
-          "caught_all": 3,
+          "recall_all": 0.1,
+          "precision_all": 0.0267,
+          "caught_all": 2,
           "recall_easy": 0.0,
-          "recall_hard": 0.3,
+          "recall_hard": 0.2,
           "caught_easy": 0,
           "total_easy": 10,
-          "caught_hard": 3,
+          "caught_hard": 2,
           "total_hard": 10,
           "random_recall_all": 0.205,
           "random_std_all": 0.0856,
@@ -6308,16 +6308,16 @@
           "random_std_easy": 0.1157,
           "random_recall_hard": 0.212,
           "random_std_hard": 0.1291,
-          "improvement_all": 0.7317,
+          "improvement_all": 0.4878,
           "improvement_easy": 0.0,
-          "improvement_hard": 1.4151,
+          "improvement_hard": 0.9434,
           "by_type": {
             "std_system_mismatch": {
               "caught": 1,
               "total": 5
             },
             "fake_code_value": {
-              "caught": 2,
+              "caught": 1,
               "total": 5
             },
             "constraint_violation": {
@@ -6346,14 +6346,14 @@
           "n_errors": 20,
           "review_k": 75,
           "review_ratio": 0.2,
-          "recall_all": 0.2,
-          "precision_all": 0.0533,
-          "caught_all": 4,
+          "recall_all": 0.1,
+          "precision_all": 0.0267,
+          "caught_all": 2,
           "recall_easy": 0.0,
-          "recall_hard": 0.4,
+          "recall_hard": 0.2,
           "caught_easy": 0,
           "total_easy": 10,
-          "caught_hard": 4,
+          "caught_hard": 2,
           "total_hard": 10,
           "random_recall_all": 0.197,
           "random_std_all": 0.0803,
@@ -6361,16 +6361,16 @@
           "random_std_easy": 0.1276,
           "random_recall_hard": 0.176,
           "random_std_hard": 0.1159,
-          "improvement_all": 1.0152,
+          "improvement_all": 0.5076,
           "improvement_easy": 0.0,
-          "improvement_hard": 2.2727,
+          "improvement_hard": 1.1364,
           "by_type": {
-            "std_system_mismatch": {
+            "fake_code_value": {
               "caught": 2,
               "total": 5
             },
-            "fake_code_value": {
-              "caught": 2,
+            "std_system_mismatch": {
+              "caught": 0,
               "total": 5
             },
             "constraint_violation": {
@@ -6419,11 +6419,11 @@
           "improvement_hard": 1.6304,
           "by_type": {
             "std_system_mismatch": {
-              "caught": 1,
+              "caught": 2,
               "total": 5
             },
             "fake_code_value": {
-              "caught": 2,
+              "caught": 1,
               "total": 5
             },
             "constraint_violation": {
@@ -7032,14 +7032,14 @@
       "centrality_mode": "novelty",
       "code_validation": false,
       "summary": {
-        "recall_all": "76.0% ± 2.0%",
-        "recall_all_mean": 0.76,
+        "recall_all": "76.5% ± 3.2%",
+        "recall_all_mean": 0.765,
         "recall_easy": "100.0% ± 0.0%",
         "recall_easy_mean": 1.0,
-        "recall_hard": "52.0% ± 4.0%",
-        "recall_hard_mean": 0.52,
-        "improvement_all": 3.8,
-        "improvement_hard": 2.68,
+        "recall_hard": "53.0% ± 6.4%",
+        "recall_hard_mean": 0.53,
+        "improvement_all": 3.83,
+        "improvement_hard": 2.73,
         "by_type": {
           "spurious_relation": {
             "total": 50,
@@ -7061,8 +7061,8 @@
           },
           "fake_code_value": {
             "total": 50,
-            "caught": 2,
-            "recall": 0.04,
+            "caught": 3,
+            "recall": 0.06,
             "difficulty": "hard"
           }
         },
@@ -7137,14 +7137,14 @@
           "n_errors": 20,
           "review_k": 75,
           "review_ratio": 0.2,
-          "recall_all": 0.8,
-          "precision_all": 0.2133,
-          "caught_all": 16,
+          "recall_all": 0.75,
+          "precision_all": 0.2,
+          "caught_all": 15,
           "recall_easy": 1.0,
-          "recall_hard": 0.6,
+          "recall_hard": 0.5,
           "caught_easy": 10,
           "total_easy": 10,
-          "caught_hard": 6,
+          "caught_hard": 5,
           "total_hard": 10,
           "random_recall_all": 0.202,
           "random_std_all": 0.0781,
@@ -7152,9 +7152,9 @@
           "random_std_easy": 0.1096,
           "random_recall_hard": 0.19,
           "random_std_hard": 0.1187,
-          "improvement_all": 3.9604,
+          "improvement_all": 3.7129,
           "improvement_easy": 4.6729,
-          "improvement_hard": 3.1579,
+          "improvement_hard": 2.6316,
           "by_type": {
             "spurious_relation": {
               "caught": 5,
@@ -7169,7 +7169,7 @@
               "total": 5
             },
             "fake_code_value": {
-              "caught": 1,
+              "caught": 0,
               "total": 5
             }
           },
@@ -7402,14 +7402,14 @@
           "n_errors": 20,
           "review_k": 75,
           "review_ratio": 0.2,
-          "recall_all": 0.75,
-          "precision_all": 0.2,
-          "caught_all": 15,
+          "recall_all": 0.8,
+          "precision_all": 0.2133,
+          "caught_all": 16,
           "recall_easy": 1.0,
-          "recall_hard": 0.5,
+          "recall_hard": 0.6,
           "caught_easy": 10,
           "total_easy": 10,
-          "caught_hard": 5,
+          "caught_hard": 6,
           "total_hard": 10,
           "random_recall_all": 0.206,
           "random_std_all": 0.0875,
@@ -7417,9 +7417,9 @@
           "random_std_easy": 0.1058,
           "random_recall_hard": 0.212,
           "random_std_hard": 0.1395,
-          "improvement_all": 3.6408,
+          "improvement_all": 3.8835,
           "improvement_easy": 5.0,
-          "improvement_hard": 2.3585,
+          "improvement_hard": 2.8302,
           "by_type": {
             "spurious_relation": {
               "caught": 5,
@@ -7434,7 +7434,7 @@
               "total": 5
             },
             "fake_code_value": {
-              "caught": 0,
+              "caught": 1,
               "total": 5
             }
           },
@@ -7455,14 +7455,14 @@
           "n_errors": 20,
           "review_k": 75,
           "review_ratio": 0.2,
-          "recall_all": 0.8,
-          "precision_all": 0.2133,
-          "caught_all": 16,
+          "recall_all": 0.75,
+          "precision_all": 0.2,
+          "caught_all": 15,
           "recall_easy": 1.0,
-          "recall_hard": 0.6,
+          "recall_hard": 0.5,
           "caught_easy": 10,
           "total_easy": 10,
-          "caught_hard": 6,
+          "caught_hard": 5,
           "total_hard": 10,
           "random_recall_all": 0.205,
           "random_std_all": 0.0856,
@@ -7470,9 +7470,9 @@
           "random_std_easy": 0.1157,
           "random_recall_hard": 0.212,
           "random_std_hard": 0.1291,
-          "improvement_all": 3.9024,
+          "improvement_all": 3.6585,
           "improvement_easy": 5.0505,
-          "improvement_hard": 2.8302,
+          "improvement_hard": 2.3585,
           "by_type": {
             "spurious_relation": {
               "caught": 5,
@@ -7487,7 +7487,7 @@
               "total": 5
             },
             "fake_code_value": {
-              "caught": 1,
+              "caught": 0,
               "total": 5
             }
           },
@@ -7561,14 +7561,14 @@
           "n_errors": 20,
           "review_k": 75,
           "review_ratio": 0.2,
-          "recall_all": 0.75,
-          "precision_all": 0.2,
-          "caught_all": 15,
+          "recall_all": 0.85,
+          "precision_all": 0.2267,
+          "caught_all": 17,
           "recall_easy": 1.0,
-          "recall_hard": 0.5,
+          "recall_hard": 0.7,
           "caught_easy": 10,
           "total_easy": 10,
-          "caught_hard": 5,
+          "caught_hard": 7,
           "total_hard": 10,
           "random_recall_all": 0.189,
           "random_std_all": 0.1006,
@@ -7576,9 +7576,9 @@
           "random_std_easy": 0.1489,
           "random_recall_hard": 0.184,
           "random_std_hard": 0.1102,
-          "improvement_all": 3.9683,
+          "improvement_all": 4.4974,
           "improvement_easy": 5.1546,
-          "improvement_hard": 2.7174,
+          "improvement_hard": 3.8043,
           "by_type": {
             "spurious_relation": {
               "caught": 5,
@@ -7593,7 +7593,7 @@
               "total": 5
             },
             "fake_code_value": {
-              "caught": 0,
+              "caught": 2,
               "total": 5
             }
           },
@@ -7628,17 +7628,17 @@
             "recall": 0.96,
             "difficulty": "easy"
           },
-          "constraint_violation": {
-            "total": 50,
-            "caught": 50,
-            "recall": 1.0,
-            "difficulty": "easy"
-          },
           "std_system_mismatch": {
             "total": 50,
             "caught": 50,
             "recall": 1.0,
             "difficulty": "hard"
+          },
+          "constraint_violation": {
+            "total": 50,
+            "caught": 50,
+            "recall": 1.0,
+            "difficulty": "easy"
           },
           "fake_code_value": {
             "total": 50,
@@ -7688,11 +7688,11 @@
               "caught": 3,
               "total": 5
             },
-            "constraint_violation": {
+            "std_system_mismatch": {
               "caught": 5,
               "total": 5
             },
-            "std_system_mismatch": {
+            "constraint_violation": {
               "caught": 5,
               "total": 5
             },
@@ -7741,11 +7741,11 @@
               "caught": 5,
               "total": 5
             },
-            "std_system_mismatch": {
+            "constraint_violation": {
               "caught": 5,
               "total": 5
             },
-            "constraint_violation": {
+            "std_system_mismatch": {
               "caught": 5,
               "total": 5
             },
@@ -7847,11 +7847,11 @@
               "caught": 5,
               "total": 5
             },
-            "constraint_violation": {
+            "std_system_mismatch": {
               "caught": 5,
               "total": 5
             },
-            "std_system_mismatch": {
+            "constraint_violation": {
               "caught": 5,
               "total": 5
             },
@@ -8784,17 +8784,17 @@
         "improvement_all": 4.97,
         "improvement_hard": 5.1,
         "by_type": {
-          "constraint_violation": {
-            "total": 50,
-            "caught": 50,
-            "recall": 1.0,
-            "difficulty": "easy"
-          },
           "spurious_relation": {
             "total": 50,
             "caught": 50,
             "recall": 1.0,
             "difficulty": "easy"
+          },
+          "fake_code_value": {
+            "total": 50,
+            "caught": 49,
+            "recall": 0.98,
+            "difficulty": "hard"
           },
           "std_system_mismatch": {
             "total": 50,
@@ -8802,11 +8802,11 @@
             "recall": 1.0,
             "difficulty": "hard"
           },
-          "fake_code_value": {
+          "constraint_violation": {
             "total": 50,
-            "caught": 49,
-            "recall": 0.98,
-            "difficulty": "hard"
+            "caught": 50,
+            "recall": 1.0,
+            "difficulty": "easy"
           }
         },
         "probe_fp_rate": "15.0% ± 9.2%",
@@ -8846,11 +8846,11 @@
           "improvement_easy": 4.6729,
           "improvement_hard": 5.2632,
           "by_type": {
-            "constraint_violation": {
+            "spurious_relation": {
               "caught": 5,
               "total": 5
             },
-            "spurious_relation": {
+            "fake_code_value": {
               "caught": 5,
               "total": 5
             },
@@ -8858,7 +8858,7 @@
               "caught": 5,
               "total": 5
             },
-            "fake_code_value": {
+            "constraint_violation": {
               "caught": 5,
               "total": 5
             }
@@ -8903,15 +8903,15 @@
               "caught": 5,
               "total": 5
             },
+            "constraint_violation": {
+              "caught": 5,
+              "total": 5
+            },
             "fake_code_value": {
               "caught": 5,
               "total": 5
             },
             "std_system_mismatch": {
-              "caught": 5,
-              "total": 5
-            },
-            "constraint_violation": {
               "caught": 5,
               "total": 5
             }
@@ -9009,7 +9009,7 @@
               "caught": 5,
               "total": 5
             },
-            "constraint_violation": {
+            "std_system_mismatch": {
               "caught": 5,
               "total": 5
             },
@@ -9017,7 +9017,7 @@
               "caught": 5,
               "total": 5
             },
-            "std_system_mismatch": {
+            "constraint_violation": {
               "caught": 5,
               "total": 5
             }
@@ -9172,11 +9172,11 @@
               "caught": 5,
               "total": 5
             },
-            "std_system_mismatch": {
+            "fake_code_value": {
               "caught": 5,
               "total": 5
             },
-            "fake_code_value": {
+            "std_system_mismatch": {
               "caught": 5,
               "total": 5
             }
@@ -9331,11 +9331,11 @@
               "caught": 5,
               "total": 5
             },
-            "spurious_relation": {
+            "constraint_violation": {
               "caught": 5,
               "total": 5
             },
-            "constraint_violation": {
+            "spurious_relation": {
               "caught": 5,
               "total": 5
             }
@@ -9377,16 +9377,16 @@
             "recall": 1.0,
             "difficulty": "easy"
           },
-          "std_system_mismatch": {
-            "total": 50,
-            "caught": 50,
-            "recall": 1.0,
-            "difficulty": "hard"
-          },
           "fake_code_value": {
             "total": 50,
             "caught": 49,
             "recall": 0.98,
+            "difficulty": "hard"
+          },
+          "std_system_mismatch": {
+            "total": 50,
+            "caught": 50,
+            "recall": 1.0,
             "difficulty": "hard"
           }
         },
@@ -9435,11 +9435,11 @@
               "caught": 5,
               "total": 5
             },
-            "std_system_mismatch": {
+            "fake_code_value": {
               "caught": 5,
               "total": 5
             },
-            "fake_code_value": {
+            "std_system_mismatch": {
               "caught": 5,
               "total": 5
             }
@@ -9541,12 +9541,12 @@
               "caught": 5,
               "total": 5
             },
-            "std_system_mismatch": {
-              "caught": 5,
-              "total": 5
-            },
             "fake_code_value": {
               "caught": 4,
+              "total": 5
+            },
+            "std_system_mismatch": {
+              "caught": 5,
               "total": 5
             }
           },
@@ -9594,11 +9594,11 @@
               "caught": 4,
               "total": 5
             },
-            "std_system_mismatch": {
+            "fake_code_value": {
               "caught": 5,
               "total": 5
             },
-            "fake_code_value": {
+            "std_system_mismatch": {
               "caught": 5,
               "total": 5
             }
@@ -9647,11 +9647,11 @@
               "caught": 5,
               "total": 5
             },
-            "fake_code_value": {
+            "std_system_mismatch": {
               "caught": 5,
               "total": 5
             },
-            "std_system_mismatch": {
+            "fake_code_value": {
               "caught": 5,
               "total": 5
             }
@@ -9958,16 +9958,16 @@
             "recall": 1.0,
             "difficulty": "easy"
           },
-          "std_system_mismatch": {
-            "total": 50,
-            "caught": 50,
-            "recall": 1.0,
-            "difficulty": "hard"
-          },
           "fake_code_value": {
             "total": 50,
             "caught": 49,
             "recall": 0.98,
+            "difficulty": "hard"
+          },
+          "std_system_mismatch": {
+            "total": 50,
+            "caught": 50,
+            "recall": 1.0,
             "difficulty": "hard"
           }
         },
@@ -10016,11 +10016,11 @@
               "caught": 5,
               "total": 5
             },
-            "std_system_mismatch": {
+            "fake_code_value": {
               "caught": 5,
               "total": 5
             },
-            "fake_code_value": {
+            "std_system_mismatch": {
               "caught": 5,
               "total": 5
             }
@@ -10440,11 +10440,11 @@
               "caught": 5,
               "total": 5
             },
-            "std_system_mismatch": {
+            "fake_code_value": {
               "caught": 5,
               "total": 5
             },
-            "fake_code_value": {
+            "std_system_mismatch": {
               "caught": 5,
               "total": 5
             }
@@ -10493,11 +10493,11 @@
               "caught": 5,
               "total": 5
             },
-            "std_system_mismatch": {
+            "fake_code_value": {
               "caught": 5,
               "total": 5
             },
-            "fake_code_value": {
+            "std_system_mismatch": {
               "caught": 5,
               "total": 5
             }

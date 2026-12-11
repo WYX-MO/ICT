@@ -1,0 +1,2301 @@
+[
+  {
+    "asset_id": "CP-89CFC741-S001",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-89CFC741",
+      "title": "肝硬化腹水",
+      "version": "2019",
+      "section": "文档开头",
+      "locator": "段落1",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "肝硬化腹水临床路径"
+    },
+    "entities": [
+      {
+        "mention": "肝硬化腹水",
+        "type": "Disease",
+        "std_id": null,
+        "role": "第一诊断",
+        "conf": 0.95
+      }
+    ],
+    "relations": [],
+    "provenance": {
+      "quote": "肝硬化腹水临床路径",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:d885a38d82d9e856"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-89CFC741-S002",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-89CFC741",
+      "title": "肝硬化腹水",
+      "version": "2019",
+      "section": "文档开头",
+      "locator": "段落2",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（2019年版）"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（2019年版）",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:cfef7e8e7ea5a19b"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-89CFC741-S003",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-89CFC741",
+      "title": "肝硬化腹水",
+      "version": "2019",
+      "section": "一、肝硬化腹水临床路径标准住院流程",
+      "locator": "段落4",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "一、肝硬化腹水临床路径标准住院流程"
+    },
+    "entities": [
+      {
+        "mention": "肝硬化腹水",
+        "type": "Disease",
+        "std_id": null,
+        "role": "第一诊断",
+        "conf": 0.95
+      }
+    ],
+    "relations": [],
+    "provenance": {
+      "quote": "一、肝硬化腹水临床路径标准住院流程",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:999886c98921ece4"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-89CFC741-S004",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-89CFC741",
+      "title": "肝硬化腹水",
+      "version": "2019",
+      "section": "（一）适用对象",
+      "locator": "段落5",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（一）适用对象"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（一）适用对象",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:1fa4c1576625704d"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-89CFC741-S005",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-89CFC741",
+      "title": "肝硬化腹水",
+      "version": "2019",
+      "section": "（一）适用对象",
+      "locator": "段落6",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "第一诊断为酒精性肝硬化（ICD-10：K70.3），原发性胆源性肝硬化（ICD-10：K74.3），继发性胆源性肝硬化（ICD-10：K74.4），特指的胆源性肝硬化（ICD-10：K74.5），其他和未特指的肝硬化（ICD-10：K74.6），心源性肝硬化（ICD-10：K76.1），腹水（ICD-10：R18）。"
+    },
+    "entities": [
+      {
+        "mention": "K70.3",
+        "type": "Code",
+        "std_id": "ICD-10:K70.3",
+        "role": "标准编码",
+        "conf": 0.99
+      },
+      {
+        "mention": "K74.3",
+        "type": "Code",
+        "std_id": "ICD-10:K74.3",
+        "role": "标准编码",
+        "conf": 0.99
+      },
+      {
+        "mention": "K74.4",
+        "type": "Code",
+        "std_id": "ICD-10:K74.4",
+        "role": "标准编码",
+        "conf": 0.99
+      },
+      {
+        "mention": "K74.5",
+        "type": "Code",
+        "std_id": "ICD-10:K74.5",
+        "role": "标准编码",
+        "conf": 0.99
+      },
+      {
+        "mention": "K74.6",
+        "type": "Code",
+        "std_id": "ICD-10:K74.6",
+        "role": "标准编码",
+        "conf": 0.99
+      },
+      {
+        "mention": "K76.1",
+        "type": "Code",
+        "std_id": "ICD-10:K76.1",
+        "role": "标准编码",
+        "conf": 0.99
+      },
+      {
+        "mention": "R18",
+        "type": "Code",
+        "std_id": "ICD-10:R18",
+        "role": "标准编码",
+        "conf": 0.99
+      }
+    ],
+    "relations": [
+      {
+        "head": "肝硬化腹水",
+        "pred": "对应标准编码",
+        "tail": "ICD-10:K70.3",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "第一诊断为酒精性肝硬化（ICD-10：K70.3），原发性胆源性肝硬化（ICD-10：K74.3），继发性胆源性肝硬化（ICD-10：K74.4），特指的胆源性肝硬化（ICD-10：K74.5），其他和未特指的肝硬化（ICD-10：K74.6），心源性肝硬化（ICD-10：K76.1），腹水（ICD-10：R18）。",
+      "page": null,
+      "standard_ref": [
+        "ICD-10:K70.3",
+        "ICD-10:K74.3",
+        "ICD-10:K74.4",
+        "ICD-10:K74.5",
+        "ICD-10:K74.6",
+        "ICD-10:K76.1",
+        "ICD-10:R18"
+      ],
+      "source_hash": "sha256:1a1ebd792be1f1b3"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.99,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-89CFC741-S006",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-89CFC741",
+      "title": "肝硬化腹水",
+      "version": "2019",
+      "section": "（二）诊断依据",
+      "locator": "段落7",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（二）诊断依据"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（二）诊断依据",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:db8c88524d1ecbff"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-89CFC741-S007",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-89CFC741",
+      "title": "肝硬化腹水",
+      "version": "2019",
+      "section": "（二）诊断依据",
+      "locator": "段落8",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "根据《临床诊疗指南·消化系统疾病分册》（中华医学会编著，人民卫生出版社，2017年,第2版），《实用内科学》（复旦大学上海医学院编著，人民卫生出版社，2017年，第15版），《2012年AASLD成人肝硬化腹水处理指南（修订版）》[Hepatology，2013，57(4):1651-1653]，《2017年肝硬化腹水及相关并发症的诊疗指南》[临床肝胆病杂志，2017，33(10）:158-174]，《2018年欧洲肝病学会失代偿期肝硬化患者的管理临床实践指南》[J Hepatol，2018，69（2）：406-460]等国内外临床诊疗指南。"
+    },
+    "entities": [
+      {
+        "mention": "肝硬化腹水",
+        "type": "Disease",
+        "std_id": null,
+        "role": "第一诊断",
+        "conf": 0.95
+      }
+    ],
+    "relations": [],
+    "provenance": {
+      "quote": "根据《临床诊疗指南·消化系统疾病分册》（中华医学会编著，人民卫生出版社，2017年,第2版），《实用内科学》（复旦大学上海医学院编著，人民卫生出版社，2017年，第15版），《2012年AASLD成人肝硬化腹水处理指南（修订版）》[Hepatology，2013，57(4):1651-1653]，《2017年肝硬化腹水及相关并发症的诊疗指南》[临床肝胆病杂志，2017，33(10）:158-174]，《2018年欧洲肝病学会失代偿期肝硬化患者的管理临床实践指南》[J Hepatol，2018，69（2）：406-460]等国内外临床诊疗指南。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:87d77ca44296e5f9"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-89CFC741-S008",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-89CFC741",
+      "title": "肝硬化腹水",
+      "version": "2019",
+      "section": "1.符合肝硬化失代偿期诊断标准：包括肝功能损害、门脉高压的临床表现、实验室检查及影像学检查。",
+      "locator": "段落9",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "1.符合肝硬化失代偿期诊断标准：包括肝功能损害、门脉高压的临床表现、实验室检查及影像学检查。"
+    },
+    "entities": [
+      {
+        "mention": "肝功能",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      }
+    ],
+    "relations": [
+      {
+        "head": "肝硬化腹水",
+        "pred": "需检查",
+        "tail": "检查项目集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "1.符合肝硬化失代偿期诊断标准：包括肝功能损害、门脉高压的临床表现、实验室检查及影像学检查。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:8abaa1f3c81f8ebf"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-89CFC741-S009",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-89CFC741",
+      "title": "肝硬化腹水",
+      "version": "2019",
+      "section": "1.符合肝硬化失代偿期诊断标准：包括肝功能损害、门脉高压的临床表现、实验室检查及影像学检查。",
+      "locator": "段落10",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "2.有腹水的症状和体征：乏力、食欲减退等或原有症状加重，或新近出现腹胀、双下肢水肿、少尿等表现；腹部移动性浊音阳性、腹壁静脉曲张、腹部膨隆等。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "2.有腹水的症状和体征：乏力、食欲减退等或原有症状加重，或新近出现腹胀、双下肢水肿、少尿等表现；腹部移动性浊音阳性、腹壁静脉曲张、腹部膨隆等。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:1d34f221a6725946"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-89CFC741-S010",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-89CFC741",
+      "title": "肝硬化腹水",
+      "version": "2019",
+      "section": "3.有腹水的影像学结果：腹部超声、CT或MR检查证实存在腹腔积液。",
+      "locator": "段落11",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "3.有腹水的影像学结果：腹部超声、CT或MR检查证实存在腹腔积液。"
+    },
+    "entities": [
+      {
+        "mention": "超声",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "CT",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      }
+    ],
+    "relations": [
+      {
+        "head": "肝硬化腹水",
+        "pred": "需检查",
+        "tail": "检查项目集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "3.有腹水的影像学结果：腹部超声、CT或MR检查证实存在腹腔积液。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:055a236a2ab86d76"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.74,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-89CFC741-S011",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-89CFC741",
+      "title": "肝硬化腹水",
+      "version": "2019",
+      "section": "（三）治疗方案的选择",
+      "locator": "段落12",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（三）治疗方案的选择"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（三）治疗方案的选择",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:9ee35b0b6b85048b"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-89CFC741-S012",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-89CFC741",
+      "title": "肝硬化腹水",
+      "version": "2019",
+      "section": "（三）治疗方案的选择",
+      "locator": "段落13",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "根据《临床诊疗指南·消化系统疾病分册》（中华医学会编著，人民卫生出版社，2017年，第2版），《实用内科学》（复旦大学上海医学院编著，人民卫生出版社，2017年，第15版），《2012年AASLD成人肝硬化腹水处理指南（修订版）》（Hepatology，2013，57(4):1651-1653），《2017年肝硬化腹水及相关并发症的诊疗指南》（临床肝胆病杂志，2017，33(10）:158-174），，《2018年欧洲肝病学会失代偿期肝硬化患者的管理临床实践指南》[J Hepatol，2018，69（2）：406-460]等国内外临床诊疗指南。"
+    },
+    "entities": [
+      {
+        "mention": "肝硬化腹水",
+        "type": "Disease",
+        "std_id": null,
+        "role": "第一诊断",
+        "conf": 0.95
+      }
+    ],
+    "relations": [],
+    "provenance": {
+      "quote": "根据《临床诊疗指南·消化系统疾病分册》（中华医学会编著，人民卫生出版社，2017年，第2版），《实用内科学》（复旦大学上海医学院编著，人民卫生出版社，2017年，第15版），《2012年AASLD成人肝硬化腹水处理指南（修订版）》（Hepatology，2013，57(4):1651-1653），《2017年肝硬化腹水及相关并发症的诊疗指南》（临床肝胆病杂志，2017，33(10）:158-174），，《2018年欧洲肝病学会失代偿期肝硬化患者的管理临床实践指南》[J Hepatol，2018，69（2）：406-460]等国内外临床诊疗指南。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:942ca9b5979cdeb4"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-89CFC741-S013",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-89CFC741",
+      "title": "肝硬化腹水",
+      "version": "2019",
+      "section": "1.一般治疗：休息、控制水和钠盐的摄入。",
+      "locator": "段落14",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "1.一般治疗：休息、控制水和钠盐的摄入。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "1.一般治疗：休息、控制水和钠盐的摄入。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:b6772984fdfcece0"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-89CFC741-S014",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-89CFC741",
+      "title": "肝硬化腹水",
+      "version": "2019",
+      "section": "1.一般治疗：休息、控制水和钠盐的摄入。",
+      "locator": "段落15",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "2.消除病因及诱因：如戒酒、停用有损肝功能的药物、限制过量钠盐摄入、避免应用肾毒性药物（包括NSAIDs、阿司匹林等）等。"
+    },
+    "entities": [
+      {
+        "mention": "肝功能",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      }
+    ],
+    "relations": [
+      {
+        "head": "肝硬化腹水",
+        "pred": "需检查",
+        "tail": "检查项目集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "2.消除病因及诱因：如戒酒、停用有损肝功能的药物、限制过量钠盐摄入、避免应用肾毒性药物（包括NSAIDs、阿司匹林等）等。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:138792283bc10430"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-89CFC741-S015",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-89CFC741",
+      "title": "肝硬化腹水",
+      "version": "2019",
+      "section": "3.药物治疗：合理应用血管活性药物、利尿剂、白蛋白、营养治疗药物等。",
+      "locator": "段落16",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "3.药物治疗：合理应用血管活性药物、利尿剂、白蛋白、营养治疗药物等。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "3.药物治疗：合理应用血管活性药物、利尿剂、白蛋白、营养治疗药物等。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:23b543503697c5fa"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-89CFC741-S016",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-89CFC741",
+      "title": "肝硬化腹水",
+      "version": "2019",
+      "section": "4.其他治疗：治疗性腹腔穿刺术。",
+      "locator": "段落17",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "4.其他治疗：治疗性腹腔穿刺术。"
+    },
+    "entities": [
+      {
+        "mention": "穿刺",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      }
+    ],
+    "relations": [
+      {
+        "head": "肝硬化腹水",
+        "pred": "需检查",
+        "tail": "检查项目集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "4.其他治疗：治疗性腹腔穿刺术。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:1e70ce87aeaa8b92"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-89CFC741-S017",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-89CFC741",
+      "title": "肝硬化腹水",
+      "version": "2019",
+      "section": "（四）标准住院日为10～14天",
+      "locator": "段落18",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（四）标准住院日为10～14天"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（四）标准住院日为10～14天",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:f902ce828e2a0495"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-89CFC741-S018",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-89CFC741",
+      "title": "肝硬化腹水",
+      "version": "2019",
+      "section": "（五）进入路径标准",
+      "locator": "段落19",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（五）进入路径标准"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（五）进入路径标准",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:41b9c9c005d257f9"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-89CFC741-S019",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-89CFC741",
+      "title": "肝硬化腹水",
+      "version": "2019",
+      "section": "1.第一诊断必须符合ICD-10：K70.3/K74.3-K74.6/",
+      "locator": "段落20",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "1.第一诊断必须符合ICD-10：K70.3/K74.3-K74.6/"
+    },
+    "entities": [
+      {
+        "mention": "K70.3",
+        "type": "Code",
+        "std_id": "ICD-10:K70.3",
+        "role": "标准编码",
+        "conf": 0.99
+      }
+    ],
+    "relations": [
+      {
+        "head": "肝硬化腹水",
+        "pred": "对应标准编码",
+        "tail": "ICD-10:K70.3",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "1.第一诊断必须符合ICD-10：K70.3/K74.3-K74.6/",
+      "page": null,
+      "standard_ref": [
+        "ICD-10:K70.3"
+      ],
+      "source_hash": "sha256:b7c49c1eb96e6ce6"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.77,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-89CFC741-S020",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-89CFC741",
+      "title": "肝硬化腹水",
+      "version": "2019",
+      "section": "1.第一诊断必须符合ICD-10：K70.3/K74.3-K74.6/",
+      "locator": "段落21",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "K76.1＋R18肝硬化腹水疾病编码。"
+    },
+    "entities": [
+      {
+        "mention": "肝硬化腹水",
+        "type": "Disease",
+        "std_id": null,
+        "role": "第一诊断",
+        "conf": 0.95
+      }
+    ],
+    "relations": [],
+    "provenance": {
+      "quote": "K76.1＋R18肝硬化腹水疾病编码。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:521bb5774827df53"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-89CFC741-S021",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-89CFC741",
+      "title": "肝硬化腹水",
+      "version": "2019",
+      "section": "2.当患者同时具有其他疾病诊断，但在住院期间不需要特殊处理也不影响第一诊断的临床路径流程实施时，可以进入路径。",
+      "locator": "段落22",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "2.当患者同时具有其他疾病诊断，但在住院期间不需要特殊处理也不影响第一诊断的临床路径流程实施时，可以进入路径。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "2.当患者同时具有其他疾病诊断，但在住院期间不需要特殊处理也不影响第一诊断的临床路径流程实施时，可以进入路径。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:1939603c32d51c3b"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-89CFC741-S022",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-89CFC741",
+      "title": "肝硬化腹水",
+      "version": "2019",
+      "section": "（六）住院期间检查项目",
+      "locator": "段落23",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（六）住院期间检查项目"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（六）住院期间检查项目",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:e0d36c7ab24b64c6"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-89CFC741-S023",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-89CFC741",
+      "title": "肝硬化腹水",
+      "version": "2019",
+      "section": "1.入院后必须完成的检查",
+      "locator": "段落24",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "1.入院后必须完成的检查"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "1.入院后必须完成的检查",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:fff5ed13906f6a29"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-89CFC741-S024",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-89CFC741",
+      "title": "肝硬化腹水",
+      "version": "2019",
+      "section": "1.入院后必须完成的检查",
+      "locator": "段落25",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（1）血常规、尿常规、便常规+潜血。"
+    },
+    "entities": [
+      {
+        "mention": "血常规",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "尿常规",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      }
+    ],
+    "relations": [
+      {
+        "head": "肝硬化腹水",
+        "pred": "需检查",
+        "tail": "检查项目集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "（1）血常规、尿常规、便常规+潜血。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:e458140b983210de"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.74,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-89CFC741-S025",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-89CFC741",
+      "title": "肝硬化腹水",
+      "version": "2019",
+      "section": "1.入院后必须完成的检查",
+      "locator": "段落26",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（2）肝肾功能、电解质、血糖、血型、凝血功能、甲胎蛋白（AFP）、感染性疾病筛查（乙型肝炎、丙型肝炎、艾滋病、梅毒等）。"
+    },
+    "entities": [
+      {
+        "mention": "AFP",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "肾功能",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "凝血功能",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      }
+    ],
+    "relations": [
+      {
+        "head": "肝硬化腹水",
+        "pred": "需检查",
+        "tail": "检查项目集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "（2）肝肾功能、电解质、血糖、血型、凝血功能、甲胎蛋白（AFP）、感染性疾病筛查（乙型肝炎、丙型肝炎、艾滋病、梅毒等）。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:1d4f6a0a172c870f"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.76,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-89CFC741-S026",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-89CFC741",
+      "title": "肝硬化腹水",
+      "version": "2019",
+      "section": "1.入院后必须完成的检查",
+      "locator": "段落27",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（3）腹水常规及生化检查。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（3）腹水常规及生化检查。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:b2bdd01a78145da4"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-89CFC741-S027",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-89CFC741",
+      "title": "肝硬化腹水",
+      "version": "2019",
+      "section": "1.入院后必须完成的检查",
+      "locator": "段落28",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（4）腹部超声、胸正侧位X线片。"
+    },
+    "entities": [
+      {
+        "mention": "超声",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      }
+    ],
+    "relations": [
+      {
+        "head": "肝硬化腹水",
+        "pred": "需检查",
+        "tail": "检查项目集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "（4）腹部超声、胸正侧位X线片。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:5b13b2fadcd4b738"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-89CFC741-S028",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-89CFC741",
+      "title": "肝硬化腹水",
+      "version": "2019",
+      "section": "1.入院后必须完成的检查",
+      "locator": "段落29",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（5）营养筛查与评估：入院后24小时内完成。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（5）营养筛查与评估：入院后24小时内完成。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:15a9199793dd8422"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-89CFC741-S029",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-89CFC741",
+      "title": "肝硬化腹水",
+      "version": "2019",
+      "section": "2.根据患者具体情况可选择",
+      "locator": "段落30",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "2.根据患者具体情况可选择"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "2.根据患者具体情况可选择",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:ba9c7e88cd8e5358"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-89CFC741-S030",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-89CFC741",
+      "title": "肝硬化腹水",
+      "version": "2019",
+      "section": "2.根据患者具体情况可选择",
+      "locator": "段落31",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（1）腹水病原学检查，腹部CT或MRI，超声心动图检查。"
+    },
+    "entities": [
+      {
+        "mention": "超声",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "CT",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "MRI",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      }
+    ],
+    "relations": [
+      {
+        "head": "肝硬化腹水",
+        "pred": "需检查",
+        "tail": "检查项目集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "（1）腹水病原学检查，腹部CT或MRI，超声心动图检查。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:2f8fb5d3fde331c3"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.76,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-89CFC741-S031",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-89CFC741",
+      "title": "肝硬化腹水",
+      "version": "2019",
+      "section": "2.根据患者具体情况可选择",
+      "locator": "段落32",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（2）24小时尿钠排出量或尿钠/钾比值。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（2）24小时尿钠排出量或尿钠/钾比值。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:f749bd95c459e662"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-89CFC741-S032",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-89CFC741",
+      "title": "肝硬化腹水",
+      "version": "2019",
+      "section": "（七）腹腔穿刺术",
+      "locator": "段落33",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（七）腹腔穿刺术"
+    },
+    "entities": [
+      {
+        "mention": "穿刺",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      }
+    ],
+    "relations": [
+      {
+        "head": "肝硬化腹水",
+        "pred": "需检查",
+        "tail": "检查项目集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "（七）腹腔穿刺术",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:fa4bf8de222b8dbf"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-89CFC741-S033",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-89CFC741",
+      "title": "肝硬化腹水",
+      "version": "2019",
+      "section": "1.适应证：新发腹水者；原有腹水迅速增加原因未明者；疑似并发自发性腹膜炎者；腹水对药物治疗效果欠佳者。",
+      "locator": "段落34",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "1.适应证：新发腹水者；原有腹水迅速增加原因未明者；疑似并发自发性腹膜炎者；腹水对药物治疗效果欠佳者。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "1.适应证：新发腹水者；原有腹水迅速增加原因未明者；疑似并发自发性腹膜炎者；腹水对药物治疗效果欠佳者。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:9a7a7a5ce7650a5a"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-89CFC741-S034",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-89CFC741",
+      "title": "肝硬化腹水",
+      "version": "2019",
+      "section": "2.术前准备：除外合并凝血功能严重下降者。",
+      "locator": "段落35",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "2.术前准备：除外合并凝血功能严重下降者。"
+    },
+    "entities": [
+      {
+        "mention": "凝血功能",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      }
+    ],
+    "relations": [
+      {
+        "head": "肝硬化腹水",
+        "pred": "需检查",
+        "tail": "检查项目集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "2.术前准备：除外合并凝血功能严重下降者。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:26c370e1d60c72d2"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-89CFC741-S035",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-89CFC741",
+      "title": "肝硬化腹水",
+      "version": "2019",
+      "section": "3.麻醉方式：局部麻醉。",
+      "locator": "段落36",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "3.麻醉方式：局部麻醉。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "3.麻醉方式：局部麻醉。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:6cd937a4404ec3c8"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-89CFC741-S036",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-89CFC741",
+      "title": "肝硬化腹水",
+      "version": "2019",
+      "section": "4.术后处理：观察病情变化，必要时补充白蛋白（大量放腹水时，应于术后补充白蛋白，按每升腹水补充8～10g白蛋白计算）。",
+      "locator": "段落37",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "4.术后处理：观察病情变化，必要时补充白蛋白（大量放腹水时，应于术后补充白蛋白，按每升腹水补充8～10g白蛋白计算）。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "4.术后处理：观察病情变化，必要时补充白蛋白（大量放腹水时，应于术后补充白蛋白，按每升腹水补充8～10g白蛋白计算）。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:2ae33e37aacabb36"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-89CFC741-S037",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-89CFC741",
+      "title": "肝硬化腹水",
+      "version": "2019",
+      "section": "（八）保肝及利尿剂的应用",
+      "locator": "段落38",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（八）保肝及利尿剂的应用"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（八）保肝及利尿剂的应用",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:01a3ee93aca61d57"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-89CFC741-S038",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-89CFC741",
+      "title": "肝硬化腹水",
+      "version": "2019",
+      "section": "1.按肝硬化治疗要求，选用保肝药物。",
+      "locator": "段落39",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "1.按肝硬化治疗要求，选用保肝药物。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "1.按肝硬化治疗要求，选用保肝药物。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:d819bb29c46beefe"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-89CFC741-S039",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-89CFC741",
+      "title": "肝硬化腹水",
+      "version": "2019",
+      "section": "2.利尿剂：口服螺内酯单用或联合应用呋塞米。伴低钠血症可应用托伐普坦。根据24小时尿量、下肢水肿、腹围情况评估疗效。",
+      "locator": "段落40",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "2.利尿剂：口服螺内酯单用或联合应用呋塞米。伴低钠血症可应用托伐普坦。根据24小时尿量、下肢水肿、腹围情况评估疗效。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "2.利尿剂：口服螺内酯单用或联合应用呋塞米。伴低钠血症可应用托伐普坦。根据24小时尿量、下肢水肿、腹围情况评估疗效。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:206a88380f078b1d"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-89CFC741-S040",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-89CFC741",
+      "title": "肝硬化腹水",
+      "version": "2019",
+      "section": "（九）营养治疗",
+      "locator": "段落41",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（九）营养治疗"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（九）营养治疗",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:e5e26a2dba9f7ae9"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-89CFC741-S041",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-89CFC741",
+      "title": "肝硬化腹水",
+      "version": "2019",
+      "section": "（九）营养治疗",
+      "locator": "段落42",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "有营养风险或营养不良的患者，入院24～48小时内尽早启动肠内营养。肠内营养不能达到目标量60%时，可选全合一的方式实施肠外营养。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "有营养风险或营养不良的患者，入院24～48小时内尽早启动肠内营养。肠内营养不能达到目标量60%时，可选全合一的方式实施肠外营养。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:3b5f51c8f0bcde52"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-89CFC741-S042",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-89CFC741",
+      "title": "肝硬化腹水",
+      "version": "2019",
+      "section": "（十）出院标准",
+      "locator": "段落43",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（十）出院标准"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（十）出院标准",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:9b379c2a4e6cd8c8"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-89CFC741-S043",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-89CFC741",
+      "title": "肝硬化腹水",
+      "version": "2019",
+      "section": "1.腹胀症状缓解。",
+      "locator": "段落44",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "1.腹胀症状缓解。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "1.腹胀症状缓解。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:f80368bebba731b9"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-89CFC741-S044",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-89CFC741",
+      "title": "肝硬化腹水",
+      "version": "2019",
+      "section": "2.腹围减小。",
+      "locator": "段落45",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "2.腹围减小。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "2.腹围减小。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:8d19593319c2192b"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-89CFC741-S045",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-89CFC741",
+      "title": "肝硬化腹水",
+      "version": "2019",
+      "section": "3.体重稳步下降。",
+      "locator": "段落46",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "3.体重稳步下降。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "3.体重稳步下降。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:1a1df6edff7f8174"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-89CFC741-S046",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-89CFC741",
+      "title": "肝硬化腹水",
+      "version": "2019",
+      "section": "4.无严重电解质紊乱。",
+      "locator": "段落47",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "4.无严重电解质紊乱。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "4.无严重电解质紊乱。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:3989eaab8d080cd9"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-89CFC741-S047",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-89CFC741",
+      "title": "肝硬化腹水",
+      "version": "2019",
+      "section": "5.营养摄入状况改善或营养状态稳定",
+      "locator": "段落48",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "5.营养摄入状况改善或营养状态稳定"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "5.营养摄入状况改善或营养状态稳定",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:d9eb27ffe526d6df"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-89CFC741-S048",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-89CFC741",
+      "title": "肝硬化腹水",
+      "version": "2019",
+      "section": "（十一）变异及原因分析",
+      "locator": "段落49",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（十一）变异及原因分析"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（十一）变异及原因分析",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:1bb680a537f58388"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-89CFC741-S049",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-89CFC741",
+      "title": "肝硬化腹水",
+      "version": "2019",
+      "section": "（十一）变异及原因分析",
+      "locator": "段落50",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "1.出现并发症（如消化道出血、原发性腹膜炎、自发性细菌性腹膜炎、原发性肝癌、肝性脑病、肝肾综合征、肝性胸腔积液等）转入相应路径。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "1.出现并发症（如消化道出血、原发性腹膜炎、自发性细菌性腹膜炎、原发性肝癌、肝性脑病、肝肾综合征、肝性胸腔积液等）转入相应路径。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:01ebd503b79f90a0"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-89CFC741-S050",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-89CFC741",
+      "title": "肝硬化腹水",
+      "version": "2019",
+      "section": "2.合并结核性腹膜炎、肺部感染等转入相应路径。",
+      "locator": "段落51",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "2.合并结核性腹膜炎、肺部感染等转入相应路径。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "2.合并结核性腹膜炎、肺部感染等转入相应路径。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:7d99e7af159fd6ad"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-89CFC741-S051",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-89CFC741",
+      "title": "肝硬化腹水",
+      "version": "2019",
+      "section": "3.顽固性腹水，需进一步诊治，导致住院时间延长、费用增加。",
+      "locator": "段落52",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "3.顽固性腹水，需进一步诊治，导致住院时间延长、费用增加。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "3.顽固性腹水，需进一步诊治，导致住院时间延长、费用增加。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:39af181feab0ae8a"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-89CFC741-S052",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-89CFC741",
+      "title": "肝硬化腹水",
+      "version": "2019",
+      "section": "二、肝硬化腹水临床路径表单",
+      "locator": "段落53",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "二、肝硬化腹水临床路径表单"
+    },
+    "entities": [
+      {
+        "mention": "肝硬化腹水",
+        "type": "Disease",
+        "std_id": null,
+        "role": "第一诊断",
+        "conf": 0.95
+      }
+    ],
+    "relations": [],
+    "provenance": {
+      "quote": "二、肝硬化腹水临床路径表单",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:fd51dd9ef25a24a7"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-89CFC741-S053",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-89CFC741",
+      "title": "肝硬化腹水",
+      "version": "2019",
+      "section": "二、肝硬化腹水临床路径表单",
+      "locator": "段落54",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "适用对象：第一诊断为肝硬化腹水（ICD-10：K70.3/K74.3-K74.6/K76.1+R18）"
+    },
+    "entities": [
+      {
+        "mention": "肝硬化腹水",
+        "type": "Disease",
+        "std_id": "ICD-10:K70.3",
+        "role": "第一诊断",
+        "conf": 0.95
+      },
+      {
+        "mention": "K70.3",
+        "type": "Code",
+        "std_id": "ICD-10:K70.3",
+        "role": "标准编码",
+        "conf": 0.99
+      }
+    ],
+    "relations": [
+      {
+        "head": "肝硬化腹水",
+        "pred": "对应标准编码",
+        "tail": "ICD-10:K70.3",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "适用对象：第一诊断为肝硬化腹水（ICD-10：K70.3/K74.3-K74.6/K76.1+R18）",
+      "page": null,
+      "standard_ref": [
+        "ICD-10:K70.3"
+      ],
+      "source_hash": "sha256:b153400316a371a4"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.79,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-89CFC741-S054",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-89CFC741",
+      "title": "肝硬化腹水",
+      "version": "2019",
+      "section": "二、肝硬化腹水临床路径表单",
+      "locator": "段落55",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "患者姓名：         性别：       年龄：      门诊号：       住院号："
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "患者姓名：         性别：       年龄：      门诊号：       住院号：",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:9e33f151f695b4f7"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-89CFC741-S055",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-89CFC741",
+      "title": "肝硬化腹水",
+      "version": "2019",
+      "section": "二、肝硬化腹水临床路径表单",
+      "locator": "段落56",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "住院日期：      年   月   日  出院日期：      年   月   日 标准住院日：10～14天"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "住院日期：      年   月   日  出院日期：      年   月   日 标准住院日：10～14天",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:19dd937cfbd43d02"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-89CFC741-S056",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-89CFC741",
+      "title": "肝硬化腹水",
+      "version": "2019",
+      "section": "路径表单1",
+      "locator": "表1 行2（表头: 时间 | 住院第1天 | 住院第2天）",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "主 要 诊 疗 工 作 | 完成询问病史和体格检查 完成入院病历及首次病程记录 拟定检查项目 制订初步治疗方案 对患者进行有关肝硬化腹水的宣教 □ 进行营养筛查与评估 | 上级医师查房 明确下一步诊疗计划 完成上级医师查房记录 向患者及家属交代病情，并签署腹腔穿刺检查同意书 对腹水量不大或肥胖患者行超声腹水定位 腹腔穿刺术 观察腹腔穿刺术后并发症（出血、血肿等） 完成穿刺记录"
+    },
+    "entities": [
+      {
+        "mention": "肝硬化腹水",
+        "type": "Disease",
+        "std_id": null,
+        "role": "第一诊断",
+        "conf": 0.95
+      },
+      {
+        "mention": "超声",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "穿刺",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      }
+    ],
+    "relations": [
+      {
+        "head": "肝硬化腹水",
+        "pred": "需检查",
+        "tail": "检查项目集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "主 要 诊 疗 工 作 | 完成询问病史和体格检查 完成入院病历及首次病程记录 拟定检查项目 制订初步治疗方案 对患者进行有关肝硬化腹水的宣教 □ 进行营养筛查与评估 | 上级医师查房 明确下一步诊疗计划 完成上级医师查房记录 向患者及家属交代病情，并签署腹腔穿刺检查同意书 对腹水量不大或肥胖患者行超声腹水定位 腹腔穿刺术 观察腹腔穿刺术后并发症（出血、血肿等） 完成穿刺记录",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:83672c19ce0435d0"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.76,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-89CFC741-S057",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-89CFC741",
+      "title": "肝硬化腹水",
+      "version": "2019",
+      "section": "路径表单1",
+      "locator": "表1 行3（表头: 时间 | 住院第1天 | 住院第2天）",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "重  点  医  嘱 | 长期医嘱 消化内科护理常规 二级护理 低盐饮食 记24小时液体出入量 测体重＋腹围 Qd □ 营养治疗药物（视评估情况） 临时医嘱 血、尿、粪便常规＋隐血 肝肾功能、电解质、血糖、血型、凝血功能、AFP、HBV、HCV 腹水检查 腹部超声、胸正侧位片  必要时行：腹水病原学检查，腹部CT或MRI，超声心动检查，24小时尿钠排出量或尿钠/钾比值 其他检查（酌情） | 长期医嘱 消化内科护理常规 二级护理 低盐饮食 记24小时液体出入量 测体重＋腹围Qd 利尿剂 □ 营养治疗药物 临时医嘱 腹腔穿刺术 腹水常规、总蛋白、白蛋白、细胞学检查 腹水需氧菌及厌氧菌培养（必要时） 白蛋白静脉滴注（必要时）  其他检查（酌情）"
+    },
+    "entities": [
+      {
+        "mention": "超声",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "CT",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "MRI",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "穿刺",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "AFP",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "肾功能",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "凝血功能",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "胸正侧位",
+        "type": "Drug",
+        "std_id": null,
+        "role": "用药",
+        "conf": 0.75
+      }
+    ],
+    "relations": [
+      {
+        "head": "肝硬化腹水",
+        "pred": "需检查",
+        "tail": "检查项目集合",
+        "evidence_based": true
+      },
+      {
+        "head": "肝硬化腹水",
+        "pred": "推荐治疗",
+        "tail": "治疗/用药集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "重  点  医  嘱 | 长期医嘱 消化内科护理常规 二级护理 低盐饮食 记24小时液体出入量 测体重＋腹围 Qd □ 营养治疗药物（视评估情况） 临时医嘱 血、尿、粪便常规＋隐血 肝肾功能、电解质、血糖、血型、凝血功能、AFP、HBV、HCV 腹水检查 腹部超声、胸正侧位片  必要时行：腹水病原学检查，腹部CT或MRI，超声心动检查，24小时尿钠排出量或尿钠/钾比值 其他检查（酌情） | 长期医嘱 消化内科护理常规 二级护理 低盐饮食 记24小时液体出入量 测体重＋腹围Qd 利尿剂 □ 营养治疗药物 临时医嘱 腹腔穿刺术 腹水常规、总蛋白、白蛋白、细胞学检查 腹水需氧菌及厌氧菌培养（必要时）",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:4d175579630048fe"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.86,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-89CFC741-S058",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-89CFC741",
+      "title": "肝硬化腹水",
+      "version": "2019",
+      "section": "路径表单1",
+      "locator": "表1 行4（表头: 时间 | 住院第1天 | 住院第2天）",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "主要 护理 工作 | 入院宣教 健康宣教：疾病相关知识 根据医师医嘱指导患者完成相关检查 完成护理记录 记录入院时患者体重和腹围 □ 填写营养评估表 □ 营养治疗护理（遵医嘱） | 基本生活和心理护理 监督患者进行出入量及体重测量 腹腔穿刺术后观察患者病情变化：神志变化、生命体征、穿刺点渗血及渗液情况，发现异常及时向医师汇报并记录 正确执行医嘱 认真完成交接班 □ 营养治疗护理"
+    },
+    "entities": [
+      {
+        "mention": "穿刺",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      }
+    ],
+    "relations": [
+      {
+        "head": "肝硬化腹水",
+        "pred": "需检查",
+        "tail": "检查项目集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "主要 护理 工作 | 入院宣教 健康宣教：疾病相关知识 根据医师医嘱指导患者完成相关检查 完成护理记录 记录入院时患者体重和腹围 □ 填写营养评估表 □ 营养治疗护理（遵医嘱） | 基本生活和心理护理 监督患者进行出入量及体重测量 腹腔穿刺术后观察患者病情变化：神志变化、生命体征、穿刺点渗血及渗液情况，发现异常及时向医师汇报并记录 正确执行医嘱 认真完成交接班 □ 营养治疗护理",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:4507c29f0254da1c"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-89CFC741-S059",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-89CFC741",
+      "title": "肝硬化腹水",
+      "version": "2019",
+      "section": "路径表单1",
+      "locator": "表1 行5（表头: 时间 | 住院第1天 | 住院第2天）",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "病情 变异 记录 | □无  □有，原因： 1． 2． | □无  □有，原因： 1． 2．"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "病情 变异 记录 | □无  □有，原因： 1． 2． | □无  □有，原因： 1． 2．",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:f75da94534fd9cf1"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-89CFC741-S060",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-89CFC741",
+      "title": "肝硬化腹水",
+      "version": "2019",
+      "section": "路径表单1",
+      "locator": "表1 行6（表头: 时间 | 住院第1天 | 住院第2天）",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "护士 签名 |  | "
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "护士 签名 |  | ",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:ba2f2c2b33aeb858"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-89CFC741-S061",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-89CFC741",
+      "title": "肝硬化腹水",
+      "version": "2019",
+      "section": "路径表单1",
+      "locator": "表1 行7（表头: 时间 | 住院第1天 | 住院第2天）",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "医师 签名 |  | "
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "医师 签名 |  | ",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:090375de01b650b7"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-89CFC741-S062",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-89CFC741",
+      "title": "肝硬化腹水",
+      "version": "2019",
+      "section": "路径表单2",
+      "locator": "表2 行2（表头: 时间 | 住院第3～5天 | 住院第6～9天 | 住院第10～14天）",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "主 要 诊 疗 工 作 | 上级医师查房 完成病历记录 评价治疗疗效，调整治疗药物（无水肿者每天体重减轻300～500g，有下肢水肿者每天体重减轻800～1000g时，无须调整药物剂量） 根据腹部血管彩超结果决定是否请相关科室会诊 根据腹水检测结果调整治疗方案（如加用抗感染治疗等） | 上级医师查房 完成病历记录 再次进行营养筛选和评估 评价治疗疗效，若评价为难治性腹水，可选择： 1．系列性、治疗性腹腔穿刺术 2．转诊行TIPS治疗 3．转外科治疗 | 营养治疗药物 上级医师查房，确定患者可以出院 完成上级医师查房记录、出院记录、出院证明书和病历首页的填写 通知出院 向患者交待出院注意事项及随诊时间 若患者不能出院，在病程记录中说明原因和继续治疗的方案"
+    },
+    "entities": [
+      {
+        "mention": "穿刺",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      }
+    ],
+    "relations": [
+      {
+        "head": "肝硬化腹水",
+        "pred": "需检查",
+        "tail": "检查项目集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "主 要 诊 疗 工 作 | 上级医师查房 完成病历记录 评价治疗疗效，调整治疗药物（无水肿者每天体重减轻300～500g，有下肢水肿者每天体重减轻800～1000g时，无须调整药物剂量） 根据腹部血管彩超结果决定是否请相关科室会诊 根据腹水检测结果调整治疗方案（如加用抗感染治疗等） | 上级医师查房 完成病历记录 再次进行营养筛选和评估 评价治疗疗效，若评价为难治性腹水，可选择： 1．系列性、治疗性腹腔穿刺术 2．转诊行TIPS治疗 3．转外科治疗 | 营养治疗药物 上级医师查房，确定患者可以出院 完成上级医师查房记录、出院记录、出院证明书和病历首页的填写 通知出院 向患者交待出院注意事项及随",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:68f74d769a5c6fd0"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-89CFC741-S063",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-89CFC741",
+      "title": "肝硬化腹水",
+      "version": "2019",
+      "section": "路径表单2",
+      "locator": "表2 行3（表头: 时间 | 住院第3～5天 | 住院第6～9天 | 住院第10～14天）",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "重  点  医  嘱 | 长期医嘱 消化内科护理常规 二级护理 低盐饮食 记24小时液体出入量 测体重＋腹围Qd 利尿剂 营养治疗药物 临时医嘱 根据病情需要下达 酌情复查：24小时尿钠排出量测定、尿钠/钾比值测定、肾功能、电解质测定 | 长期医嘱 消化内科护理常规 二级护理 低盐饮食 记24小时液体出入量 测体重＋腹围Qd 利尿剂 营养治疗药物（视评估情况） 临时医嘱 根据病情需要下达 | 出院医嘱 今日出院 低盐饮食 出院带药 嘱定期监测肾功能及电解质 门诊随诊"
+    },
+    "entities": [
+      {
+        "mention": "肾功能",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      }
+    ],
+    "relations": [
+      {
+        "head": "肝硬化腹水",
+        "pred": "需检查",
+        "tail": "检查项目集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "重  点  医  嘱 | 长期医嘱 消化内科护理常规 二级护理 低盐饮食 记24小时液体出入量 测体重＋腹围Qd 利尿剂 营养治疗药物 临时医嘱 根据病情需要下达 酌情复查：24小时尿钠排出量测定、尿钠/钾比值测定、肾功能、电解质测定 | 长期医嘱 消化内科护理常规 二级护理 低盐饮食 记24小时液体出入量 测体重＋腹围Qd 利尿剂 营养治疗药物（视评估情况） 临时医嘱 根据病情需要下达 | 出院医嘱 今日出院 低盐饮食 出院带药 嘱定期监测肾功能及电解质 门诊随诊",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:7edeea8d5a0a051a"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-89CFC741-S064",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-89CFC741",
+      "title": "肝硬化腹水",
+      "version": "2019",
+      "section": "路径表单2",
+      "locator": "表2 行4（表头: 时间 | 住院第3～5天 | 住院第6～9天 | 住院第10～14天）",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "主要 护理 工作 | 基本生活和心理护理 监督患者进行出入量及体重测量 正确执行医嘱 认真完成交接班 对患者进行营养宣教 营养治疗护理 | 基本生活和心理护理 监督患者进行出入量及体重测量 正确执行医嘱 认真完成交接班 对患者进行营养宣教 填写营养评估表 营养治疗护理 | 营养、防护等健康宣教 帮助患者办理出院手续、交费等事宜 出院指导"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "主要 护理 工作 | 基本生活和心理护理 监督患者进行出入量及体重测量 正确执行医嘱 认真完成交接班 对患者进行营养宣教 营养治疗护理 | 基本生活和心理护理 监督患者进行出入量及体重测量 正确执行医嘱 认真完成交接班 对患者进行营养宣教 填写营养评估表 营养治疗护理 | 营养、防护等健康宣教 帮助患者办理出院手续、交费等事宜 出院指导",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:299ff35cc9c110ff"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-89CFC741-S065",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-89CFC741",
+      "title": "肝硬化腹水",
+      "version": "2019",
+      "section": "路径表单2",
+      "locator": "表2 行5（表头: 时间 | 住院第3～5天 | 住院第6～9天 | 住院第10～14天）",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "病情 变异 记录 | □无  □有，原因： 1． 2． | □无  □有，原因： 1． 2． | □无 □有，原因： 1． 2．"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "病情 变异 记录 | □无  □有，原因： 1． 2． | □无  □有，原因： 1． 2． | □无 □有，原因： 1． 2．",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:28bd2620f01ee876"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-89CFC741-S066",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-89CFC741",
+      "title": "肝硬化腹水",
+      "version": "2019",
+      "section": "路径表单2",
+      "locator": "表2 行6（表头: 时间 | 住院第3～5天 | 住院第6～9天 | 住院第10～14天）",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "护士 签名 |  |  | "
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "护士 签名 |  |  | ",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:71444dc46c840a87"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-89CFC741-S067",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-89CFC741",
+      "title": "肝硬化腹水",
+      "version": "2019",
+      "section": "路径表单2",
+      "locator": "表2 行7（表头: 时间 | 住院第3～5天 | 住院第6～9天 | 住院第10～14天）",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "医师 签名 |  |  | "
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "医师 签名 |  |  | ",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:0eb37740e19a1c96"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  }
+]

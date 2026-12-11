@@ -1,0 +1,2345 @@
+[
+  {
+    "asset_id": "CP-5D8CBDF6-S001",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-5D8CBDF6",
+      "title": "前列腺癌（开放前列腺癌根治术）",
+      "version": "2019",
+      "section": "文档开头",
+      "locator": "段落1",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "前列腺癌（开放前列腺癌根治术）"
+    },
+    "entities": [
+      {
+        "mention": "前列腺癌（开放前列腺癌根治术）",
+        "type": "Disease",
+        "std_id": null,
+        "role": "第一诊断",
+        "conf": 0.95
+      }
+    ],
+    "relations": [],
+    "provenance": {
+      "quote": "前列腺癌（开放前列腺癌根治术）",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:5a34f28f9ecf6ad1"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-5D8CBDF6-S002",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-5D8CBDF6",
+      "title": "前列腺癌（开放前列腺癌根治术）",
+      "version": "2019",
+      "section": "文档开头",
+      "locator": "段落2",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "临床路径"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "临床路径",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:d71df7ae24d19353"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-5D8CBDF6-S003",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-5D8CBDF6",
+      "title": "前列腺癌（开放前列腺癌根治术）",
+      "version": "2019",
+      "section": "文档开头",
+      "locator": "段落3",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（2019年版）"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（2019年版）",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:cfef7e8e7ea5a19b"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-5D8CBDF6-S004",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-5D8CBDF6",
+      "title": "前列腺癌（开放前列腺癌根治术）",
+      "version": "2019",
+      "section": "一、前列腺癌临床路径标准住院流程",
+      "locator": "段落5",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "一、前列腺癌临床路径标准住院流程"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "一、前列腺癌临床路径标准住院流程",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:f82a9998fe5c84ba"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-5D8CBDF6-S005",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-5D8CBDF6",
+      "title": "前列腺癌（开放前列腺癌根治术）",
+      "version": "2019",
+      "section": "（一）适用对象",
+      "locator": "段落6",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（一）适用对象"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（一）适用对象",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:1fa4c1576625704d"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-5D8CBDF6-S006",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-5D8CBDF6",
+      "title": "前列腺癌（开放前列腺癌根治术）",
+      "version": "2019",
+      "section": "（一）适用对象",
+      "locator": "段落7",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "第一诊断为前列腺癌（ICD-10:C61）。"
+    },
+    "entities": [
+      {
+        "mention": "C61",
+        "type": "Code",
+        "std_id": "ICD-10:C61",
+        "role": "标准编码",
+        "conf": 0.99
+      }
+    ],
+    "relations": [
+      {
+        "head": "前列腺癌（开放前列腺癌根治术）",
+        "pred": "对应标准编码",
+        "tail": "ICD-10:C61",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "第一诊断为前列腺癌（ICD-10:C61）。",
+      "page": null,
+      "standard_ref": [
+        "ICD-10:C61"
+      ],
+      "source_hash": "sha256:242fcf22e5789ee0"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.77,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-5D8CBDF6-S007",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-5D8CBDF6",
+      "title": "前列腺癌（开放前列腺癌根治术）",
+      "version": "2019",
+      "section": "（一）适用对象",
+      "locator": "段落8",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "行开放前列腺癌根治术（ICD-9-CM-3:60.5）。"
+    },
+    "entities": [
+      {
+        "mention": "60.5",
+        "type": "Code",
+        "std_id": "ICD-9-CM-3:60.5",
+        "role": "手术操作编码",
+        "conf": 0.99
+      }
+    ],
+    "relations": [
+      {
+        "head": "前列腺癌（开放前列腺癌根治术）",
+        "pred": "对应标准编码",
+        "tail": "ICD-9-CM-3:60.5",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "行开放前列腺癌根治术（ICD-9-CM-3:60.5）。",
+      "page": null,
+      "standard_ref": [
+        "ICD-9-CM-3:60.5"
+      ],
+      "source_hash": "sha256:865dd4a51f6a5e36"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.77,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-5D8CBDF6-S008",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-5D8CBDF6",
+      "title": "前列腺癌（开放前列腺癌根治术）",
+      "version": "2019",
+      "section": "（二）诊断依据",
+      "locator": "段落9",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（二）诊断依据"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（二）诊断依据",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:db8c88524d1ecbff"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-5D8CBDF6-S009",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-5D8CBDF6",
+      "title": "前列腺癌（开放前列腺癌根治术）",
+      "version": "2019",
+      "section": "（二）诊断依据",
+      "locator": "段落10",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "根据《中国泌尿外科疾病诊断治疗指南》（中华医学会泌尿外科学分会编著，人民卫生出版社，2014年）。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "根据《中国泌尿外科疾病诊断治疗指南》（中华医学会泌尿外科学分会编著，人民卫生出版社，2014年）。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:e504c9271f47d4d0"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-5D8CBDF6-S010",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-5D8CBDF6",
+      "title": "前列腺癌（开放前列腺癌根治术）",
+      "version": "2019",
+      "section": "1.病史。",
+      "locator": "段落11",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "1.病史。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "1.病史。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:4d9ce3f512b22f6b"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-5D8CBDF6-S011",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-5D8CBDF6",
+      "title": "前列腺癌（开放前列腺癌根治术）",
+      "version": "2019",
+      "section": "2.体格检查。",
+      "locator": "段落12",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "2.体格检查。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "2.体格检查。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:94565e6dad0d9124"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-5D8CBDF6-S012",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-5D8CBDF6",
+      "title": "前列腺癌（开放前列腺癌根治术）",
+      "version": "2019",
+      "section": "3.实验室检查及影像学检查，包括总前列腺特异性抗原（TPSA）和游离前列腺特异性抗原（FPSA）等相关肿瘤标志物测定。",
+      "locator": "段落13",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "3.实验室检查及影像学检查，包括总前列腺特异性抗原（TPSA）和游离前列腺特异性抗原（FPSA）等相关肿瘤标志物测定。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "3.实验室检查及影像学检查，包括总前列腺特异性抗原（TPSA）和游离前列腺特异性抗原（FPSA）等相关肿瘤标志物测定。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:9ae63c9b950be5eb"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-5D8CBDF6-S013",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-5D8CBDF6",
+      "title": "前列腺癌（开放前列腺癌根治术）",
+      "version": "2019",
+      "section": "4.前列腺穿刺活检及病理检查。",
+      "locator": "段落14",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "4.前列腺穿刺活检及病理检查。"
+    },
+    "entities": [
+      {
+        "mention": "病理",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "穿刺",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      }
+    ],
+    "relations": [
+      {
+        "head": "前列腺癌（开放前列腺癌根治术）",
+        "pred": "需检查",
+        "tail": "检查项目集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "4.前列腺穿刺活检及病理检查。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:f04a7271dbc7b644"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.74,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-5D8CBDF6-S014",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-5D8CBDF6",
+      "title": "前列腺癌（开放前列腺癌根治术）",
+      "version": "2019",
+      "section": "（三）选择治疗方案的依据",
+      "locator": "段落15",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（三）选择治疗方案的依据"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（三）选择治疗方案的依据",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:e037e4a77018a0a2"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-5D8CBDF6-S015",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-5D8CBDF6",
+      "title": "前列腺癌（开放前列腺癌根治术）",
+      "version": "2019",
+      "section": "1.适合行开放前列腺癌根治术。",
+      "locator": "段落16",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "1.适合行开放前列腺癌根治术。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "1.适合行开放前列腺癌根治术。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:40692670fb052553"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-5D8CBDF6-S016",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-5D8CBDF6",
+      "title": "前列腺癌（开放前列腺癌根治术）",
+      "version": "2019",
+      "section": "2.能够耐受手术。",
+      "locator": "段落17",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "2.能够耐受手术。"
+    },
+    "entities": [
+      {
+        "mention": "手术",
+        "type": "Operation",
+        "std_id": null,
+        "role": "治疗操作",
+        "conf": 0.8
+      }
+    ],
+    "relations": [
+      {
+        "head": "前列腺癌（开放前列腺癌根治术）",
+        "pred": "推荐治疗",
+        "tail": "治疗/用药集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "2.能够耐受手术。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:65344617544c9ae5"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-5D8CBDF6-S017",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-5D8CBDF6",
+      "title": "前列腺癌（开放前列腺癌根治术）",
+      "version": "2019",
+      "section": "（四）临床路径标准住院日为≤12天",
+      "locator": "段落18",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（四）临床路径标准住院日为≤12天"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（四）临床路径标准住院日为≤12天",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:8cf9741fdae1fd26"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-5D8CBDF6-S018",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-5D8CBDF6",
+      "title": "前列腺癌（开放前列腺癌根治术）",
+      "version": "2019",
+      "section": "（五）进入路径标准",
+      "locator": "段落19",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（五）进入路径标准"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（五）进入路径标准",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:41b9c9c005d257f9"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-5D8CBDF6-S019",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-5D8CBDF6",
+      "title": "前列腺癌（开放前列腺癌根治术）",
+      "version": "2019",
+      "section": "1.第一诊断必须符合ICD-10：C61前列腺癌疾病编码。",
+      "locator": "段落20",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "1.第一诊断必须符合ICD-10：C61前列腺癌疾病编码。"
+    },
+    "entities": [
+      {
+        "mention": "C61",
+        "type": "Code",
+        "std_id": "ICD-10:C61",
+        "role": "标准编码",
+        "conf": 0.99
+      }
+    ],
+    "relations": [
+      {
+        "head": "前列腺癌（开放前列腺癌根治术）",
+        "pred": "对应标准编码",
+        "tail": "ICD-10:C61",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "1.第一诊断必须符合ICD-10：C61前列腺癌疾病编码。",
+      "page": null,
+      "standard_ref": [
+        "ICD-10:C61"
+      ],
+      "source_hash": "sha256:4690676b77df212f"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.77,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-5D8CBDF6-S020",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-5D8CBDF6",
+      "title": "前列腺癌（开放前列腺癌根治术）",
+      "version": "2019",
+      "section": "2.当患者合并其他疾病，但住院期间不需要特殊处理也不影响第一诊断的临床路径流程实施时，可以进入路径。",
+      "locator": "段落21",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "2.当患者合并其他疾病，但住院期间不需要特殊处理也不影响第一诊断的临床路径流程实施时，可以进入路径。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "2.当患者合并其他疾病，但住院期间不需要特殊处理也不影响第一诊断的临床路径流程实施时，可以进入路径。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:41735cb5f962b5d8"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-5D8CBDF6-S021",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-5D8CBDF6",
+      "title": "前列腺癌（开放前列腺癌根治术）",
+      "version": "2019",
+      "section": "（六）术前准备≤3天",
+      "locator": "段落22",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（六）术前准备≤3天"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（六）术前准备≤3天",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:71bfe4c1d31f0d6d"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-5D8CBDF6-S022",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-5D8CBDF6",
+      "title": "前列腺癌（开放前列腺癌根治术）",
+      "version": "2019",
+      "section": "1.术前必须检查的项目：",
+      "locator": "段落23",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "1.术前必须检查的项目："
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "1.术前必须检查的项目：",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:1638adfa8943fc6e"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-5D8CBDF6-S023",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-5D8CBDF6",
+      "title": "前列腺癌（开放前列腺癌根治术）",
+      "version": "2019",
+      "section": "1.术前必须检查的项目：",
+      "locator": "段落24",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（1）血常规、尿常规、便常规+隐血试验；"
+    },
+    "entities": [
+      {
+        "mention": "血常规",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "尿常规",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      }
+    ],
+    "relations": [
+      {
+        "head": "前列腺癌（开放前列腺癌根治术）",
+        "pred": "需检查",
+        "tail": "检查项目集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "（1）血常规、尿常规、便常规+隐血试验；",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:de38762b14584f4c"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.74,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-5D8CBDF6-S024",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-5D8CBDF6",
+      "title": "前列腺癌（开放前列腺癌根治术）",
+      "version": "2019",
+      "section": "1.术前必须检查的项目：",
+      "locator": "段落25",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（2）电解质、肝功能测定、肾功能测定、血型、凝血功能；"
+    },
+    "entities": [
+      {
+        "mention": "肝功能",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "肾功能",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "凝血功能",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      }
+    ],
+    "relations": [
+      {
+        "head": "前列腺癌（开放前列腺癌根治术）",
+        "pred": "需检查",
+        "tail": "检查项目集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "（2）电解质、肝功能测定、肾功能测定、血型、凝血功能；",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:8e68b683e4ea7c23"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.76,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-5D8CBDF6-S025",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-5D8CBDF6",
+      "title": "前列腺癌（开放前列腺癌根治术）",
+      "version": "2019",
+      "section": "1.术前必须检查的项目：",
+      "locator": "段落26",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（3）感染性疾病筛查（乙型肝炎、丙型肝炎、艾滋病、梅毒等）；"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（3）感染性疾病筛查（乙型肝炎、丙型肝炎、艾滋病、梅毒等）；",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:850a5bfb8056ab57"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-5D8CBDF6-S026",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-5D8CBDF6",
+      "title": "前列腺癌（开放前列腺癌根治术）",
+      "version": "2019",
+      "section": "1.术前必须检查的项目：",
+      "locator": "段落27",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（4）X线胸片、心电图；"
+    },
+    "entities": [
+      {
+        "mention": "心电图",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "胸片",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "线胸",
+        "type": "Drug",
+        "std_id": null,
+        "role": "用药",
+        "conf": 0.75
+      }
+    ],
+    "relations": [
+      {
+        "head": "前列腺癌（开放前列腺癌根治术）",
+        "pred": "需检查",
+        "tail": "检查项目集合",
+        "evidence_based": true
+      },
+      {
+        "head": "前列腺癌（开放前列腺癌根治术）",
+        "pred": "推荐治疗",
+        "tail": "治疗/用药集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "（4）X线胸片、心电图；",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:d4c9e27485ca8c02"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.76,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-5D8CBDF6-S027",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-5D8CBDF6",
+      "title": "前列腺癌（开放前列腺癌根治术）",
+      "version": "2019",
+      "section": "1.术前必须检查的项目：",
+      "locator": "段落28",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（5）相关影像学检查；"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（5）相关影像学检查；",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:c535aeb11e33549d"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-5D8CBDF6-S028",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-5D8CBDF6",
+      "title": "前列腺癌（开放前列腺癌根治术）",
+      "version": "2019",
+      "section": "1.术前必须检查的项目：",
+      "locator": "段落29",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（6）放射核素骨扫描。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（6）放射核素骨扫描。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:3025814c64e99d34"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-5D8CBDF6-S029",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-5D8CBDF6",
+      "title": "前列腺癌（开放前列腺癌根治术）",
+      "version": "2019",
+      "section": "1.术前必须检查的项目：",
+      "locator": "段落30",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "2.根据患者病情可选择的检查项目：超声心动图、心功能测定[如B型钠尿肽(BNP)测定、B型钠尿肽前体(PRO-BNP)测定等]、肺功能、血气分析等。"
+    },
+    "entities": [
+      {
+        "mention": "超声",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      }
+    ],
+    "relations": [
+      {
+        "head": "前列腺癌（开放前列腺癌根治术）",
+        "pred": "需检查",
+        "tail": "检查项目集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "2.根据患者病情可选择的检查项目：超声心动图、心功能测定[如B型钠尿肽(BNP)测定、B型钠尿肽前体(PRO-BNP)测定等]、肺功能、血气分析等。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:e6d71fee849e2ea7"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-5D8CBDF6-S030",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-5D8CBDF6",
+      "title": "前列腺癌（开放前列腺癌根治术）",
+      "version": "2019",
+      "section": "（七）抗菌药物选择与使用时间",
+      "locator": "段落31",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（七）抗菌药物选择与使用时间"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（七）抗菌药物选择与使用时间",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:5279cbd56d1b2e3f"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-5D8CBDF6-S031",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-5D8CBDF6",
+      "title": "前列腺癌（开放前列腺癌根治术）",
+      "version": "2019",
+      "section": "（七）抗菌药物选择与使用时间",
+      "locator": "段落32",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "按照《抗菌药物临床应用指导原则》（卫医发〔2015〕43号）执行，并结合患者的病情决定抗菌药物的选择与使用时间。建议使用第一、二代头孢菌素，或氟喹诺酮类。如可疑感染，需做相应的微生物学检查，必要时做药敏试验。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "按照《抗菌药物临床应用指导原则》（卫医发〔2015〕43号）执行，并结合患者的病情决定抗菌药物的选择与使用时间。建议使用第一、二代头孢菌素，或氟喹诺酮类。如可疑感染，需做相应的微生物学检查，必要时做药敏试验。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:3a1a0bc6660c5f98"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-5D8CBDF6-S032",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-5D8CBDF6",
+      "title": "前列腺癌（开放前列腺癌根治术）",
+      "version": "2019",
+      "section": "（八）手术日为入院≤3天",
+      "locator": "段落33",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（八）手术日为入院≤3天"
+    },
+    "entities": [
+      {
+        "mention": "手术",
+        "type": "Operation",
+        "std_id": null,
+        "role": "治疗操作",
+        "conf": 0.8
+      }
+    ],
+    "relations": [
+      {
+        "head": "前列腺癌（开放前列腺癌根治术）",
+        "pred": "推荐治疗",
+        "tail": "治疗/用药集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "（八）手术日为入院≤3天",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:4dda82595f11ef9e"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-5D8CBDF6-S033",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-5D8CBDF6",
+      "title": "前列腺癌（开放前列腺癌根治术）",
+      "version": "2019",
+      "section": "1.麻醉方式：全身麻醉和（或）硬膜外麻醉。",
+      "locator": "段落34",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "1.麻醉方式：全身麻醉和（或）硬膜外麻醉。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "1.麻醉方式：全身麻醉和（或）硬膜外麻醉。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:fd132a4d29f57fae"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-5D8CBDF6-S034",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-5D8CBDF6",
+      "title": "前列腺癌（开放前列腺癌根治术）",
+      "version": "2019",
+      "section": "2.手术方式：开放前列腺癌根治术。",
+      "locator": "段落35",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "2.手术方式：开放前列腺癌根治术。"
+    },
+    "entities": [
+      {
+        "mention": "手术",
+        "type": "Operation",
+        "std_id": null,
+        "role": "治疗操作",
+        "conf": 0.8
+      }
+    ],
+    "relations": [
+      {
+        "head": "前列腺癌（开放前列腺癌根治术）",
+        "pred": "推荐治疗",
+        "tail": "治疗/用药集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "2.手术方式：开放前列腺癌根治术。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:324a2f029785777a"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-5D8CBDF6-S035",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-5D8CBDF6",
+      "title": "前列腺癌（开放前列腺癌根治术）",
+      "version": "2019",
+      "section": "3.术中用药：麻醉用药等。",
+      "locator": "段落36",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "3.术中用药：麻醉用药等。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "3.术中用药：麻醉用药等。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:15434c666bba24e3"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-5D8CBDF6-S036",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-5D8CBDF6",
+      "title": "前列腺癌（开放前列腺癌根治术）",
+      "version": "2019",
+      "section": "4.输血：必要时。输血前需行血型鉴定、抗体筛选和交叉合血。",
+      "locator": "段落37",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "4.输血：必要时。输血前需行血型鉴定、抗体筛选和交叉合血。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "4.输血：必要时。输血前需行血型鉴定、抗体筛选和交叉合血。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:0a954dc9b896380f"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-5D8CBDF6-S037",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-5D8CBDF6",
+      "title": "前列腺癌（开放前列腺癌根治术）",
+      "version": "2019",
+      "section": "（九）术后住院恢复≤10天",
+      "locator": "段落38",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（九）术后住院恢复≤10天"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（九）术后住院恢复≤10天",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:607aeff21798728b"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-5D8CBDF6-S038",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-5D8CBDF6",
+      "title": "前列腺癌（开放前列腺癌根治术）",
+      "version": "2019",
+      "section": "1.必须复查的检查项目：血常规、尿常规。",
+      "locator": "段落39",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "1.必须复查的检查项目：血常规、尿常规。"
+    },
+    "entities": [
+      {
+        "mention": "血常规",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "尿常规",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      }
+    ],
+    "relations": [
+      {
+        "head": "前列腺癌（开放前列腺癌根治术）",
+        "pred": "需检查",
+        "tail": "检查项目集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "1.必须复查的检查项目：血常规、尿常规。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:144541927d26095d"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.74,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-5D8CBDF6-S039",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-5D8CBDF6",
+      "title": "前列腺癌（开放前列腺癌根治术）",
+      "version": "2019",
+      "section": "2.根据患者病情变化可选择相应的检查项目。",
+      "locator": "段落40",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "2.根据患者病情变化可选择相应的检查项目。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "2.根据患者病情变化可选择相应的检查项目。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:0d51c46ad24c1019"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-5D8CBDF6-S040",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-5D8CBDF6",
+      "title": "前列腺癌（开放前列腺癌根治术）",
+      "version": "2019",
+      "section": "2.根据患者病情变化可选择相应的检查项目。",
+      "locator": "段落41",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "3.术后抗菌药物用药：按照《抗菌药物临床应用指导原则》（卫医发〔2004〕285号）执行，建议使用第一、二代头孢菌素，或氟喹诺酮类。如可疑感染，需做相应的微生物学检查，必要时做药敏试验。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "3.术后抗菌药物用药：按照《抗菌药物临床应用指导原则》（卫医发〔2004〕285号）执行，建议使用第一、二代头孢菌素，或氟喹诺酮类。如可疑感染，需做相应的微生物学检查，必要时做药敏试验。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:fb3be7967281d54e"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-5D8CBDF6-S041",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-5D8CBDF6",
+      "title": "前列腺癌（开放前列腺癌根治术）",
+      "version": "2019",
+      "section": "（十）出院标准",
+      "locator": "段落42",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（十）出院标准"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（十）出院标准",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:9b379c2a4e6cd8c8"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-5D8CBDF6-S042",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-5D8CBDF6",
+      "title": "前列腺癌（开放前列腺癌根治术）",
+      "version": "2019",
+      "section": "1.一般情况良好。",
+      "locator": "段落43",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "1.一般情况良好。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "1.一般情况良好。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:0ed3492f6f53102d"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-5D8CBDF6-S043",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-5D8CBDF6",
+      "title": "前列腺癌（开放前列腺癌根治术）",
+      "version": "2019",
+      "section": "2.切口无感染。",
+      "locator": "段落44",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "2.切口无感染。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "2.切口无感染。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:69ea160c0b31c142"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-5D8CBDF6-S044",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-5D8CBDF6",
+      "title": "前列腺癌（开放前列腺癌根治术）",
+      "version": "2019",
+      "section": "（十一）变异及原因分析",
+      "locator": "段落45",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（十一）变异及原因分析"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（十一）变异及原因分析",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:1bb680a537f58388"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-5D8CBDF6-S045",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-5D8CBDF6",
+      "title": "前列腺癌（开放前列腺癌根治术）",
+      "version": "2019",
+      "section": "1.术中、术后出现并发症，需要进一步诊治，导致住院时间延长、费用增加。",
+      "locator": "段落46",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "1.术中、术后出现并发症，需要进一步诊治，导致住院时间延长、费用增加。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "1.术中、术后出现并发症，需要进一步诊治，导致住院时间延长、费用增加。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:100b833523c1fc58"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-5D8CBDF6-S046",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-5D8CBDF6",
+      "title": "前列腺癌（开放前列腺癌根治术）",
+      "version": "2019",
+      "section": "2.术后原伴随疾病控制不佳，需请相关科室会诊和治疗，进一步诊治。",
+      "locator": "段落47",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "2.术后原伴随疾病控制不佳，需请相关科室会诊和治疗，进一步诊治。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "2.术后原伴随疾病控制不佳，需请相关科室会诊和治疗，进一步诊治。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:ec08905a13643238"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-5D8CBDF6-S047",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-5D8CBDF6",
+      "title": "前列腺癌（开放前列腺癌根治术）",
+      "version": "2019",
+      "section": "3.住院后出现其他内、外科疾病需进一步明确诊断，可进入其他路径。",
+      "locator": "段落48",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "3.住院后出现其他内、外科疾病需进一步明确诊断，可进入其他路径。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "3.住院后出现其他内、外科疾病需进一步明确诊断，可进入其他路径。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:ce04b774a8487097"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-5D8CBDF6-S048",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-5D8CBDF6",
+      "title": "前列腺癌（开放前列腺癌根治术）",
+      "version": "2019",
+      "section": "4.曾行前列腺放疗或经尿道电切手术的患者不进入本路径。",
+      "locator": "段落49",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "4.曾行前列腺放疗或经尿道电切手术的患者不进入本路径。"
+    },
+    "entities": [
+      {
+        "mention": "手术",
+        "type": "Operation",
+        "std_id": null,
+        "role": "治疗操作",
+        "conf": 0.8
+      }
+    ],
+    "relations": [
+      {
+        "head": "前列腺癌（开放前列腺癌根治术）",
+        "pred": "推荐治疗",
+        "tail": "治疗/用药集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "4.曾行前列腺放疗或经尿道电切手术的患者不进入本路径。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:030e174875b7ab57"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-5D8CBDF6-S049",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-5D8CBDF6",
+      "title": "前列腺癌（开放前列腺癌根治术）",
+      "version": "2019",
+      "section": "二、前列腺癌临床路径表单",
+      "locator": "段落50",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "二、前列腺癌临床路径表单"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "二、前列腺癌临床路径表单",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:3f452e8b14edf6f4"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-5D8CBDF6-S050",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-5D8CBDF6",
+      "title": "前列腺癌（开放前列腺癌根治术）",
+      "version": "2019",
+      "section": "二、前列腺癌临床路径表单",
+      "locator": "段落51",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "适用对象：第一诊断为前列腺癌（ICD-10：C61）"
+    },
+    "entities": [
+      {
+        "mention": "C61",
+        "type": "Code",
+        "std_id": "ICD-10:C61",
+        "role": "标准编码",
+        "conf": 0.99
+      }
+    ],
+    "relations": [
+      {
+        "head": "前列腺癌（开放前列腺癌根治术）",
+        "pred": "对应标准编码",
+        "tail": "ICD-10:C61",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "适用对象：第一诊断为前列腺癌（ICD-10：C61）",
+      "page": null,
+      "standard_ref": [
+        "ICD-10:C61"
+      ],
+      "source_hash": "sha256:d52494528e2782e8"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.77,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-5D8CBDF6-S051",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-5D8CBDF6",
+      "title": "前列腺癌（开放前列腺癌根治术）",
+      "version": "2019",
+      "section": "二、前列腺癌临床路径表单",
+      "locator": "段落52",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "行开放前列腺癌根治术（ICD-9-CM-3：60.5）"
+    },
+    "entities": [
+      {
+        "mention": "60.5",
+        "type": "Code",
+        "std_id": "ICD-9-CM-3:60.5",
+        "role": "手术操作编码",
+        "conf": 0.99
+      }
+    ],
+    "relations": [
+      {
+        "head": "前列腺癌（开放前列腺癌根治术）",
+        "pred": "对应标准编码",
+        "tail": "ICD-9-CM-3:60.5",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "行开放前列腺癌根治术（ICD-9-CM-3：60.5）",
+      "page": null,
+      "standard_ref": [
+        "ICD-9-CM-3:60.5"
+      ],
+      "source_hash": "sha256:b60f1dd860da1076"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.77,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-5D8CBDF6-S052",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-5D8CBDF6",
+      "title": "前列腺癌（开放前列腺癌根治术）",
+      "version": "2019",
+      "section": "二、前列腺癌临床路径表单",
+      "locator": "段落53",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "患者姓名：__________性别：_________年龄：_______门诊号：_______住院号：_______"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "患者姓名：__________性别：_________年龄：_______门诊号：_______住院号：_______",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:0816b58e94afcbd8"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-5D8CBDF6-S053",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-5D8CBDF6",
+      "title": "前列腺癌（开放前列腺癌根治术）",
+      "version": "2019",
+      "section": "二、前列腺癌临床路径表单",
+      "locator": "段落54",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "住院日期：_____年___月___日   出院日期：_____年___月___日   标准住院日：≤12天"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "住院日期：_____年___月___日   出院日期：_____年___月___日   标准住院日：≤12天",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:cda0b10bd0ed9f4b"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-5D8CBDF6-S054",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-5D8CBDF6",
+      "title": "前列腺癌（开放前列腺癌根治术）",
+      "version": "2019",
+      "section": "路径表单1",
+      "locator": "表1 行2（表头: 时间 | 住院第1～3天 | 住院第2～3天 （手术日） | 住院第3～5天 （术后第1天））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "主 要 诊 疗 工 作 | 询问病史，体格检查，完成术前评估：G8或mini-COG 完成病历及上级医师查房 完成医嘱 向患者及家属交代围术期注意事项 签署手术知情同意书、输血同意书 | 术前预防使用抗菌药物 实施手术 术后标本送病理 术后向患者及家属交代病情及注意事项 □完成术后病程记录及手术记录 | 观察病情 上级医师查房 完成病程记录 □瞩患者可以下地活动，以预防下肢静脉血栓"
+    },
+    "entities": [
+      {
+        "mention": "病理",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "手术",
+        "type": "Operation",
+        "std_id": null,
+        "role": "治疗操作",
+        "conf": 0.8
+      }
+    ],
+    "relations": [
+      {
+        "head": "前列腺癌（开放前列腺癌根治术）",
+        "pred": "需检查",
+        "tail": "检查项目集合",
+        "evidence_based": true
+      },
+      {
+        "head": "前列腺癌（开放前列腺癌根治术）",
+        "pred": "推荐治疗",
+        "tail": "治疗/用药集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "主 要 诊 疗 工 作 | 询问病史，体格检查，完成术前评估：G8或mini-COG 完成病历及上级医师查房 完成医嘱 向患者及家属交代围术期注意事项 签署手术知情同意书、输血同意书 | 术前预防使用抗菌药物 实施手术 术后标本送病理 术后向患者及家属交代病情及注意事项 □完成术后病程记录及手术记录 | 观察病情 上级医师查房 完成病程记录 □瞩患者可以下地活动，以预防下肢静脉血栓",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:fc7c00a2e69e6a71"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.74,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-5D8CBDF6-S055",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-5D8CBDF6",
+      "title": "前列腺癌（开放前列腺癌根治术）",
+      "version": "2019",
+      "section": "路径表单1",
+      "locator": "表1 行3（表头: 时间 | 住院第1～3天 | 住院第2～3天 （手术日） | 住院第3～5天 （术后第1天））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "重 点 医 嘱 | 长期医嘱： 泌尿外科疾病护理常规 三级护理 饮食：普通饮食/糖尿病饮食/其他 基础用药（糖尿病、心脑血管疾病等） 临时医嘱： 血常规、尿常规、便常规+隐血试验 肝肾功能、电解质、血型 感染性疾病筛查、凝血功能 X线胸片、心电图 手术医嘱 常规备血 准备术中预防用抗菌药物 必要时留置胃管 | 长期医嘱： 开放前列腺癌根治术后护理常规 一级护理 禁食 6小时后恢复部分基础用药（心脑血管药） 耻骨后或盆腔引流管接无菌袋 留置尿管接无菌袋 临时医嘱： 输液 抗菌药物 必要时用抑酸剂 | 长期医嘱： 一级护理 禁食 留置尿管并接无菌袋 临时医嘱： 输液 抗菌药物 更换敷料 □必要时用抑酸剂"
+    },
+    "entities": [
+      {
+        "mention": "血常规",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "尿常规",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "肾功能",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "凝血功能",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "心电图",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "胸片",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "线胸",
+        "type": "Drug",
+        "std_id": null,
+        "role": "用药",
+        "conf": 0.75
+      },
+      {
+        "mention": "手术",
+        "type": "Operation",
+        "std_id": null,
+        "role": "治疗操作",
+        "conf": 0.8
+      }
+    ],
+    "relations": [
+      {
+        "head": "前列腺癌（开放前列腺癌根治术）",
+        "pred": "需检查",
+        "tail": "检查项目集合",
+        "evidence_based": true
+      },
+      {
+        "head": "前列腺癌（开放前列腺癌根治术）",
+        "pred": "推荐治疗",
+        "tail": "治疗/用药集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "重 点 医 嘱 | 长期医嘱： 泌尿外科疾病护理常规 三级护理 饮食：普通饮食/糖尿病饮食/其他 基础用药（糖尿病、心脑血管疾病等） 临时医嘱： 血常规、尿常规、便常规+隐血试验 肝肾功能、电解质、血型 感染性疾病筛查、凝血功能 X线胸片、心电图 手术医嘱 常规备血 准备术中预防用抗菌药物 必要时留置胃管 | 长期医嘱： 开放前列腺癌根治术后护理常规 一级护理 禁食 6小时后恢复部分基础用药（心脑血管药） 耻骨后或盆腔引流管接无菌袋 留置尿管接无菌袋 临时医嘱： 输液 抗菌药物 必要时用抑酸剂 | 长期医嘱： 一级护理 禁食 留置尿管并接无菌袋 临时医嘱： 输液 抗菌药物 更换敷料 □必要时用",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:df03d2d638256675"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.86,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-5D8CBDF6-S056",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-5D8CBDF6",
+      "title": "前列腺癌（开放前列腺癌根治术）",
+      "version": "2019",
+      "section": "路径表单1",
+      "locator": "表1 行4（表头: 时间 | 住院第1～3天 | 住院第2～3天 （手术日） | 住院第3～5天 （术后第1天））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "主要 护理 工作 | 入院介绍 相关检查指导 □术前常规准备及注意事项 | 麻醉后护理指导及病情观察 术后引流管护理指导 术后生活指导 □术后活动指导 | 术后病情观察 麻醉后饮食原则 术后生活指导 □术后活动指导"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "主要 护理 工作 | 入院介绍 相关检查指导 □术前常规准备及注意事项 | 麻醉后护理指导及病情观察 术后引流管护理指导 术后生活指导 □术后活动指导 | 术后病情观察 麻醉后饮食原则 术后生活指导 □术后活动指导",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:f85490b38329ffe2"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-5D8CBDF6-S057",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-5D8CBDF6",
+      "title": "前列腺癌（开放前列腺癌根治术）",
+      "version": "2019",
+      "section": "路径表单1",
+      "locator": "表1 行5（表头: 时间 | 住院第1～3天 | 住院第2～3天 （手术日） | 住院第3～5天 （术后第1天））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "病情 变异 记录 | □无  □有，原因： 1． 2． | □无  □有，原因： 1． 2． | □无  □有，原因： 1． 2．"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "病情 变异 记录 | □无  □有，原因： 1． 2． | □无  □有，原因： 1． 2． | □无  □有，原因： 1． 2．",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:ee43f4148fa045f3"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-5D8CBDF6-S058",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-5D8CBDF6",
+      "title": "前列腺癌（开放前列腺癌根治术）",
+      "version": "2019",
+      "section": "路径表单1",
+      "locator": "表1 行6（表头: 时间 | 住院第1～3天 | 住院第2～3天 （手术日） | 住院第3～5天 （术后第1天））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "护士 签名 |  |  | "
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "护士 签名 |  |  | ",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:71444dc46c840a87"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-5D8CBDF6-S059",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-5D8CBDF6",
+      "title": "前列腺癌（开放前列腺癌根治术）",
+      "version": "2019",
+      "section": "路径表单1",
+      "locator": "表1 行7（表头: 时间 | 住院第1～3天 | 住院第2～3天 （手术日） | 住院第3～5天 （术后第1天））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "医师 签名 |  |  | "
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "医师 签名 |  |  | ",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:0eb37740e19a1c96"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-5D8CBDF6-S060",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-5D8CBDF6",
+      "title": "前列腺癌（开放前列腺癌根治术）",
+      "version": "2019",
+      "section": "路径表单2",
+      "locator": "表2 行2（表头: 时间 | 住院第6天 （术后第2天） | 住院第7天 （术后第3天） | 住院第8天 （术后第4天））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "主要 诊疗 工作 | 观察病情 观察引流量 □完成病程记录 | 观察病情 观察切口情况 □完成病程记录 | 观察病情 □完成病程记录"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "主要 诊疗 工作 | 观察病情 观察引流量 □完成病程记录 | 观察病情 观察切口情况 □完成病程记录 | 观察病情 □完成病程记录",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:a48430358503feb5"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-5D8CBDF6-S061",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-5D8CBDF6",
+      "title": "前列腺癌（开放前列腺癌根治术）",
+      "version": "2019",
+      "section": "路径表单2",
+      "locator": "表2 行3（表头: 时间 | 住院第6天 （术后第2天） | 住院第7天 （术后第3天） | 住院第8天 （术后第4天））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "重 点 医 嘱 | 长期医嘱： 二级护理 留置尿管并接无菌袋 临时医嘱： 输液 抗菌药物 □必要时用抑酸剂 | 长期医嘱： 二级护理 半流质饮食 可拔切口引流管 切口换药 恢复其他基础用药 酌情使用抗菌药物 临时医嘱： 输液 □抗菌药物 | 长期医嘱： 二级护理 普通饮食 留置尿管并接无菌袋 临时医嘱： □酌情复查实验室检查项目"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "重 点 医 嘱 | 长期医嘱： 二级护理 留置尿管并接无菌袋 临时医嘱： 输液 抗菌药物 □必要时用抑酸剂 | 长期医嘱： 二级护理 半流质饮食 可拔切口引流管 切口换药 恢复其他基础用药 酌情使用抗菌药物 临时医嘱： 输液 □抗菌药物 | 长期医嘱： 二级护理 普通饮食 留置尿管并接无菌袋 临时医嘱： □酌情复查实验室检查项目",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:80ca4e73b38c5c32"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-5D8CBDF6-S062",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-5D8CBDF6",
+      "title": "前列腺癌（开放前列腺癌根治术）",
+      "version": "2019",
+      "section": "路径表单2",
+      "locator": "表2 行4（表头: 时间 | 住院第6天 （术后第2天） | 住院第7天 （术后第3天） | 住院第8天 （术后第4天））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "主要 护理 工作 | 术后病情观察 术后饮食指导 术后活动指导 □用药指导 | 术后病情观察 用药指导 术后活动指导 □术后饮食指导 | 术后病情观察 用药指导 术后活动指导 □术后饮食指导"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "主要 护理 工作 | 术后病情观察 术后饮食指导 术后活动指导 □用药指导 | 术后病情观察 用药指导 术后活动指导 □术后饮食指导 | 术后病情观察 用药指导 术后活动指导 □术后饮食指导",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:13d97111db3ddf02"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-5D8CBDF6-S063",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-5D8CBDF6",
+      "title": "前列腺癌（开放前列腺癌根治术）",
+      "version": "2019",
+      "section": "路径表单2",
+      "locator": "表2 行5（表头: 时间 | 住院第6天 （术后第2天） | 住院第7天 （术后第3天） | 住院第8天 （术后第4天））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "病情 变异 情况 | □无  □有，原因： 1． 2． | □无  □有，原因： 1． 2． | □无  □有，原因： 1． 2．"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "病情 变异 情况 | □无  □有，原因： 1． 2． | □无  □有，原因： 1． 2． | □无  □有，原因： 1． 2．",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:aed9b72e8170d753"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-5D8CBDF6-S064",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-5D8CBDF6",
+      "title": "前列腺癌（开放前列腺癌根治术）",
+      "version": "2019",
+      "section": "路径表单2",
+      "locator": "表2 行6（表头: 时间 | 住院第6天 （术后第2天） | 住院第7天 （术后第3天） | 住院第8天 （术后第4天））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "护士 签名 |  |  | "
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "护士 签名 |  |  | ",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:71444dc46c840a87"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-5D8CBDF6-S065",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-5D8CBDF6",
+      "title": "前列腺癌（开放前列腺癌根治术）",
+      "version": "2019",
+      "section": "路径表单2",
+      "locator": "表2 行7（表头: 时间 | 住院第6天 （术后第2天） | 住院第7天 （术后第3天） | 住院第8天 （术后第4天））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "医师 签名 |  |  | "
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "医师 签名 |  |  | ",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:0eb37740e19a1c96"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-5D8CBDF6-S066",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-5D8CBDF6",
+      "title": "前列腺癌（开放前列腺癌根治术）",
+      "version": "2019",
+      "section": "路径表单3",
+      "locator": "表3 行2（表头: 时间 | 住院第9～11天 （术后第5～7天） | 住院第12天 （术后第8～10天，出院日））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "主要 诊疗 工作 | 观察病情 观察伤口情况 完成病程记录 | 观察病情 上级医师查房 出院 向患者及家属交代出院后注意事项 完成出院病程记录 病理结果出来后告知患者 根据病理结果决定是否辅助治疗 □定期复查"
+    },
+    "entities": [
+      {
+        "mention": "病理",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      }
+    ],
+    "relations": [
+      {
+        "head": "前列腺癌（开放前列腺癌根治术）",
+        "pred": "需检查",
+        "tail": "检查项目集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "主要 诊疗 工作 | 观察病情 观察伤口情况 完成病程记录 | 观察病情 上级医师查房 出院 向患者及家属交代出院后注意事项 完成出院病程记录 病理结果出来后告知患者 根据病理结果决定是否辅助治疗 □定期复查",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:507b6530bbf74381"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-5D8CBDF6-S067",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-5D8CBDF6",
+      "title": "前列腺癌（开放前列腺癌根治术）",
+      "version": "2019",
+      "section": "路径表单3",
+      "locator": "表3 行3（表头: 时间 | 住院第9～11天 （术后第5～7天） | 住院第12天 （术后第8～10天，出院日））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "重 点 医 嘱 | 长期医嘱： 伤口拆线（术后第7天） 临时医嘱： □复查肾功能 | 出院医嘱： 今日出院 出院带药：基础药"
+    },
+    "entities": [
+      {
+        "mention": "肾功能",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      }
+    ],
+    "relations": [
+      {
+        "head": "前列腺癌（开放前列腺癌根治术）",
+        "pred": "需检查",
+        "tail": "检查项目集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "重 点 医 嘱 | 长期医嘱： 伤口拆线（术后第7天） 临时医嘱： □复查肾功能 | 出院医嘱： 今日出院 出院带药：基础药",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:1eba8c606ad6c9bc"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-5D8CBDF6-S068",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-5D8CBDF6",
+      "title": "前列腺癌（开放前列腺癌根治术）",
+      "version": "2019",
+      "section": "路径表单3",
+      "locator": "表3 行4（表头: 时间 | 住院第9～11天 （术后第5～7天） | 住院第12天 （术后第8～10天，出院日））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "主要 护理 工作 | 术后病情观察 用药指导 术后活动指导 □术后饮食指导 | 指导办理出院手续 出院带药指导 出院后活动饮食注意事项 □遵医嘱按时复查"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "主要 护理 工作 | 术后病情观察 用药指导 术后活动指导 □术后饮食指导 | 指导办理出院手续 出院带药指导 出院后活动饮食注意事项 □遵医嘱按时复查",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:2b311f7e524d4dc0"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-5D8CBDF6-S069",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-5D8CBDF6",
+      "title": "前列腺癌（开放前列腺癌根治术）",
+      "version": "2019",
+      "section": "路径表单3",
+      "locator": "表3 行5（表头: 时间 | 住院第9～11天 （术后第5～7天） | 住院第12天 （术后第8～10天，出院日））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "病情 变异 情况 | □无  □有，原因： 1． 2． | □无  □有，原因： 1． 2．"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "病情 变异 情况 | □无  □有，原因： 1． 2． | □无  □有，原因： 1． 2．",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:b7010bfa695c5384"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-5D8CBDF6-S070",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-5D8CBDF6",
+      "title": "前列腺癌（开放前列腺癌根治术）",
+      "version": "2019",
+      "section": "路径表单3",
+      "locator": "表3 行6（表头: 时间 | 住院第9～11天 （术后第5～7天） | 住院第12天 （术后第8～10天，出院日））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "护士 签名 |  | "
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "护士 签名 |  | ",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:ba2f2c2b33aeb858"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  },
+  {
+    "asset_id": "CP-5D8CBDF6-S071",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-5D8CBDF6",
+      "title": "前列腺癌（开放前列腺癌根治术）",
+      "version": "2019",
+      "section": "路径表单3",
+      "locator": "表3 行7（表头: 时间 | 住院第9～11天 （术后第5～7天） | 住院第12天 （术后第8～10天，出院日））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "医师 签名 |  | "
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "医师 签名 |  | ",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:090375de01b650b7"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:00+00:00"
+  }
+]

@@ -1,0 +1,1931 @@
+[
+  {
+    "asset_id": "CP-7B7EC33C-S001",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-7B7EC33C",
+      "title": "大肠息肉",
+      "version": "2019",
+      "section": "文档开头",
+      "locator": "段落1",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "大肠息肉临床路径"
+    },
+    "entities": [
+      {
+        "mention": "大肠息肉",
+        "type": "Disease",
+        "std_id": null,
+        "role": "第一诊断",
+        "conf": 0.95
+      }
+    ],
+    "relations": [],
+    "provenance": {
+      "quote": "大肠息肉临床路径",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:569364763611c306"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-7B7EC33C-S002",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-7B7EC33C",
+      "title": "大肠息肉",
+      "version": "2019",
+      "section": "文档开头",
+      "locator": "段落2",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（2019年版）"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（2019年版）",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:cfef7e8e7ea5a19b"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-7B7EC33C-S003",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-7B7EC33C",
+      "title": "大肠息肉",
+      "version": "2019",
+      "section": "一、大肠息肉临床路径标准住院流程",
+      "locator": "段落4",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "一、大肠息肉临床路径标准住院流程"
+    },
+    "entities": [
+      {
+        "mention": "大肠息肉",
+        "type": "Disease",
+        "std_id": null,
+        "role": "第一诊断",
+        "conf": 0.95
+      }
+    ],
+    "relations": [],
+    "provenance": {
+      "quote": "一、大肠息肉临床路径标准住院流程",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:e1a90f664d0e4013"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-7B7EC33C-S004",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-7B7EC33C",
+      "title": "大肠息肉",
+      "version": "2019",
+      "section": "（一）适用对象",
+      "locator": "段落5",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（一）适用对象"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（一）适用对象",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:1fa4c1576625704d"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-7B7EC33C-S005",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-7B7EC33C",
+      "title": "大肠息肉",
+      "version": "2019",
+      "section": "（一）适用对象",
+      "locator": "段落6",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "第一诊断为结肠腺瘤样息肉（ICD-10：D12.6），直肠腺瘤样息肉（ICD-10：D12.8），直肠息肉（ICD-10：K62.1），结肠息肉（ICD-10：K63.5），行内镜下大肠息肉摘除术（ICD-9-CM-3：45.42）。"
+    },
+    "entities": [
+      {
+        "mention": "大肠息肉",
+        "type": "Disease",
+        "std_id": "ICD-10:D12.6",
+        "role": "第一诊断",
+        "conf": 0.95
+      },
+      {
+        "mention": "D12.6",
+        "type": "Code",
+        "std_id": "ICD-10:D12.6",
+        "role": "标准编码",
+        "conf": 0.99
+      },
+      {
+        "mention": "D12.8",
+        "type": "Code",
+        "std_id": "ICD-10:D12.8",
+        "role": "标准编码",
+        "conf": 0.99
+      },
+      {
+        "mention": "K62.1",
+        "type": "Code",
+        "std_id": "ICD-10:K62.1",
+        "role": "标准编码",
+        "conf": 0.99
+      },
+      {
+        "mention": "K63.5",
+        "type": "Code",
+        "std_id": "ICD-10:K63.5",
+        "role": "标准编码",
+        "conf": 0.99
+      },
+      {
+        "mention": "45.42",
+        "type": "Code",
+        "std_id": "ICD-9-CM-3:45.42",
+        "role": "手术操作编码",
+        "conf": 0.99
+      }
+    ],
+    "relations": [
+      {
+        "head": "大肠息肉",
+        "pred": "对应标准编码",
+        "tail": "ICD-10:D12.6",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "第一诊断为结肠腺瘤样息肉（ICD-10：D12.6），直肠腺瘤样息肉（ICD-10：D12.8），直肠息肉（ICD-10：K62.1），结肠息肉（ICD-10：K63.5），行内镜下大肠息肉摘除术（ICD-9-CM-3：45.42）。",
+      "page": null,
+      "standard_ref": [
+        "ICD-10:D12.6",
+        "ICD-10:D12.8",
+        "ICD-10:K62.1",
+        "ICD-10:K63.5",
+        "ICD-9-CM-3:45.42"
+      ],
+      "source_hash": "sha256:abb171fac3619948"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.99,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-7B7EC33C-S006",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-7B7EC33C",
+      "title": "大肠息肉",
+      "version": "2019",
+      "section": "（二）诊断依据",
+      "locator": "段落7",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（二）诊断依据"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（二）诊断依据",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:db8c88524d1ecbff"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-7B7EC33C-S007",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-7B7EC33C",
+      "title": "大肠息肉",
+      "version": "2019",
+      "section": "（二）诊断依据",
+      "locator": "段落8",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "根据《临床诊疗指南·消化系统疾病分册》（中华医学会编著，人民卫生出版社，2007年，第2版）;《实用内科学》（复旦大学医学院编著，人民卫生出版社，2017年，第15版）、《消化内镜学》（李益农，陆星华主编，科学出版社，2004年，第2版）; Colorectal polypectomy and endoscopic mucosal resection (EMR): European Society of Gastrointestinal Endoscopy (ESGE)[Endoscopy, 2017，49(3): 270-297.];《中国大肠肿瘤筛查、早诊早治和综合预防共识意见(摘要) 》[中华医学会消化病学分会编著，中华消化内镜杂志, 2012, 29(2): 61-64.]等国内外临床诊疗指南。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "根据《临床诊疗指南·消化系统疾病分册》（中华医学会编著，人民卫生出版社，2007年，第2版）;《实用内科学》（复旦大学医学院编著，人民卫生出版社，2017年，第15版）、《消化内镜学》（李益农，陆星华主编，科学出版社，2004年，第2版）; Colorectal polypectomy and endoscopic mucosal resection (EMR): European Society of Gastrointestinal Endoscopy (ESGE)[Endoscopy, 2017，49(3): 270-297.];《中国大肠肿瘤筛查、早诊早治和综合预防共识意见(摘要) 》",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:0aec1156867f71c9"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-7B7EC33C-S008",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-7B7EC33C",
+      "title": "大肠息肉",
+      "version": "2019",
+      "section": "1.钡剂灌肠造影存在充盈缺损，提示结肠和(或)直肠息肉。",
+      "locator": "段落9",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "1.钡剂灌肠造影存在充盈缺损，提示结肠和(或)直肠息肉。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "1.钡剂灌肠造影存在充盈缺损，提示结肠和(或)直肠息肉。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:6eff3fee6f95a17c"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-7B7EC33C-S009",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-7B7EC33C",
+      "title": "大肠息肉",
+      "version": "2019",
+      "section": "2.结肠镜检查发现结肠和(或)直肠息肉。",
+      "locator": "段落10",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "2.结肠镜检查发现结肠和(或)直肠息肉。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "2.结肠镜检查发现结肠和(或)直肠息肉。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:a52cd12b592ad7e2"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-7B7EC33C-S010",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-7B7EC33C",
+      "title": "大肠息肉",
+      "version": "2019",
+      "section": "（三）选择治疗方案的依据",
+      "locator": "段落11",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（三）选择治疗方案的依据"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（三）选择治疗方案的依据",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:e037e4a77018a0a2"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-7B7EC33C-S011",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-7B7EC33C",
+      "title": "大肠息肉",
+      "version": "2019",
+      "section": "（三）选择治疗方案的依据",
+      "locator": "段落12",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "根据《临床诊疗指南·消化系统疾病分册》（中中华医学会编著，人民卫生出版社，2007年，第2版）;《实用内科学》（复旦大学医学院编著，人民卫生出版社，2017年，第15版）、《消化内镜学》（李益农，陆星华主编，科学出版社，2004年，第2版）; Colorectal polypectomy and endoscopic mucosal resection (EMR): European Society of Gastrointestinal Endoscopy (ESGE)[Endoscopy, 2017，49(3): 270-297.];《中国大肠肿瘤筛查、早诊早治和综合预防共识意见(摘要) 》[中华医学会消化病学分会编著，中华消化内镜杂志, 2012, 29(2): 61-64.]等国内外临床诊疗指南。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "根据《临床诊疗指南·消化系统疾病分册》（中中华医学会编著，人民卫生出版社，2007年，第2版）;《实用内科学》（复旦大学医学院编著，人民卫生出版社，2017年，第15版）、《消化内镜学》（李益农，陆星华主编，科学出版社，2004年，第2版）; Colorectal polypectomy and endoscopic mucosal resection (EMR): European Society of Gastrointestinal Endoscopy (ESGE)[Endoscopy, 2017，49(3): 270-297.];《中国大肠肿瘤筛查、早诊早治和综合预防共识意见(摘要) ",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:1f26f0166fb2d64f"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-7B7EC33C-S012",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-7B7EC33C",
+      "title": "大肠息肉",
+      "version": "2019",
+      "section": "1.基本治疗（包括生活方式、饮食等）。",
+      "locator": "段落13",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "1.基本治疗（包括生活方式、饮食等）。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "1.基本治疗（包括生活方式、饮食等）。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:d39f11a532af5ee5"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-7B7EC33C-S013",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-7B7EC33C",
+      "title": "大肠息肉",
+      "version": "2019",
+      "section": "2.内镜下治疗。",
+      "locator": "段落14",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "2.内镜下治疗。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "2.内镜下治疗。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:021725e74166aeb0"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-7B7EC33C-S014",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-7B7EC33C",
+      "title": "大肠息肉",
+      "version": "2019",
+      "section": "（四）标准住院日为5天",
+      "locator": "段落15",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（四）标准住院日为5天"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（四）标准住院日为5天",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:36bf448001d32074"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-7B7EC33C-S015",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-7B7EC33C",
+      "title": "大肠息肉",
+      "version": "2019",
+      "section": "（五）进入路径标准",
+      "locator": "段落16",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（五）进入路径标准"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（五）进入路径标准",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:41b9c9c005d257f9"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-7B7EC33C-S016",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-7B7EC33C",
+      "title": "大肠息肉",
+      "version": "2019",
+      "section": "1.第一诊断必须符合ICD-10： D12.6/D12.8/K62.1",
+      "locator": "段落17",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "1.第一诊断必须符合ICD-10： D12.6/D12.8/K62.1"
+    },
+    "entities": [
+      {
+        "mention": "D12.6",
+        "type": "Code",
+        "std_id": "ICD-10:D12.6",
+        "role": "标准编码",
+        "conf": 0.99
+      }
+    ],
+    "relations": [
+      {
+        "head": "大肠息肉",
+        "pred": "对应标准编码",
+        "tail": "ICD-10:D12.6",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "1.第一诊断必须符合ICD-10： D12.6/D12.8/K62.1",
+      "page": null,
+      "standard_ref": [
+        "ICD-10:D12.6"
+      ],
+      "source_hash": "sha256:2c02bd7ecb5ad339"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.77,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-7B7EC33C-S017",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-7B7EC33C",
+      "title": "大肠息肉",
+      "version": "2019",
+      "section": "1.第一诊断必须符合ICD-10： D12.6/D12.8/K62.1",
+      "locator": "段落18",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "/K63.5大肠息肉疾病编码。"
+    },
+    "entities": [
+      {
+        "mention": "大肠息肉",
+        "type": "Disease",
+        "std_id": null,
+        "role": "第一诊断",
+        "conf": 0.95
+      }
+    ],
+    "relations": [],
+    "provenance": {
+      "quote": "/K63.5大肠息肉疾病编码。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:4790d09ce41daf68"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-7B7EC33C-S018",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-7B7EC33C",
+      "title": "大肠息肉",
+      "version": "2019",
+      "section": "2.当患者同时具有其他疾病诊断，但在住院期间不需要特殊处理也不影响第一诊断的临床路径流程实施时，可以进入路径。",
+      "locator": "段落19",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "2.当患者同时具有其他疾病诊断，但在住院期间不需要特殊处理也不影响第一诊断的临床路径流程实施时，可以进入路径。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "2.当患者同时具有其他疾病诊断，但在住院期间不需要特殊处理也不影响第一诊断的临床路径流程实施时，可以进入路径。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:1939603c32d51c3b"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-7B7EC33C-S019",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-7B7EC33C",
+      "title": "大肠息肉",
+      "version": "2019",
+      "section": "（六）入院后第≤3天",
+      "locator": "段落20",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（六）入院后第≤3天"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（六）入院后第≤3天",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:fc0e82116eec123a"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-7B7EC33C-S020",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-7B7EC33C",
+      "title": "大肠息肉",
+      "version": "2019",
+      "section": "（六）入院后第≤3天",
+      "locator": "段落21",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "必需的检查项目"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "必需的检查项目",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:533ca8da6ff63649"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-7B7EC33C-S021",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-7B7EC33C",
+      "title": "大肠息肉",
+      "version": "2019",
+      "section": "1.血常规、尿常规、大便常规+隐血。",
+      "locator": "段落22",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "1.血常规、尿常规、大便常规+隐血。"
+    },
+    "entities": [
+      {
+        "mention": "血常规",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "尿常规",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      }
+    ],
+    "relations": [
+      {
+        "head": "大肠息肉",
+        "pred": "需检查",
+        "tail": "检查项目集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "1.血常规、尿常规、大便常规+隐血。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:25a234a4930120c3"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.74,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-7B7EC33C-S022",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-7B7EC33C",
+      "title": "大肠息肉",
+      "version": "2019",
+      "section": "2.肝肾功能、电解质、血糖、凝血功能、血型、Rh因子、感染性疾病筛查（乙型肝炎、丙型肝炎、艾滋病、梅毒等）。",
+      "locator": "段落23",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "2.肝肾功能、电解质、血糖、凝血功能、血型、Rh因子、感染性疾病筛查（乙型肝炎、丙型肝炎、艾滋病、梅毒等）。"
+    },
+    "entities": [
+      {
+        "mention": "肾功能",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "凝血功能",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      }
+    ],
+    "relations": [
+      {
+        "head": "大肠息肉",
+        "pred": "需检查",
+        "tail": "检查项目集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "2.肝肾功能、电解质、血糖、凝血功能、血型、Rh因子、感染性疾病筛查（乙型肝炎、丙型肝炎、艾滋病、梅毒等）。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:beb519a602624d9c"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.74,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-7B7EC33C-S023",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-7B7EC33C",
+      "title": "大肠息肉",
+      "version": "2019",
+      "section": "3.消化道肿瘤标记物筛查（CA19-9、CA24-2、CEA等）。",
+      "locator": "段落24",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "3.消化道肿瘤标记物筛查（CA19-9、CA24-2、CEA等）。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "3.消化道肿瘤标记物筛查（CA19-9、CA24-2、CEA等）。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:4e9af7289a8a94dc"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-7B7EC33C-S024",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-7B7EC33C",
+      "title": "大肠息肉",
+      "version": "2019",
+      "section": "4.腹部超声、心电图、X线胸片。",
+      "locator": "段落25",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "4.腹部超声、心电图、X线胸片。"
+    },
+    "entities": [
+      {
+        "mention": "超声",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "心电图",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "胸片",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "线胸",
+        "type": "Drug",
+        "std_id": null,
+        "role": "用药",
+        "conf": 0.75
+      }
+    ],
+    "relations": [
+      {
+        "head": "大肠息肉",
+        "pred": "需检查",
+        "tail": "检查项目集合",
+        "evidence_based": true
+      },
+      {
+        "head": "大肠息肉",
+        "pred": "推荐治疗",
+        "tail": "治疗/用药集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "4.腹部超声、心电图、X线胸片。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:e8aa5d034bc95fc9"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.78,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-7B7EC33C-S025",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-7B7EC33C",
+      "title": "大肠息肉",
+      "version": "2019",
+      "section": "（七）内镜下治疗为入院后第≤3天",
+      "locator": "段落26",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（七）内镜下治疗为入院后第≤3天"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（七）内镜下治疗为入院后第≤3天",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:74f7a95b923a2dc0"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-7B7EC33C-S026",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-7B7EC33C",
+      "title": "大肠息肉",
+      "version": "2019",
+      "section": "1.术前完成肠道准备及签署结肠镜检查和治疗同意书。",
+      "locator": "段落27",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "1.术前完成肠道准备及签署结肠镜检查和治疗同意书。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "1.术前完成肠道准备及签署结肠镜检查和治疗同意书。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:3aba1d65955a70eb"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-7B7EC33C-S027",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-7B7EC33C",
+      "title": "大肠息肉",
+      "version": "2019",
+      "section": "2.行无痛内镜时，术中需监测生命体征，术后要在内镜室观察至清醒，并经麻醉医师同意后返回病房。",
+      "locator": "段落28",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "2.行无痛内镜时，术中需监测生命体征，术后要在内镜室观察至清醒，并经麻醉医师同意后返回病房。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "2.行无痛内镜时，术中需监测生命体征，术后要在内镜室观察至清醒，并经麻醉医师同意后返回病房。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:e26ead000575970a"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-7B7EC33C-S028",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-7B7EC33C",
+      "title": "大肠息肉",
+      "version": "2019",
+      "section": "3.按顺序进行常规结肠镜检查，检查时应用润滑剂。",
+      "locator": "段落29",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "3.按顺序进行常规结肠镜检查，检查时应用润滑剂。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "3.按顺序进行常规结肠镜检查，检查时应用润滑剂。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:223fe42389161b9c"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-7B7EC33C-S029",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-7B7EC33C",
+      "title": "大肠息肉",
+      "version": "2019",
+      "section": "4.根据术中所见息肉形态、大小、数目等决定内镜下治疗方案，并按结肠息肉内镜治疗规范实施治疗。",
+      "locator": "段落30",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "4.根据术中所见息肉形态、大小、数目等决定内镜下治疗方案，并按结肠息肉内镜治疗规范实施治疗。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "4.根据术中所见息肉形态、大小、数目等决定内镜下治疗方案，并按结肠息肉内镜治疗规范实施治疗。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:289764d84b9d34b2"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-7B7EC33C-S030",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-7B7EC33C",
+      "title": "大肠息肉",
+      "version": "2019",
+      "section": "5.术后密切观察病情，及时发现并发症，对症处理。",
+      "locator": "段落31",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "5.术后密切观察病情，及时发现并发症，对症处理。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "5.术后密切观察病情，及时发现并发症，对症处理。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:59508216eb702683"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-7B7EC33C-S031",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-7B7EC33C",
+      "title": "大肠息肉",
+      "version": "2019",
+      "section": "（八）出院标准",
+      "locator": "段落32",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（八）出院标准"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（八）出院标准",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:9021c47a7764f0bd"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-7B7EC33C-S032",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-7B7EC33C",
+      "title": "大肠息肉",
+      "version": "2019",
+      "section": "1.患者一般情况良好。",
+      "locator": "段落33",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "1.患者一般情况良好。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "1.患者一般情况良好。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:efd5958d130b362a"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-7B7EC33C-S033",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-7B7EC33C",
+      "title": "大肠息肉",
+      "version": "2019",
+      "section": "2.无出血、穿孔、感染等并发症。",
+      "locator": "段落34",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "2.无出血、穿孔、感染等并发症。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "2.无出血、穿孔、感染等并发症。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:9c8dc2a12181f0a8"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-7B7EC33C-S034",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-7B7EC33C",
+      "title": "大肠息肉",
+      "version": "2019",
+      "section": "（九）变异及原因分析",
+      "locator": "段落35",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "（九）变异及原因分析"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "（九）变异及原因分析",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:d99159dbde2417ef"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-7B7EC33C-S035",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-7B7EC33C",
+      "title": "大肠息肉",
+      "version": "2019",
+      "section": "1.患者年龄＜18岁，或＞65岁者，可疑存在肠道特殊疾病患者，进入相应临床路径。",
+      "locator": "段落36",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "1.患者年龄＜18岁，或＞65岁者，可疑存在肠道特殊疾病患者，进入相应临床路径。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "1.患者年龄＜18岁，或＞65岁者，可疑存在肠道特殊疾病患者，进入相应临床路径。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:6be3e47533362dbe"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-7B7EC33C-S036",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-7B7EC33C",
+      "title": "大肠息肉",
+      "version": "2019",
+      "section": "2.合并严重心、肺、肝、肾等其他脏器基础疾病及凝血功能障碍者，退出本路径。",
+      "locator": "段落37",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "2.合并严重心、肺、肝、肾等其他脏器基础疾病及凝血功能障碍者，退出本路径。"
+    },
+    "entities": [
+      {
+        "mention": "凝血功能",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      }
+    ],
+    "relations": [
+      {
+        "head": "大肠息肉",
+        "pred": "需检查",
+        "tail": "检查项目集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "2.合并严重心、肺、肝、肾等其他脏器基础疾病及凝血功能障碍者，退出本路径。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:8f739817b160bba0"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-7B7EC33C-S037",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-7B7EC33C",
+      "title": "大肠息肉",
+      "version": "2019",
+      "section": "3.息肉不符合内镜治疗指征，或患者存在内镜治疗禁忌证，出院或转外科，进入普外科治疗住院流程。",
+      "locator": "段落38",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "3.息肉不符合内镜治疗指征，或患者存在内镜治疗禁忌证，出院或转外科，进入普外科治疗住院流程。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "3.息肉不符合内镜治疗指征，或患者存在内镜治疗禁忌证，出院或转外科，进入普外科治疗住院流程。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:91f000aa2ee61530"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-7B7EC33C-S038",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-7B7EC33C",
+      "title": "大肠息肉",
+      "version": "2019",
+      "section": "3.息肉不符合内镜治疗指征，或患者存在内镜治疗禁忌证，出院或转外科，进入普外科治疗住院流程。",
+      "locator": "段落39",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "4.患者住院期间出现合并症，如急性消化道大出血、肠道穿孔或活检病理提示为恶性肿瘤等，必要时转外科手术，转入相应临床路径。"
+    },
+    "entities": [
+      {
+        "mention": "病理",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "手术",
+        "type": "Operation",
+        "std_id": null,
+        "role": "治疗操作",
+        "conf": 0.8
+      }
+    ],
+    "relations": [
+      {
+        "head": "大肠息肉",
+        "pred": "需检查",
+        "tail": "检查项目集合",
+        "evidence_based": true
+      },
+      {
+        "head": "大肠息肉",
+        "pred": "推荐治疗",
+        "tail": "治疗/用药集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "4.患者住院期间出现合并症，如急性消化道大出血、肠道穿孔或活检病理提示为恶性肿瘤等，必要时转外科手术，转入相应临床路径。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:6ded82065bcf97b6"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.74,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-7B7EC33C-S039",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-7B7EC33C",
+      "title": "大肠息肉",
+      "version": "2019",
+      "section": "5.合并感染，需要继续抗感染治疗，进入肠道感染住院流程。",
+      "locator": "段落40",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "5.合并感染，需要继续抗感染治疗，进入肠道感染住院流程。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "5.合并感染，需要继续抗感染治疗，进入肠道感染住院流程。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:0c8a436804263d6f"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-7B7EC33C-S040",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-7B7EC33C",
+      "title": "大肠息肉",
+      "version": "2019",
+      "section": "6.多发息肉、大息肉或复杂情况：多发＞5枚以上，或息肉直径≥；或广基息肉；或粗蒂息肉（蒂直径≥）；或侧向生长型息肉等。",
+      "locator": "段落41",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "6.多发息肉、大息肉或复杂情况：多发＞5枚以上，或息肉直径≥；或广基息肉；或粗蒂息肉（蒂直径≥）；或侧向生长型息肉等。"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "6.多发息肉、大息肉或复杂情况：多发＞5枚以上，或息肉直径≥；或广基息肉；或粗蒂息肉（蒂直径≥）；或侧向生长型息肉等。",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:6b4be3107ea6b1e3"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-7B7EC33C-S041",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-7B7EC33C",
+      "title": "大肠息肉",
+      "version": "2019",
+      "section": "二、大肠息肉临床路径表单",
+      "locator": "段落64",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "二、大肠息肉临床路径表单"
+    },
+    "entities": [
+      {
+        "mention": "大肠息肉",
+        "type": "Disease",
+        "std_id": null,
+        "role": "第一诊断",
+        "conf": 0.95
+      }
+    ],
+    "relations": [],
+    "provenance": {
+      "quote": "二、大肠息肉临床路径表单",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:0bfe9cb5f0df6f2b"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-7B7EC33C-S042",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-7B7EC33C",
+      "title": "大肠息肉",
+      "version": "2019",
+      "section": "二、大肠息肉临床路径表单",
+      "locator": "段落65",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "适用对象：第一诊断为大肠息肉（ICD-10：D12.6/D12.8/K62.1/K63.5）"
+    },
+    "entities": [
+      {
+        "mention": "大肠息肉",
+        "type": "Disease",
+        "std_id": "ICD-10:D12.6",
+        "role": "第一诊断",
+        "conf": 0.95
+      },
+      {
+        "mention": "D12.6",
+        "type": "Code",
+        "std_id": "ICD-10:D12.6",
+        "role": "标准编码",
+        "conf": 0.99
+      }
+    ],
+    "relations": [
+      {
+        "head": "大肠息肉",
+        "pred": "对应标准编码",
+        "tail": "ICD-10:D12.6",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "适用对象：第一诊断为大肠息肉（ICD-10：D12.6/D12.8/K62.1/K63.5）",
+      "page": null,
+      "standard_ref": [
+        "ICD-10:D12.6"
+      ],
+      "source_hash": "sha256:ca8021acd4dae473"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.79,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-7B7EC33C-S043",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-7B7EC33C",
+      "title": "大肠息肉",
+      "version": "2019",
+      "section": "二、大肠息肉临床路径表单",
+      "locator": "段落66",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "行内镜下大肠息肉摘除术（ICD-9-CM-3：45.42）"
+    },
+    "entities": [
+      {
+        "mention": "大肠息肉",
+        "type": "Disease",
+        "std_id": null,
+        "role": "第一诊断",
+        "conf": 0.95
+      },
+      {
+        "mention": "45.42",
+        "type": "Code",
+        "std_id": "ICD-9-CM-3:45.42",
+        "role": "手术操作编码",
+        "conf": 0.99
+      }
+    ],
+    "relations": [
+      {
+        "head": "大肠息肉",
+        "pred": "对应标准编码",
+        "tail": "ICD-9-CM-3:45.42",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "行内镜下大肠息肉摘除术（ICD-9-CM-3：45.42）",
+      "page": null,
+      "standard_ref": [
+        "ICD-9-CM-3:45.42"
+      ],
+      "source_hash": "sha256:acc83b2b67fdf57c"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.79,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-7B7EC33C-S044",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-7B7EC33C",
+      "title": "大肠息肉",
+      "version": "2019",
+      "section": "二、大肠息肉临床路径表单",
+      "locator": "段落67",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "患者姓名：           性别：      年龄：       门诊号：       住院号："
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "患者姓名：           性别：      年龄：       门诊号：       住院号：",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:6413461caf1cfeb1"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-7B7EC33C-S045",
+    "modality": "text",
+    "asset_type": "guideline_text",
+    "source": {
+      "doc_id": "CP-7B7EC33C",
+      "title": "大肠息肉",
+      "version": "2019",
+      "section": "二、大肠息肉临床路径表单",
+      "locator": "段落68",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "住院日期：     年    月    日 出院日期：     年    月    日 标准住院日：5天"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "住院日期：     年    月    日 出院日期：     年    月    日 标准住院日：5天",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:241cb4cfff88e647"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-7B7EC33C-S046",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-7B7EC33C",
+      "title": "大肠息肉",
+      "version": "2019",
+      "section": "路径表单1",
+      "locator": "表1 行2（表头: 时间 | 住院第1天 | 住院第2天 | 住院第3天）",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "主 要 诊 疗 工 作 | 询问病史和体格检查 完成病历书写 开实验室检查单，完善内镜前检查 评估患者血栓形成风险以及术后出血风险，决定是否停用阿司匹林及其他抗血小板药物以及抗凝药物、停用时间以及术后何时恢复使用该类药物 | 上级医师查房 评估结肠息肉经内镜下治疗的指征 确定结肠镜检查时间，落实术前检查 确定内镜下治疗方案，向患者及其家属交待围术期注意事项 与患者和家属签署结肠镜检查及治疗同意书 签署自费用品协议书 完成上级医师查房记录 根据需要，请相关科室会诊，心脏起搏器置入患者需要电生理会诊 如无结肠镜检查禁忌证继续肠道准备 | 观察患者腹部症状和体征，注意肠道准备情况 上级医师查房 完成查房记录 行结肠镜检查，酌情行超声內镜检查，根据检查所见采用相应内镜下治疗措施 将回收的标本送病理 观察有无结肠镜检查后并发症（如穿孔、出血等）"
+    },
+    "entities": [
+      {
+        "mention": "超声",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "病理",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      }
+    ],
+    "relations": [
+      {
+        "head": "大肠息肉",
+        "pred": "需检查",
+        "tail": "检查项目集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "主 要 诊 疗 工 作 | 询问病史和体格检查 完成病历书写 开实验室检查单，完善内镜前检查 评估患者血栓形成风险以及术后出血风险，决定是否停用阿司匹林及其他抗血小板药物以及抗凝药物、停用时间以及术后何时恢复使用该类药物 | 上级医师查房 评估结肠息肉经内镜下治疗的指征 确定结肠镜检查时间，落实术前检查 确定内镜下治疗方案，向患者及其家属交待围术期注意事项 与患者和家属签署结肠镜检查及治疗同意书 签署自费用品协议书 完成上级医师查房记录 根据需要，请相关科室会诊，心脏起搏器置入患者需要电生理会诊 如无结肠镜检查禁忌证继续肠道准备 | 观察患者腹部症状和体征，注意肠道准备情况 上级医师查房 完成",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:cf90bf7ba3c7c7bf"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.74,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-7B7EC33C-S047",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-7B7EC33C",
+      "title": "大肠息肉",
+      "version": "2019",
+      "section": "路径表单1",
+      "locator": "表1 行3（表头: 时间 | 住院第1天 | 住院第2天 | 住院第3天）",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "重 点 医 嘱 | 长期医嘱 消化内科护理常规 二级护理 少渣饮食 临时医嘱 血、尿、粪便常规+隐血 肝肾功能、电解质、血糖、凝血功能、血型、Rh因子、感染性疾病筛查 肿瘤标志物筛查 心电图、X线胸片、腹部超声 | 长期医嘱 消化内科护理常规 一级护理 少渣饮食 临时医嘱 清肠剂（治疗前两天开始肠道准备。根据不同肠道准备方法选用不同药物） 次晨禁食（治疗当日） 拟明日行结肠镜检查及治疗 | 长期医嘱（检查后） 消化内科护理常规 专科治疗后护理 少渣饮食或禁食 临时医嘱 利多卡因凝胶1支"
+    },
+    "entities": [
+      {
+        "mention": "超声",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "肾功能",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "凝血功能",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "心电图",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "胸片",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      },
+      {
+        "mention": "线胸",
+        "type": "Drug",
+        "std_id": null,
+        "role": "用药",
+        "conf": 0.75
+      }
+    ],
+    "relations": [
+      {
+        "head": "大肠息肉",
+        "pred": "需检查",
+        "tail": "检查项目集合",
+        "evidence_based": true
+      },
+      {
+        "head": "大肠息肉",
+        "pred": "推荐治疗",
+        "tail": "治疗/用药集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "重 点 医 嘱 | 长期医嘱 消化内科护理常规 二级护理 少渣饮食 临时医嘱 血、尿、粪便常规+隐血 肝肾功能、电解质、血糖、凝血功能、血型、Rh因子、感染性疾病筛查 肿瘤标志物筛查 心电图、X线胸片、腹部超声 | 长期医嘱 消化内科护理常规 一级护理 少渣饮食 临时医嘱 清肠剂（治疗前两天开始肠道准备。根据不同肠道准备方法选用不同药物） 次晨禁食（治疗当日） 拟明日行结肠镜检查及治疗 | 长期医嘱（检查后） 消化内科护理常规 专科治疗后护理 少渣饮食或禁食 临时医嘱 利多卡因凝胶1支",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:d73244a71bbeb0f6"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.82,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-7B7EC33C-S048",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-7B7EC33C",
+      "title": "大肠息肉",
+      "version": "2019",
+      "section": "路径表单1",
+      "locator": "表1 行4（表头: 时间 | 住院第1天 | 住院第2天 | 住院第3天）",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "主要 护理 工作 | 协助患者及家属办理入院手续 进行入院宣教 准备次晨空腹静脉抽血 | 基本生活和心理护理 进行结肠镜检查相关宣教 协助进行肠道准备 | 基本生活和心理护理 检查治疗后常规护理 内镜治疗后饮食生活宣教 并发症观察"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "主要 护理 工作 | 协助患者及家属办理入院手续 进行入院宣教 准备次晨空腹静脉抽血 | 基本生活和心理护理 进行结肠镜检查相关宣教 协助进行肠道准备 | 基本生活和心理护理 检查治疗后常规护理 内镜治疗后饮食生活宣教 并发症观察",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:addc7e30a1e7cc9a"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-7B7EC33C-S049",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-7B7EC33C",
+      "title": "大肠息肉",
+      "version": "2019",
+      "section": "路径表单1",
+      "locator": "表1 行5（表头: 时间 | 住院第1天 | 住院第2天 | 住院第3天）",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "疾病 变异 记录 | □无  □有，原因： 1． 2． | □无  □有，原因： 1． 2． | □无  □有，原因： 1． 2．"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "疾病 变异 记录 | □无  □有，原因： 1． 2． | □无  □有，原因： 1． 2． | □无  □有，原因： 1． 2．",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:c5d61d54ef99dd69"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-7B7EC33C-S050",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-7B7EC33C",
+      "title": "大肠息肉",
+      "version": "2019",
+      "section": "路径表单1",
+      "locator": "表1 行6（表头: 时间 | 住院第1天 | 住院第2天 | 住院第3天）",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "护士 签名 |  |  | "
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "护士 签名 |  |  | ",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:71444dc46c840a87"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-7B7EC33C-S051",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-7B7EC33C",
+      "title": "大肠息肉",
+      "version": "2019",
+      "section": "路径表单1",
+      "locator": "表1 行7（表头: 时间 | 住院第1天 | 住院第2天 | 住院第3天）",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "医师 签名 |  |  | "
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "医师 签名 |  |  | ",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:0eb37740e19a1c96"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-7B7EC33C-S052",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-7B7EC33C",
+      "title": "大肠息肉",
+      "version": "2019",
+      "section": "路径表单2",
+      "locator": "表2 行2（表头: 时间 | 住院第4天 | 住院第5天 （出院日））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "主 要 诊 疗 工 作 | 观察患者生命体征、腹部症状和体征，观察粪便性状，注意有无消化道出血、感染及穿孔 上级医师查房 完成查房记录 | 继续观察患者腹部症状和体征，注意观察有无并发症 如果患者可以出院 通知出院处 通知患者及家属今日出院 向患者及家属交代出院后注意事项，嘱患者不适及时就诊 饮食宣教，预约复诊时间 预约取结肠息肉病理报告时间 将出院记录的副本交给患者 准备出院带药及出院证明 如果患者不能出院，在病程记录中说明原因和继续治疗的方案"
+    },
+    "entities": [
+      {
+        "mention": "病理",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      }
+    ],
+    "relations": [
+      {
+        "head": "大肠息肉",
+        "pred": "需检查",
+        "tail": "检查项目集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "主 要 诊 疗 工 作 | 观察患者生命体征、腹部症状和体征，观察粪便性状，注意有无消化道出血、感染及穿孔 上级医师查房 完成查房记录 | 继续观察患者腹部症状和体征，注意观察有无并发症 如果患者可以出院 通知出院处 通知患者及家属今日出院 向患者及家属交代出院后注意事项，嘱患者不适及时就诊 饮食宣教，预约复诊时间 预约取结肠息肉病理报告时间 将出院记录的副本交给患者 准备出院带药及出院证明 如果患者不能出院，在病程记录中说明原因和继续治疗的方案",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:ef7e90ce4c1cd19d"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-7B7EC33C-S053",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-7B7EC33C",
+      "title": "大肠息肉",
+      "version": "2019",
+      "section": "路径表单2",
+      "locator": "表2 行3（表头: 时间 | 住院第4天 | 住院第5天 （出院日））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "重 点 医 嘱 | 长期医嘱 消化内科护理常规 二级护理 少渣饮食 临时医嘱 复查血常规 | 出院医嘱 □ 出院带药（根据基础疾病带相关用药）"
+    },
+    "entities": [
+      {
+        "mention": "血常规",
+        "type": "Exam",
+        "std_id": null,
+        "role": "检查项目",
+        "conf": 0.85
+      }
+    ],
+    "relations": [
+      {
+        "head": "大肠息肉",
+        "pred": "需检查",
+        "tail": "检查项目集合",
+        "evidence_based": true
+      }
+    ],
+    "provenance": {
+      "quote": "重 点 医 嘱 | 长期医嘱 消化内科护理常规 二级护理 少渣饮食 临时医嘱 复查血常规 | 出院医嘱 □ 出院带药（根据基础疾病带相关用药）",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:4467af4601875b80"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.72,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-7B7EC33C-S054",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-7B7EC33C",
+      "title": "大肠息肉",
+      "version": "2019",
+      "section": "路径表单2",
+      "locator": "表2 行4（表头: 时间 | 住院第4天 | 住院第5天 （出院日））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "主要 护理 工作 | 基本生活和心理护理 检查治疗后常规护理 内镜治疗后饮食生活宣教 并发症观察 | 帮助患者办理出院手续、交费等事宜 出院指导"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "主要 护理 工作 | 基本生活和心理护理 检查治疗后常规护理 内镜治疗后饮食生活宣教 并发症观察 | 帮助患者办理出院手续、交费等事宜 出院指导",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:2c9244a076b74a18"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-7B7EC33C-S055",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-7B7EC33C",
+      "title": "大肠息肉",
+      "version": "2019",
+      "section": "路径表单2",
+      "locator": "表2 行5（表头: 时间 | 住院第4天 | 住院第5天 （出院日））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "疾病 变异 记录 | □无  □有，原因： 1． 2． | □无  □有，原因： 1． 2．"
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "疾病 变异 记录 | □无  □有，原因： 1． 2． | □无  □有，原因： 1． 2．",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:b3a20d055fd6f6d7"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-7B7EC33C-S056",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-7B7EC33C",
+      "title": "大肠息肉",
+      "version": "2019",
+      "section": "路径表单2",
+      "locator": "表2 行6（表头: 时间 | 住院第4天 | 住院第5天 （出院日））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "护士 签名 |  | "
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "护士 签名 |  | ",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:ba2f2c2b33aeb858"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  },
+  {
+    "asset_id": "CP-7B7EC33C-S057",
+    "modality": "table",
+    "asset_type": "pathway_table",
+    "source": {
+      "doc_id": "CP-7B7EC33C",
+      "title": "大肠息肉",
+      "version": "2019",
+      "section": "路径表单2",
+      "locator": "表2 行7（表头: 时间 | 住院第4天 | 住院第5天 （出院日））",
+      "effective_date": "2019-12-29"
+    },
+    "content": {
+      "text": "医师 签名 |  | "
+    },
+    "entities": [],
+    "relations": [],
+    "provenance": {
+      "quote": "医师 签名 |  | ",
+      "page": null,
+      "standard_ref": [],
+      "source_hash": "sha256:090375de01b650b7"
+    },
+    "ontology_version": "v0.1",
+    "confidence": 0.7,
+    "created_at": "2026-12-07T11:15:01+00:00"
+  }
+]
