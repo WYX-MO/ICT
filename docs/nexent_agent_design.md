@@ -195,7 +195,7 @@ sequenceDiagram
 | `kg_multi_hop_query` | 自研 | 图检索 | 从实体 BFS 多跳查询，返回每跳路径与 provenance |
 | `hybrid_search` | 自研 | 混合检索 | 在本地资产 JSON 中按词/实体/编码检索，返回带 `asset_id` 的片段 |
 | `trace_decision_chain` | 自研 | 决策溯源 | 把推理轨迹组装为可溯源决策链 JSON |
-| `review_candidate` | 自研 | 人在回路 | 审核候选，通过后回写金标注并触发新版本 |
+| `review_candidate` | 自研 | 人在回路 | 单条 status 回写（approve→gold / reject→rejected，reviewer=human）；版本增长由 `kg_upsert` 入库触发，审核本身不改版本 |
 | `ontology_status` | 自研（辅助） | 状态查看 | 查看种子本体、图库统计与版本列表 |
 | `ontology_version_diff` | 自研（辅助） | 进化证据 | 对比两个本体版本的三元组差异 |
 
@@ -204,7 +204,7 @@ sequenceDiagram
 ### 3.4 知识库与记忆
 
 - 知识库挂载见第 6 章。切片侧负责语义召回，图库/资产侧负责精确溯源，两者互补。
-- 人在回路：`review_candidate` 审核通过后将三元组状态改为 `gold` 并触发 `v0.2`；审核轨迹与 `reviewer` 字段写入 SQLite `triples` 表，作为进化证据。
+- 人在回路：`review_candidate` 审核通过后将该条三元组状态回写为 `gold`（只动单条、不伪造版本升级）；审核轨迹与 `reviewer` 字段写入 SQLite `triples` 表，本体版本增长由批量 `kg_upsert` 入库触发，作为进化证据。
 - 记忆管理：设计文档中规划把用户纠错写入 Nexent 记忆作为长期领域约定（规划中，云端当前主要使用提示词 + 工具链）。
 
 ### 3.5 发布方式
@@ -403,7 +403,7 @@ flowchart LR
 }
 ```
 
-`asset_id` 由「来源 doc_id（标题 SHA1 前 8 位）+ 序号」生成，文档更新后可比对；`provenance.quote` 保留原文，是溯源演示的证据弹药。
+`asset_id` 由「来源 doc_id + 序号」生成，`doc_id` 取源文件**原始字节的 SHA-256 前 8 位**（改名重传不产生重复资产，2026-12-11 修复）；文档更新后可比对；`provenance.quote` 保留原文，是溯源演示的证据弹药。
 
 **Schema 与实现的对应关系（如实说明，2026-12-08 更新）**：`modality: image | mixed` 与 `provenance.page` 已从预留变为**实际产出**——由新增 `mcp_server/image_asset.py`（RapidOCR + pypdf）生成：docx 内嵌图片 → `image`/`mixed` 资产（`MM-` 前缀 doc_id）、PDF 页面 → `page` 资产并携带页码；`parse_medical_asset` 已挂接该模块（`include_images=True`），纯文本 docx 的输出与挂接前**逐字节 hash 一致**（回归验证 PASS），历史样本全部保持 `text`/`table`。小样本验证数字与已知限制见第 12 章「多模态/图文处理」行。
 
