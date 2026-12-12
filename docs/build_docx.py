@@ -307,8 +307,8 @@ def build_cover_and_team(doc: Document) -> None:
     head.text = "参赛队伍基础信息"
     for run in head.paragraphs[0].runs:
         run.bold = True
-    _row(t, "学校名称", "【待填】")
-    _row(t, "队伍名称", "【待填】")
+    _row(t, "学校名称", "华中科技大学")
+    _row(t, "队伍名称", "焦糖拿铁")
     # 队伍成员两行：第一行是列头（指导老师 / 队员×3），第二行留白填写
     mm = t.add_row().cells
     mm[0].text = "队伍成员"
@@ -322,11 +322,11 @@ def build_cover_and_team(doc: Document) -> None:
     nm = t.add_row().cells
     nm[0].text = ""
     nm[1].text = "【待填】"
-    nm[2].text = "【待填队员1】"
+    nm[2].text = "王逸轩（队长）"
     nm[3].text = "【待填队员2】"
     nm[4].text = "【待填队员3】"
-    _row(t, "队长联系电话", "【待填】")
-    _row(t, "队长联系邮箱", "【待填】")
+    _row(t, "队长联系电话", "15243839838")
+    _row(t, "队长联系邮箱", "1739645729@qq.com")
     _row(t, "团队合照", "【待插入：1 张 2M 左右的团队合照（模板硬性要求，缺失即视为交付物不全）】")
     _row(t, "团队分工", "【待填，300 字以内：谁负责数据/算法/平台部署/文档】")
 
@@ -509,7 +509,7 @@ def main() -> None:
     if report_path.exists():
         rep = json.loads(report_path.read_text(encoding="utf-8"))
         p = doc.add_paragraph()
-        add_md_inline(p, f"离线验证 **{rep['passed']}/{rep['total']}** 项全部通过，覆盖 8 个自研工具 + 跨文档多跳。")
+        add_md_inline(p, f"离线验证 **{rep['passed']}/{rep['total']}** 项全部通过，覆盖 11 个自研 MCP 工具（含 ALOR 排序）+ 跨文档多跳。")
         tbl = doc.add_table(rows=1, cols=3)
         tbl.style = "Light Grid Accent 1"
         hdr = tbl.rows[0].cells

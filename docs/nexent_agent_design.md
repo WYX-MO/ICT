@@ -321,7 +321,7 @@ flowchart LR
 
 ### 5.5 算法创新衔接：ALOR 本体候选审核优先级排序
 
-`mcp_server/active_learning_review.py` 实现「本体候选审核优先级排序（ALOR，Assessment of Learned Ontology Reliability）」，已封装为 MCP 工具 `review_ontology_candidates` 接入 Agent（见 4.6 节 11/11 工具截图），作为 `ontology-evolve` Skill 的候选筛选增强。**当前为静态规则排序；标签→权重再估接口已实现但定位为离线诊断**（`mcp_server/review_feedback.py`；生产库暂无人工复核标签，在线路径不自动调参），扩展方向：
+`mcp_server/active_learning_review.py` 实现「本体候选审核优先级排序（ALOR，Assessment of Learned Ontology Reliability）」，已封装为 MCP 工具 `review_ontology_candidates` 接入 Agent（见 4.6 节 11/11 工具截图），作为 `ontology-evolve` Skill 的候选筛选增强。**当前为静态规则排序；标签→权重再估接口已实现但定位为离线诊断**（`mcp_server/review_feedback.py`；12-09 跑批时点生产库无复核标签故拒绝出结论，12-11 试点回写 53 行后重估可运行但 `deploy_recommended` 仍 False，在线路径不自动调参），扩展方向：
 
 - 打分公式：`score = α·U + β·C + γ·S`，**现行默认 α=0.5、β=0、γ=0.5（C 维默认关闭）+ S 维启用外接标准码表值校验**。
   - `U` 不确定性：`1 - conf` + 标准锚点缺失惩罚 + 支撑稀疏惩罚；
@@ -665,7 +665,7 @@ docker restart nexent-config
 docker exec nexent-postgresql psql -U root -d nexent
 ```
 
-> 仓库中的代码已改为可移植（路径基于 `__file__`），内置 ICD 国标表与 docx 样本，本地/云端均可独立复现 10/10 验证。
+> 仓库中的代码已改为可移植（路径基于 `__file__`），内置 ICD 国标表与 docx 样本，本地/云端均可独立复现 15/15 验证。
 
 ---
 
