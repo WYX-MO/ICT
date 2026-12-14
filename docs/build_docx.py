@@ -34,7 +34,7 @@ from datetime import datetime, timezone
 
 from docx import Document
 from docx.enum.text import WD_ALIGN_PARAGRAPH
-from docx.shared import Pt, RGBColor
+from docx.shared import Pt, RGBColor, Inches
 
 ROOT = Path(__file__).parent.parent
 SRC = ROOT / "docs/design.md"
@@ -349,8 +349,27 @@ def build_cover_and_team(doc: Document) -> None:
                      "【500 字以内，可按最终口径微调】")
     _row(t2, "应用技术", "Nexent / FastMCP(SSE) / RAG 混合检索 / 本体与 ICD-10·ICD-9-CM-3 标准对齐 / "
                          "弱监督抽取 + ALOR 排序 / RapidOCR 图文链路 / Skills 工作流模板")
-    _row(t2, "智能体展示", "【待插入截图 A–F：Nexent 界面问答、MCP 工具列表、本地决策链 JSON、"
-                          "跨文档多跳路径、本体版本 diff、云端端到端问答；可另附演示视频】")
+    _row(t2, "智能体展示", "下页起依次为：Agent 配置页（模型/工具/知识库/提示词）、Nexent MCP 注册与 11 工具列表、"
+                          "本地奥沙利铂禁忌 3 跳决策链、跨文档多跳路径（临床路径→药品说明书禁忌）、"
+                          "本体版本 v0.3→v0.4 diff 与图库统计 344 条边（云端端到端实测）。")
+
+    # ---- 智能体展示截图（docs/screenshots/，2026-12-14 终版）----
+    _shots = [
+        ("F_agent_config.png", "截图 1 · Agent 配置页：模型 / 工具 / 知识库 / 提示词装配"),
+        ("mcp_tools_11_11.png", "截图 2 · MCP 服务注册与 11 个自研工具列表（含 ALOR 排序 review_ontology_candidates）"),
+        ("B_decision_chain.png", "截图 3 · 奥沙利铂禁忌问答：3 跳决策链与证据溯源"),
+        ("C_multi_hop.png", "截图 4 · 跨文档多跳：临床路径用药 → 药品说明书禁忌/类别"),
+        ("D_version_diff.png", "截图 5 · 本体版本 diff（v0.3→v0.4 新增 274 条、无删除、累积式进化）与图库统计（344 条边）"),
+    ]
+    doc.add_heading("智能体展示（截图）", level=2)
+    for fn, cap in _shots:
+        p = doc.add_paragraph()
+        p.alignment = 1  # 居中
+        p.add_run().add_picture(str(ROOT / "docs/screenshots" / fn), width=Inches(5.6))
+        cp_ = doc.add_paragraph(cap)
+        cp_.alignment = 1
+        for r in cp_.runs:
+            r.font.size = Pt(9)
     doc.add_page_break()
 
 
@@ -553,14 +572,14 @@ def main() -> None:
             cells[4].text = ",".join(s.get("evidence_ref", []))
             cells[5].text = str(s["conf"])
         doc.add_paragraph(f"整体置信度：{c['overall_conf']}，可溯源：{c['traceable']}")
-        doc.add_paragraph("【此处插入截图 A】Nexent 界面中奥沙利铂禁忌问答与 3 跳决策链的完整截图。")
+        doc.add_paragraph("实证截图见文档前部「智能体展示」截图 3（奥沙利铂禁忌问答 3 跳决策链，Nexent 界面端到端）。")
 
     doc.add_heading("A.4 MCP 调用实证", level=2)
     log_path = ROOT / "data/evidence/mcp_call_log.txt"
     if log_path.exists():
         for line in log_path.read_text(encoding="utf-8").splitlines():
             doc.add_paragraph(sanitize(line))
-        doc.add_paragraph("【此处插入截图 B】Nexent MCP 服务注册成功截图 + 自研工具列表截图。")
+        doc.add_paragraph("实证截图见文档前部「智能体展示」截图 1/2（Agent 配置页 + 云端 MCP 注册，11/11 工具在线）。")
 
     # 固定元数据时间戳：否则 python-docx 每次写入 datetime.now()，
     # 导致「重新生成的 Word」逐轮不同，破坏 build_submission 的可复现校验
