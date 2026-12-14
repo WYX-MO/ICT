@@ -34,7 +34,8 @@ from datetime import datetime, timezone
 
 from docx import Document
 from docx.enum.text import WD_ALIGN_PARAGRAPH
-from docx.shared import Pt, RGBColor, Inches
+from docx.oxml.ns import qn
+from docx.shared import Pt, RGBColor, Inches, Cm
 
 ROOT = Path(__file__).parent.parent
 SRC = ROOT / "docs/design.md"
@@ -484,6 +485,89 @@ def _pin_docx_entry_timestamps(path: Path) -> None:
     path.write_bytes(buf.getvalue())
 
 
+def _polish(doc: Document) -> None:
+    """统一版式：A4 页边距、正文/标题字体、行距，并清掉 markdown 残留（**粗体**、`代码`）。"""
+    for sec in doc.sections:
+        sec.page_width, sec.page_height = Cm(21.0), Cm(29.7)
+        sec.top_margin = sec.bottom_margin = Cm(2.54)
+        sec.left_margin = sec.right_margin = Cm(2.8)
+    def _ea(style, ea):
+        rpr = style.element.get_or_add_rPr()
+        rf = rpr.find(qn("w:rFonts"))
+        if rf is None:
+            rf = rpr.makeelement(qn("w:rFonts"), {})
+            rpr.insert(0, rf)
+        rf.set(qn("w:eastAsia"), ea)
+
+    n = doc.styles["Normal"]
+    n.font.name = "Times New Roman"
+    n.font.size = Pt(10.5)
+    _ea(n, "宋体")
+    n.paragraph_format.line_spacing = 1.4
+    n.paragraph_format.space_after = Pt(3)
+    for nm, sz in (("Heading 1", 16), ("Heading 2", 14), ("Heading 3", 12.5),
+                   ("Heading 4", 11), ("Heading 5", 10.5)):
+        try:
+            s = doc.styles[nm]
+        except KeyError:
+            continue
+        s.font.name = "Times New Roman"
+        s.font.size = Pt(sz)
+        s.font.bold = True
+        s.font.color.rgb = RGBColor(0, 0, 0)
+        rpr = s.element.get_or_add_rPr()
+        rf = rpr.find(qn("w:rFonts"))
+        if rf is None:
+            rf = rpr.makeelement(qn("w:rFonts"), {})
+            rpr.insert(0, rf)
+        rf.set(qn("w:eastAsia"), "黑体")
+    lb = doc.styles["List Bullet"]
+    lb.font.name = "Times New Roman"
+    lb.font.size = Pt(10.5)
+    lb.element.rPr.rFonts.set(qn("w:eastAsia"), "宋体")
+
+    tok = re.compile(r"(\*\*.+?\*\*|`[^`]+`)")
+
+    def _all_paras(container):
+        for p in container.paragraphs:
+            yield p
+        for t in container.tables:
+            for row in t.rows:
+                for c in row.cells:
+                    yield from _all_paras(c)
+
+    for p in _all_paras(doc):
+        if p._p.xpath(".//w:drawing"):
+            continue  # 图片段不动
+        full = "".join(r.text for r in p.runs) or p.text
+        if not full or ("**" not in full and "`" not in full):
+            continue
+        parts = [x for x in tok.split(full) if x]
+        for r in list(p.runs):
+            r._r.getparent().remove(r._r)
+        for part in parts:
+            run = p.add_run()
+            if part.startswith("**") and part.endswith("**") and len(part) > 4:
+                run.text = part[2:-2]
+                run.bold = True
+            elif part.startswith("`") and part.endswith("`") and len(part) > 2:
+                run.text = part[1:-1]
+                run.font.name = "Consolas"
+                run.element.rPr.rFonts.set(qn("w:eastAsia"), "微软雅黑")
+            else:
+                run.text = part
+    # 删掉连续空段（保留每处一个作间隔）
+    prev_empty = False
+    for p in list(doc.paragraphs):
+        if not p.text.strip() and p.style.name == "Normal" and not p._p.xpath(".//w:drawing"):
+            if prev_empty:
+                p._p.getparent().remove(p._p)
+                continue
+            prev_empty = True
+        else:
+            prev_empty = False
+
+
 def main() -> None:
     md = SRC.read_text(encoding="utf-8")
     sections = split_sections(list(iter_blocks(md)))
@@ -595,6 +679,7 @@ def main() -> None:
     cp.author = "ICT 赛题3 参赛队"
     cp.last_modified_by = "build_docx.py"
     cp.revision = 1
+    _polish(doc)
     doc.save(OUT)
     _pin_docx_entry_timestamps(OUT)
     print(f"Word 文档已生成 → {OUT}")
