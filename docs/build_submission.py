@@ -97,8 +97,14 @@ def sanitize_text(raw: str) -> tuple[str, int, int]:
     return raw, n_path, n_secret
 
 
-def collect_members(include_internal: bool) -> list[tuple[str, Path]]:
+def collect_members(include_internal: bool, slim: bool = False) -> list[tuple[str, Path]]:
     members = []
+    keep_pathways: set[str] = set()
+    if slim:
+        # 被证据链引用的 pathways 样本 + 按体积最大的 11 份（共 12）保留，其余为可再生的同构样本
+        all_cp = sorted((REPO / "data/samples/pathways").glob("CP-*.json"),
+                        key=lambda p: -p.stat().st_size)
+        keep_pathways = {p.name for p in all_cp[:11]} | {"CP-ABA95E12.json"}
     for rel in git_tracked_files():
         p = REPO / rel
         if not p.is_file():
@@ -109,14 +115,22 @@ def collect_members(include_internal: bool) -> list[tuple[str, Path]]:
         if DENY_RE.search(rel):
             print(f"⚠️ 命中 deny-glob，剔除：{rel}")
             continue
+        if slim:
+            if rel.startswith("data/raw/multimodal/real/"):
+                continue  # 3 篇 CC BY OA 论文 PDF（4.7M），可由 evaluation 脚本按 DOI 重取
+            if rel == "data/raw/multimodal/synthetic/SYNTH_合成_STEMI流程图.png":
+                continue  # 与同名 docx 重复的栅格件
+            if rel.startswith("data/samples/pathways/") and Path(rel).name not in keep_pathways:
+                continue  # 56 份同构样本只留 12 份代表
         members.append((rel, p))
     return members
 
 
-def build_zip(members: list[tuple[str, Path]]) -> dict[str, int]:
+def build_zip(members: list[tuple[str, Path]], out_zip: Path = OUT_ZIP,
+              slim: bool = False) -> dict[str, int]:
     stats = {"files": 0, "bytes": 0, "path_hits": 0, "secret_hits": 0, "json_checked": 0}
     manifest: list[tuple[str, int, str]] = []  # (sha256, size, path)
-    with zipfile.ZipFile(OUT_ZIP, "w", zipfile.ZIP_DEFLATED) as zf:
+    with zipfile.ZipFile(out_zip, "w", zipfile.ZIP_DEFLATED) as zf:
         for rel, path in members:
             data = path.read_bytes()
             if path.suffix.lower() in TEXT_EXT:
@@ -159,8 +173,11 @@ def build_zip(members: list[tuple[str, Path]]) -> dict[str, int]:
         zf.writestr(zipfile.ZipInfo("MANIFEST.detail.txt", date_time=(2026, 1, 1, 0, 0, 0)),
                     (f"# sha256 逐文件清单（标准格式见 MANIFEST.sha256）\n"
                      f"# 共 {len(manifest)} 个文件，{stats['bytes']} 字节\n"
-                     f"# 路径脱敏 {stats['path_hits']} 处，密钥脱敏 {stats['secret_hits']} 处\n\n"
-                     + sizes).encode("utf-8"))
+                     f"# 路径脱敏 {stats['path_hits']} 处，密钥脱敏 {stats['secret_hits']} 处\n"
+                     + ("# 精简模式：剔除 3 篇 CC BY OA 论文 PDF、1 张重复栅格图，"
+                        "pathways 样本 56→12（含全部被证据链引用件）；国标码表与全量评测产物保留\n"
+                        if slim else "")
+                     + "\n\n" + sizes).encode("utf-8"))
     return stats
 
 
@@ -169,6 +186,8 @@ def main() -> None:
     ap.add_argument("--no-docx", action="store_true", help="不重新生成 Word（默认先跑 build_docx）")
     ap.add_argument("--include-internal", action="store_true",
                     help=f"连内部文件一起打（默认排除 {sorted(INTERNAL_ONLY)}）")
+    ap.add_argument("--slim", action="store_true",
+                    help="精简包 → 提交包-精简.zip：剔除大体积可再生数据，代码/评测/证据/码表全保留")
     args = ap.parse_args()
 
     if not args.no_docx:
@@ -176,14 +195,15 @@ def main() -> None:
                        check=True, capture_output=True)
         print("已重新生成 Word（build_docx.py）")
 
-    members = collect_members(args.include_internal)
+    out_zip = REPO / ("提交包-精简.zip" if args.slim else "提交包.zip")
+    members = collect_members(args.include_internal, slim=args.slim)
     docx = [r for r, _ in members if r.endswith(".docx")]
     if not docx:
         sys.exit("❌ 包里没有 Word 交付物（检查 build_docx 输出是否被 git 跟踪）")
-    stats = build_zip(members)
+    stats = build_zip(members, out_zip=out_zip, slim=args.slim)
 
-    zb = OUT_ZIP.read_bytes()
-    print(f"\n提交包已生成：{OUT_ZIP.name}")
+    zb = out_zip.read_bytes()
+    print(f"\n提交包已生成：{out_zip.name}")
     print(f"  文件 {stats['files']} 个 / 内容 {stats['bytes']:,} 字节 / 包体 {len(zb):,} 字节")
     print(f"  脱敏：绝对路径 {stats['path_hits']} 处，密钥样式 {stats['secret_hits']} 处，"
           f"JSON 完整性校验 {stats['json_checked']} 个全过")
